@@ -27,20 +27,27 @@ Qalanlar (sən etməlisən):
       --config-only`), təmiz nüsxədə `-resolvePackageDependencies` keçdi. Qalan: commit + push, workflow-da mühit dəyişənləri
       `UPDATE_API_URL`, `UPDATE_API_KEY` (Secret) — archive onlarsız dayanır. Xcode Cloud öz build nömrəsini qoya bilər
       (CFBundleVersion ≠ pubspec `+N`), TestFlight-da yoxla.
+      **Xcode Cloud yoxlaması:** build 3 (`a2edd84`) uğurla keçdi, amma «Default» workflow-da yalnız **Build** əməliyyatı var.
+      **Archive** (iOS, Deployment Preparation: TestFlight and App Store) olmadığı üçün App Store Connect-də build yoxdur.
+      → **Düzəldildi (2026-12-09):** workflow-a Archive (scheme Runner, Distribution Preparation «App Store Connect») və
+      `UPDATE_API_URL` əlavə olundu. **Qalan:** `UPDATE_API_KEY`-i (Secret) istifadəçi yazmalıdır, sonra build-i başlat (Start Build
+      və ya `main`-ə push). Build əməliyyatı artıqdır (Archive onsuz da qurur), Xcode Cloud dəqiqələrini qənaət etmək üçün silmək olar.
 - [ ] Alternativ (lokal yükləmə): `xcodebuild -exportArchive` «No Accounts with App Store Connect Access» verdi — Xcode-da hesab girişi yoxdur.
       Xcode → Settings → Accounts → Apple ID ilə daxil ol, sonra Xcode → Window → Organizer → Runner 1.0.0 (1) → Distribute App →
       App Store Connect → Upload. Və ya Transporter (Mac App Store) → `dist/ios/lisany-1.0.0+1.ipa`.
 - [ ] Build gələndən sonra: export compliance sualları (bölmə 6), TestFlight daxili sınaq, versiya səhifəsində build-i seç.
 - [ ] **Ekran görüntüləri:** versiya səhifəsi → App Previews and Screenshots → «iPhone with Dynamic Island (medium display)» →
       `store/screenshots/iphone-6.3/`-dakı 7 faylı sürüklə (01→07 sırası ilə). Brauzer avtomatlaşdırması fayl seçə bilmir.
-- [ ] **Copyright** (`2026 Ad Soyad` — App Store səhifəsində müəllif kimi görünür) və **App Review əlaqə məlumatı** (ad, soyad,
-      `+994…` telefon, e-poçt). Əlaqə məlumatı olmadan App Review bölməsi (qeydlər, «Sign-in required» söndürülməsi) saxlanmır —
-      doldurandan sonra «Sign-in required»-i söndür və bölmə 7-dəki qeydləri yoxla.
+- [x] (2026-12-09) Copyright və App Review əlaqə məlumatı AnaMuslim-dəki ilə eyni dolduruldu, «Sign-in required» söndürüldü, release «Manually».
 - [ ] **Content Rights** (App Information): «Yes, … I have the necessary rights» — hüquqi təsdiqdir, Quran.com söz səsləri
       məsələsini (Risklər) həll edəndən sonra özün seç.
-- [ ] Release üsulu (versiya səhifəsinin sonu): admin panelini koordinasiya etmək üçün «Manually release» daha rahatdır.
-- [ ] China mainland: ASC AIGC/Security Assessment bəyannaməsi istəyir (dərs səsi TTS-dir). Hazırlıq yoxdursa Availability-dən
-      Çini çıxarmaq olar.
+- [x] Release üsulu: «Manually release» (2026-12-09).
+- [x] China mainland Availability-dən çıxarıldı (2026-12-09, 174 ölkə): «Add for Review» Security Assessment və AIGC bəyannaməsi
+      tələb edirdi (dərs səsi TTS-dir). Çinə qayıtmaq üçün App Compliance-də ikisi də lazımdır.
+- [x] Xcode Cloud build 5 uğurlu, App Store Connect-də VALID və versiya 1.0-a qoşulub (2026-12-09). 7 ekran görüntüsü yüklənib.
+- [ ] «Add for Review»-u bloklayanlar: **Content Rights** (istifadəçi seçir) və build 5-in **Missing Compliance**-ı.
+      Şifrələmə sualı: «Standard encryption algorithms…» → sonra «Fransada paylanacaq?». «Yes» → Fransa şifrələmə bəyannaməsi
+      (ANSSI) sənədi lazımdır; «No» → əvvəl Availability-dən Fransanı çıxarmaq lazımdır. Qərar istifadəçinindir.
 - [ ] Repo public (aşağıda), Quran.com icazəsi (Risklər) — review-a göndərməzdən əvvəl.
 
 ## 1. Göndərməzdən əvvəl (bir dəfə)

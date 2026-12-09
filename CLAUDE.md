@@ -265,6 +265,11 @@ buraxılış `app/tool/release_android.sh`, server `backend/oracle/`.
   itərsə hər istifadəçi app-ı silib yenidən quraşdırmalıdır (irəliləyiş də gedir). Açarı
   (`android/key.properties` + `.jks`) repodan kənarda, ehtiyatı ilə saxla. Parolu istifadəçi özü yazır.
   Debug açarı ilə buraxılış yoxdur: həm skript, həm admin paneli onu rədd edir.
+- **(2026-12-09) Release APK-nı Android Studio-nun «Generate Signed APK»-ı ilə qurma** — o `--dart-define` ötürmür,
+  `UPDATE_API_URL` boş qalır və app qeydiyyatı/hesabı/sinfi səssizcə gizlədir (telefonda belə oldu). İndi
+  `build.gradle.kts` ünvansız release build-i dayandırır; bilərəkdən backend-siz: `--android-project-arg=lisany.noBackend=true`.
+  Release açarı `~/Desktop/key.jks` (alias `key0`, SHA-256 `28:04:8A:…:AD:CB`) — `release_android.sh` onu
+  `android/key.properties` vasitəsilə işlədir.
 - **versionCode (`pubspec.yaml`-da `+N`) hər buraxılışda artmalıdır.** Cihaz yalnız böyük nömrəni görür,
   Android geri endirmir. "Dayandır" artıq yeniləmiş cihazları geri qaytarmır, düzəliş yeni nömrə ilə gedir.
 - **Google Play buraxılışında** `REQUEST_INSTALL_PACKAGES` icazəsi və APK yükləmə olmamalıdır,

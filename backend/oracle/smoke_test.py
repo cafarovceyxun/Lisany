@@ -209,11 +209,26 @@ try:
     check("hesab: lisany_me sətri yaradır", s == 200 and (b.get("account") or {}).get("rev") == 0, (s, b))
     s, b, _ = rpc("lisany_update_profile", T, p_username=UNAME, p_share=False, p_leaderboard=True)
     check("hesab: ad qoyulur", s == 200 and (b.get("account") or {}).get("username") == UNAME, (s, b))
-    prog = {"v": 1, "lessonScores": {"1": 90}, "lessonLevels": {"1": 3}, "xp": 50, "streak": 1}
-    s, b, _ = rpc("lisany_save_progress", T, p_progress=prog, p_base_rev=0)
-    check("hesab: irəliləyiş yazılır", s == 200 and b == {"rev": 1}, (s, b))
-    s, b, _ = rpc("lisany_save_progress", T, p_progress=prog, p_base_rev=0)
-    check("hesab: köhnə versiya → conflict", s == 200 and b.get("error") == "conflict" and b.get("rev") == 1, (s, b))
+    # İrəliləyiş uçdan-uca şifrəlidir (20261208185000_lisany_e2e.sql): əvvəl açarlar, sonra şifrəli mətn +
+    # açıq xülasə. Server şifrəni açmır, ona görə burada istənilən qeyri-şəffaf mətn kifayətdir.
+    enc = "smoke-" + "A" * 64
+    summary = {"lessonsDone": 1, "crowns": 1, "xp": 50, "streak": 1, "lessonLevels": {"1": 3}}
+    s, b, _ = rpc("lisany_save_progress", T, p_progress_enc=enc, p_summary=summary, p_base_rev=0)
+    check("hesab: açarsız irəliləyiş yazılmır", s == 200 and b == {"error": "no_keys"}, (s, b))
+    s, b, _ = rpc("lisany_set_keys", T, p_password="sehv-parol-1", p_key_wrap={"v": 1},
+                  p_public_key="A" * 43 + "=", p_private_enc="smoke")
+    check("hesab: açar səhv parolla qoyulmur", s == 200 and b == {"error": "bad_credentials"}, (s, b))
+    s, b, _ = rpc("lisany_set_keys", T, p_password="parol12345", p_key_wrap={"v": 1},
+                  p_public_key="A" * 43 + "=", p_private_enc="smoke")
+    check("hesab: açarlar qoyulur", s == 200 and b == {"ok": True}, (s, b))
+    s, b, _ = rpc("lisany_save_progress", T, p_progress_enc=enc, p_summary=summary, p_base_rev=0)
+    check("hesab: şifrəli irəliləyiş yazılır", s == 200 and b == {"rev": 1}, (s, b))
+    s, b, _ = rpc("lisany_save_progress", T, p_progress_enc=enc, p_summary=summary, p_base_rev=0)
+    check("hesab: köhnə versiya → conflict (şifrəli nüsxə ilə)",
+          s == 200 and b.get("error") == "conflict" and b.get("rev") == 1 and b.get("progress_enc") == enc, (s, b))
+    s, b, _ = rpc("lisany_me", T)
+    acc = (b or {}).get("account") or {}
+    check("hesab: server açıq irəliləyiş saxlamır", acc.get("progress") == {} and acc.get("progress_enc") == enc, (s, b))
     s, b, _ = rpc("lisany_profile", p_username=UNAME)
     check("hesab: paylaşmayan profil görünmür", b == {"error": "not_found"}, (s, b))
     rpc("lisany_update_profile", T, p_username=UNAME, p_share=True, p_leaderboard=True)

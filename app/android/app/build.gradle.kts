@@ -1,3 +1,4 @@
+import java.util.Base64
 import java.util.Properties
 
 plugins {
@@ -14,6 +15,28 @@ val keystoreProperties = Properties().apply {
     if (f.exists()) f.inputStream().use { load(it) }
 }
 val hasReleaseKey = keystoreProperties.getProperty("storeFile") != null
+
+// Release build backend ünvanı olmadan getməsin (2026-12-09). Android Studio-nun «Generate Signed
+// APK»-ı --dart-define ötürmür: APK quraşdırılır, amma UPDATE_API_URL boş olduğu üçün app hesabı
+// (qeydiyyat, sinif) və yeniləməni səssizcə gizlədir. Buraxılış: tool/release_android.sh.
+// Bilərəkdən backend-siz yerli sınaq: flutter build apk --android-project-arg=lisany.noBackend=true
+val dartDefines: List<String> =
+    (project.findProperty("dart-defines") as String?)
+        ?.split(",")
+        ?.filter { it.isNotBlank() }
+        ?.map { String(Base64.getDecoder().decode(it)) }
+        ?: emptyList()
+val hasBackend = dartDefines.any { it.startsWith("UPDATE_API_URL=") && it.length > "UPDATE_API_URL=".length }
+gradle.taskGraph.whenReady {
+    val release = allTasks.any { it.project == project && Regex("(assemble|bundle|package)Release").matches(it.name) }
+    if (release && !hasBackend && project.findProperty("lisany.noBackend") != "true") {
+        throw GradleException(
+            "✗ Release build-də UPDATE_API_URL yoxdur — app hesab/qeydiyyatı göstərməyəcək.\n" +
+                "  Android Studio-nun «Generate Signed APK»-ını işlətmə, əvəzinə:  zsh app/tool/release_android.sh\n" +
+                "  (bilərəkdən backend-siz: --android-project-arg=lisany.noBackend=true)",
+        )
+    }
+}
 
 android {
     namespace = "com.cafarovceyxun.lisany"

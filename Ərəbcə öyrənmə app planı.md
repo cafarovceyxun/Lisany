@@ -630,7 +630,7 @@ Lisany-nin öz Supabase stack-ı (Oracle, `/opt/lisany`) + ayrı domen, `backend
   yeni açar), giriş açarlarının siyahısı/silinməsi, bərpa kodu/parol yeniləmə, silmə; 24 hesab testi
 - [x] İrəliləyiş sinxronu (birləşmə, ziddiyyət, sıfırlama), reytinq, dostlar, profil ekranları
 - [ ] Admin panelində istifadəçi moderasiyası (`hidden`) — hələlik SQL ilə
-- [ ] Release açarının SHA-256-sı → `WEBAUTHN_RP_ORIGINS` + `assetlinks.json` (açar yarananda)
+- [x] Release açarının SHA-256-sı → `WEBAUTHN_RP_ORIGINS` + `assetlinks.json` (2026-12-09, serverdə; Google DAL `linked: true`)
 - [x] iOS: Associated Domains (`webcredentials:lisany.cafarovceyxun.com`, `Runner.entitlements`) + AASA faylı (repoda)
 - [x] AASA + `/support` + yeni Caddyfile serverdədir (2026-12-09)
 - [ ] Real iPhone-da giriş açarı (qeydiyyat + giriş)
