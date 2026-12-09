@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="clayLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D1AE84"/>
+      <stop offset="100%" stop-color="#9A7852"/>
+    </linearGradient>
+    <linearGradient id="clayWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BC946B"/>
+      <stop offset="55%" stop-color="#8F6A46"/>
+      <stop offset="100%" stop-color="#61452C"/>
+    </linearGradient>
+    <linearGradient id="clayDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8A6848"/>
+      <stop offset="100%" stop-color="#533B25"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="530" r="400" fill="url(#bgGlowGold)" opacity="0.65"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Dusty ground base shadow -->
+    <ellipse cx="512" cy="816" rx="348" ry="30" fill="#090B0E" opacity="0.62" filter="url(#bigBlur)"/>
+
+    <!-- Eroded ancient stone pillar fragment (left-back) -->
+    <!-- Pillar plinth base -->
+    <rect x="206" y="756" width="236" height="44" rx="8" fill="url(#slateDark)"/>
+    <rect x="224" y="726" width="200" height="34" rx="6" fill="url(#slateMid)"/>
+    <!-- Broken fluted stone shaft -->
+    <path d="M 244 728 L 244 388 L 292 356 L 336 392 L 382 332 L 404 358 L 404 728 Z" fill="url(#slateMid)"/>
+    <!-- Broken top slanted cut face -->
+    <polygon points="244,388 292,356 336,392 382,332 404,358 378,386 334,412 288,378" fill="url(#slateLight)" opacity="0.72"/>
+    <!-- Vertical flutes (ancient classical grooves) -->
+    <rect x="268" y="408" width="16" height="304" rx="8" fill="#2E343D" opacity="0.55"/>
+    <rect x="306" y="418" width="16" height="294" rx="8" fill="#2E343D" opacity="0.55"/>
+    <rect x="344" y="396" width="16" height="316" rx="8" fill="#2E343D" opacity="0.55"/>
+    <rect x="378" y="384" width="12" height="328" rx="6" fill="#252A32" opacity="0.55"/>
+    <!-- Erosion cracks on pillar -->
+    <polyline points="244,548 278,566 266,596 296,620" fill="none" stroke="#1E2228" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="404,484 374,504 384,528" fill="none" stroke="#1E2228" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Small fallen stone rubble fragment on ground -->
+    <polygon points="178,798 214,770 256,784 246,812 190,814" fill="url(#slateMid)"/>
+    <polygon points="178,798 214,770 232,792 190,814" fill="url(#slateLight)" opacity="0.4"/>
+
+    <!-- Antique Weathered Cracked Clay Amphora Vase (tilted gently on right) -->
+    <g transform="rotate(14 608 574)">
+      <!-- Twin curved amphora handles -->
+      <path d="M 556 322 C 472 332, 466 446, 520 482" fill="none" stroke="url(#clayDark)" stroke-width="24" stroke-linecap="round"/>
+      <path d="M 660 322 C 744 332, 750 446, 696 482" fill="none" stroke="url(#clayWarm)" stroke-width="24" stroke-linecap="round"/>
+
+      <!-- Amphora slender neck & chipped rim -->
+      <path d="M 558 286 L 658 286 L 646 404 L 570 404 Z" fill="url(#clayWarm)"/>
+      <!-- Chipped antique mouth rim -->
+      <path d="M 538 278 Q 574 268 602 276 L 616 292 L 634 274 Q 658 272 678 278 L 674 304 Q 608 316 542 304 Z" fill="url(#clayLight)"/>
+
+      <!-- Classic tapered amphora body -->
+      <path d="
+        M 570 402
+        C 478 446, 466 566, 514 684
+        C 542 752, 578 806, 608 814
+        C 638 806, 674 752, 702 684
+        C 750 566, 738 446, 646 402 Z" fill="url(#clayWarm)"/>
+
+      <!-- Weathered shadow half -->
+      <path d="
+        M 608 402 L 646 402
+        C 738 446, 750 566, 702 684
+        C 674 752, 638 806, 608 814 Z" fill="#4F3824" opacity="0.34"/>
+      <!-- Soft matte clay highlight -->
+      <path d="M 534 468 C 510 532, 512 612, 544 682 C 528 608, 532 532, 558 474 Z" fill="#E3C39D" opacity="0.28"/>
+
+      <!-- Faded ancient decorative bands -->
+      <path d="M 498 508 Q 608 532 718 508" fill="none" stroke="#5A402A" stroke-width="10" opacity="0.5"/>
+      <path d="M 494 532 Q 608 556 722 532" fill="none" stroke="#D6B46A" stroke-width="5" stroke-dasharray="14,12" opacity="0.45"/>
+
+      <!-- Prominent jagged age cracks across clay body -->
+      <polyline points="562,438 588,484 568,524 606,568 584,616 614,664" fill="none" stroke="#221912" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="568,524 536,544 522,572" fill="none" stroke="#221912" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="606,568 644,580 664,612" fill="none" stroke="#221912" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Fallen clay shard on right -->
+    <polygon points="738,788 794,772 824,804 756,818" fill="url(#clayWarm)"/>
+  </g>
+
+</svg>

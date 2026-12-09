@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="islandCliff" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#574B42"/>
+      <stop offset="100%" stop-color="#2D2A2E"/>
+    </linearGradient>
+    <linearGradient id="islandTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#87E0AD"/>
+      <stop offset="52%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#2C6E49"/>
+    </linearGradient>
+    <linearGradient id="mtnDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#479C69"/>
+      <stop offset="100%" stop-color="#24573B"/>
+    </linearGradient>
+    
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="520" r="420" fill="url(#bgGlowGreen)"/>
+  <circle cx="520" cy="360" r="260" fill="url(#bgGlowGold)" opacity="0.85"/>
+
+  <!-- Subtle dark-teal water ripple beneath floating homeland island -->
+  <ellipse cx="512" cy="768" rx="344" ry="72" fill="#235469" opacity="0.34"/>
+  <ellipse cx="512" cy="768" rx="314" ry="56" fill="none" stroke="#5BA8C9" stroke-width="4" opacity="0.45"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Sculpted earth-and-cliff base of landmass -->
+    <path d="M 184 620 Q 196 716 332 746 Q 512 786 692 746 Q 828 716 840 620 L 840 584 L 184 584 Z" fill="url(#islandCliff)"/>
+    <!-- Lush rounded emerald homeland surface -->
+    <path d="M 184 590 Q 204 494 374 476 Q 524 456 668 486 Q 824 514 840 590 Q 820 676 672 706 Q 512 738 352 706 Q 204 676 184 590 Z" fill="url(#islandTop)"/>
+
+    <!-- Winding bright teal homeland river flowing to front shore -->
+    <path d="M 412 508 C 468 534 388 574 468 612 C 538 644 484 682 478 722 L 538 724 C 548 678 588 634 512 598 C 446 568 512 532 436 504 Z" fill="url(#tealMain)"/>
+    <path d="M 432 518 C 472 542 428 578 492 608 C 538 630 518 676 508 718" fill="none" stroke="#B5F7EE" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Layered emerald mountains on left/back of homeland -->
+    <polygon points="244,552 346,388 448,552" fill="#2A6143"/>
+    <polygon points="346,388 378,440 356,432 344,446 324,432 314,442" fill="#E6E4DC" opacity="0.88"/>
+    <polygon points="204,586 286,448 372,586" fill="url(#mtnDark)"/>
+    <polygon points="286,448 310,488 294,480 284,492 266,482" fill="#F2F0E8" opacity="0.85"/>
+    <polygon points="622,566 704,442 786,566" fill="#327851"/>
+    <polygon points="704,442 728,480 712,474 702,484 686,476" fill="#E6E4DC" opacity="0.82"/>
+
+    <!-- Tiny stylized tree clusters across the homeland -->
+    <circle cx="322" cy="628" r="24" fill="#2D6E48"/>
+    <circle cx="352" cy="638" r="19" fill="#3E9462"/>
+    <circle cx="634" cy="616" r="22" fill="#2D6E48"/>
+    <circle cx="668" cy="628" r="26" fill="#3C9662"/>
+    <circle cx="712" cy="608" r="20" fill="#275D3E"/>
+
+    <!-- Glowing golden landmark pin hovering cleanly above the homeland center (ZERO text!) -->
+    <ellipse cx="524" cy="542" rx="46" ry="15" fill="#183828" opacity="0.45"/>
+    <circle cx="524" cy="340" r="120" fill="#FCE4A6" opacity="0.26" filter="url(#bigBlur)"/>
+    <path d="M 524 524 C 524 524 622 418 622 332 A 98 98 0 1 0 426 332 C 426 418 524 524 524 524 Z" fill="url(#goldWarm)"/>
+    <path d="M 524 234 A 98 98 0 0 1 622 332 C 622 418 524 524 524 524 Z" fill="#B58B3A" opacity="0.28"/>
+    <circle cx="524" cy="332" r="46" fill="#1D2229"/>
+    <circle cx="524" cy="332" r="32" fill="url(#emeraldMain)" filter="url(#softGlow)"/>
+    <circle cx="514" cy="322" r="9" fill="#E6FFF0" opacity="0.72"/>
+  </g>
+
+</svg>

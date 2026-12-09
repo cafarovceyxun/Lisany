@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <clipPath id="wasiClip">
+      <rect x="116" y="256" width="792" height="512" rx="56"/>
+    </clipPath>
+    <linearGradient id="wasiSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2B38"/>
+      <stop offset="62%" stop-color="#2D4658"/>
+      <stop offset="100%" stop-color="#6A6447"/>
+    </linearGradient>
+    <linearGradient id="wasiValley" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3E6B5A"/>
+      <stop offset="100%" stop-color="#1D332E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="480" r="430" fill="url(#bgGlowGold)" opacity="0.72"/>
+  <circle cx="512" cy="540" r="390" fill="url(#bgGlowBlue)" opacity="0.55"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Wide panoramic rounded landscape frame -->
+    <g clip-path="url(#wasiClip)">
+      <!-- Expansive serene night-to-dawn sky gradient -->
+      <rect x="116" y="256" width="792" height="512" fill="url(#wasiSky)"/>
+
+      <!-- Warm golden sunrise glow along vast flat horizon -->
+      <ellipse cx="512" cy="518" rx="340" ry="74" fill="#FCE4A6" opacity="0.34" filter="url(#bigBlur)"/>
+      <line x1="116" y1="518" x2="908" y2="518" stroke="#FCE4A6" stroke-width="5" opacity="0.75"/>
+
+      <!-- Very distant low wide mountain ridge -->
+      <path d="M 116 518 Q 220 468 334 502 Q 446 484 512 496 Q 604 476 720 500 Q 820 472 908 518 Z" fill="#324352"/>
+
+      <!-- Expansive sweeping wide open valley plains -->
+      <path d="M 116 518 L 908 518 L 908 768 L 116 768 Z" fill="url(#wasiValley)"/>
+
+      <!-- Broad gentle terraced valley contours fanning outward in perspective -->
+      <path d="M 116 566 Q 314 544 512 558 Q 710 572 908 552 L 908 768 L 116 768 Z" fill="#2A4A44" opacity="0.78"/>
+      <path d="M 116 646 Q 314 606 512 634 Q 710 662 908 622 L 908 768 L 116 768 Z" fill="#1E3634"/>
+
+      <!-- Winding luminous river / valley path widening toward viewer -->
+      <path d="M 504 518 Q 492 552 528 588 Q 574 636 456 768 L 576 768 Q 624 646 554 584 Q 514 548 520 518 Z" fill="url(#tealMain)" opacity="0.72"/>
+      <!-- Perspective horizon sun-lines emphasizing breadth -->
+      <line x1="116" y1="518" x2="908" y2="518" stroke="#FFF2CC" stroke-width="3" opacity="0.6"/>
+    </g>
+
+    <!-- Sleek thin golden panoramic border -->
+    <rect x="116" y="256" width="792" height="512" rx="56" fill="none" stroke="url(#goldMain)" stroke-width="6" opacity="0.72"/>
+
+    <!-- Two subtle outward golden expanse chevrons (left & right) -->
+    <path d="M 278 448 L 214 512 L 278 576" fill="none" stroke="url(#goldWarm)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 326 468 L 282 512 L 326 556" fill="none" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+
+    <path d="M 746 448 L 810 512 L 746 576" fill="none" stroke="url(#goldWarm)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 698 468 L 742 512 L 698 556" fill="none" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+
+    <!-- Subtle connecting horizontal golden expanse axis -->
+    <line x1="364" y1="512" x2="660" y2="512" stroke="#FFF2CC" stroke-width="4" stroke-dasharray="14,14" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+</svg>

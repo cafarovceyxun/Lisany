@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE0B5"/>
+      <stop offset="50%" stop-color="#F29B92"/>
+      <stop offset="100%" stop-color="#C95962"/>
+    </linearGradient>
+    <linearGradient id="roseOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ED8C90"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="roseMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6A8A0"/>
+      <stop offset="100%" stop-color="#B84B54"/>
+    </linearGradient>
+    <linearGradient id="roseDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC5C64"/>
+      <stop offset="100%" stop-color="#7D2932"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="512" r="420" fill="url(#bgGlowRed)"/>
+  <circle cx="512" cy="512" r="330" fill="url(#bgGlowGold)" opacity="0.55"/>
+
+  <!-- Delicate symmetrical golden filigree arcs framing the rose -->
+  <g opacity="0.82">
+    <path d="M 244 374 A 302 302 0 0 1 780 374" fill="none" stroke="url(#goldWarm)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 244 650 A 302 302 0 0 0 780 650" fill="none" stroke="url(#goldWarm)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 284 344 A 268 268 0 0 1 740 344" fill="none" stroke="#FCE4A6" stroke-width="2.5" stroke-dasharray="10,10" opacity="0.6"/>
+    <path d="M 284 680 A 268 268 0 0 0 740 680" fill="none" stroke="#FCE4A6" stroke-width="2.5" stroke-dasharray="10,10" opacity="0.6"/>
+    <!-- Top, bottom, left, right filigree diamond accents -->
+    <polygon points="512,188 530,210 512,232 494,210" fill="url(#goldWarm)"/>
+    <polygon points="512,792 530,814 512,836 494,814" fill="url(#goldWarm)"/>
+    <circle cx="226" cy="512" r="9" fill="#D6B46A"/>
+    <circle cx="798" cy="512" r="9" fill="#D6B46A"/>
+  </g>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Symmetrical emerald rose leaves cradling the bloom -->
+    <path d="M 488 572 C 388 564, 294 614, 246 696 C 338 712, 434 674, 488 572 Z" fill="url(#emeraldDark)"/>
+    <path d="M 480 578 Q 372 624 264 686" fill="none" stroke="#9BE7BA" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 536 572 C 636 564, 730 614, 778 696 C 686 712, 590 674, 536 572 Z" fill="url(#emeraldMain)"/>
+    <path d="M 544 578 Q 652 624 760 686" fill="none" stroke="#D5FCE4" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 468 446 C 392 380, 312 374, 266 416 C 324 468, 396 488, 468 446 Z" fill="url(#emeraldMain)"/>
+    <path d="M 556 446 C 632 380, 712 374, 758 416 C 700 468, 628 488, 556 446 Z" fill="url(#emeraldDark)"/>
+
+    <!-- Layered minimalist blooming coral-gold rose -->
+    <circle cx="512" cy="396" r="102" fill="url(#roseOuter)"/>
+    <circle cx="614" cy="468" r="102" fill="url(#roseOuter)"/>
+    <circle cx="576" cy="584" r="102" fill="url(#roseDeep)"/>
+    <circle cx="448" cy="584" r="102" fill="url(#roseDeep)"/>
+    <circle cx="410" cy="468" r="102" fill="url(#roseOuter)"/>
+
+    <!-- Mid ring of sunlit coral-gold petals -->
+    <path d="M 512 346 C 588 346, 646 408, 636 488 C 600 440, 556 420, 512 420 C 468 420, 424 440, 388 488 C 378 408, 436 346, 512 346 Z" fill="url(#roseGold)"/>
+    <path d="M 638 476 C 656 548, 616 626, 534 640 C 562 590, 566 544, 548 504 Z" fill="url(#coralMain)"/>
+    <path d="M 386 476 C 368 548, 408 626, 490 640 C 462 590, 458 544, 476 504 Z" fill="url(#coralMain)"/>
+
+    <!-- Inner cupping petals -->
+    <circle cx="512" cy="508" r="112" fill="url(#roseMid)"/>
+    <path d="M 412 486 C 430 416, 518 394, 580 434 C 626 464, 628 544, 578 588 C 534 624, 464 622, 426 576 C 458 594, 526 592, 556 554 C 584 516, 568 462, 518 446 C 474 432, 436 452, 412 486 Z" fill="url(#roseGold)"/>
+
+    <!-- Spiraling luminous coral-gold heart of the rose -->
+    <circle cx="512" cy="508" r="64" fill="url(#coralMain)"/>
+    <path d="M 512 454 C 548 454, 568 482, 562 516 C 556 546, 524 562, 494 552 C 468 542, 460 510, 476 488 C 488 470, 516 470, 530 486 C 542 500, 534 524, 514 526 C 498 528, 494 510, 504 502" fill="none" stroke="#FFE7C7" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="512" cy="506" r="16" fill="url(#goldWarm)"/>
+  </g>
+
+  <polygon points="310.0,246.0 314.8,261.2 330.0,266.0 314.8,270.8 310.0,286.0 305.2,270.8 290.0,266.0 305.2,261.2" fill="#FCE4A6" opacity="0.85"/>
+  <polygon points="714.0,246.0 718.8,261.2 734.0,266.0 718.8,270.8 714.0,286.0 709.2,270.8 694.0,266.0 709.2,261.2" fill="#FCE4A6" opacity="0.85"/>
+
+</svg>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="540" r="415" fill="url(#bgGlowGold)"/>
+  <circle cx="512" cy="560" r="280" fill="url(#bgGlowGreen)" opacity="0.4"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Soft ground shadow -->
+    <ellipse cx="512" cy="774" rx="368" ry="30" fill="#090B0E" opacity="0.65" filter="url(#bigBlur)"/>
+
+    <!-- Ornate carved wooden back-rail / arched divan headboard -->
+    <path d="M 206 544 L 206 436 Q 206 376 266 376 L 348 376 Q 416 320 512 320 Q 608 320 676 376 L 758 376 Q 818 376 818 436 L 818 544 Z" fill="url(#woodWarm)"/>
+    <!-- Carved golden arch inlay on headboard -->
+    <path d="M 244 522 L 244 446 Q 244 408 282 408 L 364 408 Q 426 356 512 356 Q 598 356 660 408 L 742 408 Q 780 408 780 446 L 780 522 Z" fill="#463222"/>
+    <path d="M 262 512 L 262 452 Q 262 424 290 424 L 372 424 Q 430 376 512 376 Q 594 376 652 424 L 734 424 Q 762 424 762 452 L 762 512" fill="none" stroke="url(#goldMain)" stroke-width="6" opacity="0.75"/>
+    <!-- Decorative finial knobs on posts -->
+    <circle cx="206" cy="398" r="22" fill="url(#goldWarm)"/>
+    <circle cx="818" cy="398" r="22" fill="url(#goldWarm)"/>
+
+    <!-- Two plump soft golden cushions resting against headboard -->
+    <!-- Left golden cushion -->
+    <g transform="rotate(-12 348 486)">
+      <rect x="256" y="422" width="184" height="128" rx="44" fill="url(#goldWarm)"/>
+      <path d="M 284 446 Q 348 468 412 446" fill="none" stroke="#FFF2CC" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+      <circle cx="348" cy="486" r="10" fill="#B08434"/>
+    </g>
+    <!-- Right golden cushion -->
+    <g transform="rotate(10 668 486)">
+      <rect x="576" y="422" width="184" height="128" rx="44" fill="url(#goldMain)"/>
+      <path d="M 604 446 Q 668 468 732 446" fill="none" stroke="#FFF2CC" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+      <circle cx="668" cy="486" r="10" fill="#8C6624"/>
+    </g>
+
+    <!-- Plush mattress base (dark cream-slate) -->
+    <rect x="208" y="532" width="608" height="114" rx="34" fill="url(#slateLight)"/>
+    <rect x="218" y="542" width="588" height="44" rx="22" fill="#9DA8B8" opacity="0.32"/>
+
+    <!-- Smooth emerald blanket draped cleanly over mattress -->
+    <path d="
+      M 248 532
+      L 776 532
+      Q 812 532 812 568
+      L 812 640
+      L 212 640
+      L 212 568
+      Q 212 532 248 532 Z" fill="url(#emeraldMain)"/>
+    <!-- Blanket soft shadow fold & crisp golden hem trim -->
+    <path d="M 212 598 Q 512 618 812 598 L 812 640 L 212 640 Z" fill="url(#emeraldDark)" opacity="0.55"/>
+    <path d="M 226 620 Q 512 634 798 620" fill="none" stroke="url(#goldWarm)" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+
+    <!-- Sturdy wooden divan base frame & low legs -->
+    <rect x="176" y="636" width="672" height="62" rx="16" fill="url(#woodWarm)"/>
+    <rect x="192" y="646" width="640" height="14" rx="7" fill="#B58E68" opacity="0.32"/>
+    <!-- Decorative golden diamond studs along wooden frame -->
+    <polygon points="274,667 288,655 302,667 288,679" fill="url(#goldWarm)"/>
+    <polygon points="498,667 512,655 526,667 512,679" fill="url(#goldWarm)"/>
+    <polygon points="722,667 736,655 750,667 736,679" fill="url(#goldWarm)"/>
+
+    <!-- Side armrest posts -->
+    <rect x="176" y="456" width="44" height="236" rx="18" fill="url(#woodWarm)"/>
+    <rect x="804" y="456" width="44" height="236" rx="18" fill="url(#woodWarm)"/>
+
+    <!-- Four low wooden feet -->
+    <path d="M 206 694 L 254 694 L 244 764 Q 230 772 216 764 Z" fill="#4D3725"/>
+    <path d="M 770 694 L 818 694 L 808 764 Q 794 772 780 764 Z" fill="#4D3725"/>
+    <path d="M 306 694 L 344 694 L 338 746 L 312 746 Z" fill="#3B291B"/>
+    <path d="M 680 694 L 718 694 L 712 746 L 686 746 Z" fill="#3B291B"/>
+  </g>
+
+</svg>

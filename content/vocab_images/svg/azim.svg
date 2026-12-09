@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="azimRayFade" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FCE4A6" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#FCE4A6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="400" r="430" fill="url(#bgGlowGold)"/>
+
+  <!-- Softly fading golden sky light rays radiating behind the monumental peak -->
+  <g opacity="0.28">
+    <polygon points="512,310 240,120 356,120" fill="url(#azimRayFade)"/>
+    <polygon points="512,310 462,100 562,100" fill="url(#azimRayFade)"/>
+    <polygon points="512,310 668,120 784,120" fill="url(#azimRayFade)"/>
+  </g>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Majestic towering jagged golden-lit mountain peak rising grandly behind the arch -->
+    <polygon points="186,812 368,468 512,162 664,454 838,812" fill="url(#slateDark)"/>
+    <!-- Chiseled sunlit golden mountain peak facets -->
+    <polygon points="512,162 406,408 468,452 512,386 554,442 608,392" fill="url(#goldWarm)"/>
+    <polygon points="512,162 512,386 554,442 608,392" fill="url(#goldDark)" opacity="0.52"/>
+    <polygon points="368,468 424,522 396,608 268,796 186,812" fill="url(#goldMain)" opacity="0.38"/>
+
+    <!-- Monumental sculpted natural canyon rock arch framing the valley -->
+    <path d="
+      M 148 812
+      L 176 624
+      L 224 466
+      L 322 362
+      L 438 318
+      L 568 316
+      L 694 358
+      L 794 468
+      L 846 634
+      L 876 812
+      L 682 812
+      L 668 648
+      L 632 528
+      L 574 456
+      L 512 436
+      L 446 458
+      L 392 530
+      L 356 648
+      L 342 812 Z" fill="url(#slateMid)"/>
+
+    <!-- Chiseled golden-lit upper sandstone cliff faces on left & crown of arch -->
+    <polygon points="148,812 176,624 224,466 322,362 438,318 568,316 694,358 604,376 476,368 364,412 284,516 238,662 218,812" fill="url(#goldWarm)"/>
+    <polygon points="322,362 438,318 568,316 534,352 434,356 352,394" fill="#FFF3C7" opacity="0.52"/>
+    <polygon points="224,466 322,362 364,412 284,516" fill="#E8C26E" opacity="0.45"/>
+
+    <!-- Deep carved shadow facets on right canyon cliff & inner arch vault -->
+    <polygon points="568,316 694,358 794,468 846,634 876,812 746,812 722,618 672,464 594,376" fill="url(#slateDark)" opacity="0.72"/>
+    <polygon points="342,812 356,648 392,530 446,458 512,436 574,456 632,528 668,648 682,812 648,812 624,634 590,532 544,478 512,464 468,480 416,544 384,650 368,812" fill="#1C2026" opacity="0.62"/>
+
+    <!-- Soft golden valley mist glowing through the immense natural arch -->
+    <ellipse cx="512" cy="744" rx="176" ry="44" fill="#FCE4A6" opacity="0.18" filter="url(#bigBlur)"/>
+
+    <!-- Low valley ridge at bottom -->
+    <path d="M 140 812 Q 320 794 512 806 Q 704 818 884 800 L 884 834 Q 512 852 140 834 Z" fill="#1E232A"/>
+
+    <!-- Tiny dark pine silhouettes along base conveying breathtaking grandeur -->
+    <polygon points="196,766 181,812 211,812" fill="#2E5741"/><polygon points="196,766 196,812 211,812" fill="#1F3C2C"/><polygon points="232,752 213,812 251,812" fill="#2E5741"/><polygon points="232,752 232,812 251,812" fill="#1F3C2C"/><polygon points="266,738 251,812 281,812" fill="#2E5741"/><polygon points="266,738 266,812 281,812" fill="#1F3C2C"/><polygon points="304,766 285,812 323,812" fill="#2E5741"/><polygon points="304,766 304,812 323,812" fill="#1F3C2C"/><polygon points="344,752 329,812 359,812" fill="#2E5741"/><polygon points="344,752 344,812 359,812" fill="#1F3C2C"/><polygon points="678,738 659,812 697,812" fill="#2E5741"/><polygon points="678,738 678,812 697,812" fill="#1F3C2C"/><polygon points="714,766 699,812 729,812" fill="#2E5741"/><polygon points="714,766 714,812 729,812" fill="#1F3C2C"/><polygon points="750,752 731,812 769,812" fill="#2E5741"/><polygon points="750,752 750,812 769,812" fill="#1F3C2C"/><polygon points="786,738 771,812 801,812" fill="#2E5741"/><polygon points="786,738 786,812 801,812" fill="#1F3C2C"/><polygon points="822,766 803,812 841,812" fill="#2E5741"/><polygon points="822,766 822,812 841,812" fill="#1F3C2C"/>
+    <polygon points="484,772 474,812 494,812" fill="#2A4D3A"/>
+    <polygon points="512,762 500,812 524,812" fill="#36634B"/>
+    <polygon points="540,774 530,812 550,812" fill="#2A4D3A"/>
+  </g>
+
+</svg>

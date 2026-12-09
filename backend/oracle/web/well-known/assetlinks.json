@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cafarovceyxun.lisany",
+      "sha256_cert_fingerprints": [
+        "1B:18:9F:C7:DC:B7:23:89:FC:F3:0C:89:DE:32:AB:C0:7C:6A:CF:9D:67:22:36:BA:61:1D:A4:D4:E9:49:BA:29"
+      ]
+    }
+  }
+]

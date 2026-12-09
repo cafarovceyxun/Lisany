@@ -1,0 +1,430 @@
+// Admin paneli: lisany_releases / lisany_update_policy / lisany-apk bucket-i.
+// Kanallar: android_apk (APK faylı bucket-ə yüklənir, app özü quraşdırır), android_play və ios
+// (faylı mağaza verir — yalnız versiya qeyd olunur, app mağaza səhifəsini açır).
+// Admin yoxlaması serverdədir (RLS); burada yalnız UI-ı uyğunlaşdırırıq.
+// RLS bloklayanda PostgREST xəta yox, boş nəticə qaytarır — hər yazı .select() ilə gedir və
+// qayıdan sətir sayı yoxlanır (CLAUDE.md, Supabase tələləri).
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+import { inspectApk } from './apk.js';
+
+// Serverdə (lisany-web) panel API ilə eyni domendədir — url boşdursa səhifənin öz ünvanı.
+const cfg = window.LISANY_ADMIN && { ...window.LISANY_ADMIN, url: window.LISANY_ADMIN.url || location.origin };
+const $ = (id) => document.getElementById(id);
+const BUCKET = 'lisany-apk';
+const STORES = { android_play: 'Google Play', ios: 'App Store' };
+const STORE_IN = { android_play: 'Google Play-də', ios: 'App Store-da' };
+
+let platform = 'android_apk';
+const isStore = () => platform !== 'android_apk';
+
+let sb;
+let releases = [];
+let apk = null; // { file, info }
+
+function show(id, on = true) { $(id).classList.toggle('hidden', !on); }
+
+function msg(id, text, kind = 'err') {
+  const el = $(id);
+  el.replaceChildren();
+  if (!text) return;
+  const d = document.createElement('div');
+  d.className = `msg ${kind}`;
+  d.textContent = text;
+  el.append(d);
+}
+
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  Object.assign(e, props);
+  e.append(...kids.filter((k) => k != null));
+  return e;
+}
+
+const mb = (n) => `${(n / 1048576).toFixed(1)} MB`;
+const date = (s) => (s ? new Date(s).toLocaleString('az-AZ', { dateStyle: 'short', timeStyle: 'short' }) : '—');
+const short = (h) => (h ? `${h.slice(0, 8)}…${h.slice(-6)}` : '—');
+
+/** Dərc olunmuş ən yeni sətrin imza açarı — yenisi onunla eyni olmalıdır. */
+function publishedSigner() {
+  return releases.find((r) => r.status !== 'draft' && r.signer_sha256)?.signer_sha256 ?? null;
+}
+
+// ---------------------------------------------------------------- auth
+
+async function start() {
+  if (!cfg?.anonKey || cfg.anonKey.includes('AÇAR')) {
+    show('config-missing');
+    return;
+  }
+  sb = createClient(cfg.url, cfg.anonKey);
+  const { data } = await sb.auth.getSession();
+  if (data.session) await afterLogin(data.session);
+  else show('login');
+}
+
+$('login-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  msg('login-msg', '');
+  const { data, error } = await sb.auth.signInWithPassword({
+    email: $('email').value.trim(),
+    password: $('password').value,
+  });
+  $('password').value = '';
+  if (error) return msg('login-msg', `Giriş alınmadı: ${error.message}`);
+  await afterLogin(data.session);
+});
+
+$('signout').addEventListener('click', async () => {
+  await sb.auth.signOut();
+  location.reload();
+});
+
+async function afterLogin(session) {
+  show('login', false);
+  $('who').textContent = session.user.email;
+  show('signout');
+  const { data, error } = await sb.from('lisany_admins').select('user_id').eq('user_id', session.user.id);
+  if (error || !data?.length) {
+    show('not-admin');
+    return;
+  }
+  show('app');
+  await selectPlatform(platform);
+}
+
+// ---------------------------------------------------------------- kanal
+
+async function selectPlatform(p) {
+  platform = p;
+  for (const b of $('tabs').querySelectorAll('button')) b.classList.toggle('on', b.dataset.platform === p);
+  show('apk-new', !isStore());
+  show('store-new', isStore());
+  show('releases-help-apk', !isStore());
+  show('releases-help-store', isStore());
+  show('store-url-wrap', isStore());
+  if (isStore()) $('store-name').textContent = STORE_IN[p];
+  for (const id of ['releases-msg', 'policy-msg', 'store-msg', 'upload-msg']) msg(id, '');
+  releases = [];
+  renderReleases();
+  await Promise.all([loadReleases(), loadPolicy()]);
+}
+
+$('tabs').addEventListener('click', (e) => {
+  const p = e.target.closest('button')?.dataset.platform;
+  if (p && p !== platform) selectPlatform(p);
+});
+
+// ---------------------------------------------------------------- releases
+
+async function loadReleases() {
+  msg('releases-msg', '');
+  const asked = platform;
+  const { data, error } = await sb
+    .from('lisany_releases')
+    .select('*')
+    .eq('platform', asked)
+    .order('version_code', { ascending: false });
+  if (asked !== platform) return; // bu arada başqa sekməyə keçilib
+  if (error) return msg('releases-msg', `Siyahı yüklənmədi: ${error.message}`);
+  releases = data;
+  renderReleases();
+}
+
+function renderReleases() {
+  const tb = $('releases');
+  tb.replaceChildren();
+  if (!releases.length) {
+    tb.append(el('tr', {}, el('td', { colSpan: 7, className: 'muted', textContent: 'Hələ buraxılış yoxdur.' })));
+    return;
+  }
+  const signer = publishedSigner();
+  for (const r of releases) {
+    const actions = el('div', { className: 'row' });
+    const store = r.platform !== 'android_apk';
+    const rollout = el('input', { type: 'number', min: 0, max: 100, value: r.rollout_percent, className: 'rollout' });
+    const rolloutCell = store
+      ? el('span', { className: 'muted small', textContent: 'mağaza' })
+      : el('div', { className: 'row' }, rollout, '%');
+    if (!store && r.status === 'published') {
+      const save = el('button', { className: 'ghost', textContent: 'Saxla' });
+      save.onclick = () => setRollout(r, Number(rollout.value));
+      rolloutCell.append(save);
+    }
+    const download = store ? null : el('a', {
+      href: `${cfg.url}/storage/v1/object/public/${BUCKET}/${r.apk_path}`,
+      textContent: 'APK', className: 'small', style: 'color:var(--muted)',
+    });
+
+    if (r.status === 'draft') {
+      const pub = el('button', { textContent: 'Dərc et' });
+      pub.onclick = () => (store ? publishStore(r) : publish(r, Number(rollout.value)));
+      const del = el('button', { className: 'danger', textContent: 'Sil' });
+      del.onclick = () => removeDraft(r);
+      actions.append(pub, del);
+    } else if (r.status === 'published') {
+      const halt = el('button', { className: 'danger', textContent: 'Dayandır' });
+      halt.onclick = () => setStatus(r, 'halted',
+        `${r.version_name} (${r.version_code}) geri çəkilsin? Hələ yeniləməyən cihazlar onu daha görməyəcək.`);
+      actions.append(halt);
+    } else {
+      const again = el('button', { className: 'ghost', textContent: 'Yenidən dərc et' });
+      again.onclick = () => setStatus(r, 'published', `${r.version_name} yenidən dərc olunsun?`);
+      actions.append(again);
+    }
+    if (download) actions.append(download);
+
+    const notes = el('ul', { className: 'notes' }, ...(r.release_notes ?? []).map((n) => el('li', { textContent: n })));
+    const signerNote = r.signer_sha256 && signer && r.signer_sha256 !== signer
+      ? el('div', { className: 'small', style: 'color:var(--danger)', textContent: 'Fərqli imza açarı!' })
+      : null;
+    tb.append(
+      el('tr', {},
+        el('td', { className: 'mono', textContent: r.version_code }),
+        el('td', {}, el('b', { textContent: r.version_name }), notes, signerNote,
+          store ? null : el('div', { className: 'mono muted', textContent: `sha ${short(r.apk_sha256)} · açar ${short(r.signer_sha256)}` })),
+        el('td', {}, el('span', { className: `badge ${r.status}`, textContent: {
+          draft: 'qaralama', published: 'dərc olunub', halted: 'dayandırılıb' }[r.status] })),
+        el('td', {}, rolloutCell),
+        el('td', { textContent: store ? '—' : mb(r.apk_size) }),
+        el('td', { className: 'small', textContent: date(r.published_at ?? r.created_at) }),
+        el('td', {}, actions),
+      ),
+    );
+  }
+}
+
+async function update(r, patch) {
+  const { data, error } = await sb.from('lisany_releases').update(patch).eq('id', r.id).select();
+  if (error) return msg('releases-msg', `Alınmadı: ${error.message}`), false;
+  if (!data?.length) return msg('releases-msg', 'Server heç nə dəyişmədi (RLS — admin deyilsən?)'), false;
+  await loadReleases();
+  return true;
+}
+
+async function publish(r, rollout) {
+  if (!(rollout >= 0 && rollout <= 100)) return msg('releases-msg', 'Paylama 0–100 arası olmalıdır.');
+  const signer = publishedSigner();
+  if (signer && r.signer_sha256 && r.signer_sha256 !== signer) {
+    return msg('releases-msg', 'Bu APK əvvəlki buraxılışlardan fərqli açarla imzalanıb — cihazlar onu quraşdıra bilməz.');
+  }
+  const head = await fetch(`${cfg.url}/storage/v1/object/public/${BUCKET}/${r.apk_path}`, { method: 'HEAD' });
+  if (!head.ok) return msg('releases-msg', `APK faylı bucket-də tapılmadı (HTTP ${head.status}).`);
+  if (!confirm(`${r.version_name} (${r.version_code}) cihazların ${rollout}%-nə dərc olunsun?`)) return;
+  if (await update(r, { status: 'published', rollout_percent: rollout })) {
+    msg('releases-msg', `${r.version_name} dərc olundu.`, 'ok');
+  }
+}
+
+async function publishStore(r) {
+  const name = STORES[r.platform];
+  if (!confirm(`${r.version_name} (build ${r.version_code}) ${name}-da artıq istifadəçilərə açıqdır?\n\n` +
+    `Dərc edəndən sonra köhnə versiyadakı hər kəs «${STORE_IN[r.platform]} yenilə» görəcək.`)) return;
+  if (await update(r, { status: 'published', rollout_percent: 100 })) {
+    msg('releases-msg', `${r.version_name} dərc olundu.`, 'ok');
+  }
+}
+
+async function setStatus(r, status, question) {
+  if (!confirm(question)) return;
+  if (await update(r, { status })) msg('releases-msg', 'Yadda saxlandı.', 'ok');
+}
+
+async function setRollout(r, v) {
+  if (!(Number.isInteger(v) && v >= 0 && v <= 100)) return msg('releases-msg', 'Paylama 0–100 arası tam ədəd olmalıdır.');
+  if (await update(r, { rollout_percent: v })) msg('releases-msg', `Paylama: ${v}%.`, 'ok');
+}
+
+async function removeDraft(r) {
+  if (!confirm(`Qaralama ${r.version_name} (${r.version_code}) və APK faylı silinsin?`)) return;
+  const { error: se } = await sb.storage.from(BUCKET).remove([r.apk_path]);
+  if (se) return msg('releases-msg', `Fayl silinmədi: ${se.message}`);
+  const { data, error } = await sb.from('lisany_releases').delete().eq('id', r.id).select();
+  if (error || !data?.length) return msg('releases-msg', `Sətir silinmədi: ${error?.message ?? 'RLS'}`);
+  await loadReleases();
+}
+
+$('refresh').onclick = () => Promise.all([loadReleases(), loadPolicy()]);
+
+// ---------------------------------------------------------------- yeni mağaza versiyası
+
+$('store-create').addEventListener('click', async () => {
+  msg('store-msg', '');
+  const name = $('store-version-name').value.trim();
+  const code = Number($('store-version-code').value);
+  const notes = $('store-notes').value.split('\n').map((s) => s.trim()).filter(Boolean);
+  const maxCode = Math.max(0, ...releases.map((r) => r.version_code));
+  if (!/^\d+(\.\d+){0,3}$/.test(name)) return msg('store-msg', 'Versiya 1.2.0 formasında olmalıdır.');
+  if (!Number.isInteger(code) || code <= 0) return msg('store-msg', 'Build nömrəsi müsbət tam ədəd olmalıdır.');
+  if (code <= maxCode) {
+    return msg('store-msg', `Build ${code} artıq var və ya köhnədir (ən böyük: ${maxCode}). pubspec.yaml-da +nömrəni artır.`);
+  }
+  $('store-create').disabled = true;
+  try {
+    const { data, error } = await sb.from('lisany_releases').insert({
+      platform,
+      version_code: code,
+      version_name: name,
+      release_notes: notes,
+      status: 'draft',
+    }).select();
+    if (error) return msg('store-msg', `Alınmadı: ${error.message}`);
+    if (!data?.length) return msg('store-msg', 'Server sətri yazmadı (RLS — admin deyilsən?)');
+    msg('store-msg', `${name} (build ${code}) qaralama kimi yaradıldı. Mağazada buraxandan sonra dərc et.`, 'ok');
+    $('store-version-name').value = '';
+    $('store-version-code').value = '';
+    $('store-notes').value = '';
+    await loadReleases();
+  } finally {
+    $('store-create').disabled = false;
+  }
+});
+
+// ---------------------------------------------------------------- yeni APK
+
+$('apk').addEventListener('change', async () => {
+  apk = null;
+  show('apk-form', false);
+  msg('upload-msg', '');
+  $('apk-facts').replaceChildren();
+  const file = $('apk').files[0];
+  if (!file) return;
+  msg('upload-msg', 'APK oxunur…', 'warn');
+  let info;
+  try {
+    info = await inspectApk(await file.arrayBuffer());
+  } catch (e) {
+    return msg('upload-msg', `APK oxunmadı: ${e.message}`);
+  }
+  msg('upload-msg', '');
+  const facts = el('div', { className: 'facts' });
+  for (const [k, v] of [
+    ['Paket', info.packageName],
+    ['Versiya', `${info.versionName} (versionCode ${info.versionCode})`],
+    ['minSdk', info.minSdk],
+    ['Ölçü', mb(info.size)],
+    ['SHA-256', info.sha256],
+    ['İmza açarı', `${info.signerSha256 ?? 'tapılmadı'} (${info.signatureScheme ?? '—'})`],
+  ]) facts.append(el('div', { textContent: k }), el('div', { className: k.includes('SHA') || k.includes('açar') ? 'mono' : '', textContent: String(v) }));
+  $('apk-facts').append(facts);
+
+  const maxCode = Math.max(0, ...releases.map((r) => r.version_code));
+  const signer = publishedSigner();
+  const problem =
+    info.packageName !== cfg.packageName ? `Paket adı ${cfg.packageName} deyil — bu başqa app-ın APK-sıdır.`
+    : !Number.isInteger(info.versionCode) ? 'versionCode oxunmadı.'
+    : info.versionCode <= maxCode ? `versionCode ${info.versionCode} artıq var və ya köhnədir (ən böyük: ${maxCode}). pubspec.yaml-da +nömrəni artır.`
+    : !info.signerSha256 ? 'APK v2/v3 imzası tapılmadı.'
+    : info.debugSigned ? 'APK DEBUG açarı ilə imzalanıb. android/key.properties ilə release açarı qoş.'
+    : signer && info.signerSha256 !== signer ? 'İmza açarı əvvəlki buraxılışlardan fərqlidir — cihazlar yeniləməni rədd edəcək.'
+    : null;
+  if (problem) return msg('upload-msg', problem);
+  apk = { file, info };
+  show('apk-form');
+});
+
+$('upload').addEventListener('click', async () => {
+  if (!apk) return;
+  const { file, info } = apk;
+  const path = `android/lisany-${info.versionCode}.apk`;
+  const notes = $('notes').value.split('\n').map((s) => s.trim()).filter(Boolean);
+  $('upload').disabled = true;
+  $('apk').disabled = true;
+  show('upload-progress');
+  msg('upload-msg', '');
+  try {
+    const { data: { session } } = await sb.auth.getSession();
+    await xhrUpload(`${cfg.url}/storage/v1/object/${BUCKET}/${path}`, file, session.access_token,
+      (p) => { $('upload-progress').value = p; });
+    const { data, error } = await sb.from('lisany_releases').insert({
+      platform: 'android_apk',
+      version_code: info.versionCode,
+      version_name: info.versionName,
+      apk_path: path,
+      apk_size: info.size,
+      apk_sha256: info.sha256,
+      signer_sha256: info.signerSha256,
+      min_sdk: info.minSdk ?? 24,
+      release_notes: notes,
+      status: 'draft',
+    }).select();
+    if (error) throw new Error(error.message);
+    if (!data?.length) throw new Error('server sətri yazmadı (RLS)');
+    msg('upload-msg', `${info.versionName} (${info.versionCode}) qaralama kimi yaradıldı. Aşağıdan dərc et.`, 'ok');
+    $('apk').value = '';
+    $('notes').value = '';
+    apk = null;
+    show('apk-form', false);
+    $('apk-facts').replaceChildren();
+    await loadReleases();
+  } catch (e) {
+    msg('upload-msg', `Yükləmə alınmadı: ${e.message}`);
+  } finally {
+    $('upload').disabled = false;
+    $('apk').disabled = false;
+    show('upload-progress', false);
+  }
+});
+
+/** supabase-js yükləmə irəliləyişi vermir — 130 MB üçün XHR. */
+function xhrUpload(url, file, token, onProgress) {
+  return new Promise((resolve, reject) => {
+    const x = new XMLHttpRequest();
+    x.open('POST', url);
+    x.setRequestHeader('Authorization', `Bearer ${token}`);
+    x.setRequestHeader('apikey', cfg.anonKey);
+    x.setRequestHeader('Content-Type', 'application/vnd.android.package-archive');
+    x.setRequestHeader('x-upsert', 'true'); // yarımçıq qalmış əvvəlki cəhdin faylını əvəz etsin
+    x.setRequestHeader('cache-control', 'max-age=604800'); // fayl adı versiyalıdır, dəyişmir
+    x.upload.onprogress = (e) => e.lengthComputable && onProgress(e.loaded / e.total);
+    x.onload = () => (x.status >= 200 && x.status < 300 ? resolve() : reject(new Error(`HTTP ${x.status}: ${x.responseText.slice(0, 300)}`)));
+    x.onerror = () => reject(new Error('şəbəkə xətası'));
+    x.send(file);
+  });
+}
+
+// ---------------------------------------------------------------- policy
+
+async function loadPolicy() {
+  const asked = platform;
+  const { data, error } = await sb.from('lisany_update_policy').select('*').eq('platform', asked).maybeSingle();
+  if (asked !== platform) return; // bu arada başqa sekməyə keçilib
+  if (error || !data) return msg('policy-msg', `Siyasət yüklənmədi: ${error?.message ?? 'sətir yoxdur (miqrasiya tətbiq olunub?)'}`);
+  $('min-code').value = data.min_supported_version_code;
+  $('policy-message').value = data.message ?? '';
+  $('store-url').value = data.store_url ?? '';
+  $('policy-updated').textContent = `son dəyişiklik: ${date(data.updated_at)}`;
+}
+
+$('save-policy').addEventListener('click', async () => {
+  msg('policy-msg', '');
+  const min = Number($('min-code').value);
+  if (!Number.isInteger(min) || min < 0) return msg('policy-msg', 'Tam ədəd ≥ 0 olmalıdır.');
+  const target = releases.find((r) => r.status === 'published' && r.version_code >= min);
+  if (min > 0) {
+    if (!target) {
+      return msg('policy-msg',
+        `versionCode ≥ ${min} olan dərc olunmuş buraxılış yoxdur — app bloklamayacaq. Əvvəl həmin versiyanı dərc et.`);
+    }
+    if (!confirm(`versionCode < ${min} olan BÜTÜN quraşdırmalar bloklanacaq və ${target.version_name}-ə yenilənməyə məcbur olacaq. Davam?`)) return;
+  }
+  const message = $('policy-message').value.trim() || null;
+  const patch = { min_supported_version_code: min, message };
+  if (isStore()) {
+    const url = $('store-url').value.trim() || null;
+    if (url && !/^https:\/\/\S+$/.test(url)) return msg('policy-msg', 'Mağaza linki https:// ilə başlamalı və boşluqsuz olmalıdır.');
+    if (!url && (min > 0 || releases.some((r) => r.status === 'published'))) {
+      if (!confirm('Mağaza linki boşdur — app bu kanalda heç bir yeniləmə (məcburi də) göstərməyəcək. Davam?')) return;
+    }
+    patch.store_url = url;
+  }
+  const { data, error } = await sb.from('lisany_update_policy')
+    .update(patch)
+    .eq('platform', platform)
+    .select();
+  if (error) return msg('policy-msg', `Alınmadı: ${error.message}`);
+  if (!data?.length) return msg('policy-msg', 'Server heç nə dəyişmədi (RLS — admin deyilsən?)');
+  msg('policy-msg', 'Yadda saxlandı.', 'ok');
+  await loadPolicy();
+});
+
+start();

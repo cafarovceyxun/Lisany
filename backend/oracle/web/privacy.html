@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lisany — Məxfilik siyasəti</title>
+  <!-- Serverdə: https://lisany.cafarovceyxun.com/privacy (Caddyfile: try_files {path}.html).
+       Mətn real davranışla eyni olmalıdır — yeni məlumat toplayan funksiya əlavə edəndə burada da yaz. -->
+  <style>
+    :root { --bg: #0b0d10; --surface: #15181d; --border: #272c34; --text: #f1f2f4; --muted: #8e949d; --accent: #6fcf97; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.65 Inter, -apple-system, system-ui, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 36px 20px 80px; }
+    h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.4px; }
+    h2 { font-size: 19px; margin: 34px 0 8px; }
+    h3 { font-size: 16px; margin: 20px 0 6px; }
+    p, li { color: #d9dbe0; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 4px 18px; margin: 16px 0; }
+    a { color: var(--accent); }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 48px 0 24px; }
+    nav { font-size: 14px; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+<main>
+  <nav><a href="#az">Azərbaycanca</a> · <a href="#en">English</a></nav>
+
+  <section id="az">
+    <h1>Lisany — Məxfilik siyasəti</h1>
+    <p class="muted">Qüvvəyə minib: 9 dekabr 2026</p>
+
+    <p>Lisany Mədinə kursu üzrə ərəb dili öyrənmə tətbiqidir. Tətbiq pulsuzdur, reklam yoxdur,
+      üçüncü tərəf analitikası və izləmə yoxdur. Bu səhifə hansı məlumatın harada saxlandığını izah edir.</p>
+
+    <div class="card">
+      <p><b>Qısaca:</b> hesabsız istifadədə heç bir şəxsi məlumat telefondan çıxmır. Hesab istəyə bağlıdır və
+        e-poçt, telefon nömrəsi və ya real ad tələb etmir. İrəliləyişin serverə telefonunda şifrələnmiş
+        göndərilir, biz onu oxuya bilmirik.</p>
+    </div>
+
+    <h2>1. Hesabsız istifadə</h2>
+    <p>Dərs irəliləyişi, səhvlər, ayarlar və gündəlik fəaliyyət qeydi yalnız telefonun yaddaşında saxlanır.
+      Dərs səsləri və şəkilləri tətbiqin içindədir. Gündəlik xatırlatma telefonun öz bildiriş sistemi ilə
+      planlanır, server iştirak etmir.</p>
+    <p>Tətbiq yeni versiyanın olub-olmadığını yoxlamaq üçün vaxtaşırı serverimizə müraciət edir. Bu sorğuda
+      heç bir şəxsi məlumat yoxdur. Server, hər veb server kimi, sorğunun IP ünvanını texniki jurnalda qısa
+      müddət görə bilər.</p>
+
+    <h2>2. Hesab (istəyə bağlı)</h2>
+    <p>Hesab açsan, serverdə bunlar saxlanır:</p>
+    <ul>
+      <li><b>İstifadəçi adı</b> (@ad), özün seçirsən.</li>
+      <li><b>Giriş açarının ictimai hissəsi</b> (passkey). Gizli açar telefonunda və ya parol menecerində qalır.</li>
+      <li><b>Bərpa kodundan törədilmiş texniki identifikator.</b> Bu, real e-poçt ünvanı deyil və ona
+        məktub göndərilmir. Parolun yalnız heşlənmiş formada saxlanır.</li>
+      <li><b>Şifrələnmiş irəliləyiş nüsxəsi.</b> Telefonunda paroldan törəyən açarla (AES-256-GCM, Argon2id)
+        şifrələnir. Açar serverə göndərilmir, ona görə biz onun içini görə bilmirik.</li>
+      <li><b>Açıq xülasə rəqəmləri:</b> keçilmiş dərs sayı, tac, XP, ardıcıl gün sayı və dərs səviyyələri.
+        Bunlar reytinq və dostlar üçündür. Kimin görəcəyini ayarlardan özün seçirsən. Paylaşma söndürülübsə
+        yalnız sən və dostların görürsünüz.</li>
+      <li><b>Dostluq əlaqələri.</b> Bunlar qarşılıqlı əlavə edilir.</li>
+      <li><b>Son aktivlik vaxtı və uğursuz giriş cəhdlərinin sayı.</b> Bunlar hesabı qorumaq üçündür.</li>
+      <li><b>Giriş sessiyaları və təhlükəsizlik jurnalı.</b> Giriş sistemi sessiya üçün IP ünvanını və cihaz
+        növünü (user agent) saxlayır. Giriş hadisələrini də (vaxt, IP) jurnala yazır.</li>
+    </ul>
+
+    <h2>3. Sinif (müəllim və şagird)</h2>
+    <p>Sinfə yalnız kodla, öz razılığınla qoşulursan. Müəllim adını, irəliləyişini, gündəlik fəaliyyətini və
+      səhvlərini görür. Bu nüsxə telefonunda müəllimin açarı ilə şifrələnir, server onu oxuya bilmir.
+      Müəllim lövhəni açsa, sinif yoldaşları ümumi rəqəmləri adsız görür. Adınla sıralamada yalnız ayrıca
+      razılıq versən görünürsən. Sinifdən istədiyin vaxt ayrıla bilərsən, onda müəllim daha heç nə görmür.</p>
+
+    <h2>4. Kimə verilir</h2>
+    <p>Məlumat satılmır və heç kimə ötürülmür. Server Lisany-nin öz serveridir (Oracle Cloud,
+      Avropa İttifaqı), açıq mənbəli Supabase proqram təminatı ilə işləyir. Reklam, analitika və ya
+      izləmə SDK-sı yoxdur. Tətbiq mağazaları (App Store, Google Play) yükləmə zamanı öz qaydaları ilə
+      məlumat toplaya bilər, bu, onların məxfilik siyasətinə tabedir.</p>
+
+    <h2>5. Saxlama müddəti və silmə</h2>
+    <ul>
+      <li>Hesabı tətbiqin içindən (Hesab → Hesabı sil) istənilən vaxt silə bilərsən. Hesab, şifrələnmiş
+        nüsxə, açıq rəqəmlər, dostluqlar və sinif üzvlüyü dərhal silinir.</li>
+      <li>Sui-istifadəyə qarşı limit üçün IP ünvanı ən çox 2 gün saxlanır. Giriş sessiyaları hesabla birlikdə
+        silinir. Təhlükəsizlik jurnalındakı giriş qeydləri təhlükəsizlik məqsədilə daha uzun qala bilər.</li>
+      <li>Telefondakı məlumat tətbiq silinəndə silinir.</li>
+    </ul>
+
+    <h2>6. Uşaqlar</h2>
+    <p>Tətbiq hər yaş üçün nəzərdə tutulub, reklam və izləmə yoxdur. Hesab açmaq məcburi deyil və şəxsi
+      əlaqə məlumatı tələb etmir.</p>
+
+    <h2>7. Hüquqların</h2>
+    <p>Məlumatına baxmaq, onu düzəltmək və silmək hüququn var. Bunların çoxunu tətbiqin içindən özün edə
+      bilərsən. Sualın varsa bizə yaz.</p>
+
+    <h2>8. Dəyişikliklər</h2>
+    <p>Siyasət dəyişsə, bu səhifə və yuxarıdakı tarix yenilənir. Əhəmiyyətli dəyişiklik barədə tətbiqdə də
+      xəbər veririk.</p>
+
+    <h2>Əlaqə</h2>
+    <p><a href="mailto:cafarovceyxun@gmail.com">cafarovceyxun@gmail.com</a></p>
+  </section>
+
+  <hr />
+
+  <section id="en">
+    <h1>Lisany — Privacy Policy</h1>
+    <p class="muted">Effective: 9 December 2026</p>
+
+    <p>Lisany is a free Arabic-learning app (Madinah course). It has no ads, no third-party analytics and no tracking.</p>
+
+    <h2>Without an account</h2>
+    <p>Progress, mistakes, settings and daily activity stay on your device. Reminders are scheduled locally.
+      The app periodically checks our server for new versions. This request contains no personal data.
+      Like any web server, ours may briefly see the request's IP address in technical logs.</p>
+
+    <h2>Optional account</h2>
+    <p>No e-mail, phone number or real name is required. We store your chosen username, the public part of your
+      passkey, a technical identifier derived from your recovery code (not a real e-mail address), and a password hash.
+      Your progress is <b>end-to-end encrypted</b> on your device (AES-256-GCM, key derived from your password with
+      Argon2id). We cannot read it. We also store summary numbers (lessons done, crowns, XP, streak, lesson levels) for
+      leaderboards and friends. You control who sees them. Friend links, last-active time and failed sign-in counts
+      are stored to run and protect the account. The sign-in system keeps the IP address and user agent of your
+      sessions and logs sign-in events (time, IP) for security.</p>
+
+    <h2>Classes</h2>
+    <p>You join a class only with a code and your consent. The teacher sees your name, progress, daily activity and
+      mistakes. This copy is encrypted on your device with the teacher's key, so the server cannot read it.
+      Classmates see your name on the class board only if you opt in. You can leave at any time.</p>
+
+    <h2>Sharing, storage, deletion</h2>
+    <p>We do not sell or share data. Data is stored on Lisany's own server (Oracle Cloud, EU) running open-source
+      Supabase. You can delete your account in the app (Account → Delete account). All server-side account data is
+      removed immediately. IP addresses used for rate limiting are kept for at most 2 days. Sessions are deleted with
+      the account. Security log entries about sign-ins may be kept longer for security purposes. App stores may collect
+      data under their own policies.</p>
+
+    <h2>Children</h2>
+    <p>Suitable for all ages. No ads or tracking, and an account is optional and needs no contact details.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:cafarovceyxun@gmail.com">cafarovceyxun@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>

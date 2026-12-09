@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Giriş açarı (passkey): RP ID lisany.cafarovceyxun.com. Serverdə
+	     /.well-known/apple-app-site-association bu app-ı (G442RZYG7Y.com.cafarovceyxun.lisany) göstərməlidir. -->
+	<key>com.apple.developer.associated-domains</key>
+	<array>
+		<string>webcredentials:lisany.cafarovceyxun.com</string>
+	</array>
+</dict>
+</plist>

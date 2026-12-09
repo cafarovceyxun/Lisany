@@ -1,0 +1,52 @@
+# lisany-web: TLS-i AnaMuslim Caddy-si (supabase-caddy) bağlayır, bura düz HTTP gəlir.
+{
+	admin off
+	auto_https off
+	# supabase-caddy X-Forwarded-For-u müştərinin real IP-si ilə əvəz edir. Ona güvənməsək Caddy
+	# başlığı öz qonşusunun (supabase-caddy) ünvanı ilə əvəzləyir və hesab RPC-lərinin IP limitləri
+	# (lisany_client_ip) hamını bir ünvan sayır.
+	servers {
+		trusted_proxies static private_ranges
+	}
+}
+
+:80 {
+	# Auth admin API internetdən bağlıdır (istifadəçi yaratmaq yalnız Studio/SSH ilə).
+	# `handle` blokları yazıldığı sıra ilə yoxlanır — bağlama @api-dən əvvəl gəlir.
+	@admin path /auth/v1/admin /auth/v1/admin/*
+	handle @admin {
+		respond 404
+	}
+
+	# Yalnız app-ın və admin panelinin işlətdiyi yollar. Studio, /pg, /graphql, realtime, functions bağlıdır.
+	# APK ~130 MB-dır: Caddy-nin defolt bədən həddi və timeout-u yoxdur; envoy-un storage marşrutu 3600s-dir.
+	@api path /auth/v1/* /rest/v1/* /storage/v1/*
+	handle @api {
+		reverse_proxy api-gw:8000
+	}
+
+	# Admin paneli (repo: admin/). config.js serverdə yaradılır (anon açar), git-də deyil.
+	# /privacy → privacy.html (repo: oracle/web/privacy.html) — App Store / Play üçün məxfilik siyasəti.
+	# iOS giriş açarı (passkey) üçün: Apple faylı uzantısız, application/json kimi istəyir.
+	@aasa path /.well-known/apple-app-site-association
+	handle @aasa {
+		root * /srv
+		header Content-Type application/json
+		file_server
+	}
+
+	handle {
+		root * /srv
+		try_files {path} {path}.html /index.html
+		header Cache-Control "no-cache"
+		file_server
+	}
+
+	header {
+		-Server
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy no-referrer
+	}
+}

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="512" r="410" fill="url(#bgGlowGreen)"/>
+
+  <!-- Subtle dark perspective map base plate -->
+  <g filter="url(#subtleShadow)">
+    <polygon points="512,566 838,676 512,786 186,676" fill="url(#slateDark)" stroke="#5B6370" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="512,588 796,676 512,764 228,676" fill="#232830" opacity="0.85"/>
+    <!-- Subtle perspective grid lines on map plate -->
+    <line x1="349" y1="621" x2="675" y2="731" stroke="#363E49" stroke-width="3" opacity="0.7"/>
+    <line x1="675" y1="621" x2="349" y2="731" stroke="#363E49" stroke-width="3" opacity="0.7"/>
+  </g>
+
+  <!-- Soft overlapping proximity pulse ripples around the two close pin bases -->
+  <ellipse cx="424" cy="668" rx="92" ry="34" fill="none" stroke="#6FCF97" stroke-width="4" opacity="0.45"/>
+  <ellipse cx="600" cy="668" rx="92" ry="34" fill="none" stroke="#6FCF97" stroke-width="4" opacity="0.45"/>
+  <ellipse cx="512" cy="668" rx="146" ry="52" fill="#6FCF97" opacity="0.12" filter="url(#bigBlur)"/>
+
+  <!-- Short warm golden bridge bar & glowing proximity arc connecting the two pin tips -->
+  <ellipse cx="512" cy="668" rx="96" ry="18" fill="#D6B46A" opacity="0.28" filter="url(#bigBlur)"/>
+  <rect x="424" y="663" width="176" height="10" rx="5" fill="url(#goldWarm)"/>
+  <path d="M 432 658 Q 512 612 592 658" fill="none" stroke="#FCE4A6" stroke-width="5" stroke-dasharray="10,10" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="424" cy="668" r="14" fill="url(#goldWarm)"/>
+  <circle cx="600" cy="668" r="14" fill="url(#goldWarm)"/>
+
+  <!-- Two glowing emerald location pins standing very close together -->
+    <g filter="url(#subtleShadow)">
+    <circle cx="424.0" cy="514.0" r="97.3" fill="#6FCF97" opacity="0.22" filter="url(#bigBlur)"/>
+    <!-- Pin body -->
+    <path d="M 424.0 658.0 C 399.1 609.7, 350.8 573.2, 350.8 514.0 A 77.9 77.9 0 1 1 497.2 514.0 C 497.2 573.2, 448.9 609.7, 424.0 658.0 Z" fill="url(#emeraldMain)"/>
+    <!-- Right-half subtle flat vector facet shading -->
+    <path d="M 424.0 658.0 L 424.0 436.2 A 77.9 77.9 0 0 1 497.2 514.0 C 497.2 573.2, 448.9 609.7, 424.0 658.0 Z" fill="#2B7A4B" opacity="0.28"/>
+    <!-- Inner golden bezel + dark cutout -->
+    <circle cx="424.0" cy="514.0" r="35.8" fill="url(#goldWarm)"/>
+    <circle cx="424.0" cy="514.0" r="22.6" fill="#16181B"/>
+    <!-- Specular crescent on upper-left -->
+    <ellipse cx="388.2" cy="478.2" rx="14.0" ry="8.6" transform="rotate(-38 388.2 478.2)" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+    <g filter="url(#subtleShadow)">
+    <circle cx="600.0" cy="514.0" r="97.3" fill="#6FCF97" opacity="0.22" filter="url(#bigBlur)"/>
+    <!-- Pin body -->
+    <path d="M 600.0 658.0 C 575.1 609.7, 526.8 573.2, 526.8 514.0 A 77.9 77.9 0 1 1 673.2 514.0 C 673.2 573.2, 624.9 609.7, 600.0 658.0 Z" fill="url(#emeraldMain)"/>
+    <!-- Right-half subtle flat vector facet shading -->
+    <path d="M 600.0 658.0 L 600.0 436.2 A 77.9 77.9 0 0 1 673.2 514.0 C 673.2 573.2, 624.9 609.7, 600.0 658.0 Z" fill="#2B7A4B" opacity="0.28"/>
+    <!-- Inner golden bezel + dark cutout -->
+    <circle cx="600.0" cy="514.0" r="35.8" fill="url(#goldWarm)"/>
+    <circle cx="600.0" cy="514.0" r="22.6" fill="#16181B"/>
+    <!-- Specular crescent on upper-left -->
+    <ellipse cx="564.2" cy="478.2" rx="14.0" ry="8.6" transform="rotate(-38 564.2 478.2)" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+
+</svg>

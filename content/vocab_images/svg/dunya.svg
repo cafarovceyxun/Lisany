@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <radialGradient id="oceanGrad" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#53A8C4"/>
+      <stop offset="52%" stop-color="#286078"/>
+      <stop offset="100%" stop-color="#142C3D"/>
+    </radialGradient>
+    <clipPath id="dunyaClip">
+      <circle cx="512" cy="512" r="286"/>
+    </clipPath>
+    
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="512" r="430" fill="url(#bgGlowBlue)"/>
+  <circle cx="480" cy="480" r="320" fill="url(#bgGlowGreen)" opacity="0.65"/>
+
+  <!-- Subtle distant space stars -->
+  <g><polygon points="212.0,235.0 215.1,244.9 225.0,248.0 215.1,251.1 212.0,261.0 208.9,251.1 199.0,248.0 208.9,244.9" fill="#FCE4A6" opacity="0.78"/><polygon points="814.0,259.0 817.6,270.4 829.0,274.0 817.6,277.6 814.0,289.0 810.4,277.6 799.0,274.0 810.4,270.4" fill="#87D4E8" opacity="0.8"/><polygon points="828.0,730.0 830.9,739.1 840.0,742.0 830.9,744.9 828.0,754.0 825.1,744.9 816.0,742.0 825.1,739.1" fill="#FCE4A6" opacity="0.7"/><polygon points="204.0,718.0 206.4,725.6 214.0,728.0 206.4,730.4 204.0,738.0 201.6,730.4 194.0,728.0 201.6,725.6" fill="#9BE7BA" opacity="0.65"/><circle cx="294" cy="182" r="3.5" fill="#FCE4A6" opacity="0.6"/><circle cx="742" cy="196" r="3" fill="#D8ECFF" opacity="0.6"/><circle cx="176" cy="496" r="3" fill="#87D4E8" opacity="0.5"/><circle cx="854" cy="518" r="3.5" fill="#FCE4A6" opacity="0.55"/></g>
+
+  <!-- Back half of delicate golden orbital arc -->
+  <ellipse cx="512" cy="512" rx="374" ry="118" transform="rotate(-24 512 512)" fill="none" stroke="#D6B46A" stroke-width="3" stroke-dasharray="10,14" opacity="0.32"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Subtle atmospheric halo -->
+    <circle cx="512" cy="512" r="298" fill="#5BA8C9" opacity="0.22" filter="url(#bigBlur)"/>
+
+    <!-- Clipped planet Earth surface -->
+    <g clip-path="url(#dunyaClip)">
+      <!-- Deep teal-slate oceans -->
+      <circle cx="512" cy="512" r="286" fill="url(#oceanGrad)"/>
+
+      <!-- Subtle latitude/longitude meridian hints -->
+      <ellipse cx="512" cy="512" rx="144" ry="286" fill="none" stroke="#7ED4E6" stroke-width="2" opacity="0.12"/>
+      <line x1="226" y1="512" x2="798" y2="512" stroke="#7ED4E6" stroke-width="2" opacity="0.12"/>
+
+      <!-- Stylized smooth emerald continents (Africa, Eurasia, Arabia, Americas edge) -->
+      <!-- Europe & Northern Asia -->
+      <path d="M 388 338 Q 422 284 494 268 Q 574 252 666 276 Q 748 298 784 366 Q 758 424 702 454 Q 656 476 624 446 Q 594 422 574 452 Q 542 424 518 398 Q 484 374 442 384 Q 396 392 388 338 Z" fill="url(#emeraldMain)"/>
+      <!-- Arabian Peninsula -->
+      <path d="M 552 448 Q 590 434 622 464 Q 634 496 604 522 Q 568 532 548 504 Q 538 472 552 448 Z" fill="#7CE0A6"/>
+      <!-- Africa -->
+      <path d="M 392 434 Q 442 406 496 420 Q 536 436 550 486 Q 568 544 544 604 Q 524 662 486 688 Q 448 696 432 648 Q 420 594 396 562 Q 362 526 364 482 Q 366 448 392 434 Z" fill="url(#emeraldMain)"/>
+      <!-- Madagascar -->
+      <ellipse cx="578" cy="634" rx="12" ry="24" transform="rotate(14 578 634)" fill="#52B57B"/>
+      <!-- Western Hemisphere edge (Americas) -->
+      <path d="M 214 352 Q 266 366 292 418 Q 312 462 284 498 Q 262 522 286 564 Q 312 608 292 662 Q 262 710 214 686 Z" fill="#46A16B"/>
+      <!-- Southern archipelago / Australia hint -->
+      <path d="M 684 584 Q 736 568 766 604 Q 778 648 738 672 Q 694 676 676 638 Q 666 604 684 584 Z" fill="#46A16B"/>
+
+      <!-- Soft atmospheric cloud ribbons -->
+      <rect x="292" y="378" width="128" height="22" rx="11" fill="#E8FAFF" opacity="0.32"/>
+      <rect x="564" y="544" width="144" height="20" rx="10" fill="#E8FAFF" opacity="0.26"/>
+      <rect x="378" y="644" width="104" height="18" rx="9" fill="#E8FAFF" opacity="0.22"/>
+
+      <!-- Spherical terminator shadow on lower-right -->
+      <path d="M 686 270 A 286 286 0 1 1 286 692 A 256 256 0 0 0 686 270 Z" fill="#0B141D" opacity="0.46"/>
+      <!-- Sunlit upper-left atmospheric rim highlight -->
+      <path d="M 272 470 A 250 250 0 0 1 548 242" fill="none" stroke="#C5F5FF" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+    </g>
+
+    <!-- Crisp subtle planetary rim -->
+    <circle cx="512" cy="512" r="286" fill="none" stroke="#87D4E8" stroke-width="4" opacity="0.48"/>
+  </g>
+
+</svg>

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Lisany — Buraxılışlar</title>
+  <style>
+    :root {
+      --bg: #0b0d10; --surface: #15181d; --surface2: #1d2128; --border: #272c34;
+      --text: #f1f2f4; --muted: #8e949d; --faint: #5a5f68; --accent: #6fcf97;
+      --on-accent: #0b1a12; --gold: #d6b46a; --danger: #e5737a;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+      font: 15px/1.5 Inter, -apple-system, system-ui, sans-serif; }
+    main { max-width: 980px; margin: 0 auto; padding: 28px 20px 80px; }
+    header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+    header h1 { font-size: 22px; margin: 0; letter-spacing: -0.3px; }
+    header .who { margin-left: auto; color: var(--muted); font-size: 13px; }
+    section { background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      padding: 20px; margin-bottom: 16px; }
+    h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.6px; color: var(--faint);
+      margin: 0 0 14px; }
+    label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 6px; }
+    input, textarea { width: 100%; background: var(--surface2); border: 1px solid var(--border);
+      color: var(--text); border-radius: 12px; padding: 10px 12px; font: inherit; }
+    textarea { min-height: 90px; resize: vertical; }
+    input[type=file] { padding: 14px; }
+    button { background: var(--accent); color: var(--on-accent); border: 0; border-radius: 12px;
+      padding: 10px 16px; font: inherit; font-weight: 600; cursor: pointer; }
+    button.ghost { background: var(--surface2); color: var(--text); border: 1px solid var(--border); }
+    button.danger { background: transparent; color: var(--danger); border: 1px solid #e5737a55; }
+    button:disabled { opacity: 0.45; cursor: default; }
+    .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+    .muted { color: var(--muted); } .small { font-size: 12px; }
+    .mono { font-family: ui-monospace, Menlo, monospace; font-size: 12px; word-break: break-all; }
+    .msg { margin-top: 12px; padding: 10px 12px; border-radius: 12px; font-size: 14px; }
+    .msg.err { background: #e5737a1f; color: var(--danger); }
+    .msg.ok { background: #6fcf971f; color: var(--accent); }
+    .msg.warn { background: #d6b46a1f; color: var(--gold); }
+    .hidden { display: none !important; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th { text-align: left; color: var(--faint); font-weight: 600; font-size: 12px; padding: 6px 8px; }
+    td { border-top: 1px solid var(--border); padding: 10px 8px; vertical-align: top; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 12px; font-weight: 600; }
+    .badge.draft { background: var(--surface2); color: var(--muted); }
+    .badge.published { background: #6fcf9724; color: var(--accent); }
+    .badge.halted { background: #e5737a24; color: var(--danger); }
+    .facts { display: grid; grid-template-columns: 150px 1fr; gap: 4px 12px; font-size: 14px; margin-top: 12px; }
+    .facts div:nth-child(odd) { color: var(--muted); }
+    progress { width: 100%; height: 8px; accent-color: var(--accent); }
+    td .row button { padding: 6px 10px; font-size: 13px; }
+    td input.rollout { width: 70px; padding: 6px 8px; }
+    ul.notes { margin: 4px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+    .table-wrap { overflow-x: auto; margin: 0 -8px; }
+    .table-wrap table { min-width: 820px; }
+    .tabs { display: flex; gap: 6px; margin-bottom: 16px; flex-wrap: wrap; }
+    .tabs button { background: var(--surface); color: var(--muted); border: 1px solid var(--border); }
+    .tabs button.on { background: var(--surface2); color: var(--text); border-color: var(--accent); }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } main { padding: 20px 12px 60px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Lisany · Buraxılışlar</h1>
+    <span class="who" id="who"></span>
+    <button class="ghost hidden" id="signout">Çıxış</button>
+  </header>
+
+  <div id="config-missing" class="msg err hidden">
+    <b>config.js</b> tapılmadı. <span class="mono">admin/config.example.js</span>-i
+    <span class="mono">admin/config.js</span> kimi köçür və backend ünvanını yaz.
+  </div>
+
+  <section id="login" class="hidden">
+    <h2>Admin girişi</h2>
+    <form id="login-form">
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="username" required />
+      <label for="password">Parol</label>
+      <input id="password" type="password" autocomplete="current-password" required />
+      <div class="row" style="margin-top:16px"><button type="submit">Daxil ol</button></div>
+    </form>
+    <div id="login-msg"></div>
+  </section>
+
+  <div id="not-admin" class="msg err hidden">
+    Bu hesab admin siyahısında deyil (<span class="mono">lisany_admins</span>). Server yazmağa icazə verməyəcək.
+  </div>
+
+  <div id="app" class="hidden">
+    <nav class="tabs" id="tabs">
+      <button data-platform="android_apk" class="on">Android APK</button>
+      <button data-platform="android_play">Google Play</button>
+      <button data-platform="ios">App Store</button>
+    </nav>
+
+    <section id="store-new" class="hidden">
+      <h2>Yeni mağaza versiyası</h2>
+      <p class="muted small" style="margin-top:0">
+        Faylı mağaza verir — burada yalnız versiyanı qeyd edirsən ki, app köhnə build-dəki istifadəçiyə
+        «<span id="store-name">App Store-da</span> yenilə» desin. Qaralamanı <b>mağaza yeniləməni istifadəçilərə buraxandan
+        sonra</b> dərc et, yoxsa app hələ mağazada olmayan versiyanı təklif edər.
+      </p>
+      <div class="grid">
+        <div>
+          <label for="store-version-name">Versiya (pubspec: 1.2.0+7 → 1.2.0)</label>
+          <input id="store-version-name" maxlength="32" placeholder="1.2.0" />
+        </div>
+        <div>
+          <label for="store-version-code">Build nömrəsi (pubspec: +7 → 7)</label>
+          <input id="store-version-code" type="number" min="1" step="1" placeholder="7" />
+        </div>
+      </div>
+      <label for="store-notes">Nə yenidir (hər sətir bir bənd, istifadəçi görür)</label>
+      <textarea id="store-notes"></textarea>
+      <div class="row" style="margin-top:14px">
+        <button id="store-create">Qaralama yarat</button>
+      </div>
+      <div id="store-msg"></div>
+    </section>
+
+    <section id="apk-new">
+      <h2>Yeni buraxılış</h2>
+      <p class="muted small" style="margin-top:0">
+        <span class="mono">tool/release_android.sh</span>-in hazırladığı APK-nı seç. Versiya, paket adı və imza açarı
+        faylın içindən oxunur — əl ilə yazılmır.
+      </p>
+      <input id="apk" type="file" accept=".apk,application/vnd.android.package-archive" />
+      <div id="apk-facts"></div>
+      <div id="apk-form" class="hidden">
+        <label for="notes">Nə yenidir (hər sətir bir bənd, istifadəçi görür)</label>
+        <textarea id="notes" placeholder="Kitab 2-nin bütün dərsləri səsləndirildi&#10;Quran məşqində səhv düzəldildi"></textarea>
+        <div class="row" style="margin-top:14px">
+          <button id="upload">Yüklə və qaralama yarat</button>
+          <span class="muted small">Qaralama istifadəçilərə görünmür — dərc edənə qədər.</span>
+        </div>
+        <progress id="upload-progress" class="hidden" max="1" value="0" style="margin-top:12px"></progress>
+      </div>
+      <div id="upload-msg"></div>
+    </section>
+
+    <section>
+      <div class="row" style="justify-content:space-between">
+        <h2 style="margin:0">Buraxılışlar</h2>
+        <button class="ghost" id="refresh">Yenilə</button>
+      </div>
+      <p class="muted small" id="releases-help-apk">
+        Cihaz ən böyük <b>dərc olunmuş</b> versiyanı alır. <b>Paylama %</b> &lt; 100 olanda yalnız cihazların o
+        qədəri yeni versiyanı görür, qalanlar əvvəlkini. <b>Dayandır</b> versiyanı geri çəkir (artıq yeniləyən
+        cihazlar onda qalır — Android geri endirməyə icazə vermir; düzəlişi yeni nömrə ilə burax).
+      </p>
+      <p class="muted small hidden" id="releases-help-store">
+        App ən böyük <b>dərc olunmuş</b> versiyanı təklif edir və mağaza səhifəsini açır. Mərhələli paylamanı
+        mağaza özü edir. <b>Dayandır</b> yalnız təklifi gizlədir — mağazadakı build-i mağazanın öz panelində geri çək.
+      </p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Kod</th><th>Versiya</th><th>Status</th><th>Paylama</th><th>Ölçü</th><th>Tarix</th><th></th></tr></thead>
+        <tbody id="releases"></tbody>
+      </table></div>
+      <div id="releases-msg"></div>
+    </section>
+
+    <section>
+      <h2>Məcburi yeniləmə</h2>
+      <p class="muted small" style="margin-top:0">
+        versionCode-u bu ədəddən <b>kiçik</b> olan quraşdırmalar bloklanır: app açılanda yalnız yeniləmə ekranı
+        görünür. 0 = heç kim məcbur deyil. Həddə çatan dərc olunmuş versiya yoxdursa app bloklamır.
+      </p>
+      <div class="grid">
+        <div>
+          <label for="min-code">Minimum dəstəklənən versionCode (iOS: build nömrəsi)</label>
+          <input id="min-code" type="number" min="0" step="1" />
+        </div>
+        <div>
+          <label for="policy-message">İstifadəçiyə izah (istəyə bağlı)</label>
+          <input id="policy-message" maxlength="500" placeholder="Bu versiyada səs faylları açılmır…" />
+        </div>
+      </div>
+      <div id="store-url-wrap" class="hidden">
+        <label for="store-url">Mağaza səhifəsi (https) — boşdursa app yeniləmə təklif etmir</label>
+        <input id="store-url" maxlength="300" placeholder="https://apps.apple.com/app/id…" />
+      </div>
+      <div class="row" style="margin-top:14px">
+        <button id="save-policy">Saxla</button>
+        <span class="muted small" id="policy-updated"></span>
+      </div>
+      <div id="policy-msg"></div>
+    </section>
+  </div>
+</main>
+
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

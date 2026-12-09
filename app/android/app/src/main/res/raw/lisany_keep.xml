@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Release build-də resurs sıxılması (shrinkResources) koddan yalnız adla çağırılan resursları
+     atır. Bildiriş ikonu flutter_local_notifications-ə ad kimi ("ic_stat_lisany") verilir —
+     bu fayl olmasa release APK-da xatırlatma "invalid_icon" xətası ilə heç işləmir (2026-12-09). -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_lisany" />

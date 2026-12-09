@@ -1,0 +1,222 @@
+import 'dart:io' show Directory, Platform;
+import 'dart:math' show Random, min;
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart' show AssetManifest, rootBundle;
+import 'package:just_audio/just_audio.dart';
+import 'package:path_provider/path_provider.dart';
+
+/// App səs oxuyucusu.
+/// Quran: yalnız real qiraət (content/tools/fetch_audio.py → assets/audio/ayah, wbw).
+/// Dərs cümlələri: assets/audio/tts (bax: tts.dart) — Quran üçün TTS yoxdur.
+/// Cavab effektləri: assets/audio/sfx (tool/gen_sfx.dart) — düz/səhv səslərinin
+/// bir neçə variantı, ardıcıl düz cavablar üçün kombo, cütləşdirmə notları, final.
+class AppAudio {
+  AppAudio._();
+  static final instance = AppAudio._();
+
+  static const _sfxDir = 'assets/audio/sfx';
+  static List<String> _set(String name, int n) => List.unmodifiable([
+    for (var i = 1; i <= n; i++) '$_sfxDir/${name}_$i.wav',
+  ]);
+
+  static final correctAssets = _set('correct', 3);
+  static final wrongAssets = _set('wrong', 2);
+
+  /// Ardıcıl 3, 4, 5+ düz cavab — getdikcə yüksələn.
+  static final comboAssets = _set('combo', 3);
+
+  /// Cütləşdirmədə 1-ci, 2-ci… tapılan cüt — hər biri bir pillə yuxarı.
+  static final pairAssets = _set('pair', 5);
+  static const completeAsset = '$_sfxDir/complete.wav';
+
+  static List<String> get allSfx => [
+    ...correctAssets,
+    ...wrongAssets,
+    ...comboAssets,
+    ...pairAssets,
+    completeAsset,
+  ];
+
+  /// Kombo səsi neçənci ardıcıl düz cavabdan başlayır.
+  static const comboFrom = 3;
+
+  final _rng = Random();
+  String? _lastCorrect, _lastWrong;
+  String? _lastSfx;
+
+  AudioPlayer? _player;
+  final Map<String, Future<AudioPlayer?>> _sfx = {};
+  final Map<String, AudioPlayer> _readySfx = {};
+  Set<String>? _bundledAssets;
+
+  /// Paketdəki səs fayllarını bir dəfə oxuyur ki, səsi olmayan dərslərdə
+  /// boş düymə göstərilməsin.
+  Future<void> init() async {
+    await _clearAssetCache();
+    try {
+      final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+      _bundledAssets = manifest.listAssets().toSet();
+    } catch (e) {
+      debugPrint('audio manifest: $e');
+    }
+  }
+
+  /// just_audio asset-i `<temp>/just_audio_cache/assets/<yol>` faylına köçürür və
+  /// fayl varsa YENİDƏN YAZMIR. TTS fayl adı mətnin hash-idir — səs yenilənəndə
+  /// (məs. Hamed/Zariyah → Asmaa) ad dəyişmir və telefon köhnə səsi çalırdı.
+  /// Hər açılışda keşi silirik: fayllar kiçikdir, ilk çalınmada yenidən çıxarılır.
+  static Future<void> _clearAssetCache() async {
+    if (kIsWeb) return;
+    try {
+      final tmp = await getTemporaryDirectory();
+      final dir = Directory('${tmp.path}/just_audio_cache/assets');
+      if (dir.existsSync()) dir.deleteSync(recursive: true);
+    } catch (e) {
+      debugPrint('audio cache: $e');
+    }
+  }
+
+  /// Bu səs faylı app paketinə daxildirmi?
+  bool hasAsset(String asset) => _bundledAssets?.contains(asset) ?? false;
+
+  /// Testlərdə cavab səslərini platforma kanalsız yoxlamaq üçün.
+  @visibleForTesting
+  void Function(bool right)? onFeedback;
+
+  /// Hazırda oxunan asset yolu (UI vəziyyəti üçün), yoxdursa null.
+  final playing = ValueNotifier<String?>(null);
+
+  static String ayahAsset(int s, int a) =>
+      'assets/audio/ayah/${_p(s)}${_p(a)}.mp3';
+
+  /// [word] 1-dən başlayır (Quran.com nömrələməsi).
+  static String wordAsset(int s, int a, int word) =>
+      'assets/audio/wbw/${_p(s)}_${_p(a)}_${_p(word)}.mp3';
+
+  static String _p(int n) => n.toString().padLeft(3, '0');
+
+  AudioPlayer _ensure() {
+    if (_player case final p?) return p;
+    final p = _player = AudioPlayer();
+    p.processingStateStream.listen((s) {
+      if (s == ProcessingState.completed) playing.value = null;
+    });
+    return p;
+  }
+
+  Future<AudioPlayer?> _loadSfx(String asset) =>
+      _sfx.putIfAbsent(asset, () async {
+        try {
+          final p = AudioPlayer();
+          await p.setAsset(asset);
+          _readySfx[asset] = p;
+          return p;
+        } catch (e) {
+          debugPrint('sfx: $asset — $e');
+          _sfx.remove(asset);
+          return null;
+        }
+      });
+
+  static bool get _isFlutterTest =>
+      !kIsWeb && Platform.environment.containsKey('FLUTTER_TEST');
+
+  /// Effektləri əvvəlcədən yükləyir ki, ilk toxunuşda gecikmə olmasın.
+  Future<void> warmUpSfx() async {
+    if (onFeedback != null || _isFlutterTest) return;
+    await Future.wait(allSfx.map(_loadSfx));
+  }
+
+  /// Siyahıdan təsadüfi variant, sonuncunu təkrarlamadan.
+  String _pick(List<String> list, String? last) {
+    if (list.length < 2) return list.first;
+    final pool = [
+      for (final a in list)
+        if (a != last) a,
+    ];
+    return pool[_rng.nextInt(pool.length)];
+  }
+
+  /// Cavab üçün hansı səsin çalınacağını seçir (və növbəti seçim üçün yadda
+  /// saxlayır). [streak] — bu cavab da daxil olmaqla ardıcıl düz cavab sayı.
+  @visibleForTesting
+  String feedbackAsset(bool right, {int streak = 0}) {
+    if (!right) return _lastWrong = _pick(wrongAssets, _lastWrong);
+    if (streak >= comboFrom) {
+      return comboAssets[min(streak - comboFrom, comboAssets.length - 1)];
+    }
+    return _lastCorrect = _pick(correctAssets, _lastCorrect);
+  }
+
+  /// [n]-ci tapılan cütün səsi (1-dən başlayır).
+  static String pairAsset(int n) =>
+      pairAssets[(n - 1).clamp(0, pairAssets.length - 1)];
+
+  /// Cavab yoxlananda düz/səhv səsini oxudur.
+  Future<void> playFeedback(bool right, {int streak = 0}) async {
+    if (onFeedback case final cb?) {
+      cb(right);
+      return;
+    }
+    if (_isFlutterTest) return;
+    await _playSfx(feedbackAsset(right, streak: streak));
+  }
+
+  /// Cütləşdirmədə [n]-ci düz cüt — qısa, getdikcə yüksələn not.
+  Future<void> playPair(int n) async {
+    if (onFeedback case final cb?) {
+      cb(true);
+      return;
+    }
+    if (_isFlutterTest) return;
+    await _playSfx(pairAsset(n));
+  }
+
+  /// Dərs/təkrar/məşq bitəndə nəticə ekranına keçid səsi.
+  Future<void> playComplete() async {
+    if (onFeedback != null || _isFlutterTest) return;
+    await _playSfx(completeAsset);
+  }
+
+  Future<void> _playSfx(String asset) async {
+    try {
+      if (playing.value != null) {
+        await _player?.stop();
+        playing.value = null;
+      }
+      // Əvvəlki effekt hələ çalırsa kəs ki, səslər üst-üstə düşməsin.
+      final prev = _lastSfx == null ? null : _readySfx[_lastSfx];
+      if (_lastSfx != asset && prev != null && prev.playing) {
+        await prev.pause();
+      }
+      _lastSfx = asset;
+      final p = await _loadSfx(asset);
+      if (p == null) return;
+      await p.pause();
+      await p.seek(Duration.zero);
+      await p.play();
+    } catch (e) {
+      debugPrint('sfx: $asset — $e');
+    }
+  }
+
+  /// Eyni səsə yenidən toxunmaq onu dayandırır.
+  Future<void> toggle(String asset, {double speed = 1.0}) async {
+    final p = _ensure();
+    if (playing.value == asset) {
+      await p.stop();
+      playing.value = null;
+      return;
+    }
+    playing.value = asset;
+    try {
+      await p.setAsset(asset);
+      await p.setSpeed(speed);
+      await p.play();
+    } catch (e) {
+      debugPrint('audio: $asset — $e');
+      if (playing.value == asset) playing.value = null;
+    }
+  }
+}

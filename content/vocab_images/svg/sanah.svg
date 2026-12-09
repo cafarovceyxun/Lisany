@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="380" cy="380" r="300" fill="url(#bgGlowGreen)"/>
+  <circle cx="644" cy="380" r="300" fill="url(#bgGlowGold)"/>
+  <circle cx="644" cy="644" r="300" fill="url(#bgGlowRed)"/>
+  <circle cx="380" cy="644" r="300" fill="url(#bgGlowBlue)"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Outer thin seasonal cycle ring -->
+    <circle cx="512" cy="512" r="374" fill="none" stroke="#363D48" stroke-width="6"/>
+
+    <!-- Four quadrant sector tiles inside circular year ring (radius 346) -->
+    <!-- Top-Left: SPRING (emerald tint) -->
+    <path d="M 500 500 L 500 166 A 346 346 0 0 0 166 500 Z" fill="#1F2E27" stroke="url(#emeraldMain)" stroke-width="7" stroke-linejoin="round"/>
+    <!-- Top-Right: SUMMER (gold tint) -->
+    <path d="M 524 500 L 858 500 A 346 346 0 0 0 524 166 Z" fill="#2E291D" stroke="url(#goldWarm)" stroke-width="7" stroke-linejoin="round"/>
+    <!-- Bottom-Right: AUTUMN (amber tint) -->
+    <path d="M 524 524 L 524 858 A 346 346 0 0 0 858 524 Z" fill="#30221E" stroke="url(#amberFire)" stroke-width="7" stroke-linejoin="round"/>
+    <!-- Bottom-Left: WINTER (pale-blue tint) -->
+    <path d="M 500 524 L 166 524 A 346 346 0 0 0 500 858 Z" fill="#1C2933" stroke="url(#tealMain)" stroke-width="7" stroke-linejoin="round"/>
+
+    <!-- 1. TOP-LEFT ICON: Emerald Spring Blossom -->
+    <circle cx="386" cy="386" r="76" fill="#6FCF97" opacity="0.16" filter="url(#bigBlur)"/>
+    <ellipse cx="386.0" cy="354.0" rx="21.6" ry="30.0" transform="rotate(0 386.0 354.0)" fill="url(#emeraldMain)"/><ellipse cx="416.4" cy="376.1" rx="21.6" ry="30.0" transform="rotate(72 416.4 376.1)" fill="url(#emeraldMain)"/><ellipse cx="404.8" cy="411.9" rx="21.6" ry="30.0" transform="rotate(144 404.8 411.9)" fill="url(#emeraldMain)"/><ellipse cx="367.2" cy="411.9" rx="21.6" ry="30.0" transform="rotate(216 367.2 411.9)" fill="url(#emeraldMain)"/><ellipse cx="355.6" cy="376.1" rx="21.6" ry="30.0" transform="rotate(288 355.6 376.1)" fill="url(#emeraldMain)"/><circle cx="386.0" cy="386.0" r="13.5" fill="#FCE4A6"/><circle cx="382.4" cy="382.4" r="4.2" fill="#FFF6D6" opacity="0.7"/>
+
+    <!-- 2. TOP-RIGHT ICON: Golden Summer Sun -->
+    <circle cx="636" cy="388" r="78" fill="#FCE4A6" opacity="0.2" filter="url(#bigBlur)"/>
+    <line x1="688.0" y1="388.0" x2="710.0" y2="388.0" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round"/><line x1="672.8" y1="424.8" x2="688.3" y2="440.3" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round"/><line x1="636.0" y1="440.0" x2="636.0" y2="462.0" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round"/><line x1="599.2" y1="424.8" x2="583.7" y2="440.3" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round"/><line x1="584.0" y1="388.0" x2="562.0" y2="388.0" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round"/><line x1="599.2" y1="351.2" x2="583.7" y2="335.7" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round"/><line x1="636.0" y1="336.0" x2="636.0" y2="314.0" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round"/><line x1="672.8" y1="351.2" x2="688.3" y2="335.7" stroke="#FCE4A6" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="636" cy="388" r="40" fill="url(#goldWarm)"/>
+    <circle cx="624" cy="376" r="13" fill="#FFF8DC" opacity="0.45"/>
+
+    <!-- 3. BOTTOM-RIGHT ICON: Amber Autumn Leaf -->
+    <circle cx="636" cy="636" r="74" fill="#F2994A" opacity="0.18" filter="url(#bigBlur)"/>
+    <g transform="translate(636 636) rotate(32)">
+      <path d="M 0 -66 C 48 -42, 54 14, 0 54 C -54 14, -48 -42, 0 -66 Z" fill="url(#amberFire)"/>
+      <path d="M 0 -66 C 48 -42, 54 14, 0 54 Z" fill="#C94A38" opacity="0.3"/>
+      <line x1="0" y1="-44" x2="0" y2="74" stroke="#FFE699" stroke-width="7" stroke-linecap="round"/>
+      <line x1="0" y1="-12" x2="-24" y2="-28" stroke="#FFE699" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+      <line x1="0" y1="-12" x2="24" y2="-28" stroke="#FFE699" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+      <line x1="0" y1="16" x2="-26" y2="0" stroke="#FFE699" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+      <line x1="0" y1="16" x2="26" y2="0" stroke="#FFE699" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+    </g>
+
+    <!-- 4. BOTTOM-LEFT ICON: Pale-Blue Winter Snowflake -->
+    <circle cx="386" cy="636" r="74" fill="#87D4E8" opacity="0.18" filter="url(#bigBlur)"/>
+    <line x1="386.0" y1="636.0" x2="386.0" y2="574.0" stroke="#A8E0F4" stroke-width="8" stroke-linecap="round"/><line x1="386.0" y1="603.8" x2="373.1" y2="592.1" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="603.8" x2="398.9" y2="592.1" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="587.6" x2="376.8" y2="579.3" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="587.6" x2="395.2" y2="579.3" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="636.0" x2="439.7" y2="605.0" stroke="#A8E0F4" stroke-width="8" stroke-linecap="round"/><line x1="413.9" y1="619.9" x2="417.5" y2="602.9" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="413.9" y1="619.9" x2="430.4" y2="625.2" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="427.9" y1="611.8" x2="430.5" y2="599.7" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="427.9" y1="611.8" x2="439.7" y2="615.7" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="636.0" x2="439.7" y2="667.0" stroke="#A8E0F4" stroke-width="8" stroke-linecap="round"/><line x1="413.9" y1="652.1" x2="430.4" y2="646.8" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="413.9" y1="652.1" x2="417.5" y2="669.1" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="427.9" y1="660.2" x2="439.7" y2="656.3" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="427.9" y1="660.2" x2="430.5" y2="672.3" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="636.0" x2="386.0" y2="698.0" stroke="#A8E0F4" stroke-width="8" stroke-linecap="round"/><line x1="386.0" y1="668.2" x2="398.9" y2="679.9" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="668.2" x2="373.1" y2="679.9" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="684.4" x2="395.2" y2="692.7" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="684.4" x2="376.8" y2="692.7" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="636.0" x2="332.3" y2="667.0" stroke="#A8E0F4" stroke-width="8" stroke-linecap="round"/><line x1="358.1" y1="652.1" x2="354.5" y2="669.1" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="358.1" y1="652.1" x2="341.6" y2="646.8" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="344.1" y1="660.2" x2="341.5" y2="672.3" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="344.1" y1="660.2" x2="332.3" y2="656.3" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="386.0" y1="636.0" x2="332.3" y2="605.0" stroke="#A8E0F4" stroke-width="8" stroke-linecap="round"/><line x1="358.1" y1="619.9" x2="341.6" y2="625.2" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="358.1" y1="619.9" x2="354.5" y2="602.9" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="344.1" y1="611.8" x2="332.3" y2="615.7" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><line x1="344.1" y1="611.8" x2="341.5" y2="599.7" stroke="#A8E0F4" stroke-width="6" stroke-linecap="round"/><polygon points="386.0,622.4 397.8,629.2 397.8,642.8 386.0,649.6 374.2,642.8 374.2,629.2" fill="#D7F3FC"/>
+
+    <!-- Clean central dark medallion hub unifying the 4 seasons -->
+    <circle cx="512" cy="512" r="56" fill="#16181B" stroke="url(#goldMain)" stroke-width="7"/>
+    <circle cx="512" cy="512" r="22" fill="url(#goldWarm)"/>
+    <circle cx="512" cy="512" r="9" fill="#16181B"/>
+
+    <!-- Subtle cardinal cycle accent dots on outer ring -->
+    <circle cx="512" cy="138" r="9" fill="#6FCF97"/>
+    <circle cx="886" cy="512" r="9" fill="#FCE4A6"/>
+    <circle cx="512" cy="886" r="9" fill="#F2994A"/>
+    <circle cx="138" cy="512" r="9" fill="#87D4E8"/>
+  </g>
+
+</svg>

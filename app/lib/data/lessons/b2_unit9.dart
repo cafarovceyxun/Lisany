@@ -1,0 +1,776 @@
+import '../course.dart';
+import '../demo_data.dart';
+import '../exercises.dart';
+import '../levels/levels_b2_unit9.dart';
+
+// Kitab 2 · Bölmə 9. Dərslər ümumi nömrə ilə saxlanır (Kitab 2 · Dərs k = n 23 + k).
+// Qrammatika mənbəyi: Şəkərov, qrammatika 1-2, II kitab 27–29-cu dərslər
+// (əcvəf, naqis və muzaaf fellər).
+
+// ─────────────────────────── Kitab 2 · Dərs 27 ───────────────────────────
+
+const lesson50 = Lesson(
+  n: 50,
+  ar: 'الْفِعْلُ الْأَجْوَفُ',
+  az: 'Əcvəf (boş) fellər — قَالَ، نَامَ، بَاعَ',
+  objectives: [
+    'Əcvəf fel: ortası و / ي olan fel — قَالَ، نَامَ، بَاعَ (ortada "boşluq" var)',
+    'Keçmişdə sukunlu sonluqla orta hərf düşür: قُلْتُ، نِمْتُ، بِعْتُ',
+    'Muzaridə orta hərf qalır: يَقُولُ، يَنَامُ، يَبِيعُ',
+  ],
+  diagram: ('قُلْتُ', 'لِلرَّجُلِ', 'Kişiyə dedim.'),
+  diagramLabels: ('قَالَ + ـتُ (əlif düşüb)', 'tamamlıq'),
+  structure:
+      'Əcvəf ("boş") felin ikinci kök hərfi و və ya ي-dir: قَوَلَ → قَالَ، نَوِمَ → نَامَ، '
+      'بَيَعَ → بَاعَ. Fəthədən sonra gələn xəstə hərf əlifə çevrilir, ona görə felin ortası '
+      '"boş" görünür. 3-cü şəxsdə forma dəyişmir: قَالَ، قَالَتْ، قَالُوا. Amma şəxs sonluğu '
+      'sukunla bitəndə (ـتُ، ـتَ، ـتِ، ـنَا، ـتُمْ، ـنَ) iki sakin yanaşı gəlməsin deyə əlif düşür: '
+      'قُلْتُ، قُلْنَا، قُلْتُمْ. Birinci kök hərfin hərəkəsi muzaridən asılıdır: muzaridə '
+      'damma varsa damma (يَقُولُ → قُلْتُ، يَقُومُ → قُمْتُ), qalan hallarda kəsrə '
+      '(يَنَامُ → نِمْتُ، يَبِيعُ → بِعْتُ، يَخَافُ → خِفْتُ).',
+  keyTitle: 'Əcvəf fellər şəxslərə görə',
+  keyWords: [
+    ('قُلْتُ', 'dedim', 'قَالَ، يَقُولُ'),
+    ('نِمْتُ', 'yatdım', 'نَامَ، يَنَامُ'),
+    ('بِعْتُ', 'satdım', 'بَاعَ، يَبِيعُ'),
+    ('قُلْنَا / قُلْتُمْ', 'dedik / dediniz', 'sukunlu sonluq'),
+    ('قَالَتْ / قَالُوا', 'dedi (qadın) / dedilər', 'əlif qalır'),
+  ],
+  examples: [
+    Example(
+      'ex50_01',
+      'قُلْتُ لِلرَّجُلِ: هَذَا بَيْتٌ كَبِيرٌ.',
+      'Kişiyə dedim: bu böyük bir evdir.',
+      'm',
+    ),
+    Example(
+      'ex50_02',
+      'يَقُولُ الرَّجُلُ: أَنَا مُسْلِمٌ.',
+      'Kişi deyir: Mən müsəlmanam.',
+      'f',
+    ),
+    Example(
+      'ex50_03',
+      'قَالَتِ الْبِنْتُ: أَنَا فِي الْمَسْجِدِ.',
+      'Qız dedi: Mən məsciddəyəm.',
+      'm',
+    ),
+    Example('ex50_04', 'نِمْتُ فِي الْغُرْفَةِ.', 'Otaqda yatdım.', 'f'),
+    Example(
+      'ex50_05',
+      'بِعْتُ الْبَيْتَ الْقَدِيمَ.',
+      'Köhnə evi satdım.',
+      'm',
+    ),
+    Example('ex50_06', 'بَاعَ الرَّجُلُ الْجَمَلَ.', 'Kişi dəvəni satdı.', 'f'),
+    Example(
+      'ex50_07',
+      'يَنَامُ الْوَلَدُ فِي الْغُرْفَةِ.',
+      'Oğlan otaqda yatır.',
+      'm',
+    ),
+    Example('ex50_08', 'خِفْتُ مِنَ الظُّلْمَةِ.', 'Qaranlıqdan qorxdum.', 'f'),
+    Example('ex50_09', 'قُمْتُ فِي اللَّيْلِ.', 'Gecə qalxdım.', 'm'),
+    Example(
+      'ex50_10',
+      'يَبِيعُ أَبِي الطَّعَامَ فِي السُّوقِ.',
+      'Atam bazarda yemək satır.',
+      'f',
+    ),
+  ],
+  quranWord: 'فَقُلْتُ / قَامَ',
+  quranNote:
+      '71:10-da فَقُلْتُ — "onda dedim": قَالَ felinə ـتُ qoşulub, ortadakı əlif düşüb və '
+      'ق dammalanıb (muzari يَقُولُ). 72:19-da قَامَ isə 3-cü şəxsdir, ona görə əlif '
+      'yerindədir. Eyni ayədəki يَدْعُوهُ naqis feldir — növbəti dərsin mövzusu.',
+  quranRefs: [QuranRef(71, 10, 'Nuh', 0), QuranRef(72, 19, 'Cinn', 2)],
+  vocab: [
+    Vocab('lex:yaqulu', 'يَقُولُ', 'deyir', 'ق و ل', 110),
+    Vocab('lex:qultu', 'قُلْتُ', 'dedim', 'ق و ل', 7),
+    Vocab('lex:qama', 'قَامَ', 'qalxdı, ayağa durdu', 'ق و م', 12),
+    Vocab('lex:khafa', 'خَافَ', 'qorxdu', 'خ و ف', 20),
+    Vocab('lex:zada', 'زَادَ', 'artırdı, çoxaltdı', 'ز ي د', 12),
+    Vocab('lex:sara', 'سَارَ', 'yeridi, yol getdi', 'س ي ر', 8),
+    Vocab('lex:tafa', 'طَافَ', 'dövrə vurdu, tavaf etdi', 'ط و ف', 5),
+    Vocab('lex:mata', 'مَاتَ', 'öldü', 'م و ت', 20),
+  ],
+  exercises: lesson50Exercises,
+  level2: lesson50Level2,
+  level3: lesson50Level3,
+);
+
+const lesson50Exercises = <Ex>[
+  Ex(
+    'q50_01',
+    ExKind.choice,
+    label: 'Mən dedim',
+    promptAr: '___: هَذَا بَيْتٌ كَبِيرٌ.',
+    options: ['قُلْتُ', 'قَالَ'],
+    answer: 0,
+    hint: 'Əcvəf fel + ـتُ: ortadakı əlif düşür — قَالَ → قُلْتُ.',
+    focus: ['قُلْتُ', 'بَيْتٌ', 'كَبِيرٌ'],
+  ),
+  Ex(
+    'q50_02',
+    ExKind.ending,
+    label: 'Mən yatdım',
+    promptAr: 'أَنَا نِمْ___',
+    options: ['تُ', 'تَ', 'تِ'],
+    answer: 0,
+    hint: '"Mən" sonluğu ـتُ-dir: نِمْتُ (نَامَ-dakı əlif düşüb).',
+    focus: ['أَنَا', 'قُلْتُ'],
+  ),
+  Ex(
+    'q50_03',
+    ExKind.listen,
+    promptAr: 'قُلْتُ لِلرَّجُلِ: هَذَا بَيْتٌ كَبِيرٌ.',
+    options: [
+      'Kişiyə dedim: bu böyük bir evdir.',
+      'Kişi dedi: bu böyük bir evdir.',
+      'Kişiyə dedim: bu kiçik bir evdir.',
+    ],
+    answer: 0,
+    focus: ['قُلْتُ', 'رَجُلٌ', 'بَيْتٌ'],
+  ),
+  Ex(
+    'q50_04',
+    ExKind.order,
+    promptAz: 'Kişiyə nə dedin?',
+    options: ['مَاذَا', 'قُلْتَ', 'لِلرَّجُلِ', 'قُلْتُ'],
+    orderAnswer: 'مَاذَا قُلْتَ لِلرَّجُلِ',
+    hint: '"Sən" — ـتَ: قُلْتَ. قُلْتُ isə "mən dedim" deməkdir.',
+    focus: ['قُلْتُ', 'رَجُلٌ'],
+  ),
+  Ex(
+    'q50_05',
+    ExKind.order,
+    promptAz: 'Qardaşım, harada yatdın?',
+    options: ['أَيْنَ', 'نِمْتَ', 'يَا', 'أَخِي', 'نِمْتُ'],
+    orderAnswer: 'أَيْنَ نِمْتَ يَا أَخِي',
+    hint: '"Sən (kişi)" üçün ـتَ: نِمْتَ.',
+    focus: ['أَيْنَ', 'أَخٌ'],
+  ),
+  Ex(
+    'q50_06',
+    ExKind.ending,
+    label: 'Biz dedik',
+    promptAr: 'نَحْنُ قُلْ___',
+    options: ['نَا', 'تُ', 'تُمْ'],
+    answer: 0,
+    hint: '"Biz" sonluğu ـنَا: قُلْنَا.',
+    focus: ['نَحْنُ', 'قُلْتُ'],
+  ),
+  Ex(
+    'q50_07',
+    ExKind.listen,
+    promptAr: 'نِمْتُ فِي الْغُرْفَةِ.',
+    options: ['Otaqda yatdım.', 'Otaqda yatdı.', 'Otaqdan çıxdım.'],
+    answer: 0,
+    focus: ['غُرْفَةٌ', 'قُلْتُ'],
+  ),
+  Ex(
+    'q50_08',
+    ExKind.match,
+    pairs: {
+      'قُلْتُ': 'dedim',
+      'يَقُولُ': 'deyir',
+      'قَامَ': 'qalxdı',
+      'خَافَ': 'qorxdu',
+    },
+  ),
+  Ex(
+    'q50_09',
+    ExKind.choice,
+    label: 'Muzari: "deyir"',
+    promptAr: 'الرَّجُلُ ___: أَنَا مُسْلِمٌ.',
+    options: ['يَقُولُ', 'قُلْتُ'],
+    answer: 0,
+    hint: 'Muzaridə orta hərf qalır: يَقُولُ.',
+    focus: ['يَقُولُ', 'رَجُلٌ', 'مُسْلِمٌ'],
+  ),
+  Ex(
+    'q50_10',
+    ExKind.ending,
+    label: 'Qadın dedi',
+    promptAr: 'الْبِنْتُ قَالَ___',
+    options: ['تْ', 'تُ', 'تَ'],
+    answer: 0,
+    hint: '3-cü şəxsdə ـتْ sukunsuz birləşir, orta əlif qalır: قَالَتْ.',
+    focus: ['بِنْتٌ', 'يَقُولُ'],
+  ),
+  Ex(
+    'q50_11',
+    ExKind.listen,
+    promptAr: 'يَبِيعُ أَبِي الطَّعَامَ فِي السُّوقِ.',
+    options: [
+      'Atam bazarda yemək satır.',
+      'Atam bazarda yemək alır.',
+      'Atam evdə yemək yeyir.',
+    ],
+    answer: 0,
+    focus: ['أَبٌ', 'طَعَامٌ', 'سُوقٌ'],
+  ),
+  Ex(
+    'q50_12',
+    ExKind.listen,
+    promptAr: 'بَاعَ الرَّجُلُ الْجَمَلَ.',
+    options: [
+      'Kişi dəvəni satdı.',
+      'Kişi dəvəni aldı.',
+      'Kişi dəvədən qorxdu.',
+    ],
+    answer: 0,
+    focus: ['رَجُلٌ', 'جَمَلٌ'],
+  ),
+  Ex(
+    'q50_13',
+    ExKind.choice,
+    label: 'Mən satdım',
+    promptAr: '___ الْبَيْتَ الْقَدِيمَ.',
+    options: ['بِعْتُ', 'بَاعَ'],
+    answer: 0,
+    hint: 'بَاعَ + ـتُ → بِعْتُ (muzaridə يَبِيعُ olduğu üçün kəsrə).',
+    focus: ['بَيْتٌ', 'قَدِيمٌ'],
+  ),
+  Ex(
+    'q50_14',
+    ExKind.pick,
+    label: 'Ərəbcəsini seç',
+    promptAz: 'qalxdım',
+    options: ['قُمْتُ', 'قَامَ', 'قُلْتُ'],
+    answer: 0,
+    hint: 'قَامَ يَقُومُ → قُمْتُ (muzaridə damma var).',
+    focus: ['قَامَ'],
+  ),
+  Ex(
+    'q50_15',
+    ExKind.choice,
+    label: 'Biz dedik',
+    promptAr: 'نَحْنُ ___: لَا.',
+    options: ['قُلْنَا', 'قَالُوا'],
+    answer: 0,
+    hint: '"Biz" — ـنَا; قَالُوا isə "onlar dedilər".',
+    focus: ['قُلْتُ', 'نَحْنُ'],
+  ),
+];
+
+// ─────────────────────────── Kitab 2 · Dərs 28 ───────────────────────────
+
+const lesson51 = Lesson(
+  n: 51,
+  ar: 'الْفِعْلُ النَّاقِصُ',
+  az: 'Naqis fellər — دَعَا، رَمَى، نَسِيَ',
+  objectives: [
+    'Naqis fel: sonu و / ي olan fel — دَعَا (دَعَوَ)، رَمَى (رَمَيَ)، نَسِيَ',
+    'Şəxs sonluğu gələndə kökdəki hərf qayıdır: دَعَوْتُ، رَمَيْتُ، نَسِيتُ',
+    'Muzari: يَدْعُو، يَرْمِي، يَنْسَى — sonda damma + و, kəsrə + ي və ya əlif maqsura',
+  ],
+  diagram: ('دَعَوْتُ', 'اللَّهَ', 'Allaha dua etdim.'),
+  diagramLabels: ('دَعَا + ـتُ (و qayıdır)', 'məful (ـَ)'),
+  structure:
+      'Naqis ("əskik") felin üçüncü kök hərfi و və ya ي-dir: دَعَوَ → دَعَا، رَمَيَ → رَمَى. '
+      'Fəthədən sonra xəstə hərf əlifə (ا) və ya əlif maqsuraya (ى) çevrilir. Şəxs sonluğu '
+      'gələndə isə əsl hərf geri qayıdır: دَعَوْتُ، دَعَوْنَا، رَمَيْتُ، رَمَيْنَا، نَسِيتُ. '
+      '3-cü şəxs qadında son əlif düşür: دَعَتْ، رَمَتْ؛ kişi cəmində: دَعَوْا، رَمَوْا، نَسُوا. '
+      'Muzaridə son hərf damma ilə و (يَدْعُو), kəsrə ilə ي (يَرْمِي) və ya əlif maqsura '
+      'şəklində (يَنْسَى) qalır: أَدْعُو، أَرْمِي، أَنْسَى. Bu hərflər damma/kəsrədən sonra ağır '
+      'olduğu üçün sonda sakin qalır.',
+  keyTitle: 'Naqis fellər',
+  keyWords: [
+    ('دَعَا / يَدْعُو', 'çağırdı, dua etdi', 'sonu و'),
+    ('رَمَى / يَرْمِي', 'atdı', 'sonu ي'),
+    ('نَسِيَ / يَنْسَى', 'unutdu', 'sonu ي, kəsrədən sonra'),
+    ('دَعَوْتُ / رَمَيْتُ / نَسِيتُ', 'mən …dım', 'əsl hərf qayıdır'),
+    ('دَعَتْ / رَمَتْ', 'o (qadın) …dı', 'son hərf düşür'),
+  ],
+  examples: [
+    Example(
+      'ex51_01',
+      'دَعَوْتُ اللَّهَ فِي اللَّيْلِ.',
+      'Gecə Allaha dua etdim.',
+      'm',
+    ),
+    Example(
+      'ex51_02',
+      'يَدْعُو الرَّجُلُ رَبَّهُ.',
+      'Kişi Rəbbinə dua edir.',
+      'f',
+    ),
+    Example('ex51_03', 'رَمَى الْوَلَدُ الْحَجَرَ.', 'Oğlan daşı atdı.', 'm'),
+    Example(
+      'ex51_04',
+      'رَمَيْتُ الْحَجَرَ فِي الْبَحْرِ.',
+      'Daşı dənizə atdım.',
+      'f',
+    ),
+    Example('ex51_05', 'أَنَا أَرْمِي الْحَجَرَ.', 'Mən daşı atıram.', 'm'),
+    Example(
+      'ex51_06',
+      'نَسِيَ الرَّجُلُ الْكِتَابَ.',
+      'Kişi kitabı unutdu.',
+      'f',
+    ),
+    Example(
+      'ex51_07',
+      'نَسِيتُ الْقَلَمَ فِي الْبَيْتِ.',
+      'Qələmi evdə unutdum.',
+      'm',
+    ),
+    Example(
+      'ex51_08',
+      'لَا أَنْسَى هَذَا الْيَوْمَ.',
+      'Bu günü unutmuram.',
+      'f',
+    ),
+    Example(
+      'ex51_09',
+      'دَعَتِ الْبِنْتُ أُمَّهَا.',
+      'Qız anasını çağırdı.',
+      'm',
+    ),
+    Example(
+      'ex51_10',
+      'هُمْ يَدْعُونَ اللَّهَ.',
+      'Onlar Allaha dua edirlər.',
+      'f',
+    ),
+  ],
+  quranWord: 'فَدَعَا / أَدْعُو',
+  quranNote:
+      '54:10-da فَدَعَا — "elə dua etdi": دَعَوَ-un üçüncü hərfi و əlifə çevrilib (3-cü şəxs kişi, '
+      'şəxs sonluğu yoxdur). 72:20-də أَدْعُو — "dua edirəm": muzari, sonda damma + و; '
+      'yazıdakı artıq əlif oxunmur.',
+  quranRefs: [QuranRef(54, 10, 'Qəmər', 0), QuranRef(72, 20, 'Cinn', 2)],
+  vocab: [
+    Vocab('lex:daa', 'دَعَا', 'çağırdı, dua etdi', 'د ع و', 30),
+    Vocab('lex:rama', 'رَمَى', 'atdı', 'ر م ي', 8),
+    Vocab('lex:nasiya', 'نَسِيَ', 'unutdu', 'ن س ي', 14),
+    Vocab('lex:masha', 'مَشَى', 'yeridi', 'م ش ي', 9),
+    Vocab('lex:hada', 'هَدَى', 'doğru yola yönəltdi', 'ه د ي', 60),
+    Vocab('lex:bana', 'بَنَى', 'tikdi, qurdu', 'ب ن ي', 12),
+    Vocab('lex:radiya', 'رَضِيَ', 'razı oldu', 'ر ض و', 14),
+    Vocab('lex:naja', 'نَجَا', 'xilas oldu', 'ن ج و', 10),
+  ],
+  exercises: lesson51Exercises,
+  level2: lesson51Level2,
+  level3: lesson51Level3,
+);
+
+const lesson51Exercises = <Ex>[
+  Ex(
+    'q51_01',
+    ExKind.choice,
+    label: 'Mən dua etdim',
+    promptAr: '___ اللَّهَ فِي اللَّيْلِ.',
+    options: ['دَعَوْتُ', 'دَعَا'],
+    answer: 0,
+    hint: 'دَعَا + ـتُ: kökdəki و qayıdır — دَعَوْتُ.',
+    focus: ['دَعَا', 'لَيْلٌ'],
+  ),
+  Ex(
+    'q51_02',
+    ExKind.ending,
+    label: 'Mən atdım',
+    promptAr: 'أَنَا رَمَيْ___',
+    options: ['تُ', 'تَ', 'تِ'],
+    answer: 0,
+    hint: 'رَمَى + ـتُ: ي qayıdır — رَمَيْتُ.',
+    focus: ['أَنَا', 'رَمَى'],
+  ),
+  Ex(
+    'q51_03',
+    ExKind.listen,
+    promptAr: 'دَعَوْتُ اللَّهَ فِي اللَّيْلِ.',
+    options: [
+      'Gecə Allaha dua etdim.',
+      'Gecə Allaha dua etdi.',
+      'Gecə Allahdan qorxdum.',
+    ],
+    answer: 0,
+    focus: ['دَعَا', 'لَيْلٌ'],
+  ),
+  Ex(
+    'q51_04',
+    ExKind.order,
+    promptAz: 'Dənizə nə atdın?',
+    options: ['مَاذَا', 'رَمَيْتَ', 'فِي', 'الْبَحْرِ', 'رَمَيْتُ'],
+    orderAnswer: 'مَاذَا رَمَيْتَ فِي الْبَحْرِ',
+    hint: '"Sən (kişi)" — ـتَ: رَمَيْتَ.',
+    focus: ['رَمَى', 'بَحْرٌ'],
+  ),
+  Ex(
+    'q51_05',
+    ExKind.match,
+    pairs: {
+      'دَعَا': 'dua etdi',
+      'رَمَى': 'atdı',
+      'نَسِيَ': 'unutdu',
+      'مَشَى': 'yeridi',
+    },
+  ),
+  Ex(
+    'q51_06',
+    ExKind.choice,
+    label: 'Muzari: "dua edir"',
+    promptAr: 'الرَّجُلُ ___ رَبَّهُ.',
+    options: ['يَدْعُو', 'دَعَوْتُ'],
+    answer: 0,
+    hint: 'Muzari: يَدْعُو — sonda damma + و.',
+    focus: ['دَعَا', 'رَجُلٌ', 'رَبٌّ'],
+  ),
+  Ex(
+    'q51_07',
+    ExKind.ending,
+    label: 'Onlar dua edirlər',
+    promptAr: 'هُمْ يَدْعُ___',
+    options: ['ونَ', 'انِ', 'ينَ'],
+    answer: 0,
+    hint: '"Onlar (kişilər)": يَدْعُونَ.',
+    focus: ['هُمْ', 'دَعَا'],
+  ),
+  Ex(
+    'q51_08',
+    ExKind.listen,
+    promptAr: 'نَسِيَ الرَّجُلُ الْكِتَابَ.',
+    options: [
+      'Kişi kitabı unutdu.',
+      'Kişi kitabı oxudu.',
+      'Kişi kitabı satdı.',
+    ],
+    answer: 0,
+    focus: ['نَسِيَ', 'رَجُلٌ', 'كِتَابٌ'],
+  ),
+  Ex(
+    'q51_09',
+    ExKind.choice,
+    label: 'Muzari: "atır"',
+    promptAr: 'الْوَلَدُ ___ الْحَجَرَ.',
+    options: ['يَرْمِي', 'رَمَيْتُ'],
+    answer: 0,
+    hint: 'رَمَى — muzari يَرْمِي (sonda kəsrə + ي).',
+    focus: ['رَمَى', 'وَلَدٌ', 'حَجَرٌ'],
+  ),
+  Ex(
+    'q51_10',
+    ExKind.pick,
+    label: 'Ərəbcəsini seç',
+    promptAz: 'unutdum',
+    options: ['نَسِيتُ', 'نَسِيَ', 'نَسِيَتْ'],
+    answer: 0,
+    hint: 'نَسِيَ + ـتُ → نَسِيتُ.',
+    focus: ['نَسِيَ'],
+  ),
+  Ex(
+    'q51_11',
+    ExKind.listen,
+    promptAr: 'رَمَى الْوَلَدُ الْحَجَرَ.',
+    options: [
+      'Oğlan daşı atdı.',
+      'Oğlan daşı gətirdi.',
+      'Oğlan daşdan qorxdu.',
+    ],
+    answer: 0,
+    focus: ['رَمَى', 'وَلَدٌ', 'حَجَرٌ'],
+  ),
+  Ex(
+    'q51_12',
+    ExKind.order,
+    promptAz: 'Bu günü unutmuram.',
+    options: ['لَا', 'أَنْسَى', 'هَذَا', 'الْيَوْمَ', 'نَسِيتُ'],
+    orderAnswer: 'لَا أَنْسَى هَذَا الْيَوْمَ',
+    hint: 'Muzari: أَنْسَى — sonda əlif maqsura.',
+    focus: ['نَسِيَ', 'يَوْمٌ', 'هَذَا'],
+  ),
+  Ex(
+    'q51_13',
+    ExKind.choice,
+    label: 'Qız dua etdi',
+    promptAr: 'الْبِنْتُ ___ أُمَّهَا.',
+    options: ['دَعَتْ', 'دَعَا'],
+    answer: 0,
+    hint: '3-cü şəxs qadın: دَعَتْ (son əlif düşür).',
+    focus: ['دَعَا', 'بِنْتٌ', 'أُمٌّ'],
+  ),
+  Ex(
+    'q51_14',
+    ExKind.listen,
+    promptAr: 'نَسِيتُ الْقَلَمَ فِي الْبَيْتِ.',
+    options: [
+      'Qələmi evdə unutdum.',
+      'Qələmi evdə unutdu.',
+      'Qələmi evdə satdım.',
+    ],
+    answer: 0,
+    focus: ['نَسِيَ', 'قَلَمٌ', 'بَيْتٌ'],
+  ),
+  Ex(
+    'q51_15',
+    ExKind.ending,
+    label: 'Biz dua etdik',
+    promptAr: 'نَحْنُ دَعَوْ___',
+    options: ['نَا', 'تُ', 'تُمْ'],
+    answer: 0,
+    hint: 'ـنَا — "biz": دَعَوْنَا.',
+    focus: ['نَحْنُ', 'دَعَا'],
+  ),
+];
+
+// ─────────────────────────── Kitab 2 · Dərs 29 ───────────────────────────
+
+const lesson52 = Lesson(
+  n: 52,
+  ar: 'الْفِعْلُ الْمُضَاعَفُ',
+  az: 'Muzaaf (qoşa hərfli) fellər — حَجَّ، مَسَّ، رَدَّ',
+  objectives: [
+    'Muzaaf fel: 2-ci və 3-cü kök hərfləri eynidir — حَجَّ، مَسَّ، رَدَّ',
+    'Hərəkəli sonluqda eyni hərflər qovuşur (idğam): رَدَّ، رَدَّتْ، رَدُّوا',
+    'Sukunlu sonluqda ayrılır: رَدَدْتُ، رَدَدْنَا؛ muzari: يَرُدُّ، أَرُدُّ',
+  ],
+  diagram: ('رَدَدْتُ', 'الْكِتَابَ', 'Kitabı qaytardım.'),
+  diagramLabels: ('رَدَّ + ـتُ (idğam açılır)', 'məful (ـَ)'),
+  structure:
+      'Muzaaf felin ikinci və üçüncü kök hərfləri eynidir: رَدَدَ، حَجَجَ، مَسِسَ. Eyni '
+      'hərflər hərəkəli və yanaşı olanda idğam edilir, yəni biri-birinə qovuşur və şəddə ilə '
+      'yazılır: رَدَدَ → رَدَّ. 3-cü şəxsin hərəkəli sonluqlarında (ـَتْ، ـُوا، ـَا) idğam qalır: '
+      'رَدَّتْ، رَدُّوا. Amma sonluq sukunludursa (ـتُ، ـتَ، ـتِ، ـتُمْ، ـنَا، ـنَ), ikinci hərf '
+      'sakinləşir və idğam mümkün olmur — hərflər ayrılır: رَدَدْتُ، رَدَدْنَا، رَدَدْتَ. '
+      'Muzaridə idğam daimidir: يَرُدُّ، أَرُدُّ، نَرُدُّ، يَمَسُّ، يَحُجُّ.',
+  keyTitle: 'Muzaaf felin idğamı',
+  keyWords: [
+    ('رَدَّ / رَدَّتْ', 'qaytardı', 'hərəkəli sonluq: idğam'),
+    ('رَدُّوا', 'qaytardılar', 'idğam qalır'),
+    (
+      'رَدَدْتُ / رَدَدْنَا',
+      'qaytardım / qaytardıq',
+      'sukunlu sonluq: ayrılır',
+    ),
+    ('يَرُدُّ / أَرُدُّ', 'qaytarır / qaytarıram', 'muzari: idğam'),
+    ('مَسَّ / مَسِسْتُ', 'toxundu / toxundum', 'فَعِلَ babı'),
+  ],
+  examples: [
+    Example(
+      'ex52_01',
+      'حَجَّ أَبِي إِلَى مَكَّةَ.',
+      'Atam Məkkəyə həcc etdi.',
+      'm',
+    ),
+    Example(
+      'ex52_02',
+      'حَجَجْتُ فِي هَذِهِ السَّنَةِ.',
+      'Bu il həcc etdim.',
+      'f',
+    ),
+    Example(
+      'ex52_03',
+      'رَدَّ الرَّجُلُ السَّلَامَ.',
+      'Kişi salamı cavablandırdı.',
+      'm',
+    ),
+    Example(
+      'ex52_04',
+      'رَدَدْتُ الْكِتَابَ إِلَى أَخِي.',
+      'Kitabı qardaşıma qaytardım.',
+      'f',
+    ),
+    Example(
+      'ex52_05',
+      'يَرُدُّ الْوَلَدُ الْقَلَمَ.',
+      'Oğlan qələmi qaytarır.',
+      'm',
+    ),
+    Example(
+      'ex52_06',
+      'رَدَّتِ الْبِنْتُ الْكِتَابَ.',
+      'Qız kitabı qaytardı.',
+      'f',
+    ),
+    Example('ex52_07', 'مَسَّ الْوَلَدُ الْمَاءَ.', 'Oğlan suya toxundu.', 'm'),
+    Example('ex52_08', 'مَسِسْتُ الْحَجَرَ.', 'Daşa toxundum.', 'f'),
+    Example(
+      'ex52_09',
+      'لَا يَمَسُّ الْوَلَدُ النَّارَ.',
+      'Oğlan oda toxunmur.',
+      'm',
+    ),
+    Example(
+      'ex52_10',
+      'رَدَدْنَا الْجَمَلَ إِلَى السُّوقِ.',
+      'Dəvəni bazara qaytardıq.',
+      'f',
+    ),
+  ],
+  quranWord: 'ضَلَّ / مَسَّنِيَ',
+  quranNote:
+      '53:2-də ضَلَّ — "azmadı/sapmadı": ضَلَلَ-dəki eyni hərflər qovuşub, 3-cü şəxs '
+      'sonluğu yoxdur. 21:83-də مَسَّنِيَ — "mənə toxundu": مَسَّ-ə "mənə" əvəzliyi (ـنِي) '
+      'qoşulub; bu, sukunlu sonluq deyil, ona görə idğam qalır.',
+  quranRefs: [QuranRef(53, 2, 'Nəcm', 1), QuranRef(21, 83, 'Ənbiya', 5)],
+  vocab: [
+    Vocab('lex:hajja', 'حَجَّ', 'həcc etdi', 'ح ج ج', 11),
+    Vocab('lex:massa', 'مَسَّ', 'toxundu', 'م س س', 40),
+    Vocab('lex:radda', 'رَدَّ', 'qaytardı', 'ر د د', 25),
+    Vocab('lex:dalla', 'ضَلَّ', 'azdı, sapdı', 'ض ل ل', 60),
+    Vocab('lex:madda', 'مَدَّ', 'uzatdı, yaydı', 'م د د', 12),
+    Vocab('lex:marra', 'مَرَّ', 'keçdi', 'م ر ر', 14),
+    Vocab('lex:sadda', 'صَدَّ', 'mane oldu, çevirdi', 'ص د د', 15),
+    Vocab('lex:halla', 'حَلَّ', 'endi, yerləşdi', 'ح ل ل', 12),
+  ],
+  exercises: lesson52Exercises,
+  level2: lesson52Level2,
+  level3: lesson52Level3,
+);
+
+const lesson52Exercises = <Ex>[
+  Ex(
+    'q52_01',
+    ExKind.choice,
+    label: 'Qaytardı',
+    promptAr: 'الرَّجُلُ ___ السَّلَامَ.',
+    options: ['رَدَّ', 'رَدَدَ'],
+    answer: 0,
+    hint: '3-cü şəxs təkdə eyni hərflər qovuşur (idğam): رَدَّ.',
+    focus: ['رَدَّ', 'رَجُلٌ', 'سَلَامٌ'],
+  ),
+  Ex(
+    'q52_02',
+    ExKind.ending,
+    label: 'Mən qaytardım',
+    promptAr: 'أَنَا رَدَدْ___',
+    options: ['تُ', 'تَ', 'تِ'],
+    answer: 0,
+    hint: 'Sukunlu sonluqda idğam açılır: رَدَدْتُ.',
+    focus: ['أَنَا', 'رَدَّ'],
+  ),
+  Ex(
+    'q52_03',
+    ExKind.listen,
+    promptAr: 'رَدَّ الرَّجُلُ السَّلَامَ.',
+    options: [
+      'Kişi salamı cavablandırdı.',
+      'Kişi salamı unutdu.',
+      'Kişi salam verdi.',
+    ],
+    answer: 0,
+    focus: ['رَدَّ', 'رَجُلٌ', 'سَلَامٌ'],
+  ),
+  Ex(
+    'q52_04',
+    ExKind.order,
+    promptAz: 'Qardaşına nə qaytardın?',
+    options: ['مَاذَا', 'رَدَدْتَ', 'إِلَى', 'أَخِيكَ', 'رَدَدْتُ'],
+    orderAnswer: 'مَاذَا رَدَدْتَ إِلَى أَخِيكَ',
+    hint: 'رَدَدْتَ — "sən (kişi) qaytardın".',
+    focus: ['رَدَّ', 'أَخٌ'],
+  ),
+  Ex(
+    'q52_05',
+    ExKind.match,
+    pairs: {
+      'حَجَّ': 'həcc etdi',
+      'مَسَّ': 'toxundu',
+      'رَدَّ': 'qaytardı',
+      'ضَلَّ': 'azdı',
+    },
+  ),
+  Ex(
+    'q52_06',
+    ExKind.choice,
+    label: 'Muzari: "qaytarır"',
+    promptAr: 'الْوَلَدُ ___ الْقَلَمَ.',
+    options: ['يَرُدُّ', 'رَدَدْتُ'],
+    answer: 0,
+    hint: 'Muzaridə idğam qalır: يَرُدُّ.',
+    focus: ['رَدَّ', 'وَلَدٌ', 'قَلَمٌ'],
+  ),
+  Ex(
+    'q52_07',
+    ExKind.ending,
+    label: 'Qız qaytardı',
+    promptAr: 'الْبِنْتُ رَدَّ___',
+    options: ['تْ', 'تُ', 'تَ'],
+    answer: 0,
+    hint: 'ـتْ sukun gətirmir, idğam qalır: رَدَّتْ.',
+    focus: ['بِنْتٌ', 'رَدَّ'],
+  ),
+  Ex(
+    'q52_08',
+    ExKind.listen,
+    promptAr: 'رَدَدْتُ الْكِتَابَ إِلَى أَخِي.',
+    options: [
+      'Kitabı qardaşıma qaytardım.',
+      'Kitabı qardaşımdan aldım.',
+      'Kitabı qardaşıma qaytardı.',
+    ],
+    answer: 0,
+    focus: ['رَدَّ', 'كِتَابٌ', 'أَخٌ'],
+  ),
+  Ex(
+    'q52_09',
+    ExKind.choice,
+    label: 'Mən toxundum',
+    promptAr: 'أَنَا ___ الْحَجَرَ.',
+    options: ['مَسِسْتُ', 'مَسَّ'],
+    answer: 0,
+    hint: 'ـتُ sukunludur — idğam açılır: مَسِسْتُ.',
+    focus: ['مَسَّ', 'أَنَا', 'حَجَرٌ'],
+  ),
+  Ex(
+    'q52_10',
+    ExKind.pick,
+    label: 'Ərəbcəsini seç',
+    promptAz: 'həcc etdi',
+    options: ['حَجَّ', 'حَجَجْتُ', 'يَحُجُّ'],
+    answer: 0,
+    hint: '3-cü şəxs təkdə idğam: حَجَّ.',
+    focus: ['حَجَّ'],
+  ),
+  Ex(
+    'q52_11',
+    ExKind.listen,
+    promptAr: 'حَجَّ أَبِي إِلَى مَكَّةَ.',
+    options: [
+      'Atam Məkkəyə həcc etdi.',
+      'Atam Məkkədən qayıtdı.',
+      'Atam Məkkədə yaşayır.',
+    ],
+    answer: 0,
+    focus: ['حَجَّ', 'أَبٌ', 'مَكَّةُ'],
+  ),
+  Ex(
+    'q52_12',
+    ExKind.listen,
+    promptAr: 'مَسَّ الْوَلَدُ الْمَاءَ.',
+    options: ['Oğlan suya toxundu.', 'Oğlan suyu içdi.', 'Oğlan sudan qorxdu.'],
+    answer: 0,
+    focus: ['مَسَّ', 'وَلَدٌ', 'مَاءٌ'],
+  ),
+  Ex(
+    'q52_13',
+    ExKind.choice,
+    label: 'Biz qaytardıq',
+    promptAr: 'نَحْنُ ___ الْجَمَلَ إِلَى السُّوقِ.',
+    options: ['رَدَدْنَا', 'رَدَّ'],
+    answer: 0,
+    hint: 'ـنَا sukunludur: رَدَدْنَا.',
+    focus: ['رَدَّ', 'جَمَلٌ', 'سُوقٌ'],
+  ),
+  Ex(
+    'q52_14',
+    ExKind.ending,
+    label: 'Onlar qaytardılar',
+    promptAr: 'هُمْ رَدُّ___',
+    options: ['وا', 'نَا', 'تَ'],
+    answer: 0,
+    hint: 'ـُوا hərəkəlidir, idğam qalır: رَدُّوا.',
+    focus: ['هُمْ', 'رَدَّ'],
+  ),
+  Ex(
+    'q52_15',
+    ExKind.order,
+    promptAz: 'Mən oda toxunmuram.',
+    options: ['أَنَا', 'لَا', 'أَمَسُّ', 'النَّارَ', 'مَسِسْتُ'],
+    orderAnswer: 'أَنَا لَا أَمَسُّ النَّارَ',
+    hint: 'Muzari: أَمَسُّ — idğam qalır.',
+    focus: ['مَسَّ', 'أَنَا', 'نَارٌ'],
+  ),
+];

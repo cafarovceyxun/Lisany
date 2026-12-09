@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="520" r="410" fill="url(#bgGlowGold)"/>
+  <circle cx="620" cy="490" r="260" fill="url(#bgGlowGreen)" opacity="0.55"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Ground contact shadow -->
+    <ellipse cx="512" cy="796" rx="340" ry="34" fill="#090B0E" opacity="0.62" filter="url(#bigBlur)"/>
+
+    <!-- Tied dark-emerald woven treasure pouch (right-center) -->
+    <!-- Ruffled pouch collar above tie -->
+    <path d="M 548 344 Q 584 266 618 282 Q 642 252 674 282 Q 704 268 728 344 L 686 382 L 590 382 Z" fill="url(#emeraldDark)"/>
+    <path d="M 578 344 Q 612 276 640 296 Q 668 274 698 344 L 672 374 L 604 374 Z" fill="url(#emeraldMain)" opacity="0.75"/>
+
+    <!-- Plump woven pouch body -->
+    <path d="
+      M 588 378
+      C 482 444, 446 592, 474 714
+      C 492 778, 566 798, 638 798
+      C 712 798, 786 778, 804 714
+      C 832 592, 796 444, 688 378 Z" fill="url(#emeraldDark)"/>
+    <!-- Lit left-front belly contour -->
+    <path d="
+      M 594 388
+      C 510 448, 480 584, 504 700
+      C 518 752, 574 772, 628 772
+      C 586 672, 594 522, 632 396 Z" fill="url(#emeraldMain)" opacity="0.62"/>
+    <!-- Subtle woven diamond pattern lines on pouch -->
+    <path d="M 538 524 Q 638 564 738 524" fill="none" stroke="#9BE7BA" stroke-width="3" opacity="0.22"/>
+    <path d="M 510 612 Q 638 656 766 612" fill="none" stroke="#9BE7BA" stroke-width="3" opacity="0.22"/>
+    <path d="M 520 694 Q 638 732 756 694" fill="none" stroke="#9BE7BA" stroke-width="3" opacity="0.22"/>
+
+    <!-- Golden drawstring tie & tassels around pouch neck -->
+    <rect x="576" y="362" width="124" height="28" rx="14" fill="url(#goldWarm)"/>
+    <rect x="582" y="368" width="112" height="8" rx="4" fill="#FFF2CC" opacity="0.5"/>
+    <path d="M 656 384 Q 714 434 738 492" fill="none" stroke="url(#goldWarm)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 624 386 Q 596 446 588 504" fill="none" stroke="url(#goldMain)" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="740" cy="498" r="11" fill="url(#goldWarm)"/>
+    <circle cx="587" cy="510" r="10" fill="url(#goldMain)"/>
+
+    <!-- Three neat stacks of gleaming golden coins (left & front) -->
+    <!-- Back-tall stack -->
+    <path d="M 252.0 728.0 L 252.0 746.0 A 76.0 24.0 0 0 0 404.0 746.0 L 404.0 728.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 736.0 L 264.0 750.0 L 278.0 754.0 L 278.0 740.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="728.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 252.0 706.0 L 252.0 724.0 A 76.0 24.0 0 0 0 404.0 724.0 L 404.0 706.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 714.0 L 264.0 728.0 L 278.0 732.0 L 278.0 718.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="706.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 252.0 684.0 L 252.0 702.0 A 76.0 24.0 0 0 0 404.0 702.0 L 404.0 684.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 692.0 L 264.0 706.0 L 278.0 710.0 L 278.0 696.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="684.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 252.0 662.0 L 252.0 680.0 A 76.0 24.0 0 0 0 404.0 680.0 L 404.0 662.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 670.0 L 264.0 684.0 L 278.0 688.0 L 278.0 674.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="662.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 252.0 640.0 L 252.0 658.0 A 76.0 24.0 0 0 0 404.0 658.0 L 404.0 640.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 648.0 L 264.0 662.0 L 278.0 666.0 L 278.0 652.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="640.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 252.0 618.0 L 252.0 636.0 A 76.0 24.0 0 0 0 404.0 636.0 L 404.0 618.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 626.0 L 264.0 640.0 L 278.0 644.0 L 278.0 630.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="618.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 252.0 596.0 L 252.0 614.0 A 76.0 24.0 0 0 0 404.0 614.0 L 404.0 596.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 604.0 L 264.0 618.0 L 278.0 622.0 L 278.0 608.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="596.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 252.0 574.0 L 252.0 592.0 A 76.0 24.0 0 0 0 404.0 592.0 L 404.0 574.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 582.0 L 264.0 596.0 L 278.0 600.0 L 278.0 586.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="574.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 252.0 552.0 L 252.0 570.0 A 76.0 24.0 0 0 0 404.0 570.0 L 404.0 552.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 560.0 L 264.0 574.0 L 278.0 578.0 L 278.0 564.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="552.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 252.0 530.0 L 252.0 548.0 A 76.0 24.0 0 0 0 404.0 548.0 L 404.0 530.0 Z" fill="url(#goldDark)"/>
+    <path d="M 264.0 538.0 L 264.0 552.0 L 278.0 556.0 L 278.0 542.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="328.0" cy="530.0" rx="76.0" ry="24.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <ellipse cx="328.0" cy="530.0" rx="50.2" ry="15.4" fill="none" stroke="#B08434" stroke-width="3" opacity="0.65"/>
+    <ellipse cx="328.0" cy="530.0" rx="13.7" ry="4.3" fill="#FFF2CC" opacity="0.65"/>
+    <!-- Mid-left stack -->
+    <path d="M 170.0 764.0 L 170.0 782.0 A 72.0 23.0 0 0 0 314.0 782.0 L 314.0 764.0 Z" fill="url(#goldDark)"/>
+    <path d="M 182.0 772.0 L 182.0 786.0 L 196.0 790.0 L 196.0 776.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="242.0" cy="764.0" rx="72.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 170.0 742.0 L 170.0 760.0 A 72.0 23.0 0 0 0 314.0 760.0 L 314.0 742.0 Z" fill="url(#goldDark)"/>
+    <path d="M 182.0 750.0 L 182.0 764.0 L 196.0 768.0 L 196.0 754.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="242.0" cy="742.0" rx="72.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 170.0 720.0 L 170.0 738.0 A 72.0 23.0 0 0 0 314.0 738.0 L 314.0 720.0 Z" fill="url(#goldDark)"/>
+    <path d="M 182.0 728.0 L 182.0 742.0 L 196.0 746.0 L 196.0 732.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="242.0" cy="720.0" rx="72.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 170.0 698.0 L 170.0 716.0 A 72.0 23.0 0 0 0 314.0 716.0 L 314.0 698.0 Z" fill="url(#goldDark)"/>
+    <path d="M 182.0 706.0 L 182.0 720.0 L 196.0 724.0 L 196.0 710.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="242.0" cy="698.0" rx="72.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 170.0 676.0 L 170.0 694.0 A 72.0 23.0 0 0 0 314.0 694.0 L 314.0 676.0 Z" fill="url(#goldDark)"/>
+    <path d="M 182.0 684.0 L 182.0 698.0 L 196.0 702.0 L 196.0 688.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="242.0" cy="676.0" rx="72.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 170.0 654.0 L 170.0 672.0 A 72.0 23.0 0 0 0 314.0 672.0 L 314.0 654.0 Z" fill="url(#goldDark)"/>
+    <path d="M 182.0 662.0 L 182.0 676.0 L 196.0 680.0 L 196.0 666.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="242.0" cy="654.0" rx="72.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <ellipse cx="242.0" cy="654.0" rx="47.5" ry="14.7" fill="none" stroke="#B08434" stroke-width="3" opacity="0.65"/>
+    <ellipse cx="242.0" cy="654.0" rx="13.0" ry="4.1" fill="#FFF2CC" opacity="0.65"/>
+    <!-- Front-center stack overlapping pouch base -->
+    <path d="M 362.0 774.0 L 362.0 792.0 A 74.0 23.0 0 0 0 510.0 792.0 L 510.0 774.0 Z" fill="url(#goldDark)"/>
+    <path d="M 374.0 782.0 L 374.0 796.0 L 388.0 800.0 L 388.0 786.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="436.0" cy="774.0" rx="74.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 362.0 752.0 L 362.0 770.0 A 74.0 23.0 0 0 0 510.0 770.0 L 510.0 752.0 Z" fill="url(#goldDark)"/>
+    <path d="M 374.0 760.0 L 374.0 774.0 L 388.0 778.0 L 388.0 764.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="436.0" cy="752.0" rx="74.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 362.0 730.0 L 362.0 748.0 A 74.0 23.0 0 0 0 510.0 748.0 L 510.0 730.0 Z" fill="url(#goldDark)"/>
+    <path d="M 374.0 738.0 L 374.0 752.0 L 388.0 756.0 L 388.0 742.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="436.0" cy="730.0" rx="74.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 362.0 708.0 L 362.0 726.0 A 74.0 23.0 0 0 0 510.0 726.0 L 510.0 708.0 Z" fill="url(#goldDark)"/>
+    <path d="M 374.0 716.0 L 374.0 730.0 L 388.0 734.0 L 388.0 720.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="436.0" cy="708.0" rx="74.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <path d="M 362.0 686.0 L 362.0 704.0 A 74.0 23.0 0 0 0 510.0 704.0 L 510.0 686.0 Z" fill="url(#goldDark)"/>
+    <path d="M 374.0 694.0 L 374.0 708.0 L 388.0 712.0 L 388.0 698.0 Z" fill="#FCE4A6" opacity="0.42"/>
+    <ellipse cx="436.0" cy="686.0" rx="74.0" ry="23.0" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2.5"/>
+    <ellipse cx="436.0" cy="686.0" rx="48.8" ry="14.7" fill="none" stroke="#B08434" stroke-width="3" opacity="0.65"/>
+    <ellipse cx="436.0" cy="686.0" rx="13.3" ry="4.1" fill="#FFF2CC" opacity="0.65"/>
+    <!-- One loose gleaming golden coin leaning in front -->
+    <ellipse cx="534" cy="788" rx="54" ry="18" fill="url(#goldDark)"/>
+    <ellipse cx="534" cy="780" rx="54" ry="18" fill="url(#goldWarm)" stroke="#FFF2CC" stroke-width="2"/>
+    <ellipse cx="534" cy="780" rx="34" ry="11" fill="none" stroke="#B08434" stroke-width="2.5" opacity="0.6"/>
+  </g>
+
+  <polygon points="232.0,440.0 237.8,458.2 256.0,464.0 237.8,469.8 232.0,488.0 226.2,469.8 208.0,464.0 226.2,458.2" fill="#FCE4A6" opacity="0.85"/>
+  <polygon points="438.0,404.0 442.8,419.2 458.0,424.0 442.8,428.8 438.0,444.0 433.2,428.8 418.0,424.0 433.2,419.2" fill="#FFF2CC" opacity="0.8"/>
+  <polygon points="792.0,382.0 797.3,398.7 814.0,404.0 797.3,409.3 792.0,426.0 786.7,409.3 770.0,404.0 786.7,398.7" fill="#9BE7BA" opacity="0.78"/>
+
+</svg>

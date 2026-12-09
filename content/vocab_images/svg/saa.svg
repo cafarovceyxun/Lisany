@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="512" r="415" fill="url(#bgGlowGold)"/>
+  <circle cx="512" cy="512" r="290" fill="url(#bgGlowGreen)" opacity="0.45"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Outer golden bezel -->
+    <circle cx="512" cy="512" r="336" fill="url(#goldWarm)"/>
+    <circle cx="512" cy="512" r="322" fill="none" stroke="#FFF2CC" stroke-width="4" opacity="0.45"/>
+    <!-- Recessed chamfer ring -->
+    <circle cx="512" cy="512" r="306" fill="url(#goldDark)"/>
+    <!-- Matte dark clock dial -->
+    <circle cx="512" cy="512" r="294" fill="url(#slateDark)"/>
+    <!-- Subtle inner track ring -->
+    <circle cx="512" cy="512" r="204" fill="none" stroke="#363D47" stroke-width="3" opacity="0.7"/>
+    <!-- Subtle glossy upper-left dial sheen -->
+    <path d="M 276 376 A 274 274 0 0 1 684 300 A 320 320 0 0 0 276 376 Z" fill="#FFFFFF" opacity="0.04"/>
+
+    <!-- 12 clean geometric tick marks (ZERO digits, ZERO letters) -->
+    <line x1="512.0" y1="288.0" x2="512.0" y2="246.0" stroke="#D6B46A" stroke-width="12" stroke-linecap="round"/><line x1="633.0" y1="302.4" x2="645.0" y2="281.6" stroke="#7D8896" stroke-width="6" stroke-linecap="round"/><line x1="721.6" y1="391.0" x2="742.4" y2="379.0" stroke="#7D8896" stroke-width="6" stroke-linecap="round"/><line x1="736.0" y1="512.0" x2="778.0" y2="512.0" stroke="#D6B46A" stroke-width="12" stroke-linecap="round"/><line x1="721.6" y1="633.0" x2="742.4" y2="645.0" stroke="#7D8896" stroke-width="6" stroke-linecap="round"/><line x1="633.0" y1="721.6" x2="645.0" y2="742.4" stroke="#7D8896" stroke-width="6" stroke-linecap="round"/><line x1="512.0" y1="736.0" x2="512.0" y2="778.0" stroke="#D6B46A" stroke-width="12" stroke-linecap="round"/><line x1="391.0" y1="721.6" x2="379.0" y2="742.4" stroke="#7D8896" stroke-width="6" stroke-linecap="round"/><line x1="302.4" y1="633.0" x2="281.6" y2="645.0" stroke="#7D8896" stroke-width="6" stroke-linecap="round"/><line x1="288.0" y1="512.0" x2="246.0" y2="512.0" stroke="#D6B46A" stroke-width="12" stroke-linecap="round"/><line x1="302.4" y1="391.0" x2="281.6" y2="379.0" stroke="#7D8896" stroke-width="6" stroke-linecap="round"/><line x1="391.0" y1="302.4" x2="379.0" y2="281.6" stroke="#7D8896" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Clean emerald hour hand (pointing to ~10 o'clock) -->
+    <g transform="rotate(-55 512 512)">
+      <rect x="498" y="346" width="28" height="178" rx="14" fill="url(#emeraldDark)"/>
+      <rect x="503" y="352" width="18" height="162" rx="9" fill="url(#emeraldMain)"/>
+    </g>
+
+    <!-- Clean emerald minute hand (pointing to ~2 o'clock) -->
+    <g transform="rotate(52 512 512)">
+      <rect x="501" y="268" width="22" height="256" rx="11" fill="url(#emeraldMain)"/>
+      <rect x="507" y="276" width="7" height="220" rx="3.5" fill="#C4F7DA" opacity="0.55"/>
+    </g>
+
+    <!-- Sleek golden counterweight second hand (pointing to ~6:30) -->
+    <g transform="rotate(192 512 512)">
+      <line x1="512" y1="290" x2="512" y2="574" stroke="#F2D794" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="512" cy="566" r="10" fill="#D6B46A"/>
+    </g>
+
+    <!-- Center golden cap pin -->
+    <circle cx="512" cy="512" r="26" fill="url(#goldWarm)"/>
+    <circle cx="512" cy="512" r="12" fill="#1E2228"/>
+    <circle cx="508" cy="508" r="5" fill="#FFF2CC" opacity="0.7"/>
+  </g>
+
+</svg>

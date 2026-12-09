@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="520" r="390" fill="url(#bgGlowGold)"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Soft desert sand dune curve -->
+    <path d="M 164 736 Q 360 668 548 708 Q 715 742 860 714 L 860 744 L 164 744 Z" fill="#C9A254"/>
+    <path d="M 164 736 Q 275 692 385 696 Q 315 718 242 744 L 164 744 Z" fill="#6FCF97" opacity="0.8"/>
+    <path d="M 555 712 Q 705 734 835 718 L 860 744 L 580 744 Z" fill="#5A6370" opacity="0.75"/>
+
+    <!-- MOTHER SHE-CAMEL (graceful slender side profile, 100% FACELESS smooth solid head) -->
+    <path d="M 358 552 L 336 632 L 312 710 L 328 712 L 356 636 L 382 560 Z" fill="#A6823B"/>
+    <path d="M 526 560 L 542 636 L 566 716 L 582 716 L 564 630 L 552 552 Z" fill="#A6823B"/>
+    <path d="M 588 468 Q 614 494 608 558 Q 602 570 596 554 Q 600 506 578 486 Z" fill="#B58E42"/>
+    <path d="
+      M 176 378
+      Q 172 352 202 344
+      L 236 336
+      Q 250 320 262 326
+      Q 266 340 260 356
+      Q 274 410 306 446
+      Q 334 474 376 450
+      Q 420 412 456 386
+      Q 494 364 532 398
+      Q 572 436 590 468
+      Q 600 524 566 572
+      L 550 638 L 544 716 L 526 716 L 528 634 L 538 576
+      Q 456 602 370 576
+      L 382 638 L 386 710 L 368 710 L 360 636 L 340 562
+      Q 296 544 270 490
+      Q 244 442 234 404
+      L 198 400
+      Q 180 396 176 378 Z" fill="url(#goldMain)"/>
+    <path d="M 400 432 Q 456 380 514 392 Q 466 402 416 446 Z" fill="#6FCF97"/>
+    <path d="M 368 564 Q 454 592 542 566 L 536 542 Q 454 566 374 544 Z" fill="#6FCF97" opacity="0.85"/>
+    <path d="M 424 420 L 444 492 L 462 492 L 440 406 Z" fill="#5E6875"/>
+    <path d="M 534 402 L 544 488 L 558 480 L 548 416 Z" fill="#5E6875"/>
+
+    <!-- SMALL BABY CAMEL CALF silhouette cleanly spaced beside mother (100% FACELESS smooth solid head) -->
+    <path d="M 716 616 L 700 722 L 714 722 L 732 622 Z" fill="#4A525E"/>
+    <path d="M 810 622 L 822 722 L 836 722 L 824 616 Z" fill="#4A525E"/>
+    <path d="
+      M 642 512
+      Q 640 498 656 494
+      L 674 490
+      Q 682 480 690 484
+      Q 692 494 688 504
+      Q 696 534 716 552
+      Q 734 566 758 548
+      Q 784 526 814 536
+      Q 842 548 854 576
+      Q 858 608 838 632
+      L 842 724 L 826 724 L 818 634
+      Q 774 648 728 634
+      L 732 724 L 716 724 L 714 626
+      Q 690 610 678 574
+      Q 668 546 662 526
+      L 652 524
+      Q 643 522 642 512 Z" fill="url(#slateLight)"/>
+    <path d="M 756 548 Q 786 526 816 536 Q 790 538 764 556 Z" fill="#6FCF97"/>
+  </g>
+
+</svg>

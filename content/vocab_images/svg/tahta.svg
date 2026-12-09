@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="560" r="400" fill="url(#bgGlowGreen)"/>
+
+  <!-- Ground shadow cast by floating platform & sphere -->
+  <ellipse cx="512" cy="768" rx="224" ry="44" fill="#08090B" opacity="0.62" filter="url(#bigBlur)"/>
+  <ellipse cx="512" cy="756" rx="78" ry="24" fill="#060709" opacity="0.72"/>
+  <ellipse cx="512" cy="756" rx="114" ry="34" fill="#6FCF97" opacity="0.18" filter="url(#bigBlur)"/>
+
+  <!-- Glowing emerald sphere resting directly UNDERNEATH the platform -->
+    <circle cx="512.0" cy="654.0" r="124.1" fill="#6FCF97" opacity="0.28" filter="url(#bigBlur)"/>
+  <g filter="url(#subtleShadow)">
+    <circle cx="512.0" cy="654.0" r="94.0" fill="url(#emeraldMain)"/>
+    <!-- Lower-right deep shadow crescent for 3D volume -->
+    <path d="M 448.1 706.6 A 94.0 94.0 0 0 0 579.7 605.1 A 86.5 86.5 0 0 1 448.1 706.6 Z" fill="#1F5E39" opacity="0.45"/>
+    <!-- Subtle inner rim ring -->
+    <circle cx="512.0" cy="654.0" r="82.7" fill="none" stroke="#C9F7DC" stroke-width="3.0" opacity="0.28"/>
+    <!-- Glossy upper-left specular highlight -->
+    <ellipse cx="483.8" cy="623.9" rx="25.4" ry="16.0" transform="rotate(-30 483.8 623.9)" fill="#EFFFF5" opacity="0.62"/>
+    <circle cx="466.9" cy="646.5" r="5.6" fill="#EFFFF5" opacity="0.45"/>
+  </g>
+
+  <!-- Subtle emerald bounce light rising toward the underside of the platform -->
+  <ellipse cx="512" cy="490" rx="135" ry="42" fill="#6FCF97" opacity="0.22" filter="url(#bigBlur)"/>
+
+  <!-- Floating horizontal beveled dark-slate isometric platform above -->
+  <g filter="url(#subtleShadow)">
+    <!-- Front-left edge of thick platform -->
+    <polygon points="244,330 512,448 512,494 244,376" fill="url(#slateMid)" stroke="#687382" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Front-right edge of thick platform -->
+    <polygon points="512,448 780,330 780,376 512,494" fill="url(#slateDark)" stroke="#525B68" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Top surface of floating platform -->
+    <polygon points="512,212 780,330 512,448 244,330" fill="url(#slateLight)" stroke="#D6B46A" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Recessed smooth top panel -->
+    <polygon points="512,240 726,330 512,420 298,330" fill="#474F5C" stroke="#9AA5B4" stroke-width="2" opacity="0.78"/>
+    <!-- Front vertical corner highlight -->
+    <line x1="512" y1="448" x2="512" y2="494" stroke="#D6B46A" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+</svg>

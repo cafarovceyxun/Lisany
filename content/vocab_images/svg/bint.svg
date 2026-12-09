@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="512" r="380" fill="url(#bgGlowGreen)"/>
+  <circle cx="670" cy="480" r="140" fill="url(#bgGlowGold)"/>
+
+  <!-- Ground base -->
+  <ellipse cx="502" cy="836" rx="235" ry="20" fill="#23272D"/>
+  <path d="M 304 836 Q 502 822 700 836" fill="none" stroke="#3A404A" stroke-width="4" stroke-linecap="round"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Shoes peeking cleanly beneath long dress -->
+    <path d="M 432 798 L 478 798 L 478 820 Q 478 828 468 828 L 424 828 Q 414 828 416 816 Q 418 802 432 798 Z" fill="#D6B46A"/>
+    <path d="M 510 798 L 556 798 Q 568 802 570 816 Q 572 828 562 828 L 518 828 Q 510 828 510 820 Z" fill="#B89347"/>
+
+    <!-- Back layer of flowing emerald headscarf drape -->
+    <path d="M 396 296 Q 380 390 388 474 L 598 474 Q 608 390 590 296 Z" fill="url(#emeraldDark)"/>
+
+    <!-- Left arm resting calmly at side -->
+    <path d="M 404 416 Q 374 434 362 504 L 350 584 Q 348 598 366 600 L 388 600 L 404 510 Z" fill="#469969"/>
+    <path d="M 354 596 Q 350 622 366 630 Q 380 634 388 616 L 388 596 Z" fill="url(#skinNeutral)"/>
+
+    <!-- Right arm gently raised holding the golden flower stem -->
+    <path d="M 580 416 Q 614 446 626 510 L 656 534 Q 668 544 658 558 L 642 568 L 592 530 L 570 480 Z" fill="url(#emeraldMain)"/>
+
+    <!-- Modest flowing A-line emerald dress -->
+    <path d="M 430 390 L 556 390 Q 584 404 592 466 L 634 794 Q 636 808 620 808 L 366 808 Q 350 808 352 794 L 394 466 Q 402 404 430 390 Z" fill="url(#emeraldMain)"/>
+    <!-- Graceful shaded right-half dress fold -->
+    <path d="M 493 390 L 556 390 Q 584 404 592 466 L 634 794 Q 636 808 620 808 L 493 808 Z" fill="url(#emeraldDark)" opacity="0.58"/>
+    <!-- Subtle vertical dress pleat lines -->
+    <path d="M 456 540 L 434 796" stroke="#2D6E48" stroke-width="4" opacity="0.35" stroke-linecap="round"/>
+    <path d="M 532 540 L 556 796" stroke="#205235" stroke-width="4" opacity="0.35" stroke-linecap="round"/>
+    <!-- Golden waist ribbon & hem trim -->
+    <path d="M 390 522 Q 493 538 596 522 L 598 538 Q 493 554 388 538 Z" fill="url(#goldWarm)"/>
+    <path d="M 355 786 Q 493 796 631 786 L 633 800 Q 493 810 353 800 Z" fill="url(#goldMain)" opacity="0.9"/>
+
+    <!-- Modest emerald headscarf hood & front drape framing smooth blank head -->
+    <path d="M 493 200 Q 584 202 592 294 Q 594 384 568 438 Q 528 468 493 468 Q 458 468 418 438 Q 392 384 394 294 Q 402 202 493 200 Z" fill="url(#emeraldMain)"/>
+    <!-- Golden decorative trim ribbon along headscarf opening (silky smooth oval) -->
+    <ellipse cx="493" cy="306" rx="64" ry="74" fill="none" stroke="#F2D794" stroke-width="7"/>
+    <!-- COMPLETELY FACELESS smooth solid oval face area (ZERO features) -->
+    <ellipse cx="493" cy="306" rx="56" ry="66" fill="url(#skinNeutral)"/>
+    <!-- Lower headscarf wrap tucked neatly under chin -->
+    <path d="M 426 352 Q 493 400 560 352 Q 568 410 538 446 Q 493 472 448 446 Q 418 410 426 352 Z" fill="url(#emeraldDark)"/>
+    <path d="M 434 366 Q 493 406 552 366" fill="none" stroke="#9BE7BA" stroke-width="4" opacity="0.55" stroke-linecap="round"/>
+
+    <!-- Minimalist golden flower held gently in right hand -->
+    <!-- Stem & two crisp emerald leaves -->
+    <path d="M 654 566 Q 664 510 682 444" fill="none" stroke="#6FCF97" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 664 516 Q 624 494 614 468 Q 646 474 668 504 Z" fill="#6FCF97"/>
+    <path d="M 669 500 Q 710 486 722 462 Q 690 462 668 488 Z" fill="#46A16D"/>
+    <!-- Hand wrapping stem -->
+    <circle cx="654" cy="552" r="20" fill="url(#skinNeutral)"/>
+    <!-- Golden blossom glow + petals -->
+    <circle cx="688" cy="414" r="64" fill="#F2D794" opacity="0.22" filter="url(#bigBlur)"/>
+    <ellipse cx="688.0" cy="386.0" rx="20.2" ry="28.0" transform="rotate(0 688.0 386.0)" fill="url(#goldWarm)"/><ellipse cx="714.6" cy="405.3" rx="20.2" ry="28.0" transform="rotate(72 714.6 405.3)" fill="url(#goldWarm)"/><ellipse cx="704.5" cy="436.7" rx="20.2" ry="28.0" transform="rotate(144 704.5 436.7)" fill="url(#goldWarm)"/><ellipse cx="671.5" cy="436.7" rx="20.2" ry="28.0" transform="rotate(216 671.5 436.7)" fill="url(#goldWarm)"/><ellipse cx="661.4" cy="405.3" rx="20.2" ry="28.0" transform="rotate(288 661.4 405.3)" fill="url(#goldWarm)"/><circle cx="688.0" cy="414.0" r="12.6" fill="#6FCF97"/><circle cx="684.6" cy="410.6" r="3.9" fill="#FFF6D6" opacity="0.7"/>
+  </g>
+
+</svg>

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="flameOuter" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#F2994A"/>
+      <stop offset="52%" stop-color="#E05C3E"/>
+      <stop offset="100%" stop-color="#A83228"/>
+    </linearGradient>
+    <linearGradient id="flameMid" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="55%" stop-color="#F59E3D"/>
+      <stop offset="100%" stop-color="#D95D30"/>
+    </linearGradient>
+    <linearGradient id="flameCore" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9DC"/>
+      <stop offset="65%" stop-color="#FCE08B"/>
+      <stop offset="100%" stop-color="#F2A93B"/>
+    </linearGradient>
+    <linearGradient id="logDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6B4C35"/>
+      <stop offset="100%" stop-color="#332217"/>
+    </linearGradient>
+    
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="512" r="420" fill="url(#bgGlowRed)"/>
+  <circle cx="512" cy="480" r="310" fill="url(#bgGlowGold)" opacity="0.85"/>
+  <ellipse cx="512" cy="776" rx="260" ry="34" fill="#0A0B0D" opacity="0.65" filter="url(#bigBlur)"/>
+
+  <!-- Floating golden ember sparks -->
+  <g>
+    <circle cx="378" cy="288" r="8" fill="#FCE4A6" opacity="0.85"/>
+    <circle cx="644" cy="264" r="9.5" fill="#F2994A" opacity="0.85"/>
+    <circle cx="578" cy="204" r="6" fill="#FFF3C4" opacity="0.80"/>
+    <circle cx="436" cy="218" r="5.5" fill="#F5A64B" opacity="0.75"/>
+    <circle cx="688" cy="382" r="7" fill="#E5737A" opacity="0.70"/>
+    <circle cx="332" cy="396" r="6.5" fill="#FCE4A6" opacity="0.65"/>
+  </g>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Back crossed wooden log -->
+    <g transform="rotate(19 512 730)">
+      <rect x="272" y="698" width="480" height="64" rx="28" fill="#3E2A1C"/>
+      <ellipse cx="740" cy="730" rx="18" ry="29" fill="#6E4E35"/>
+      <ellipse cx="740" cy="730" rx="9" ry="15" fill="#47301F"/>
+    </g>
+
+    <!-- Warm ember bed glow between logs -->
+    <ellipse cx="512" cy="692" rx="145" ry="44" fill="#F2994A" opacity="0.42" filter="url(#bigBlur)"/>
+
+    <!-- Layered minimalist campfire flames -->
+    <circle cx="512" cy="512" r="196" fill="#F2994A" opacity="0.22" filter="url(#bigBlur)"/>
+
+    <!-- Outer terracotta-orange flame tongue -->
+    <path d="
+      M 512 184
+      C 554 274 624 332 632 426
+      C 648 394 674 374 680 348
+      C 708 424 720 512 680 594
+      C 648 660 584 700 512 700
+      C 440 700 376 660 344 594
+      C 304 512 322 418 356 356
+      C 362 390 384 410 402 432
+      C 406 334 468 270 512 184 Z" fill="url(#flameOuter)"/>
+
+    <!-- Middle warm amber flame -->
+    <path d="
+      M 512 276
+      C 548 352 606 408 614 504
+      C 622 596 574 684 512 684
+      C 450 684 402 596 410 504
+      C 418 408 476 352 512 276 Z" fill="url(#flameMid)"/>
+
+    <!-- Inner luminous golden core flame -->
+    <path d="
+      M 512 406
+      C 542 464 574 514 572 574
+      C 570 632 544 672 512 672
+      C 480 672 454 632 452 574
+      C 450 514 482 464 512 406 Z" fill="url(#flameCore)" filter="url(#softGlow)"/>
+
+    <!-- Front crossed wooden log -->
+    <g transform="rotate(-19 512 732)">
+      <rect x="272" y="700" width="480" height="64" rx="28" fill="url(#logDark)"/>
+      <!-- Warm firelight bounce along top rim of front log -->
+      <path d="M 332 704 L 688 704" stroke="#F5A64B" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+      <ellipse cx="284" cy="732" rx="18" ry="29" fill="#8C6747"/>
+      <ellipse cx="284" cy="732" rx="9" ry="15" fill="#543A26"/>
+    </g>
+  </g>
+
+</svg>

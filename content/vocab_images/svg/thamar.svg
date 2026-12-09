@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="figPlum" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B6399"/>
+      <stop offset="55%" stop-color="#5D3E6B"/>
+      <stop offset="100%" stop-color="#372242"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="520" r="415" fill="url(#bgGlowGold)"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Ground shadow -->
+    <ellipse cx="512" cy="816" rx="260" ry="26" fill="#090B0E" opacity="0.65" filter="url(#bigBlur)"/>
+
+    <!-- Bowl rim back BEHIND the fruit so fruits sit lushly INSIDE and overflow over the rim -->
+    <ellipse cx="512" cy="558" rx="314" ry="52" fill="#1F242B"/>
+
+    <!-- Emerald vine leaves peeking behind fruit -->
+    <path d="M 278 446 Q 214 382 262 326 Q 332 346 334 434 Z" fill="url(#emeraldDark)"/>
+    <path d="M 278 446 Q 268 386 266 334" fill="none" stroke="#9BE7BA" stroke-width="4" opacity="0.5"/>
+    <path d="M 676 426 Q 748 358 796 410 Q 768 478 688 474 Z" fill="url(#emeraldDark)"/>
+    <path d="M 684 448 Q 736 424 786 412" fill="none" stroke="#9BE7BA" stroke-width="4" opacity="0.5"/>
+
+    <!-- Plum figs (back left & right) -->
+    <path d="M 398 318 C 420 318, 430 366, 466 412 C 490 446, 478 552, 398 552 C 318 552, 306 446, 330 412 C 366 366, 376 318, 398 318 Z" fill="url(#figPlum)"/>
+    <ellipse cx="370" cy="436" rx="18" ry="34" transform="rotate(-14 370 436)" fill="#B898C9" opacity="0.28"/>
+
+    <path d="M 654 358 C 672 358, 680 398, 710 436 C 730 464, 720 554, 654 554 C 588 554, 578 464, 598 436 C 628 398, 636 358, 654 358 Z" fill="url(#figPlum)"/>
+    <ellipse cx="632" cy="456" rx="14" ry="26" transform="rotate(-12 632 456)" fill="#B898C9" opacity="0.25"/>
+
+    <!-- Hero Pomegranate (center) -->
+    <path d="M 498 324 L 510 282 L 528 306 L 546 278 L 560 308 L 580 286 L 588 328 Z" fill="url(#coralMain)"/>
+    <circle cx="542" cy="446" r="126" fill="url(#coralMain)"/>
+    <path d="M 442 406 A 122 122 0 0 1 598 340 A 114 114 0 0 0 442 406 Z" fill="#FBC4C7" opacity="0.38"/>
+    <ellipse cx="492" cy="390" rx="30" ry="18" transform="rotate(-28 492 390)" fill="#FFE6E8" opacity="0.45"/>
+
+    <!-- Front-center lush fig & ripe ruby pomegranate half peeking right at rim -->
+    <path d="M 450 438 C 468 438, 476 474, 502 508 C 522 534, 514 590, 450 590 C 386 590, 378 534, 398 508 C 424 474, 432 438, 450 438 Z" fill="url(#figPlum)"/>
+    <ellipse cx="428" cy="518" rx="14" ry="24" transform="rotate(-14 428 518)" fill="#C9A8DB" opacity="0.26"/>
+
+    <!-- Plump Golden Dates overflowing on center-right & right -->
+    <g transform="rotate(18 666 520)">
+      <ellipse cx="666" cy="520" rx="64" ry="38" fill="url(#amberFire)"/>
+      <ellipse cx="652" cy="506" rx="30" ry="11" fill="#FFF0C4" opacity="0.42"/>
+    </g>
+    <g transform="rotate(-16 728 548)">
+      <ellipse cx="728" cy="548" rx="56" ry="32" fill="url(#goldWarm)"/>
+      <ellipse cx="716" cy="536" rx="24" ry="9" fill="#FFF4D1" opacity="0.45"/>
+    </g>
+    <g transform="rotate(-8 574 556)">
+      <ellipse cx="574" cy="556" rx="62" ry="36" fill="url(#goldWarm)"/>
+      <ellipse cx="562" cy="544" rx="28" ry="10" fill="#FFF4D1" opacity="0.45"/>
+    </g>
+
+    <!-- Minimalist dark ceramic bowl front body cleanly cradling overflowing fruits -->
+    <path d="M 198 558 C 204 714, 326 800, 512 800 C 698 800, 820 714, 826 558 C 736 602, 288 602, 198 558 Z" fill="url(#slateDark)"/>
+    <!-- Bowl foot ring -->
+    <path d="M 384 786 L 640 786 L 626 814 Q 512 828 398 814 Z" fill="#1C2026"/>
+    <!-- Subtle ceramic curve highlight -->
+    <path d="M 244 612 C 266 706, 352 762, 466 776 C 378 746, 306 692, 282 618 Z" fill="#636D7D" opacity="0.26"/>
+    <!-- Warm golden decorative band & rim -->
+    <path d="M 206 588 Q 512 632 818 588" fill="none" stroke="url(#goldWarm)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 224 624 Q 512 666 800 624" fill="none" stroke="#D6B46A" stroke-width="4" stroke-dasharray="18,14" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Cascading Emerald Grapes draping gracefully over left rim -->
+    <circle cx="272" cy="476" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="265" cy="469" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="314" cy="470" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="307" cy="463" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="356" cy="480" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="349" cy="473" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="254" cy="514" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="247" cy="507" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="294" cy="512" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="287" cy="505" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="336" cy="518" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="329" cy="511" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="374" cy="524" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="367" cy="517" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="278" cy="552" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="271" cy="545" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="318" cy="556" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="311" cy="549" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="358" cy="560" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="351" cy="553" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="298" cy="592" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="291" cy="585" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="338" cy="596" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="331" cy="589" r="6" fill="#D5FCE4" opacity="0.6"/>
+    <circle cx="316" cy="628" r="24" fill="url(#emeraldMain)" stroke="#26613E" stroke-width="2"/><circle cx="309" cy="621" r="6" fill="#D5FCE4" opacity="0.6"/>
+  </g>
+
+</svg>

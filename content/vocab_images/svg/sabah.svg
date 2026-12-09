@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="340" cy="480" r="340" fill="url(#bgGlowGold)"/>
+  <circle cx="690" cy="560" r="340" fill="url(#bgGlowGreen)"/>
+  
+  <g filter="url(#subtleShadow)">
+    <!-- Soft ground shadow beneath die -->
+    <polygon points="336.0,708.3 504.1,603.3 336.0,602.2 167.9,603.3" fill="#08090B" opacity="0.55" filter="url(#bigBlur)"/>
+
+    <!-- Left 3D face -->
+    <polygon points="181.9,411.7 336.0,500.7 336.0,682.3 181.9,593.3" fill="url(#slateMid)" stroke="#687382" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="198.8,441.5 319.0,510.9 319.0,652.5 198.8,583.1" fill="#323842" opacity="0.55"/>
+
+    <!-- Right 3D face (deeper shadow) -->
+    <polygon points="336.0,500.7 490.1,411.7 490.1,593.3 336.0,682.3" fill="url(#slateDark)" stroke="#525B68" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="353.0,510.9 473.2,441.5 473.2,583.1 353.0,652.5" fill="#1E2228" opacity="0.6"/>
+
+    <!-- Top 3D face (brightest face, holds the pips) -->
+    <polygon points="336.0,322.7 490.1,411.7 336.0,500.7 181.9,411.7" fill="url(#slateLight)" stroke="#D6B46A" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Recessed smooth top panel -->
+    <polygon points="336.0,332.5 473.2,411.7 336.0,491.0 198.8,411.7" fill="#474F5C" stroke="#9AA5B4" stroke-width="2" opacity="0.82"/>
+
+    <!-- Crisp front vertical highlight edge -->
+    <line x1="336.0" y1="500.7" x2="336.0" y2="682.3" stroke="#D6B46A" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- Recessed glowing isometric pips -->
+    <ellipse cx="336.0" cy="375.9" rx="28.9" ry="16.8" fill="#14171C" opacity="0.75"/><ellipse cx="336.0" cy="372.9" rx="25.8" ry="15.0" fill="url(#goldWarm)"/><ellipse cx="328.8" cy="368.7" rx="8.3" ry="3.9" fill="#FFF1C7" opacity="0.65"/><ellipse cx="403.3" cy="414.7" rx="28.9" ry="16.8" fill="#14171C" opacity="0.75"/><ellipse cx="403.3" cy="411.7" rx="25.8" ry="15.0" fill="url(#goldWarm)"/><ellipse cx="396.1" cy="407.6" rx="8.3" ry="3.9" fill="#FFF1C7" opacity="0.65"/><ellipse cx="268.7" cy="414.7" rx="28.9" ry="16.8" fill="#14171C" opacity="0.75"/><ellipse cx="268.7" cy="411.7" rx="25.8" ry="15.0" fill="url(#goldWarm)"/><ellipse cx="261.4" cy="407.6" rx="8.3" ry="3.9" fill="#FFF1C7" opacity="0.65"/><ellipse cx="336.0" cy="453.6" rx="28.9" ry="16.8" fill="#14171C" opacity="0.75"/><ellipse cx="336.0" cy="450.6" rx="25.8" ry="15.0" fill="url(#goldWarm)"/><ellipse cx="328.8" cy="446.4" rx="8.3" ry="3.9" fill="#FFF1C7" opacity="0.65"/>
+  </g>
+
+  
+  <g filter="url(#subtleShadow)">
+    <!-- Soft ground shadow beneath die -->
+    <polygon points="688.0,786.3 856.1,681.3 688.0,680.2 519.9,681.3" fill="#08090B" opacity="0.55" filter="url(#bigBlur)"/>
+
+    <!-- Left 3D face -->
+    <polygon points="533.9,489.7 688.0,578.7 688.0,760.3 533.9,671.3" fill="url(#slateMid)" stroke="#687382" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="550.8,519.5 671.0,588.9 671.0,730.5 550.8,661.1" fill="#323842" opacity="0.55"/>
+
+    <!-- Right 3D face (deeper shadow) -->
+    <polygon points="688.0,578.7 842.1,489.7 842.1,671.3 688.0,760.3" fill="url(#slateDark)" stroke="#525B68" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="705.0,588.9 825.2,519.5 825.2,661.1 705.0,730.5" fill="#1E2228" opacity="0.6"/>
+
+    <!-- Top 3D face (brightest face, holds the pips) -->
+    <polygon points="688.0,400.7 842.1,489.7 688.0,578.7 533.9,489.7" fill="url(#slateLight)" stroke="#D6B46A" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Recessed smooth top panel -->
+    <polygon points="688.0,410.5 825.2,489.7 688.0,569.0 550.8,489.7" fill="#474F5C" stroke="#9AA5B4" stroke-width="2" opacity="0.82"/>
+
+    <!-- Crisp front vertical highlight edge -->
+    <line x1="688.0" y1="578.7" x2="688.0" y2="760.3" stroke="#D6B46A" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- Recessed glowing isometric pips -->
+    <ellipse cx="688.0" cy="452.4" rx="28.9" ry="16.8" fill="#14171C" opacity="0.75"/><ellipse cx="688.0" cy="449.4" rx="25.8" ry="15.0" fill="url(#emeraldMain)"/><ellipse cx="680.8" cy="445.2" rx="8.3" ry="3.9" fill="#B6F5CE" opacity="0.65"/><ellipse cx="688.0" cy="492.7" rx="28.9" ry="16.8" fill="#14171C" opacity="0.75"/><ellipse cx="688.0" cy="489.7" rx="25.8" ry="15.0" fill="url(#emeraldMain)"/><ellipse cx="680.8" cy="485.6" rx="8.3" ry="3.9" fill="#B6F5CE" opacity="0.65"/><ellipse cx="688.0" cy="533.1" rx="28.9" ry="16.8" fill="#14171C" opacity="0.75"/><ellipse cx="688.0" cy="530.1" rx="25.8" ry="15.0" fill="url(#emeraldMain)"/><ellipse cx="680.8" cy="525.9" rx="8.3" ry="3.9" fill="#B6F5CE" opacity="0.65"/>
+  </g>
+
+
+</svg>

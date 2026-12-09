@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="rockDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A5463"/>
+      <stop offset="55%" stop-color="#313844"/>
+      <stop offset="100%" stop-color="#1E232B"/>
+    </linearGradient>
+    <linearGradient id="rockMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5B6778"/>
+      <stop offset="100%" stop-color="#2D343F"/>
+    </linearGradient>
+    <linearGradient id="springStream" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#C8FFF4"/>
+      <stop offset="32%" stop-color="#69DFC9"/>
+      <stop offset="70%" stop-color="#3AA6B0"/>
+      <stop offset="100%" stop-color="#22687C"/>
+    </linearGradient>
+    <linearGradient id="springPool" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#49B8BA"/>
+      <stop offset="55%" stop-color="#2A7A8C"/>
+      <stop offset="100%" stop-color="#1A4557"/>
+    </linearGradient>
+    
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="540" r="420" fill="url(#bgGlowBlue)"/>
+  <circle cx="512" cy="480" r="320" fill="url(#bgGlowGreen)" opacity="0.8"/>
+
+  <!-- Soft shadow beneath rocky spring pool -->
+  <ellipse cx="512" cy="798" rx="328" ry="38" fill="#090B0E" opacity="0.65" filter="url(#bigBlur)"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Back slender emerald ferns / reeds behind stones -->
+    <path d="M 272 412 Q 252 308 228 264" fill="none" stroke="#3C9662" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 304 402 Q 302 296 322 252" fill="none" stroke="#52B57B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 744 416 Q 764 318 794 274" fill="none" stroke="#3C9662" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 712 406 Q 714 312 694 268" fill="none" stroke="#52B57B" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Back central boulder ridge (where spring emerges) -->
+    <path d="M 308 456 Q 312 316 426 296 Q 512 274 600 302 Q 716 326 724 468 Z" fill="url(#rockDark)"/>
+    <!-- Lush moss cap across back boulder -->
+    <path d="M 342 356 Q 422 288 518 290 Q 618 292 688 362 Q 642 384 584 366 Q 518 394 452 368 Q 394 388 342 356 Z" fill="url(#emeraldMain)"/>
+    <path d="M 378 334 Q 468 294 568 310" fill="none" stroke="#B6F5CE" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Left smooth mossy stone framing the spring mouth -->
+    <path d="M 186 588 Q 178 446 286 414 Q 392 388 456 446 Q 480 510 436 594 Z" fill="url(#rockMid)"/>
+    <path d="M 218 468 Q 294 398 394 416 Q 440 426 452 460 Q 398 478 344 460 Q 286 486 218 468 Z" fill="url(#emeraldDark)"/>
+    <path d="M 244 446 Q 326 410 412 432" fill="none" stroke="#8CE4B0" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Right smooth mossy stone framing the spring mouth -->
+    <path d="M 838 588 Q 846 448 738 416 Q 632 390 568 448 Q 544 512 588 594 Z" fill="url(#rockDark)"/>
+    <path d="M 806 470 Q 730 400 630 418 Q 584 428 572 462 Q 626 480 680 462 Q 738 488 806 470 Z" fill="url(#emeraldDark)"/>
+
+    <!-- Dark crevice mouth where water wells out -->
+    <ellipse cx="512" cy="456" rx="74" ry="42" fill="#17242C"/>
+
+    <!-- Lower natural stone basin rim holding the spring pool -->
+    <path d="M 164 654 Q 170 572 288 552 L 736 552 Q 854 572 860 654 Q 860 762 706 792 Q 512 824 318 792 Q 164 762 164 654 Z" fill="url(#rockDark)"/>
+
+    <!-- Shimmering teal-emerald freshwater spring pool -->
+    <ellipse cx="512" cy="672" rx="316" ry="116" fill="url(#springPool)"/>
+    <ellipse cx="512" cy="660" rx="284" ry="92" fill="#52C7B8" opacity="0.22"/>
+
+    <!-- Bubbling luminous freshwater spring cascade pouring from between the mossy stones -->
+    <ellipse cx="512" cy="472" rx="78" ry="48" fill="#7BF2DD" opacity="0.34" filter="url(#bigBlur)"/>
+    <path d="M 468 456 Q 512 432 556 456 C 572 522 598 588 614 646 Q 512 680 410 646 C 426 588 452 522 468 456 Z" fill="url(#springStream)"/>
+    <!-- Crisp bright flowing water ribbons -->
+    <path d="M 494 456 Q 486 544 462 632" fill="none" stroke="#E0FFF9" stroke-width="10" stroke-linecap="round" opacity="0.82"/>
+    <path d="M 526 462 Q 536 548 556 632" fill="none" stroke="#B5F7EE" stroke-width="8" stroke-linecap="round" opacity="0.70"/>
+    <path d="M 512 478 L 512 642" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Bubbling foam crown where spring wells up & splashes into pool -->
+    <circle cx="484" cy="444" r="16" fill="#C8FFF4" opacity="0.85"/>
+    <circle cx="514" cy="436" r="22" fill="#E6FFFA" opacity="0.90"/>
+    <circle cx="542" cy="446" r="15" fill="#B5F7EE" opacity="0.82"/>
+    <circle cx="458" cy="642" r="16" fill="#C8FFF4" opacity="0.72"/>
+    <circle cx="496" cy="656" r="22" fill="#E6FFFA" opacity="0.82"/>
+    <circle cx="536" cy="654" r="18" fill="#C8FFF4" opacity="0.78"/>
+    <circle cx="566" cy="640" r="14" fill="#B5F7EE" opacity="0.72"/>
+
+    <!-- Gentle ripples spreading across the freshwater pool -->
+    <ellipse cx="512" cy="672" rx="158" ry="44" fill="none" stroke="#A6F5E8" stroke-width="5" opacity="0.72"/>
+    <ellipse cx="512" cy="680" rx="236" ry="66" fill="none" stroke="#6FCF97" stroke-width="4" opacity="0.52"/>
+    <path d="M 332 728 Q 410 744 486 734" fill="none" stroke="#B5F7EE" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 564 736 Q 634 732 694 714" fill="none" stroke="#B5F7EE" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+
+    <!-- Foreground smooth dark river pebbles & tiny moss tufts -->
+    <ellipse cx="238" cy="684" rx="52" ry="30" fill="url(#rockMid)"/>
+    <path d="M 206 672 Q 238 652 272 670 Q 242 680 206 672 Z" fill="#6FCF97" opacity="0.85"/>
+    <ellipse cx="786" cy="692" rx="58" ry="32" fill="url(#rockMid)"/>
+    <path d="M 750 678 Q 786 658 824 678 Q 788 688 750 678 Z" fill="#52B57B" opacity="0.85"/>
+    <ellipse cx="304" cy="748" rx="34" ry="18" fill="#3B4350"/>
+    <ellipse cx="718" cy="754" rx="36" ry="18" fill="#3B4350"/>
+
+    <!-- Rising sparkling water droplets / bubbles above spring -->
+    <circle cx="476" cy="402" r="7" fill="#B5F7EE" opacity="0.8"/>
+    <circle cx="536" cy="390" r="9" fill="#E6FFFA" opacity="0.85"/>
+    <circle cx="508" cy="368" r="5.5" fill="#6FCF97" opacity="0.75"/>
+  </g>
+
+</svg>

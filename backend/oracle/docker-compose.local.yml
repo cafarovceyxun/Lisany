@@ -1,0 +1,73 @@
+# Lisany: yerli əlavələr (/opt/lisany/docker-compose.local.yml). Nümunə: /opt/paramedik.
+# Eyni serverdə AnaMuslim (/opt/supabase) və Paramedik (/opt/paramedik) işləyir, ona görə konteyner
+# adları və host portları fərqlidir. İnternetə heç bir port açılmır: trafik AnaMuslim-in Caddy-sindən
+# (supabase-caddy) yalnız `lisany_edge` şəbəkəsi ilə lisany-web-ə gəlir.
+#
+# ⚠️ Lisany api-gw-ni heç vaxt başqa stack-in şəbəkəsinə qoşma: hamısında `auth`, `rest`, `db`
+# adları var, iki şəbəkədə olan konteyner hansına gedəcəyini bilmir.
+#
+# Realtime, edge functions və pooler Lisany-yə lazım deyil (RAM) — `disabled` profili ilə
+# `docker compose up -d` onları qaldırmır.
+services:
+  studio:
+    container_name: lisany-studio
+    ports:
+      - "127.0.0.1:3002:3000"    # idarəetmə paneli — yalnız SSH tuneli ilə
+  api-gw:
+    container_name: lisany-envoy
+    ports: !reset []
+  auth:
+    container_name: lisany-auth
+    environment:
+      # Passkey (beta, 2026-12-08). RP_ID dəyişsə bütün passkey-lər işləməz olur — dəyişmə.
+      # ORIGINS: veb + hər Android imza açarı üçün `android:apk-key-hash:<sertifikatın SHA-256-ı, base64url>`
+      # (.env → WEBAUTHN_RP_ORIGINS). Release açarı yaradılanda onun hash-i də əlavə olunmalıdır.
+      GOTRUE_PASSKEY_ENABLED: "true"
+      GOTRUE_WEBAUTHN_RP_ID: ${WEBAUTHN_RP_ID}
+      GOTRUE_WEBAUTHN_RP_DISPLAY_NAME: Lisany
+      GOTRUE_WEBAUTHN_RP_ORIGINS: ${WEBAUTHN_RP_ORIGINS}
+      GOTRUE_PASSWORD_MIN_LENGTH: "8"
+      # Qeydiyyat yalnız app-ın gizli e-poçtları üçün açıqdır (+ IP limiti) — miqrasiya 20261208170000.
+      GOTRUE_HOOK_BEFORE_USER_CREATED_ENABLED: "true"
+      GOTRUE_HOOK_BEFORE_USER_CREATED_URI: pg-functions://postgres/public/lisany_before_user_created
+  rest:
+    container_name: lisany-rest
+  realtime:
+    container_name: lisany-realtime
+    profiles: ["disabled"]
+  storage:
+    container_name: lisany-storage
+  imgproxy:
+    container_name: lisany-imgproxy
+  meta:
+    container_name: lisany-meta
+  functions:
+    container_name: lisany-edge-functions
+    profiles: ["disabled"]
+  db:
+    container_name: lisany-db
+    ports:
+      - "127.0.0.1:54324:5432"   # birbaşa DB — yalnız SSH tuneli ilə (miqrasiya/yedək)
+  supavisor:
+    container_name: lisany-pooler
+    profiles: ["disabled"]
+    ports: !reset []
+
+  # Admin paneli (statik) + API proksisi. supabase-caddy bura yalnız lisany_edge ilə çatır.
+  lisany-web:
+    container_name: lisany-web
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      api-gw:
+        condition: service_healthy
+    volumes:
+      - ./volumes/web/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./volumes/web/site:/srv:ro
+    networks:
+      default: {}
+      edge: {}
+
+networks:
+  edge:
+    name: lisany_edge

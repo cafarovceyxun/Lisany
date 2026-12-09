@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="palaceWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4F5A69"/>
+      <stop offset="100%" stop-color="#2B323D"/>
+    </linearGradient>
+    <linearGradient id="palaceTower" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5B6778"/>
+      <stop offset="55%" stop-color="#404957"/>
+      <stop offset="100%" stop-color="#282E38"/>
+    </linearGradient>
+    <linearGradient id="palaceDome" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="48%" stop-color="#55B57D"/>
+      <stop offset="100%" stop-color="#276341"/>
+    </linearGradient>
+    
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="500" r="430" fill="url(#bgGlowGold)"/>
+  <circle cx="512" cy="440" r="300" fill="url(#bgGlowGreen)" opacity="0.72"/>
+
+  <!-- Calm twilight stars -->
+  <g>
+    <polygon points="324.0,233.0 326.6,241.4 335.0,244.0 326.6,246.6 324.0,255.0 321.4,246.6 313.0,244.0 321.4,241.4" fill="#FCE4A6" opacity="0.75"/>
+    <polygon points="700.0,233.0 702.6,241.4 711.0,244.0 702.6,246.6 700.0,255.0 697.4,246.6 689.0,244.0 697.4,241.4" fill="#FCE4A6" opacity="0.75"/>
+    <circle cx="256" cy="306" r="3" fill="#87D4E8" opacity="0.5"/>
+    <circle cx="768" cy="306" r="3" fill="#87D4E8" opacity="0.5"/>
+  </g>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Twin slender flanking palace towers -->
+    <rect x="194" y="388" width="58" height="362" rx="6" fill="url(#palaceTower)"/>
+    <rect x="184" y="452" width="78" height="14" rx="5" fill="#D6B46A"/>
+    <path d="M 192 388 Q 223 308 254 388 Z" fill="url(#goldWarm)"/>
+    <line x1="223" y1="336" x2="223" y2="306" stroke="#FCE4A6" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 213 526 L 213 494 Q 223 478 233 494 L 233 526 Z" fill="#FCE4A6" opacity="0.85"/>
+    <path d="M 213 616 L 213 584 Q 223 568 233 584 L 233 616 Z" fill="#FCE4A6" opacity="0.75"/>
+
+    <rect x="772" y="388" width="58" height="362" rx="6" fill="url(#palaceTower)"/>
+    <rect x="762" y="452" width="78" height="14" rx="5" fill="#D6B46A"/>
+    <path d="M 770 388 Q 801 308 832 388 Z" fill="url(#goldWarm)"/>
+    <line x1="801" y1="336" x2="801" y2="306" stroke="#FCE4A6" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 791 526 L 791 494 Q 801 478 811 494 L 811 526 Z" fill="#FCE4A6" opacity="0.85"/>
+    <path d="M 791 616 L 791 584 Q 801 568 811 584 L 811 616 Z" fill="#FCE4A6" opacity="0.75"/>
+
+    <!-- Symmetrical palace colonnade wings -->
+    <rect x="250" y="534" width="524" height="216" rx="6" fill="url(#palaceWall)"/>
+    <rect x="246" y="528" width="532" height="12" rx="4" fill="#D6B46A"/>
+    <rect x="250" y="634" width="524" height="7" fill="#D6B46A" opacity="0.55"/>
+
+    <!-- Smaller secondary domes on left & right wings -->
+    <path d="M 294 528 Q 336 456 378 528 Z" fill="url(#goldMain)"/>
+    <path d="M 646 528 Q 688 456 730 528 Z" fill="url(#goldMain)"/>
+
+    <!-- Wing colonnade arches & glowing windows -->
+    <path d="M 271 748 L 271 668 Q 286 642 301 668 L 301 748 Z" fill="#1A1E25"/><path d="M 277 748 L 277 676 Q 286 658 295 676 L 295 748 Z" fill="#FCE4A6" opacity="0.58"/><path d="M 275 618 L 275 584 Q 286 566 297 584 L 297 618 Z" fill="#FCE4A6" opacity="0.86"/><path d="M 321 748 L 321 668 Q 336 642 351 668 L 351 748 Z" fill="#1A1E25"/><path d="M 327 748 L 327 676 Q 336 658 345 676 L 345 748 Z" fill="#FCE4A6" opacity="0.58"/><path d="M 325 618 L 325 584 Q 336 566 347 584 L 347 618 Z" fill="#FCE4A6" opacity="0.86"/><path d="M 371 748 L 371 668 Q 386 642 401 668 L 401 748 Z" fill="#1A1E25"/><path d="M 377 748 L 377 676 Q 386 658 395 676 L 395 748 Z" fill="#FCE4A6" opacity="0.58"/><path d="M 375 618 L 375 584 Q 386 566 397 584 L 397 618 Z" fill="#FCE4A6" opacity="0.86"/><path d="M 623 748 L 623 668 Q 638 642 653 668 L 653 748 Z" fill="#1A1E25"/><path d="M 629 748 L 629 676 Q 638 658 647 676 L 647 748 Z" fill="#FCE4A6" opacity="0.58"/><path d="M 627 618 L 627 584 Q 638 566 649 584 L 649 618 Z" fill="#FCE4A6" opacity="0.86"/><path d="M 673 748 L 673 668 Q 688 642 703 668 L 703 748 Z" fill="#1A1E25"/><path d="M 679 748 L 679 676 Q 688 658 697 676 L 697 748 Z" fill="#FCE4A6" opacity="0.58"/><path d="M 677 618 L 677 584 Q 688 566 699 584 L 699 618 Z" fill="#FCE4A6" opacity="0.86"/><path d="M 723 748 L 723 668 Q 738 642 753 668 L 753 748 Z" fill="#1A1E25"/><path d="M 729 748 L 729 676 Q 738 658 747 676 L 747 748 Z" fill="#FCE4A6" opacity="0.58"/><path d="M 727 618 L 727 584 Q 738 566 749 584 L 749 618 Z" fill="#FCE4A6" opacity="0.86"/>
+
+    <!-- Grand central palace pavilion -->
+    <rect x="412" y="444" width="200" height="306" rx="8" fill="#3B4452"/>
+    <rect x="404" y="438" width="216" height="14" rx="5" fill="url(#goldWarm)"/>
+
+    <!-- Grand central ornate emerald-and-gold onion/pointed dome -->
+    <circle cx="512" cy="340" r="134" fill="#6FCF97" opacity="0.22" filter="url(#bigBlur)"/>
+    <path d="M 416 438 C 402 356 462 292 512 246 C 562 292 622 356 608 438 Z" fill="url(#palaceDome)"/>
+    <path d="M 512 246 L 512 438" stroke="#FCE4A6" stroke-width="5" opacity="0.75"/>
+    <path d="M 512 246 Q 466 340 458 438" fill="none" stroke="#FCE4A6" stroke-width="4" opacity="0.55"/>
+    <path d="M 512 246 Q 558 340 566 438" fill="none" stroke="#FCE4A6" stroke-width="4" opacity="0.55"/>
+    <line x1="512" y1="248" x2="512" y2="196" stroke="#FCE4A6" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="512" cy="214" r="9" fill="url(#goldWarm)"/>
+    <path d="M 505 186 A 14 14 0 1 0 519 186 A 10 10 0 1 1 505 186 Z" fill="#FCE4A6"/>
+
+    <!-- Grand central glowing pointed arch portal -->
+    <path d="M 454 748 L 454 584 Q 512 512 570 584 L 570 748 Z" fill="#181C22" stroke="#D6B46A" stroke-width="6"/>
+    <path d="M 472 748 L 472 598 Q 512 544 552 598 L 552 748 Z" fill="#FCE4A6" opacity="0.88" filter="url(#softGlow)"/>
+    <path d="M 488 748 L 488 632 Q 512 598 536 632 L 536 748 Z" fill="#FFF7DF" opacity="0.75"/>
+
+    <!-- Stepped terrace base & calm reflecting pool -->
+    <rect x="164" y="748" width="696" height="22" rx="8" fill="#3B4452"/>
+    <rect x="214" y="770" width="596" height="16" rx="6" fill="#2A313C"/>
+    <rect x="332" y="794" width="360" height="22" rx="11" fill="#214A5E" opacity="0.8"/>
+    <rect x="478" y="798" width="68" height="14" rx="7" fill="#FCE4A6" opacity="0.55"/>
+    <rect x="386" y="801" width="38" height="8" rx="4" fill="#6FCF97" opacity="0.45"/>
+    <rect x="600" y="801" width="38" height="8" rx="4" fill="#6FCF97" opacity="0.45"/>
+  </g>
+
+</svg>

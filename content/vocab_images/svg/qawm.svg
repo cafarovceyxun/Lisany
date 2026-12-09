@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="520" r="405" fill="url(#bgGlowGreen)"/>
+  <circle cx="512" cy="480" r="280" fill="url(#bgGlowGold)"/>
+
+  <!-- Community ground arc -->
+  <ellipse cx="512" cy="816" rx="356" ry="26" fill="#23272D"/>
+  <path d="M 176 816 Q 512 790 848 816" fill="none" stroke="url(#goldMain)" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Back-outer left (shorter youth in slate-emerald) -->
+    <rect x="190.3" y="685.4" width="23.0" height="103.7" rx="7.2" fill="#3B424D"/><rect x="230.6" y="685.4" width="23.0" height="103.7" rx="7.2" fill="#323842"/><path d="M 194.6 560.2 L 249.4 560.2 Q 282.5 564.5 288.2 600.5 L 283.9 698.4 Q 282.5 708.5 272.4 708.5 L 171.6 708.5 Q 161.5 708.5 160.1 698.4 L 155.8 600.5 Q 161.5 564.5 194.6 560.2 Z" fill="url(#slateMid)"/><path d="M 201.8 560.2 Q 222.0 577.4 242.2 560.2" fill="none" stroke="#6FCF97" stroke-width="6.5" stroke-linecap="round"/><rect x="218.4" y="573.1" width="7.2" height="66.2" rx="3.6" fill="#6FCF97" opacity="0.9"/><rect x="167.3" y="698.4" width="109.4" height="6.5" rx="2.9" fill="#6FCF97" opacity="0.82"/><rect x="210.5" y="537.1" width="23.0" height="27.4" rx="7.2" fill="#C99674"/><ellipse cx="222.0" cy="499.7" rx="33.1" ry="38.9" fill="url(#skinNeutralAlt)"/><path d="M 188.9 492.5 Q 188.9 457.9 222.0 456.5 Q 255.1 457.9 255.1 492.5 Q 246.5 476.6 222.0 475.2 Q 197.5 476.6 188.9 492.5 Z" fill="#2A2F37"/>
+    <!-- Back-outer right (shorter figure with modest emerald hijab) -->
+    <path d="M 769.4 564.1 L 834.6 564.1 Q 852.3 574.4 858.2 629.2 L 871.6 780.2 Q 871.6 789.0 861.2 789.0 L 742.8 789.0 Q 732.4 789.0 732.4 780.2 L 745.8 629.2 Q 751.7 574.4 769.4 564.1 Z" fill="url(#slateMid)"/><rect x="736.9" y="775.7" width="130.2" height="7.4" rx="3.0" fill="#D6B46A" opacity="0.88"/><path d="M 802.0 453.1 Q 850.8 454.6 855.3 504.9 Q 856.8 555.2 840.5 584.8 Q 802.0 604.0 763.5 584.8 Q 747.2 555.2 748.7 504.9 Q 753.2 454.6 802.0 453.1 Z" fill="url(#emeraldDark)"/><ellipse cx="802.0" cy="510.8" rx="29.6" ry="34.8" fill="url(#skinNeutral)"/><path d="M 766.5 537.4 Q 802.0 561.1 837.5 537.4 Q 842.0 571.5 802.0 592.2 Q 762.0 571.5 766.5 537.4 Z" fill="url(#emeraldDark)"/><path d="M 770.9 571.5 Q 802.0 590.7 833.1 571.5" fill="none" stroke="#D6B46A" stroke-width="3.7" stroke-linecap="round"/>
+    <!-- Mid-left (woman with warm gold hijab) -->
+    <path d="M 317.3 533.0 L 394.7 533.0 Q 415.8 545.3 422.9 610.4 L 438.7 789.9 Q 438.7 800.5 426.4 800.5 L 285.6 800.5 Q 273.3 800.5 273.3 789.9 L 289.1 610.4 Q 296.2 545.3 317.3 533.0 Z" fill="url(#slateLight)"/><rect x="278.6" y="784.6" width="154.9" height="8.8" rx="3.5" fill="#F2D794" opacity="0.88"/><path d="M 356.0 401.0 Q 414.1 402.7 419.4 462.6 Q 421.1 522.4 401.8 557.6 Q 356.0 580.5 310.2 557.6 Q 290.9 522.4 292.6 462.6 Q 297.9 402.7 356.0 401.0 Z" fill="url(#goldMain)"/><ellipse cx="356.0" cy="469.6" rx="35.2" ry="41.4" fill="url(#skinNeutral)"/><path d="M 313.8 501.3 Q 356.0 529.4 398.2 501.3 Q 403.5 541.8 356.0 566.4 Q 308.5 541.8 313.8 501.3 Z" fill="url(#goldMain)"/><path d="M 319.0 541.8 Q 356.0 564.6 393.0 541.8" fill="none" stroke="#F2D794" stroke-width="4.4" stroke-linecap="round"/>
+    <!-- Mid-right (man in warm gold tunic) -->
+    <rect x="628.4" y="670.8" width="28.8" height="129.6" rx="9.0" fill="#3B424D"/><rect x="678.8" y="670.8" width="28.8" height="129.6" rx="9.0" fill="#323842"/><path d="M 633.8 514.2 L 702.2 514.2 Q 743.6 519.6 750.8 564.6 L 745.4 687.0 Q 743.6 699.6 731.0 699.6 L 605.0 699.6 Q 592.4 699.6 590.6 687.0 L 585.2 564.6 Q 592.4 519.6 633.8 514.2 Z" fill="url(#goldMain)"/><path d="M 642.8 514.2 Q 668.0 535.8 693.2 514.2" fill="none" stroke="#6FCF97" stroke-width="8.1" stroke-linecap="round"/><rect x="663.5" y="530.4" width="9.0" height="82.8" rx="4.5" fill="#6FCF97" opacity="0.9"/><rect x="599.6" y="687.0" width="136.8" height="8.1" rx="3.6" fill="#6FCF97" opacity="0.82"/><rect x="653.6" y="485.4" width="28.8" height="34.2" rx="9.0" fill="#C99674"/><ellipse cx="668.0" cy="438.6" rx="41.4" ry="48.6" fill="url(#skinNeutralAlt)"/><path d="M 626.6 429.6 Q 626.6 386.4 668.0 384.6 Q 709.4 386.4 709.4 429.6 Q 698.6 409.8 668.0 408.0 Q 637.4 409.8 626.6 429.6 Z" fill="#2A2F37"/>
+    <!-- Center foreground (tallest leader/community anchor in radiant emerald) -->
+    <rect x="466.2" y="662.1" width="33.3" height="149.8" rx="10.4" fill="#3B424D"/><rect x="524.5" y="662.1" width="33.3" height="149.8" rx="10.4" fill="#323842"/><path d="M 472.5 481.1 L 551.5 481.1 Q 599.4 487.4 607.7 539.4 L 601.4 680.8 Q 599.4 695.4 584.8 695.4 L 439.2 695.4 Q 424.6 695.4 422.6 680.8 L 416.3 539.4 Q 424.6 487.4 472.5 481.1 Z" fill="url(#emeraldMain)"/><path d="M 482.9 481.1 Q 512.0 506.1 541.1 481.1" fill="none" stroke="#FCE4A6" stroke-width="9.4" stroke-linecap="round"/><rect x="506.8" y="499.8" width="10.4" height="95.7" rx="5.2" fill="#FCE4A6" opacity="0.9"/><rect x="433.0" y="680.8" width="158.1" height="9.4" rx="4.2" fill="#FCE4A6" opacity="0.82"/><rect x="495.4" y="447.8" width="33.3" height="39.5" rx="10.4" fill="#C99674"/><ellipse cx="512.0" cy="393.8" rx="47.8" ry="56.2" fill="url(#skinNeutral)"/><path d="M 464.2 383.4 Q 464.2 333.4 512.0 331.4 Q 559.8 333.4 559.8 383.4 Q 547.4 360.5 512.0 358.4 Q 476.6 360.5 464.2 383.4 Z" fill="#2A2F37"/>
+  </g>
+
+</svg>

@@ -1,0 +1,576 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:math';
+
+import 'package:flutter/foundation.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'activity.dart';
+import 'course.dart';
+import 'demo_data.dart';
+
+/// Alt menyunun seçilmiş tabı (dərs ekranlarından "Təkrar"a keçmək üçün).
+final shellTab = ValueNotifier<int>(0);
+
+/// Bir səhv: hansı dərsdə, hansı təmrində, hansı söz(lər)də.
+class Mistake {
+  final int lesson;
+  final String exId;
+  final List<String> words;
+  const Mistake(this.lesson, this.exId, this.words);
+
+  String encode() => '$lesson|$exId|${words.join(',')}';
+  static Mistake? decode(String s) {
+    final p = s.split('|');
+    if (p.length != 3) return null;
+    final l = int.tryParse(p[0]);
+    if (l == null) return null;
+    return Mistake(l, p[1], p[2].isEmpty ? const [] : p[2].split(','));
+  }
+}
+
+/// Prototip üçün qlobal vəziyyət, cihazda yadda saxlanır (shared_preferences).
+/// Real app-da Riverpod + drift olacaq.
+class AppState extends ChangeNotifier {
+  AppState({DateTime Function()? clock}) : _clock = clock ?? DateTime.now;
+
+  final DateTime Function() _clock;
+  SharedPreferences? _prefs;
+  Timer? _ticker;
+
+  static const maxHearts = 5;
+  static const heartRegen = Duration(minutes: 30);
+
+  int streak = 0;
+  String? lastStudyDay; // 'yyyy-mm-dd'
+  /// Bitmiş dərslər: dərs nömrəsi → ən yaxşı nəticə (%).
+  final Map<int, int> lessonScores = {};
+
+  /// Keçilmiş səviyyə sayı (0..[Lesson.levelCount]): dərs nömrəsi → səviyyə.
+  /// 1-ci səviyyə = dərsin özü (növbəti dərsi açır), 2–3 möhkəmləndirmədir.
+  final Map<int, int> lessonLevels = {};
+
+  /// Görünüş: true = oyunvari (yol xəritəsi, 3D düymələr, XP, ürəklər), false = minimal.
+  bool playful = true;
+  int xp = 0;
+  int hearts = maxHearts;
+
+  /// Səhvlər (ən köhnədən yeniyə). "Səhvləri düzəlt" məşqi bunlardan qurulur.
+  final List<Mistake> mistakes = [];
+
+  /// Təkrar hissələri: hissə id → son tamamlanma günü ('yyyy-mm-dd').
+  final Map<String, String> reviewDone = {};
+
+  /// Növbəti ürəyin bərpa sayğacının başladığı an (ürəklər dolu olanda null).
+  DateTime? _regenFrom;
+
+  /// Son "Proqresi sıfırla" anı (ISO, UTC). Hesab sinxronunda sonra sıfırlanan tərəf qalib gəlir
+  /// (`progress_sync.dart`), yoxsa sıfırlanmış irəliləyiş o biri cihazdan geri qayıdardı.
+  String? resetAt;
+
+  /// Bu quraşdırmanın sabit təsadüfi id-si: gündəlik fəaliyyət cihaz üzrə saxlanır
+  /// (`activity.dart` — iki cihaz eyni gün oxuyanda sayğaclar toplanır, itmir).
+  String deviceId = '';
+
+  /// Gündəlik fəaliyyət (bütün cihazlar, hesabla sinxronlanır).
+  ActivityLog activity = {};
+
+  /// İlk açılış axını (üstünlüklər → bildiriş → hesab → müəllim) keçilib.
+  bool onboarded = false;
+
+  /// Müəllim baxışı: bütün dərslər və səviyyələr açıqdır, ürək itmir. Cihaza aiddir
+  /// (sinxronlanmır) — irəliləyiş adi qaydada yazılır, istəsə dərsləri bitirə də bilər.
+  bool teacherMode = false;
+
+  /// İstifadəçi müəllim olduğunu bildirib (açılışda «Bəli, müəlliməm» və ya Hesab → Müəllim modu).
+  /// «Müəllim baxışı» açarı yalnız onda görünür.
+  bool isTeacher = false;
+
+  // ---------------------------------------------------------------- yükləmə
+
+  Future<void> load() async {
+    final p = _prefs = await SharedPreferences.getInstance();
+    streak = p.getInt('streak') ?? 0;
+    lastStudyDay = p.getString('lastStudyDay');
+    lessonScores
+      ..clear()
+      ..addEntries(
+        (p.getStringList('lessonScores') ?? const [])
+            .map((e) => e.split('|'))
+            .where((e) => e.length == 2)
+            .map((e) => (int.tryParse(e[0]), int.tryParse(e[1])))
+            .where((e) => e.$1 != null && e.$2 != null)
+            .map((e) => MapEntry(e.$1!, e.$2!)),
+      );
+    // köhnə versiya: yalnız Dərs 1 saxlanırdı
+    if (p.getBool('lesson1Done') ?? false) {
+      lessonScores.putIfAbsent(1, () => p.getInt('lesson1Score') ?? 0);
+      p.remove('lesson1Done');
+      p.remove('lesson1Score');
+    }
+    lessonLevels
+      ..clear()
+      ..addEntries(
+        (p.getStringList('lessonLevels') ?? const [])
+            .map((e) => e.split('|'))
+            .where((e) => e.length == 2)
+            .map((e) => (int.tryParse(e[0]), int.tryParse(e[1])))
+            .where((e) => e.$1 != null && e.$2 != null)
+            .map((e) => MapEntry(e.$1!, e.$2!.clamp(1, Lesson.levelCount))),
+      );
+    // səviyyələrdən əvvəlki versiya: bitmiş dərs = 1-ci səviyyə keçilib
+    for (final n in lessonScores.keys) {
+      lessonLevels.putIfAbsent(n, () => 1);
+    }
+    playful = p.getBool('playful') ?? true;
+    xp = p.getInt('xp') ?? 0;
+    hearts = p.getInt('hearts') ?? maxHearts;
+    final from = p.getInt('regenFrom');
+    _regenFrom = from == null
+        ? null
+        : DateTime.fromMillisecondsSinceEpoch(from);
+    mistakes
+      ..clear()
+      ..addAll(
+        (p.getStringList('mistakes') ?? const [])
+            .map(Mistake.decode)
+            .whereType<Mistake>(),
+      );
+    reviewDone
+      ..clear()
+      ..addEntries(
+        (p.getStringList('reviewDone') ?? const [])
+            .map((e) => e.split('|'))
+            .where((e) => e.length == 2)
+            .map((e) => MapEntry(e[0], e[1])),
+      );
+    resetAt = p.getString('resetAt');
+    deviceId = p.getString('deviceId') ?? _newDeviceId();
+    try {
+      activity = parseActivity(jsonDecode(p.getString('activity') ?? '{}'));
+    } catch (_) {
+      activity = {};
+    }
+    teacherMode = p.getBool('teacherMode') ?? false;
+    isTeacher = p.getBool('isTeacher') ?? teacherMode;
+    // Açılış axınından əvvəlki versiyada artıq oxuyan istifadəçiyə onu göstərmirik.
+    onboarded =
+        p.getBool('onboarded') ??
+        (lessonScores.isNotEmpty || xp > 0 || mistakes.isNotEmpty);
+    _checkStreak();
+    _regen();
+    _save();
+    _ticker?.cancel();
+    _ticker = Timer.periodic(const Duration(seconds: 20), (_) {
+      if (_regen()) {
+        _save();
+        notifyListeners();
+      }
+    });
+  }
+
+  void _save() {
+    final p = _prefs;
+    if (p == null) return;
+    p.setInt('streak', streak);
+    lastStudyDay == null
+        ? p.remove('lastStudyDay')
+        : p.setString('lastStudyDay', lastStudyDay!);
+    p.setStringList('lessonScores', [
+      for (final e in lessonScores.entries) '${e.key}|${e.value}',
+    ]);
+    p.setStringList('lessonLevels', [
+      for (final e in lessonLevels.entries) '${e.key}|${e.value}',
+    ]);
+    p.setBool('playful', playful);
+    p.setInt('xp', xp);
+    p.setInt('hearts', hearts);
+    p.setStringList('mistakes', [for (final m in mistakes) m.encode()]);
+    p.setStringList('reviewDone', [
+      for (final e in reviewDone.entries) '${e.key}|${e.value}',
+    ]);
+    _regenFrom == null
+        ? p.remove('regenFrom')
+        : p.setInt('regenFrom', _regenFrom!.millisecondsSinceEpoch);
+    resetAt == null ? p.remove('resetAt') : p.setString('resetAt', resetAt!);
+    p.setString('deviceId', deviceId);
+    p.setString('activity', jsonEncode(activityToJson(activity)));
+    p.setBool('onboarded', onboarded);
+    p.setBool('teacherMode', teacherMode);
+    p.setBool('isTeacher', isTeacher);
+  }
+
+  static String _newDeviceId() {
+    const abc = 'abcdefghijkmnpqrstuvwxyz23456789';
+    final r = Random.secure();
+    return List.generate(8, (_) => abc[r.nextInt(abc.length)]).join();
+  }
+
+  void _changed() {
+    _save();
+    notifyListeners();
+  }
+
+  Future<void> reset() async {
+    streak = 0;
+    lastStudyDay = null;
+    lessonScores.clear();
+    lessonLevels.clear();
+    xp = 0;
+    hearts = maxHearts;
+    _regenFrom = null;
+    mistakes.clear();
+    reviewDone.clear();
+    activity = {};
+    resetAt = _clock().toUtc().toIso8601String();
+    _changed();
+  }
+
+  // ---------------------------------------------------------------- hesab sinxronu
+
+  /// Sinxronlanan hissə (`data/account/progress_sync.dart`-dakı format).
+  Map<String, Object?> exportProgress() => {
+    'v': 1,
+    'resetAt': ?resetAt,
+    'lessonScores': {for (final e in lessonScores.entries) '${e.key}': e.value},
+    'lessonLevels': {for (final e in lessonLevels.entries) '${e.key}': e.value},
+    'xp': xp,
+    'streak': streak,
+    'lastStudyDay': ?lastStudyDay,
+    'reviewDone': {...reviewDone},
+    'mistakes': [
+      for (final m in mistakes) {'l': m.lesson, 'e': m.exId, 'w': m.words},
+    ],
+    'activity': activityToJson(activity),
+  };
+
+  /// Serverdən gələn (artıq birləşdirilmiş) irəliləyişi tətbiq edir. Ürəklər toxunulmur.
+  void importProgress(Map<String, Object?> p) {
+    Map<String, Object?> map(Object? v) =>
+        v is Map ? v.cast<String, Object?>() : const {};
+    Map<int, int> ints(Object? v) => {
+      for (final e in map(v).entries)
+        if (int.tryParse(e.key) case final k? when e.value is int)
+          k: e.value as int,
+    };
+    lessonScores
+      ..clear()
+      ..addAll(ints(p['lessonScores']));
+    lessonLevels
+      ..clear()
+      ..addAll({
+        for (final e in ints(p['lessonLevels']).entries)
+          e.key: e.value.clamp(1, Lesson.levelCount),
+      });
+    for (final n in lessonScores.keys) {
+      lessonLevels.putIfAbsent(n, () => 1);
+    }
+    xp = p['xp'] is int ? p['xp'] as int : 0;
+    streak = p['streak'] is int ? p['streak'] as int : 0;
+    lastStudyDay = p['lastStudyDay'] is String
+        ? p['lastStudyDay'] as String
+        : null;
+    resetAt = p['resetAt'] is String ? p['resetAt'] as String : null;
+    reviewDone
+      ..clear()
+      ..addAll({
+        for (final e in map(p['reviewDone']).entries)
+          if (e.value is String) e.key: e.value as String,
+      });
+    mistakes
+      ..clear()
+      ..addAll([
+        if (p['mistakes'] is List)
+          for (final m in p['mistakes'] as List)
+            if (m is Map && m['l'] is int && m['e'] is String)
+              Mistake(m['l'] as int, m['e'] as String, [
+                if (m['w'] is List)
+                  for (final w in m['w'] as List)
+                    if (w is String) w,
+              ]),
+      ]);
+    activity = parseActivity(p['activity']);
+    _checkStreak();
+    _changed();
+  }
+
+  // ---------------------------------------------------------------- fəaliyyət
+
+  /// Gün → fəaliyyət (bütün cihazlar toplanıb).
+  Map<String, DayActivity> get dailyActivity => sumByDay(activity);
+
+  DayActivity get todayActivity => dailyActivity[_today] ?? DayActivity.zero;
+
+  /// Bu cihazın bugünkü sətrini dəyişir (saxlamır — çağıran `_changed` edir).
+  void _bump(DayActivity Function(DayActivity) f) {
+    final days = activity.putIfAbsent(deviceId, () => {});
+    days[_today] = f(days[_today] ?? DayActivity.zero);
+    activity = pruneActivity(activity);
+  }
+
+  /// Bir sual cavablandı. [review] — təkrar / səhvləri düzəlt / Quran məşqi;
+  /// [took] — sualın göstərilməsindən cavaba qədər (2 dəqiqədən çoxu sayılmır).
+  void recordAnswer({
+    required bool right,
+    required bool review,
+    Duration took = Duration.zero,
+  }) {
+    final sec = took.inSeconds.clamp(0, 120);
+    _bump(
+      (d) => review
+          ? d.copyWith(
+              reviewAnswered: d.reviewAnswered + 1,
+              reviewCorrect: d.reviewCorrect + (right ? 1 : 0),
+              seconds: d.seconds + sec,
+            )
+          : d.copyWith(
+              answered: d.answered + 1,
+              correct: d.correct + (right ? 1 : 0),
+              seconds: d.seconds + sec,
+            ),
+    );
+    _changed();
+  }
+
+  // ---------------------------------------------------------------- ardıcıllıq
+
+  static String _day(DateTime d) =>
+      '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+
+  String get _today => _day(_clock());
+  String get _yesterday => _day(_clock().subtract(const Duration(days: 1)));
+
+  bool get studiedToday => lastStudyDay == _today;
+
+  /// Dünən də, bu gün də oxunmayıbsa, seriya qırılıb.
+  void _checkStreak() {
+    if (lastStudyDay != null &&
+        lastStudyDay != _today &&
+        lastStudyDay != _yesterday) {
+      streak = 0;
+    }
+  }
+
+  /// Gün ərzində ilk dərs/təkrar seriyanı artırır.
+  void _markStudied() {
+    _checkStreak();
+    if (studiedToday) return;
+    streak = lastStudyDay == _yesterday ? streak + 1 : 1;
+    lastStudyDay = _today;
+  }
+
+  // ---------------------------------------------------------------- ürəklər
+
+  /// Keçən vaxta görə ürəkləri bərpa edir. Dəyişiklik olubsa true qaytarır.
+  bool _regen() {
+    if (hearts >= maxHearts) {
+      final had = _regenFrom != null;
+      _regenFrom = null;
+      return had;
+    }
+    final now = _clock();
+    final from = _regenFrom ??= now;
+    final n = now.difference(from).inSeconds ~/ heartRegen.inSeconds;
+    if (n <= 0) return false;
+    hearts = (hearts + n).clamp(0, maxHearts);
+    _regenFrom = hearts >= maxHearts ? null : from.add(heartRegen * n);
+    return true;
+  }
+
+  /// Növbəti ürəyə qalan vaxt (ürəklər doludursa null).
+  Duration? get nextHeartIn {
+    _regen();
+    final from = _regenFrom;
+    if (from == null) return null;
+    final left = heartRegen - _clock().difference(from);
+    return left.isNegative ? Duration.zero : left;
+  }
+
+  bool get outOfHearts {
+    _regen();
+    return playful && !teacherMode && hearts <= 0;
+  }
+
+  void loseHeart() {
+    if (teacherMode) return;
+    _regen();
+    if (hearts <= 0) return;
+    if (hearts >= maxHearts) _regenFrom = _clock();
+    hearts--;
+    _changed();
+  }
+
+  void gainHeart() {
+    _regen();
+    if (hearts >= maxHearts) return;
+    hearts++;
+    if (hearts >= maxHearts) _regenFrom = null;
+    _changed();
+  }
+
+  // ---------------------------------------------------------------- səhvlər
+
+  List<Mistake> mistakesFor(int lesson) => [
+    for (final m in mistakes)
+      if (m.lesson == lesson) m,
+  ];
+
+  /// Səhvi olan dərslər (artan sıra ilə).
+  List<int> get lessonsWithMistakes =>
+      ({for (final m in mistakes) m.lesson}.toList()..sort());
+
+  /// Dərsdə səhv edilən sözlər (təkrarsız, səhv sırası ilə).
+  List<String> mistakeWords(int lesson) =>
+      {for (final m in mistakesFor(lesson)) ...m.words}.toList();
+
+  /// Dərsdə təmrin səhv edildi. Eyni təmrin təkrar səhv olsa, sözlər birləşir.
+  void addMistake(int lesson, String exId, List<String> words) {
+    final i = mistakes.indexWhere((m) => m.lesson == lesson && m.exId == exId);
+    if (i >= 0) {
+      final old = mistakes.removeAt(i);
+      words = {...old.words, ...words}.toList();
+    }
+    mistakes.add(Mistake(lesson, exId, words));
+    _changed();
+  }
+
+  /// Dərsin özündə düzgün cavab verildi — səhv silinir (ürək verilmir).
+  bool hasMistake(int lesson, String exId) =>
+      mistakes.any((m) => m.lesson == lesson && m.exId == exId);
+
+  void clearMistake(int lesson, String exId) {
+    final before = mistakes.length;
+    mistakes.removeWhere((m) => m.lesson == lesson && m.exId == exId);
+    if (mistakes.length != before) _changed();
+  }
+
+  /// "Səhvləri düzəlt" məşqində düzgün cavab: səhv silinir, +2 XP,
+  /// oyunvari rejimdə itirilən ürək qaytarılır. Ürək verildisə true.
+  bool fixMistake(int lesson, String exId) {
+    mistakes.removeWhere((m) => m.lesson == lesson && m.exId == exId);
+    xp += 2;
+    _bump((d) => d.copyWith(fixed: d.fixed + 1));
+    _markStudied();
+    _regen();
+    final gotHeart = playful && hearts < maxHearts;
+    if (gotHeart) {
+      hearts++;
+      if (hearts >= maxHearts) _regenFrom = null;
+    }
+    _changed();
+    return gotHeart;
+  }
+
+  // ---------------------------------------------------------------- dərslər
+
+  void setPlayful(bool v) {
+    playful = v;
+    _changed();
+  }
+
+  void setTeacherMode(bool v) {
+    teacherMode = v;
+    if (v) isTeacher = true;
+    _changed();
+  }
+
+  void markTeacher() {
+    if (isTeacher) return;
+    isTeacher = true;
+    _changed();
+  }
+
+  void finishOnboarding() {
+    onboarded = true;
+    _changed();
+  }
+
+  bool isDone(int lesson) => lessonScores.containsKey(lesson);
+
+  /// Ən azı bir dərs bitibmi (təkrar bölməsi açılır).
+  bool get anyDone => lessonScores.isNotEmpty;
+
+  /// Bitmiş dərslər (artan sıra ilə).
+  List<Lesson> get doneLessons => [
+    for (final l in course)
+      if (isDone(l.n)) l,
+  ];
+
+  /// Növbəti keçiləcək dərs (hamısı bitibsə null).
+  Lesson? get nextLesson =>
+      course.where((l) => statusOf(l.n) == LessonStatus.current).firstOrNull;
+
+  List<Vocab> get learned => [for (final l in doneLessons) ...l.vocab];
+
+  int get learnedQuranOccurrences =>
+      learned.fold(0, (s, v) => s + v.quranCount);
+
+  double get coverage => learnedQuranOccurrences / quranTotalWords;
+
+  /// Bitmiş dərs → done; məzmunu hazır olan və əvvəlki bitmiş → current;
+  /// müəllim baxışında məzmunu hazır olan qalan dərslər → open.
+  LessonStatus statusOf(int n) {
+    if (isDone(n)) return LessonStatus.done;
+    if (lessonByN(n) == null) return LessonStatus.locked;
+    if (n == 1 || isDone(n - 1)) return LessonStatus.current;
+    return teacherMode ? LessonStatus.open : LessonStatus.locked;
+  }
+
+  /// Keçilmiş səviyyə sayı (0 = dərs hələ bitməyib).
+  int levelsDone(int n) => lessonLevels[n] ?? (isDone(n) ? 1 : 0);
+
+  /// Bütün səviyyələr keçilib (tac).
+  bool isMastered(int n) => levelsDone(n) >= Lesson.levelCount;
+
+  /// Növbəti keçiləcək səviyyə (1..3); hamısı keçilibsə null.
+  int? nextLevel(int n) {
+    final d = levelsDone(n);
+    return d >= Lesson.levelCount ? null : d + 1;
+  }
+
+  /// [level] səviyyəsi bitdi. 1-ci səviyyə dərsi bitmiş sayır (nəticə
+  /// [lessonScores]-ə yazılır və növbəti dərs açılır); 2–3 yalnız səviyyəni artırır.
+  void completeLesson(int n, int score, {int earnedXp = 0, int level = 1}) {
+    xp += earnedXp;
+    if (level == 1 || !isDone(n)) {
+      final old = lessonScores[n];
+      lessonScores[n] = old != null && old > score ? old : score;
+    }
+    final lv = level.clamp(1, Lesson.levelCount);
+    if (levelsDone(n) < lv) lessonLevels[n] = lv;
+    _bump((d) => d.copyWith(lessons: d.lessons + 1));
+    _markStudied();
+    _changed();
+  }
+
+  bool reviewDoneToday(String part) => reviewDone[part] == _today;
+
+  /// Təkrar hissəsi bitdi: +5 XP + hər düz cavaba 1 XP; 70%+ olsa +1 ürək.
+  ({int xp, bool heart}) completeReviewPart(
+    String part,
+    int correct,
+    int total,
+  ) {
+    final earned = 5 + correct;
+    xp += earned;
+    _bump((d) => d.copyWith(reviews: d.reviews + 1));
+    _markStudied();
+    reviewDone[part] = _today;
+    _regen();
+    final gotHeart = playful && correct * 10 >= total * 7 && hearts < maxHearts;
+    if (gotHeart) {
+      hearts++;
+      if (hearts >= maxHearts) _regenFrom = null;
+    }
+    _changed();
+    return (xp: earned, heart: gotHeart);
+  }
+
+  @override
+  void dispose() {
+    _ticker?.cancel();
+    super.dispose();
+  }
+}
+
+final appState = AppState();

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="cityBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#313A4A"/>
+      <stop offset="100%" stop-color="#1E242E"/>
+    </linearGradient>
+    <linearGradient id="cityMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#485364"/>
+      <stop offset="100%" stop-color="#282F3B"/>
+    </linearGradient>
+    <linearGradient id="cityFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#36404E"/>
+      <stop offset="100%" stop-color="#1E232B"/>
+    </linearGradient>
+    
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="540" r="430" fill="url(#bgGlowBlue)"/>
+  <circle cx="512" cy="640" r="300" fill="url(#bgGlowGold)" opacity="0.78"/>
+
+  <!-- Calm twilight crescent & stars -->
+  <g>
+    <path d="M 736 226 A 36 36 0 1 0 762 282 A 28 28 0 1 1 736 226 Z" fill="#FCE4A6" opacity="0.88"/>
+    <polygon points="274.0,253.0 276.6,261.4 285.0,264.0 276.6,266.6 274.0,275.0 271.4,266.6 263.0,264.0 271.4,261.4" fill="#FCE4A6" opacity="0.78"/>
+    <polygon points="424.0,215.0 426.2,221.8 433.0,224.0 426.2,226.2 424.0,233.0 421.8,226.2 415.0,224.0 421.8,221.8" fill="#87D4E8" opacity="0.68"/>
+    <polygon points="618.0,246.0 620.4,253.6 628.0,256.0 620.4,258.4 618.0,266.0 615.6,258.4 608.0,256.0 615.6,253.6" fill="#FCE4A6" opacity="0.72"/>
+    <circle cx="352" cy="306" r="3" fill="#D8ECFF" opacity="0.55"/>
+    <circle cx="524" cy="212" r="3" fill="#FCE4A6" opacity="0.55"/>
+  </g>
+
+  <!-- Soft warm city glow rising behind skyline -->
+  <ellipse cx="512" cy="706" rx="344" ry="120" fill="#D6B46A" opacity="0.22" filter="url(#bigBlur)"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Back skyline silhouettes -->
+    <rect x="236" y="424" width="84" height="332" rx="8" fill="url(#cityBack)"/>
+    <rect x="408" y="346" width="112" height="410" rx="10" fill="url(#cityBack)"/>
+    <rect x="656" y="394" width="92" height="362" rx="8" fill="url(#cityBack)"/>
+
+    <!-- Slender distant minaret -->
+    <rect x="524" y="328" width="24" height="428" fill="#3B4554"/>
+    <path d="M 520 328 Q 536 292 552 328 Z" fill="#D6B46A"/>
+    <line x1="536" y1="296" x2="536" y2="278" stroke="#FCE4A6" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Mid architectural layer with small emerald & gold domes -->
+    <rect x="184" y="486" width="116" height="270" rx="8" fill="url(#cityMid)"/>
+    <rect x="298" y="438" width="120" height="318" rx="8" fill="url(#cityMid)"/>
+    <path d="M 318 438 Q 358 372 398 438 Z" fill="url(#emeraldMain)"/>
+    <line x1="358" y1="398" x2="358" y2="380" stroke="#FCE4A6" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="554" y="408" width="136" height="348" rx="8" fill="url(#cityMid)"/>
+    <path d="M 584 408 Q 622 348 660 408 Z" fill="url(#goldWarm)"/>
+    <line x1="622" y1="370" x2="622" y2="352" stroke="#FFF2CC" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="710" y="480" width="114" height="276" rx="8" fill="url(#cityMid)"/>
+
+    <!-- Glowing golden windows on mid layer -->
+    <rect x="230" y="514" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="254" y="514" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="206" y="552" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="230" y="552" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="254" y="552" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="206" y="590" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="230" y="590" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="254" y="590" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="206" y="628" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="230" y="628" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="206" y="666" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="254" y="666" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="346" y="464" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="372" y="464" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="320" y="502" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="346" y="502" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="372" y="502" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="320" y="540" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="346" y="540" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="372" y="540" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="320" y="578" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="346" y="578" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="320" y="616" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="372" y="616" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="346" y="654" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="372" y="654" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="598" y="434" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="624" y="434" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="650" y="434" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="572" y="472" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="598" y="472" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="624" y="472" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="650" y="472" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="572" y="510" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="598" y="510" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="624" y="510" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="572" y="548" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="598" y="548" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="650" y="548" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="572" y="586" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="624" y="586" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="650" y="586" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="598" y="624" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="624" y="624" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="650" y="624" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="572" y="662" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="598" y="662" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="624" y="662" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="650" y="662" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="754" y="504" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="778" y="504" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="730" y="542" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="754" y="542" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="778" y="542" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="730" y="580" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="754" y="580" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="778" y="580" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="730" y="618" width="12" height="18" rx="3" fill="#DFB459" opacity="0.9"/><rect x="754" y="618" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="730" y="656" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/><rect x="778" y="656" width="12" height="18" rx="3" fill="#FCE4A6" opacity="0.9"/>
+
+    <!-- Front center arched civic building -->
+    <rect x="410" y="546" width="176" height="210" rx="8" fill="url(#cityFront)"/>
+    <path d="M 442 546 Q 498 468 554 546 Z" fill="url(#emeraldDark)"/>
+    <path d="M 454 546 Q 498 486 542 546 Z" fill="url(#emeraldMain)" opacity="0.65"/>
+    <line x1="498" y1="498" x2="498" y2="478" stroke="#FCE4A6" stroke-width="4" stroke-linecap="round"/>
+    <!-- Three glowing Islamic pointed arches on front building -->
+    <path d="M 432 756 L 432 678 Q 446 654 460 678 L 460 756 Z" fill="#FCE4A6" opacity="0.82"/>
+    <path d="M 480 756 L 480 662 Q 498 632 516 662 L 516 756 Z" fill="#FFF2CC" opacity="0.92"/>
+    <path d="M 536 756 L 536 678 Q 550 654 564 678 L 564 756 Z" fill="#FCE4A6" opacity="0.82"/>
+    <rect x="410" y="592" width="176" height="7" fill="#D6B46A" opacity="0.75"/>
+
+    <!-- Clean horizon base bar -->
+    <rect x="160" y="754" width="704" height="18" rx="9" fill="#2A313D"/>
+    <line x1="184" y1="756" x2="840" y2="756" stroke="#D6B46A" stroke-width="3" opacity="0.45"/>
+  </g>
+
+</svg>

@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"$HOME/development/flutter/bin:$PATH\" && flutter analyze*)",
+      "Bash(export PATH=\"$HOME/development/flutter/bin:$PATH\" && flutter test*)",
+      "Bash(export PATH=\"$HOME/development/flutter/bin:$PATH\" && flutter pub get*)",
+      "Bash(export PATH=\"$HOME/development/flutter/bin:$PATH\" && flutter build ios --simulator*)",
+      "Bash(xcrun simctl list *)",
+      "mcp__Claude_Code_iOS_Simulator__control",
+      "mcp__Claude_Code_iOS_Simulator__build",
+      "mcp__ccd_session__mark_chapter"
+    ]
+  },
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "zsh \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/stop-daemons.sh\"",
+            "timeout": 60,
+            "statusMessage": "Build daemon-ları söndürülür"
+          }
+        ]
+      }
+    ]
+  }
+}

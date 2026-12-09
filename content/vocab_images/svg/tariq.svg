@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  
+    <linearGradient id="tariqLawn" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#275B3F"/>
+      <stop offset="55%" stop-color="#3C875C"/>
+      <stop offset="100%" stop-color="#265A3D"/>
+    </linearGradient>
+    <linearGradient id="stoneLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A8B1BE"/>
+      <stop offset="100%" stop-color="#6B7482"/>
+    </linearGradient>
+    <linearGradient id="stoneWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8B99B"/>
+      <stop offset="100%" stop-color="#8A7C62"/>
+    </linearGradient>
+    
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="520" r="420" fill="url(#bgGlowGreen)"/>
+  <circle cx="512" cy="390" r="240" fill="url(#bgGlowGold)" opacity="0.72"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Soft golden twilight mist at the vanishing end of the garden path -->
+    <ellipse cx="512" cy="436" rx="188" ry="126" fill="#FCE4A6" opacity="0.22" filter="url(#bigBlur)"/>
+
+    <!-- Sculpted curved garden lawn base -->
+    <path d="M 164 646 Q 272 478 512 468 Q 752 478 860 646 Q 828 776 680 822 Q 512 858 344 822 Q 196 776 164 646 Z" fill="url(#tariqLawn)"/>
+
+    <!-- Soft earthy footpath bed winding smoothly toward the horizon -->
+    <path d="M 484 468 Q 512 464 540 468 C 562 552 634 662 678 824 Q 512 856 346 824 C 390 662 462 552 484 468 Z" fill="#3B352D"/>
+    <!-- Lush grass border edging -->
+    <path d="M 484 468 C 462 552 390 662 346 824" fill="none" stroke="#6FCF97" stroke-width="7" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 540 468 C 562 552 634 662 678 824" fill="none" stroke="#6FCF97" stroke-width="7" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Individual rustic stepping stones -->
+    <ellipse cx="466" cy="792" rx="56" ry="26" transform="rotate(-6 466 792)" fill="#182B20" opacity="0.48"/><ellipse cx="466" cy="788" rx="56" ry="26" transform="rotate(-6 466 788)" fill="url(#stoneLight)"/><ellipse cx="455.9" cy="781.8" rx="25.2" ry="8.3" transform="rotate(-6 466 788)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="574" cy="786" rx="52" ry="24" transform="rotate(5 574 786)" fill="#182B20" opacity="0.48"/><ellipse cx="574" cy="782" rx="52" ry="24" transform="rotate(5 574 782)" fill="url(#stoneWarm)"/><ellipse cx="564.6" cy="776.2" rx="23.4" ry="7.7" transform="rotate(5 574 782)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="514" cy="738" rx="62" ry="25" transform="rotate(-2 514 738)" fill="#182B20" opacity="0.48"/><ellipse cx="514" cy="734" rx="62" ry="25" transform="rotate(-2 514 734)" fill="url(#stoneLight)"/><ellipse cx="502.8" cy="728.0" rx="27.9" ry="8.0" transform="rotate(-2 514 734)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="444" cy="696" rx="46" ry="20" transform="rotate(-8 444 696)" fill="#182B20" opacity="0.48"/><ellipse cx="444" cy="692" rx="46" ry="20" transform="rotate(-8 444 692)" fill="url(#stoneWarm)"/><ellipse cx="435.7" cy="687.2" rx="20.7" ry="6.4" transform="rotate(-8 444 692)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="566" cy="690" rx="48" ry="20" transform="rotate(6 566 690)" fill="#182B20" opacity="0.48"/><ellipse cx="566" cy="686" rx="48" ry="20" transform="rotate(6 566 686)" fill="url(#stoneLight)"/><ellipse cx="557.4" cy="681.2" rx="21.6" ry="6.4" transform="rotate(6 566 686)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="508" cy="650" rx="52" ry="19" transform="rotate(1 508 650)" fill="#182B20" opacity="0.48"/><ellipse cx="508" cy="646" rx="52" ry="19" transform="rotate(1 508 646)" fill="url(#stoneWarm)"/><ellipse cx="498.6" cy="641.4" rx="23.4" ry="6.1" transform="rotate(1 508 646)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="468" cy="612" rx="38" ry="15" transform="rotate(-5 468 612)" fill="#182B20" opacity="0.48"/><ellipse cx="468" cy="608" rx="38" ry="15" transform="rotate(-5 468 608)" fill="url(#stoneLight)"/><ellipse cx="461.2" cy="604.4" rx="17.1" ry="4.8" transform="rotate(-5 468 608)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="554" cy="608" rx="36" ry="15" transform="rotate(5 554 608)" fill="#182B20" opacity="0.48"/><ellipse cx="554" cy="604" rx="36" ry="15" transform="rotate(5 554 604)" fill="url(#stoneLight)"/><ellipse cx="547.5" cy="600.4" rx="16.2" ry="4.8" transform="rotate(5 554 604)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="512" cy="576" rx="42" ry="14" transform="rotate(0 512 576)" fill="#182B20" opacity="0.48"/><ellipse cx="512" cy="572" rx="42" ry="14" transform="rotate(0 512 572)" fill="url(#stoneWarm)"/><ellipse cx="504.4" cy="568.6" rx="18.9" ry="4.5" transform="rotate(0 512 572)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="492" cy="546" rx="30" ry="11" transform="rotate(-3 492 546)" fill="#182B20" opacity="0.48"/><ellipse cx="492" cy="542" rx="30" ry="11" transform="rotate(-3 492 542)" fill="url(#stoneLight)"/><ellipse cx="486.6" cy="539.4" rx="13.5" ry="3.5" transform="rotate(-3 492 542)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="536" cy="540" rx="26" ry="10" transform="rotate(4 536 540)" fill="#182B20" opacity="0.48"/><ellipse cx="536" cy="536" rx="26" ry="10" transform="rotate(4 536 536)" fill="url(#stoneWarm)"/><ellipse cx="531.3" cy="533.6" rx="11.7" ry="3.2" transform="rotate(4 536 536)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="512" cy="514" rx="28" ry="9" transform="rotate(0 512 514)" fill="#182B20" opacity="0.48"/><ellipse cx="512" cy="510" rx="28" ry="9" transform="rotate(0 512 510)" fill="url(#stoneLight)"/><ellipse cx="507.0" cy="507.8" rx="12.6" ry="2.9" transform="rotate(0 512 510)" fill="#F5F3EC" opacity="0.26"/><ellipse cx="512" cy="490" rx="21" ry="7" transform="rotate(0 512 490)" fill="#182B20" opacity="0.48"/><ellipse cx="512" cy="486" rx="21" ry="7" transform="rotate(0 512 486)" fill="url(#stoneWarm)"/><ellipse cx="508.2" cy="484.3" rx="9.5" ry="2.2" transform="rotate(0 512 486)" fill="#F5F3EC" opacity="0.26"/>
+
+    <!-- Distant symmetrical cypress pair -->
+    <rect x="414.3" y="479.2" width="7.4" height="27.3" rx="3.7" fill="#4A3525"/><path d="M 418.0 344.0 C 437.3 383.5, 444.7 449.8, 432.7 483.2 Q 418.0 489.3 403.3 483.2 C 391.3 449.8, 398.7 383.5, 418.0 344.0 Z" fill="#1F4F36"/><path d="M 418.0 350.1 C 404.2 386.6, 398.7 449.8, 409.7 477.2 C 413.4 437.6, 415.2 392.6, 418.0 350.1 Z" fill="#459968" opacity="0.45"/>
+    <rect x="602.3" y="479.2" width="7.4" height="27.3" rx="3.7" fill="#4A3525"/><path d="M 606.0 344.0 C 625.3 383.5, 632.7 449.8, 620.7 483.2 Q 606.0 489.3 591.3 483.2 C 579.3 449.8, 586.7 383.5, 606.0 344.0 Z" fill="#1F4F36"/><path d="M 606.0 350.1 C 592.2 386.6, 586.7 449.8, 597.7 477.2 C 601.4 437.6, 603.2 392.6, 606.0 350.1 Z" fill="#459968" opacity="0.45"/>
+
+    <!-- Mid symmetrical cypress pair -->
+    <rect x="320.6" y="543.0" width="10.9" height="37.6" rx="5.4" fill="#4A3525"/><path d="M 326.0 340.0 C 354.6 398.8, 365.4 497.3, 347.8 547.0 Q 326.0 556.1 304.2 547.0 C 286.6 497.3, 297.4 398.8, 326.0 340.0 Z" fill="#245C3E"/><path d="M 326.0 349.0 C 305.6 403.3, 297.4 497.3, 313.8 538.0 C 319.2 479.2, 321.9 412.3, 326.0 349.0 Z" fill="#4FA874" opacity="0.45"/>
+    <rect x="692.6" y="543.0" width="10.9" height="37.6" rx="5.4" fill="#4A3525"/><path d="M 698.0 340.0 C 726.6 398.8, 737.4 497.3, 719.8 547.0 Q 698.0 556.1 676.2 547.0 C 658.6 497.3, 669.4 398.8, 698.0 340.0 Z" fill="#245C3E"/><path d="M 698.0 349.0 C 677.6 403.3, 669.4 497.3, 685.8 538.0 C 691.2 479.2, 693.9 412.3, 698.0 349.0 Z" fill="#4FA874" opacity="0.45"/>
+
+    <!-- Foreground framing symmetrical cypress pair -->
+    <rect x="214.6" y="642.5" width="14.7" height="48.6" rx="7.4" fill="#4A3525"/><path d="M 222.0 368.0 C 260.6 447.0, 275.4 579.6, 251.4 646.5 Q 222.0 658.6 192.6 646.5 C 168.6 579.6, 183.4 447.0, 222.0 368.0 Z" fill="#1C4830"/><path d="M 222.0 380.2 C 194.4 453.1, 183.4 579.6, 205.4 634.3 C 212.8 555.3, 216.5 465.3, 222.0 380.2 Z" fill="#469B6A" opacity="0.45"/>
+    <rect x="794.6" y="642.5" width="14.7" height="48.6" rx="7.4" fill="#4A3525"/><path d="M 802.0 368.0 C 840.6 447.0, 855.4 579.6, 831.4 646.5 Q 802.0 658.6 772.6 646.5 C 748.6 579.6, 763.4 447.0, 802.0 368.0 Z" fill="#1C4830"/><path d="M 802.0 380.2 C 774.4 453.1, 763.4 579.6, 785.4 634.3 C 792.8 555.3, 796.5 465.3, 802.0 380.2 Z" fill="#469B6A" opacity="0.45"/>
+
+    <!-- Low rounded garden hedges along the base of the trees -->
+    <ellipse cx="288" cy="692" rx="64" ry="34" fill="#3C9662"/>
+    <ellipse cx="736" cy="692" rx="64" ry="34" fill="#3C9662"/>
+    <circle cx="272" cy="680" r="8" fill="#FCE4A6"/>
+    <circle cx="312" cy="696" r="7" fill="#FCE4A6"/>
+    <circle cx="752" cy="680" r="8" fill="#FCE4A6"/>
+    <circle cx="714" cy="696" r="7" fill="#FCE4A6"/>
+  </g>
+
+</svg>

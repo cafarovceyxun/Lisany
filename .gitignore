@@ -1,0 +1,59 @@
+# Kök .gitignore. Flutter-ə xas olanlar app/.gitignore, app/android/.gitignore,
+# app/ios/.gitignore fayllarındadır (flutter create yaradıb).
+
+# ---- Sirlər / lokal konfiqurasiya (HEÇ VAXT commit etmə) ----
+*.env
+.env*
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+key.properties
+keystore.properties
+local.properties
+google-services.json
+GoogleService-Info.plist
+.claude/settings.local.json
+
+# ---- Böyük, yenidən yaradıla bilən məzmun ----
+# Qari səsləri (~3.8 GB): content/tools/fetch_audio.py ilə yenidən çəkilir.
+# Paylama Cloudflare R2 ilə gedir (plan, bölmə 1). App-ın lazım olan hissəsi app/assets/audio-dadır.
+content/audio/
+# TTS səs sınaqları və app-a düşməyən köhnə Google Cloud səsi (diskdə qalır, repoya lazım deyil).
+# tts_cloud_b2/ və tts_gemini/ izlənir: app/assets/audio-dakı fayllarla eynidir, git onları bir dəfə saxlayır.
+content/tts_samples/
+content/tts_cloud/
+
+# ---- Müəllif hüquqlu mənbələr ----
+# Elşən Şəkərovun qrammatika PDF-ləri: işləmək üçün kökdə durur, amma repo açıq olacaq — paylaşmırıq.
+/*.pdf
+# Müheymin hədis tərcüməsi (Mürşüd Yusifoğlu, 7 cild) — nəşr olunmuş kitabdır, app-da hələ işlənmir.
+# Diskdə qalır (content/tools/pull_supabase.py ilə yenidən çəkilir), açıq repoya qoyulmur.
+content/raw/hadith*.json
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+
+# ---- Redaktor / IDE ----
+.idea/
+*.iml
+.vscode/
+
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# ---- Loglar / artefaktlar ----
+*.log
+dist/
+*.apk
+*.aab
+*.ipa
+
+# Admin panelinin lokal konfiqurasiyası (backend ünvanı + publishable açar)
+admin/config.js

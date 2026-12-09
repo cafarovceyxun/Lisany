@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="510" r="420" fill="url(#bgGlowGold)"/>
+  <circle cx="512" cy="460" r="240" fill="#F2D794" opacity="0.24" filter="url(#bigBlur)"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Ground shadow -->
+    <ellipse cx="512" cy="816" rx="330" ry="32" fill="#090B0E" opacity="0.65" filter="url(#bigBlur)"/>
+
+    <!-- Open arched wooden lid propped back -->
+    <path d="M 244 480 L 244 358 Q 244 260 512 260 Q 780 260 780 358 L 780 480 Z" fill="#463120"/>
+    <!-- Outer lid arch rim -->
+    <path d="M 244 358 Q 244 260 512 260 Q 780 260 780 358 L 758 366 Q 758 292 512 292 Q 266 292 266 366 Z" fill="url(#goldMain)"/>
+    <!-- Lid inner wood planks & golden bands -->
+    <path d="M 266 366 Q 266 292 512 292 Q 758 292 758 366 L 758 478 L 266 478 Z" fill="#322317"/>
+    <rect x="336" y="298" width="26" height="178" fill="url(#goldDark)" opacity="0.75"/>
+    <rect x="662" y="298" width="26" height="178" fill="url(#goldDark)" opacity="0.75"/>
+
+    <!-- Radiant golden treasure glow rising from chest interior -->
+    <ellipse cx="512" cy="486" rx="224" ry="88" fill="#FCE4A6" opacity="0.34" filter="url(#bigBlur)"/>
+
+    <!-- Overflowing mound of gleaming golden coins (ZERO currency symbols/text) -->
+    <path d="M 268 548 Q 376 426 512 426 Q 648 426 756 548 Z" fill="url(#goldMain)"/>
+    <ellipse cx="360" cy="514" rx="34" ry="14.3" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="360" cy="514" rx="19.7" ry="8.2" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="416" cy="496" rx="36" ry="15.1" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="416" cy="496" rx="20.9" ry="8.6" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="476" cy="486" rx="38" ry="16.0" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="476" cy="486" rx="22.0" ry="9.1" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="540" cy="486" rx="38" ry="16.0" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="540" cy="486" rx="22.0" ry="9.1" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="602" cy="496" rx="36" ry="15.1" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="602" cy="496" rx="20.9" ry="8.6" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="656" cy="514" rx="34" ry="14.3" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="656" cy="514" rx="19.7" ry="8.2" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="392" cy="534" rx="34" ry="14.3" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="392" cy="534" rx="19.7" ry="8.2" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="452" cy="524" rx="36" ry="15.1" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="452" cy="524" rx="20.9" ry="8.6" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="512" cy="520" rx="38" ry="16.0" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="512" cy="520" rx="22.0" ry="9.1" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="572" cy="524" rx="36" ry="15.1" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="572" cy="524" rx="20.9" ry="8.6" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="630" cy="534" rx="34" ry="14.3" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="630" cy="534" rx="19.7" ry="8.2" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="332" cy="544" rx="30" ry="12.6" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="332" cy="544" rx="17.4" ry="7.2" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+    <ellipse cx="684" cy="544" rx="30" ry="12.6" fill="url(#goldWarm)" stroke="#A67C2E" stroke-width="2.5"/><ellipse cx="684" cy="544" rx="17.4" ry="7.2" fill="none" stroke="#FFF2CC" stroke-width="1.8" opacity="0.6"/>
+
+    <!-- Sparkling faceted emerald gems nestled in the gold -->
+    <g>
+      <polygon points="434,432 468,468 434,504 400,468" fill="url(#emeraldMain)"/>
+      <polygon points="434,432 468,468 434,468" fill="#C4FAD8" opacity="0.65"/>
+      <polygon points="434,504 400,468 434,468" fill="#2A7046" opacity="0.45"/>
+
+      <polygon points="564,420 604,462 564,504 524,462" fill="url(#emeraldMain)"/>
+      <polygon points="564,420 604,462 564,462" fill="#C4FAD8" opacity="0.65"/>
+      <polygon points="564,504 524,462 564,462" fill="#2A7046" opacity="0.45"/>
+
+      <polygon points="502,456 528,484 502,512 476,484" fill="url(#emeraldMain)"/>
+      <polygon points="502,456 528,484 502,484" fill="#D5FCE4" opacity="0.6"/>
+    </g>
+
+    <!-- Front wooden treasure chest body -->
+    <rect x="228" y="544" width="568" height="254" rx="20" fill="url(#woodWarm)"/>
+    <!-- Horizontal plank grooves -->
+    <line x1="244" y1="628" x2="780" y2="628" stroke="#3D2A1C" stroke-width="6"/>
+    <line x1="244" y1="712" x2="780" y2="712" stroke="#3D2A1C" stroke-width="6"/>
+    <!-- Shaded bottom of chest -->
+    <rect x="228" y="712" width="568" height="86" rx="16" fill="#382618" opacity="0.48"/>
+
+    <!-- Ornate golden straps & corner brackets -->
+    <rect x="228" y="544" width="568" height="32" rx="10" fill="url(#goldWarm)"/>
+    <rect x="228" y="766" width="568" height="32" rx="10" fill="url(#goldMain)"/>
+    <rect x="228" y="544" width="38" height="254" rx="10" fill="url(#goldMain)"/>
+    <rect x="758" y="544" width="38" height="254" rx="10" fill="url(#goldMain)"/>
+    <rect x="330" y="544" width="34" height="254" fill="url(#goldWarm)"/>
+    <rect x="660" y="544" width="34" height="254" fill="url(#goldWarm)"/>
+
+    <!-- Center ornate golden lock plate with emerald inlay -->
+    <path d="M 464 544 L 560 544 L 560 634 Q 560 668 512 680 Q 464 668 464 634 Z" fill="url(#goldWarm)" stroke="#7E5E24" stroke-width="4"/>
+    <polygon points="512,584 532,612 512,640 492,612" fill="url(#emeraldMain)"/>
+    <polygon points="512,584 532,612 512,612" fill="#C4FAD8" opacity="0.6"/>
+
+    <!-- A few spilled golden coins & emerald gem on the ground -->
+    <ellipse cx="222" cy="806" rx="34" ry="12" fill="url(#goldWarm)"/>
+    <ellipse cx="264" cy="816" rx="30" ry="11" fill="url(#goldMain)"/>
+    <ellipse cx="792" cy="810" rx="34" ry="12" fill="url(#goldWarm)"/>
+    <polygon points="752,794 772,812 752,824 732,812" fill="url(#emeraldMain)"/>
+  </g>
+
+  <polygon points="354.0,320.0 359.8,338.2 378.0,344.0 359.8,349.8 354.0,368.0 348.2,349.8 330.0,344.0 348.2,338.2" fill="#FFF2CC" opacity="0.9"/>
+  <polygon points="512.0,186.0 518.7,207.3 540.0,214.0 518.7,220.7 512.0,242.0 505.3,220.7 484.0,214.0 505.3,207.3" fill="#FCE4A6" opacity="0.92"/>
+  <polygon points="674.0,314.0 679.3,330.7 696.0,336.0 679.3,341.3 674.0,358.0 668.7,341.3 652.0,336.0 668.7,330.7" fill="#9BE7BA" opacity="0.85"/>
+  <polygon points="240.0,428.0 243.8,440.2 256.0,444.0 243.8,447.8 240.0,460.0 236.2,447.8 224.0,444.0 236.2,440.2" fill="#FCE4A6" opacity="0.72"/>
+  <polygon points="792.0,416.0 796.3,429.7 810.0,434.0 796.3,438.3 792.0,452.0 787.7,438.3 774.0,434.0 787.7,429.7" fill="#FFF2CC" opacity="0.75"/>
+
+</svg>

@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <radialGradient id="bgGlowGold" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#D6B46A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#6FCF97" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#6FCF97" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowBlue" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5BA8C9" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#5BA8C9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRed" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E5737A" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#E5737A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D794"/>
+      <stop offset="50%" stop-color="#D6B46A"/>
+      <stop offset="100%" stop-color="#9E7E3C"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="55%" stop-color="#DFB863"/>
+      <stop offset="100%" stop-color="#B08434"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89E4A"/>
+      <stop offset="100%" stop-color="#7E5E24"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE7BA"/>
+      <stop offset="50%" stop-color="#6FCF97"/>
+      <stop offset="100%" stop-color="#3C9662"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52B57B"/>
+      <stop offset="100%" stop-color="#286642"/>
+    </linearGradient>
+
+    <linearGradient id="tealMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87D4E8"/>
+      <stop offset="50%" stop-color="#4FA3BC"/>
+      <stop offset="100%" stop-color="#29637A"/>
+    </linearGradient>
+    <linearGradient id="coralMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6A2A7"/>
+      <stop offset="50%" stop-color="#E5737A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
+    </linearGradient>
+    <linearGradient id="amberFire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE699"/>
+      <stop offset="45%" stop-color="#F2994A"/>
+      <stop offset="100%" stop-color="#C94A38"/>
+    </linearGradient>
+    <linearGradient id="creamSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="60%" stop-color="#DFDDD2"/>
+      <stop offset="100%" stop-color="#B7B4A8"/>
+    </linearGradient>
+
+    <linearGradient id="slateLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F9AA9"/>
+      <stop offset="100%" stop-color="#5B6370"/>
+    </linearGradient>
+    <linearGradient id="slateMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6673"/>
+      <stop offset="100%" stop-color="#3A404A"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B414A"/>
+      <stop offset="100%" stop-color="#22262C"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C6B4D"/>
+      <stop offset="100%" stop-color="#573F2B"/>
+    </linearGradient>
+    <linearGradient id="skinNeutral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA9A"/>
+      <stop offset="100%" stop-color="#C99674"/>
+    </linearGradient>
+    <linearGradient id="skinNeutralAlt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A786"/>
+      <stop offset="100%" stop-color="#B48160"/>
+    </linearGradient>
+
+    <!-- SVG 1.1 Inkscape-safe filters (NEVER use feDropShadow!) -->
+    <filter id="subtleShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feOffset in="blur" dx="0" dy="12" result="offsetBlur"/>
+      <feComponentTransfer in="offsetBlur" result="shadow">
+        <feFuncA type="linear" slope="0.42"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#16181B"/>
+
+  <circle cx="512" cy="480" r="410" fill="url(#bgGlowGold)"/>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Velvet cushion shadow -->
+    <ellipse cx="512" cy="798" rx="320" ry="38" fill="#0A0B0D" opacity="0.6" filter="url(#bigBlur)"/>
+
+    <!-- Corner golden tassels on velvet cushion -->
+    <circle cx="192" cy="738" r="24" fill="url(#goldMain)"/>
+    <path d="M 184 756 L 166 806 Q 192 818 214 806 L 200 756 Z" fill="url(#goldWarm)"/>
+    <circle cx="832" cy="738" r="24" fill="url(#goldMain)"/>
+    <path d="M 824 756 L 810 806 Q 832 818 858 806 L 840 756 Z" fill="url(#goldWarm)"/>
+
+    <!-- Plush dark slate velvet cushion -->
+    <path d="M 208 660 Q 512 612 816 660 Q 848 706 816 762 Q 512 812 208 762 Q 176 706 208 660 Z" fill="url(#slateDark)"/>
+    <!-- Cushion top pillow highlight -->
+    <path d="M 224 664 Q 512 624 800 664 Q 776 716 512 728 Q 248 716 224 664 Z" fill="url(#slateMid)" opacity="0.65"/>
+    <!-- Golden piping seam around cushion -->
+    <path d="M 202 714 Q 512 762 822 714" fill="none" stroke="url(#goldMain)" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Inner back lining of crown (deep warm shadow) -->
+    <path d="M 284 404 L 368 484 L 512 318 L 656 484 L 740 404 L 708 624 Q 512 652 316 624 Z" fill="#6E511D"/>
+
+    <!-- Royal Golden Crown front body (5 regal peaks) -->
+    <path d="
+      M 248 364
+      L 348 492
+      L 414 334
+      L 512 466
+      L 610 334
+      L 676 492
+      L 776 364
+      L 724 636
+      Q 512 676 300 636 Z" fill="url(#goldWarm)"/>
+    <!-- Center tall sovereign peak -->
+    <path d="M 418 524 L 512 252 L 606 524 Z" fill="url(#goldWarm)"/>
+    <!-- Faceted shading on center peak -->
+    <path d="M 512 252 L 606 524 L 512 536 Z" fill="#B88D38" opacity="0.42"/>
+    <path d="M 512 252 L 418 524 L 512 536 Z" fill="#FFF1C2" opacity="0.22"/>
+
+    <!-- Right-side subtle shadow gradient on crown body -->
+    <path d="M 512 466 L 610 334 L 676 492 L 776 364 L 724 636 Q 618 656 512 656 Z" fill="#9E7E3C" opacity="0.24"/>
+
+    <!-- Golden crown peak orbs -->
+    <circle cx="246" cy="354" r="22" fill="url(#goldWarm)"/>
+    <circle cx="414" cy="322" r="22" fill="url(#goldWarm)"/>
+    <circle cx="512" cy="240" r="28" fill="url(#goldWarm)"/>
+    <circle cx="504" cy="230" r="9" fill="#FFF6D6" opacity="0.7"/>
+    <circle cx="610" cy="322" r="22" fill="url(#goldWarm)"/>
+    <circle cx="778" cy="354" r="22" fill="url(#goldWarm)"/>
+
+    <!-- Ornate lower headband with bevel rims -->
+    <path d="M 294 590 Q 512 630 730 590 L 724 644 Q 512 684 300 644 Z" fill="url(#goldMain)"/>
+    <path d="M 294 590 Q 512 630 730 590" fill="none" stroke="#FFF2CC" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 300 644 Q 512 684 724 644" fill="none" stroke="#7E5E24" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Geometric emerald jewels along headband & center peak -->
+    <!-- Center diamond jewel -->
+    <polygon points="512,506 550,554 512,602 474,554" fill="url(#emeraldMain)"/>
+    <polygon points="512,506 550,554 512,554" fill="#B5F5CE" opacity="0.55"/>
+    <polygon points="512,602 474,554 512,554" fill="#2A7046" opacity="0.45"/>
+    <polygon points="512,506 550,554 512,602 474,554" fill="none" stroke="#FCE4A6" stroke-width="4"/>
+
+    <!-- Flanking emerald jewels on headband -->
+    <polygon points="384,606 406,626 384,646 362,626" fill="url(#emeraldMain)"/>
+    <polygon points="640,606 662,626 640,646 618,626" fill="url(#emeraldMain)"/>
+    <circle cx="330" cy="614" r="10" fill="#6FCF97"/>
+    <circle cx="694" cy="614" r="10" fill="#6FCF97"/>
+    <circle cx="448" cy="634" r="9" fill="#FFF2CC" opacity="0.8"/>
+    <circle cx="576" cy="634" r="9" fill="#FFF2CC" opacity="0.8"/>
+  </g>
+  <polygon points="306.0,228.0 311.3,244.7 328.0,250.0 311.3,255.3 306.0,272.0 300.7,255.3 284.0,250.0 300.7,244.7" fill="#FCE4A6" opacity="0.78"/>
+  <polygon points="726.0,224.0 730.3,237.7 744.0,242.0 730.3,246.3 726.0,260.0 721.7,246.3 708.0,242.0 721.7,237.7" fill="#9BE7BA" opacity="0.72"/>
+
+</svg>
