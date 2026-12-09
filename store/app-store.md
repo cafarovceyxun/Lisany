@@ -3,18 +3,58 @@
 Hazırlanıb: 2026-12-09. App: `com.cafarovceyxun.lisany`, Team `G442RZYG7Y`, versiya `pubspec.yaml`-dan.
 Buraxılış: `zsh app/tool/release_ios.sh` → Transporter. Ekran görüntüləri: `store/screenshots/iphone-6.9/`.
 
+## Vəziyyət (2026-12-09, App Store Connect brauzerdə dolduruldu)
+
+App: **Lisany**, Apple ID `6844906320`, link `https://apps.apple.com/app/id6844906320`, SKU `lisany-ios`,
+əsas dil **Turkish** (Azərbaycan dili siyahıda yoxdur; mətnlər Azərbaycancadır). Versiya 1.0 «Prepare for Submission».
+
+Edilib:
+- [x] App ID `com.cafarovceyxun.lisany` Developer portalında, **Associated Domains** capability ilə (In-App Purchase Apple-ın default-udur).
+- [x] App qeydi (+New App), iOS, Full Access.
+- [x] App Information: subtitle, kateqoriya Education + Reference.
+- [x] Versiya 1.0: promotional text, description (**Kitab 1–4** — aşağıdakı mətn yeniləndi), keywords, support URL.
+- [x] Age Rating: hamısı None/No, **User-Generated Content = Yes**, **Contests = Infrequent** (reytinq/sinif lövhəsi) → 4+.
+      Diqqət: «Contests» cavabına görə Apple app-ı **Əfqanıstan və Mərakeşdə satmır** («None» olanda məhdudiyyət yoxdur). Qərar (2026-12-09, istifadəçi): **Infrequent qalır** — reytinq var, dürüst cavab budur.
+- [x] App Privacy: Privacy Policy URL, User ID + Other Usage Data (App Functionality, linked, tracking yox) — **dərc olunub**.
+- [x] Pricing: Free ($0, baza ABŞ), Availability: bütün 175 ölkə. Mac (Apple Silicon) və Vision Pro əlçatanlığı Apple-ın default-unda
+      (açıq) qalıb — app yalnız iPhone portretdir, istəsən söndür.
+- [x] IPA quruldu: `dist/ios/lisany-1.0.0+1.ipa` (Associated Domains imzada).
+- [x] 6.3" ekran görüntüləri hazırlandı: `store/screenshots/iphone-6.3/` (1206 × 2622, 6.9"-dən `sips` ilə).
+
+Qalanlar (sən etməlisən):
+- [ ] **Build yükləmə — Xcode Cloud** (istifadəçi qoşdu, 2026-12-09). İlk build «FlutterGeneratedPluginSwiftPackage cannot be accessed»
+      ilə yıxıldı: CI-da Flutter yox idi. Düzəliş: `app/ios/ci_scripts/ci_post_clone.sh` (Flutter 3.50.2 + `flutter build ios
+      --config-only`), təmiz nüsxədə `-resolvePackageDependencies` keçdi. Qalan: commit + push, workflow-da mühit dəyişənləri
+      `UPDATE_API_URL`, `UPDATE_API_KEY` (Secret) — archive onlarsız dayanır. Xcode Cloud öz build nömrəsini qoya bilər
+      (CFBundleVersion ≠ pubspec `+N`), TestFlight-da yoxla.
+- [ ] Alternativ (lokal yükləmə): `xcodebuild -exportArchive` «No Accounts with App Store Connect Access» verdi — Xcode-da hesab girişi yoxdur.
+      Xcode → Settings → Accounts → Apple ID ilə daxil ol, sonra Xcode → Window → Organizer → Runner 1.0.0 (1) → Distribute App →
+      App Store Connect → Upload. Və ya Transporter (Mac App Store) → `dist/ios/lisany-1.0.0+1.ipa`.
+- [ ] Build gələndən sonra: export compliance sualları (bölmə 6), TestFlight daxili sınaq, versiya səhifəsində build-i seç.
+- [ ] **Ekran görüntüləri:** versiya səhifəsi → App Previews and Screenshots → «iPhone with Dynamic Island (medium display)» →
+      `store/screenshots/iphone-6.3/`-dakı 7 faylı sürüklə (01→07 sırası ilə). Brauzer avtomatlaşdırması fayl seçə bilmir.
+- [ ] **Copyright** (`2026 Ad Soyad` — App Store səhifəsində müəllif kimi görünür) və **App Review əlaqə məlumatı** (ad, soyad,
+      `+994…` telefon, e-poçt). Əlaqə məlumatı olmadan App Review bölməsi (qeydlər, «Sign-in required» söndürülməsi) saxlanmır —
+      doldurandan sonra «Sign-in required»-i söndür və bölmə 7-dəki qeydləri yoxla.
+- [ ] **Content Rights** (App Information): «Yes, … I have the necessary rights» — hüquqi təsdiqdir, Quran.com söz səsləri
+      məsələsini (Risklər) həll edəndən sonra özün seç.
+- [ ] Release üsulu (versiya səhifəsinin sonu): admin panelini koordinasiya etmək üçün «Manually release» daha rahatdır.
+- [ ] China mainland: ASC AIGC/Security Assessment bəyannaməsi istəyir (dərs səsi TTS-dir). Hazırlıq yoxdursa Availability-dən
+      Çini çıxarmaq olar.
+- [ ] Repo public (aşağıda), Quran.com icazəsi (Risklər) — review-a göndərməzdən əvvəl.
+
 ## 1. Göndərməzdən əvvəl (bir dəfə)
 
-- [ ] **Repo public olsun** (`github.com/cafarovceyxun/Lisany`). İlk açılışda «Açıq mənbəli — kodu hər kəs görə bilər»
+- [ ] **Repo public olsun** (2026-12-09: `github.com/cafarovceyxun/Lisany` girişsiz brauzerdə 404 verir — hələ açıq deyil) (`github.com/cafarovceyxun/Lisany`). İlk açılışda «Açıq mənbəli — kodu hər kəs görə bilər»
       yazılıb; repo açılmayıbsa Apple bunu yanlış iddia sayır (2.3). Hazırlıq edilib (2026-12-09): sir/IP/e-poçt yoxlaması,
       hədis tərcüməsi çıxarıldı, GPL-3.0 `LICENSE`, kök `README.md` (mənbələr və lisenziyalar).
 - [x] **Serverdə** `/.well-known/apple-app-site-association`, `/support`, yeni Caddyfile (2026-12-09 yükləndi, Apple CDN görür).
       Yoxla: `curl -sI https://lisany.cafarovceyxun.com/.well-known/apple-app-site-association` → 200, `application/json`.
-- [ ] **App ID-də Associated Domains.** Xcode → Runner → Signing & Capabilities-də «Associated Domains» görünməlidir
+- [x] **App ID-də Associated Domains** (2026-12-09 portalda açıldı, IPA imzasında var). Xcode → Runner → Signing & Capabilities-də «Associated Domains» görünməlidir
       (entitlements faylı qoşulub, avtomatik imza capability-ni App ID-yə əlavə edir). `release_ios.sh` imzada yoxlayır.
-- [ ] **App Store Connect → Apps → +New App:** iOS, ad `Lisany` (tutulubsa `Lisany: Ərəb dili`), SKU `lisany-ios`,
+- [x] **App Store Connect → Apps → +New App** (2026-12-09, id `6844906320`): iOS, ad `Lisany` (tutulubsa `Lisany: Ərəb dili`), SKU `lisany-ios`,
       bundle `com.cafarovceyxun.lisany`. Yaranandan sonra App Store linkini (`https://apps.apple.com/app/id…`)
-      admin panelinə yaz: **App Store → Məcburi yeniləmə → Mağaza səhifəsi → Saxla**.
+      admin panelinə yaz: **App Store → Məcburi yeniləmə → Mağaza səhifəsi → Saxla** — [ ] hələ yazılmayıb.
 - [ ] Telefonda passkey sınağı (simulyatorda iCloud Keychain yoxdur): qeydiyyat → açar yarat → çıx → açarla daxil ol.
 
 ## 2. App Information
@@ -31,8 +71,7 @@ Buraxılış: `zsh app/tool/release_ios.sh` → Transporter. Ekran görüntülə
 | Content Rights | «Does your app contain, show, or access third-party content?» → **Yes**: Quran mətni/tərcümələri
   Tanzil (CC BY 3.0), söz-söz məna Quranic Arabic Corpus (GNU GPL), qari səsləri (bax `content/SOURCES.md`). Hüququmuz var: pulsuz və reklamsız şərtlərlə |
 
-**Dil.** App Store Connect-in metadata dilləri arasında Azərbaycan dili yoxdursa, əsas dil **English (U.K.)** olsun,
-təsvir isə aşağıdakı Azərbaycanca mətn (təsvir istənilən dildə ola bilər). İstəsən Turkish lokalizasiyası da əlavə et.
+**Dil.** App Store Connect-də Azərbaycan dili yoxdur. Əsas dil **Turkish** seçildi (2026-12-09, istifadəçinin qərarı), mətnlər Azərbaycancadır.
 
 ## 3. Mətnlər
 
@@ -47,7 +86,7 @@ Mədinə kitabları ilə ərəb dili — izahlar Azərbaycan dilində. Pulsuz, r
 ```
 Lisany ilə ərəb dilini Mədinə kursu ardıcıllığı ilə öyrən — bütün izahlar Azərbaycan dilindədir.
 
-• Kitab 1 və Kitab 2: hər dərsdə qısa qrammatika izahı, lüğət və üç səviyyəli təmrinlər
+• Kitab 1–4: hər dərsdə qısa qrammatika izahı, lüğət və üç səviyyəli təmrinlər
 • Dinləmə, cümlə qurma, sonluq seçmə və app-ın öz ərəb klaviaturası ilə yazma
 • Quran məşqi: keçdiyin sözləri real ayələrdə tanı — qarilərin səsi ilə
 • Səhvlərin təkrarı və bölmə təkrarları — öyrəndiyin unudulmasın
@@ -113,7 +152,9 @@ The app's source code is public (GPL-3.0): https://github.com/cafarovceyxun/Lisa
 
 ## 8. Ekran görüntüləri
 
-6.9" iPhone (1320 × 2868), tələb olunan yeganə ölçüdür. Qalan iPhone ölçülərini Apple bundan kiçildir.
+**Dəyişib (2026-12-09):** ASC indi əsas ölçü kimi «iPhone with Dynamic Island (medium display)», 6.1"/6.3" istəyir
+(1206 × 2622 və ya 1179 × 2556), 1320 × 2868-i oraya qəbul etmir. Yüklənən fayllar `store/screenshots/iphone-6.3/`-dadır
+(`sips -z 2622 1206` ilə 6.9"-dən, nisbət fərqi 0.06%). Mənbə 6.9" (1320 × 2868) qalır.
 App yalnız iPhone üçündür (`TARGETED_DEVICE_FAMILY = 1`), iPad görüntüsü lazım deyil.
 Fayllar: `store/screenshots/iphone-6.9/` (iPhone 18 Pro Max simulyatoru, debug zolağı yoxdur).
 Sıra: 01 təmrin («Əla!») · 02 dərs yolu · 03 qrammatika izahı · 04 nümunələr · 05 Quranda · 06 sözlər · 07 irəliləyiş.

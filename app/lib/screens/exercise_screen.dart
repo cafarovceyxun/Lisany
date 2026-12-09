@@ -9,6 +9,7 @@ import '../data/exercises.dart';
 import '../data/review_bank.dart';
 import '../data/tts.dart';
 import '../theme.dart';
+import 'path_units.dart';
 import '../widgets/arabic_keyboard.dart';
 import '../widgets/common.dart';
 import '../widgets/level_sheet.dart';
@@ -16,6 +17,7 @@ import '../widgets/hearts_sheet.dart';
 import '../widgets/mistake_words.dart';
 import '../widgets/quiz_parts.dart';
 import '../widgets/reminder_ui.dart';
+import '../widgets/unit_celebration.dart';
 import '../widgets/motion.dart';
 import '../widgets/vocab_image.dart';
 
@@ -285,6 +287,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       // Çətin səviyyələr bir az çox XP verir.
       final earned = 10 + _correct * 2 + (widget.level - 1) * 5;
       final firstTime = appState.levelsDone(_lesson) < widget.level;
+      final wasDone = appState.isDone(_lesson);
       appState.completeLesson(
         _lesson,
         score,
@@ -302,6 +305,11 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
             level: widget.level,
             levelUp: firstTime,
             xp: earned,
+            unitDone: unitFinishedBy(
+              _lesson,
+              wasDone: wasDone,
+              isDone: appState.isDone,
+            ),
           ),
         ),
       );
@@ -1136,6 +1144,9 @@ class ResultScreen extends StatelessWidget {
   /// Keçilən səviyyə (1..3) və onun ilk dəfə keçilib-keçilmədiyi.
   final int level;
   final bool levelUp;
+
+  /// Bu dərslə bölmənin bütün dərsləri bitdi — çıxanda bayram ekranı göstərilir.
+  final PathUnit? unitDone;
   const ResultScreen({
     super.key,
     required this.correct,
@@ -1145,7 +1156,26 @@ class ResultScreen extends StatelessWidget {
     this.lesson = 1,
     this.level = 1,
     this.levelUp = false,
+    this.unitDone,
   });
+
+  /// Nəticə ekranından çıxış: bölmə bitibsə əvvəl bayram ekranı, sonra
+  /// [next] (null → ana səhifə).
+  void _leave(BuildContext context, [WidgetBuilder? next]) {
+    final nav = Navigator.of(context);
+    final u = unitDone;
+    if (u != null) {
+      nav.pushReplacement(
+        MaterialPageRoute(
+          builder: (_) => UnitCelebrationScreen(unit: u, then: next),
+        ),
+      );
+    } else if (next != null) {
+      nav.pushReplacement(MaterialPageRoute(builder: next));
+    } else {
+      nav.pop();
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -1357,16 +1387,14 @@ class ResultScreen extends StatelessWidget {
               PrimaryButton(
                 'Səhvləri düzəlt',
                 color: P.red,
-                onPressed: () => Navigator.of(context).pushReplacement(
-                  MaterialPageRoute(
-                    builder: (_) =>
-                        ExerciseScreen(lesson: lesson, practice: true),
-                  ),
+                onPressed: () => _leave(
+                  context,
+                  (_) => ExerciseScreen(lesson: lesson, practice: true),
                 ),
               ),
               const SizedBox(height: 10),
               TextButton(
-                onPressed: () => Navigator.pop(context),
+                onPressed: () => _leave(context),
                 child: Text(
                   'SONRA',
                   style: ui(
@@ -1380,15 +1408,14 @@ class ResultScreen extends StatelessWidget {
               // Duolingo kimi: dərhal növbəti səviyyəyə keç.
               PrimaryButton(
                 '${levelOrdinal(next)}: ${levelName(next)}',
-                onPressed: () => Navigator.of(context).pushReplacement(
-                  MaterialPageRoute(
-                    builder: (_) => ExerciseScreen(lesson: lesson, level: next),
-                  ),
+                onPressed: () => _leave(
+                  context,
+                  (_) => ExerciseScreen(lesson: lesson, level: next),
                 ),
               ),
               const SizedBox(height: 10),
               TextButton(
-                onPressed: () => Navigator.pop(context),
+                onPressed: () => _leave(context),
                 child: Text(
                   'ANA SƏHİFƏ',
                   style: ui(
@@ -1401,7 +1428,7 @@ class ResultScreen extends StatelessWidget {
             ] else
               PrimaryButton(
                 'Ana səhifəyə qayıt',
-                onPressed: () => Navigator.pop(context),
+                onPressed: () => _leave(context),
               ),
           ],
         ),

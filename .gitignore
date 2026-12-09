@@ -21,7 +21,8 @@ GoogleService-Info.plist
 # Paylama Cloudflare R2 ilə gedir (plan, bölmə 1). App-ın lazım olan hissəsi app/assets/audio-dadır.
 content/audio/
 # TTS səs sınaqları və app-a düşməyən köhnə Google Cloud səsi (diskdə qalır, repoya lazım deyil).
-# tts_cloud_b2/ və tts_gemini/ izlənir: app/assets/audio-dakı fayllarla eynidir, git onları bir dəfə saxlayır.
+# tts_cloud_b1/, tts_cloud_b2/, tts_cloud_b34/ izlənir: app/assets/audio-dakı fayllarla eynidir, git onları bir dəfə saxlayır.
+# tts_gemini/ köhnə Kitab 1 nüsxəsidir; ondan yalnız فِي (fafed255.m4a) app-da qalır.
 content/tts_samples/
 content/tts_cloud/
 

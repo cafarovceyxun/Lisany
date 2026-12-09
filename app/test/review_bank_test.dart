@@ -42,6 +42,10 @@ void main() {
         final again = questionById(lessonOfQuestion(q.id), q.id, r);
         expect(again, isNotNull, reason: q.id);
         expect(again!.kind, q.kind, reason: q.id);
+        if (q.kind == ExKind.match) {
+          expect(again.pairs, q.pairs, reason: q.id);
+          continue;
+        }
         // Yanlış variantlar təsadüfi seçilir (dinləmədə əlavə 4-cü variant da),
         // amma düzgün cavab eyni qalmalıdır.
         expect(again.options[again.answer], q.options[q.answer], reason: q.id);

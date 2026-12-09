@@ -13,164 +13,8 @@ import '../widgets/level_sheet.dart';
 import '../widgets/motion.dart';
 import 'exercise_screen.dart';
 import 'lesson_screen.dart';
+import 'path_units.dart';
 import 'quran_practice_screen.dart';
-
-enum _NodeKind { lesson, review, quran, chest }
-
-class _Node {
-  final _NodeKind kind;
-  final int? lesson;
-  const _Node(this.kind, [this.lesson]);
-}
-
-class _Unit {
-  final int book, n;
-  final String title;
-  final Color color;
-  final List<_Node> nodes;
-  const _Unit(this.book, this.n, this.title, this.color, this.nodes);
-
-  /// Kitablar arasında təkrarsız açar (Quran məşqinin günlük qeydi üçün):
-  /// Kitab 1-də bölmə nömrəsi, Kitab 2-də 201, 202…
-  int get id => book == 1 ? n : book * 100 + n;
-}
-
-const _units = [
-  _Unit(1, 1, 'İşarə əvəzlikləri və suallar', P.green, [
-    _Node(_NodeKind.lesson, 1),
-    _Node(_NodeKind.lesson, 2),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(1, 2, 'Müəyyənlik, ön qoşmalar və izafət', P.blue, [
-    _Node(_NodeKind.lesson, 3),
-    _Node(_NodeKind.lesson, 4),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 5),
-    _Node(_NodeKind.quran),
-  ]),
-  _Unit(1, 3, 'Qadın cinsi, uzaq işarə və bədəl', P.purple, [
-    _Node(_NodeKind.lesson, 6),
-    _Node(_NodeKind.lesson, 7),
-    _Node(_NodeKind.lesson, 8),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(1, 4, 'Sifət, mənsubiyyət və ilk fellər', P.orange, [
-    _Node(_NodeKind.lesson, 9),
-    _Node(_NodeKind.lesson, 10),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 11),
-    _Node(_NodeKind.lesson, 12),
-    _Node(_NodeKind.quran),
-  ]),
-  _Unit(1, 5, 'Cəm əvəzlikləri və zaman zərfləri', P.gold, [
-    _Node(_NodeKind.lesson, 13),
-    _Node(_NodeKind.lesson, 14),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 15),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(1, 6, 'Cansız cəm və ikili say (müsənna)', P.green, [
-    _Node(_NodeKind.lesson, 16),
-    _Node(_NodeKind.lesson, 17),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 18),
-    _Node(_NodeKind.quran),
-  ]),
-  _Unit(1, 7, 'Saylar (3–10) və qeyri-münsərif isimlər', P.blue, [
-    _Node(_NodeKind.lesson, 19),
-    _Node(_NodeKind.lesson, 20),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 21),
-    _Node(_NodeKind.lesson, 22),
-    _Node(_NodeKind.lesson, 23),
-    _Node(_NodeKind.chest),
-  ]),
-  // Kitab 2 (dərs n = 24… — bax: book1Lessons).
-  _Unit(2, 1, 'Nəvasix (inna, leysə) və müqayisə', P.purple, [
-    _Node(_NodeKind.lesson, 24),
-    _Node(_NodeKind.lesson, 25),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 26),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(2, 2, 'Keçmiş zaman və feli cümlə', P.blue, [
-    _Node(_NodeKind.lesson, 27),
-    _Node(_NodeKind.lesson, 28),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 29),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(2, 3, 'Kanə və fellərin hallanması', P.green, [
-    _Node(_NodeKind.lesson, 30),
-    _Node(_NodeKind.lesson, 31),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 32),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(2, 4, 'Muzari və gələcək zaman', P.orange, [
-    _Node(_NodeKind.lesson, 33),
-    _Node(_NodeKind.lesson, 34),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 35),
-    _Node(_NodeKind.lesson, 36),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(2, 5, 'Əmr, qadağa və rənglər', P.gold, [
-    _Node(_NodeKind.lesson, 37),
-    _Node(_NodeKind.lesson, 38),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 39),
-    _Node(_NodeKind.lesson, 40),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(2, 6, 'Nasb, cəzm və təsniyə', P.red, [
-    _Node(_NodeKind.lesson, 41),
-    _Node(_NodeKind.lesson, 42),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 43),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(2, 7, 'Cəzm və kişi cəmi', P.blue, [
-    _Node(_NodeKind.lesson, 44),
-    _Node(_NodeKind.lesson, 45),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 46),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(2, 8, 'Saylar, kanə və fel növləri', P.purple, [
-    _Node(_NodeKind.lesson, 47),
-    _Node(_NodeKind.lesson, 48),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 49),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(2, 9, 'Əcvəf, naqis və muzaaf fellər', P.orange, [
-    _Node(_NodeKind.lesson, 50),
-    _Node(_NodeKind.lesson, 51),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.lesson, 52),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-  _Unit(2, 10, 'Fellər təsniyədə və sifət', P.gold, [
-    _Node(_NodeKind.lesson, 53),
-    _Node(_NodeKind.lesson, 54),
-    _Node(_NodeKind.review),
-    _Node(_NodeKind.quran),
-    _Node(_NodeKind.chest),
-  ]),
-];
 
 /// Oyunvari ana səhifə: qıvrılan dərs yolu.
 class PathHome extends StatelessWidget {
@@ -180,9 +24,15 @@ class PathHome extends StatelessWidget {
 
   /// Yolun bir sırası: düyün [off] qədər sürüşür; ardınca təkrar gəlirsə,
   /// o, qarşı kənarda kiçik yan düyün kimi durur.
-  Widget _row(BuildContext context, _Unit u, int i, double off, double half) {
+  Widget _row(
+    BuildContext context,
+    PathUnit u,
+    int i,
+    double off,
+    double half,
+  ) {
     final node = u.nodes[i];
-    final lesson = node.kind == _NodeKind.lesson ? node.lesson : null;
+    final lesson = node.kind == PathNodeKind.lesson ? node.lesson : null;
     final main = Transform.translate(
       offset: Offset(off * half, 0),
       child: Center(
@@ -197,7 +47,7 @@ class PathHome extends StatelessWidget {
       ),
     );
     final hasSide =
-        i + 1 < u.nodes.length && u.nodes[i + 1].kind == _NodeKind.review;
+        i + 1 < u.nodes.length && u.nodes[i + 1].kind == PathNodeKind.review;
     return Padding(
       padding: const EdgeInsets.only(bottom: 18),
       child: !hasSide
@@ -222,25 +72,24 @@ class PathHome extends StatelessWidget {
   }
 
   /// Bölmə təkrarının günlük qeydi.
-  static String _reviewId(_Unit u) => 'unit_u${u.id}';
+  static String _reviewId(PathUnit u) => 'unit_u${u.id}';
 
-  LessonStatus _status(_Unit u, int idx) {
+  LessonStatus _status(PathUnit u, int idx) {
     final node = u.nodes[idx];
     final s = appState;
-    if (node.kind == _NodeKind.lesson) return s.statusOf(node.lesson!);
+    if (node.kind == PathNodeKind.lesson) return s.statusOf(node.lesson!);
     // Təkrar və Quran düyünləri bölmənin bir dərsi bitəndən sonra açılır.
-    if (node.kind != _NodeKind.chest &&
-        u.nodes.any((n) => n.kind == _NodeKind.lesson && s.isDone(n.lesson!))) {
+    if (u.lessons.any(s.isDone)) {
       return LessonStatus.done;
     }
     return LessonStatus.locked;
   }
 
-  void _tap(BuildContext context, _Unit u, int idx) {
+  void _tap(BuildContext context, PathUnit u, int idx) {
     final node = u.nodes[idx];
     final st = _status(u, idx);
     final m = ScaffoldMessenger.of(context);
-    final lesson = node.kind == _NodeKind.lesson
+    final lesson = node.kind == PathNodeKind.lesson
         ? lessonByN(node.lesson!)
         : null;
     if (lesson != null && st != LessonStatus.locked) {
@@ -263,40 +112,35 @@ class PathHome extends StatelessWidget {
           content: Text('Əvvəlki addımları bitir — sonra açılacaq.'),
         ),
       );
-    } else if (node.kind == _NodeKind.review) {
+    } else if (node.kind == PathNodeKind.review) {
       // Bölmənin öz təkrarı: yalnız bu bölmənin bitmiş dərsləri, qarışıq
       // suallar (sözlər, dinləmə, qrammatika, yazma). Ürək itmir.
       final done = [
         for (final n in u.nodes)
-          if (n.kind == _NodeKind.lesson && appState.isDone(n.lesson!))
+          if (n.kind == PathNodeKind.lesson && appState.isDone(n.lesson!))
             ?lessonByN(n.lesson!),
       ];
-      final unit = u.book == 1
-          ? 'Bölmə ${u.n}'
-          : 'Kitab ${u.book} · Bölmə ${u.n}';
       Navigator.of(context).push(
         MaterialPageRoute(
           builder: (_) => ExerciseScreen(
             review: unitReview(Random(), done),
             reviewPart: _reviewId(u),
-            reviewTitle: '$unit təkrarı',
+            reviewTitle: '${u.label} təkrarı',
           ),
         ),
       );
-    } else if (node.kind == _NodeKind.quran) {
+    } else if (node.kind == PathNodeKind.quran) {
       // Bölmənin bitmiş dərslərinin ayələri (düyün ən azı biri bitəndə açılır).
       final done = [
         for (final n in u.nodes)
-          if (n.kind == _NodeKind.lesson && appState.isDone(n.lesson!))
+          if (n.kind == PathNodeKind.lesson && appState.isDone(n.lesson!))
             ?lessonByN(n.lesson!),
       ];
       Navigator.of(context).push(
         MaterialPageRoute(
           builder: (_) => QuranPracticeScreen(
             unit: u.id,
-            title: u.book == 1
-                ? 'Bölmə ${u.n}'
-                : 'Kitab ${u.book} · Bölmə ${u.n}',
+            title: u.label,
             lessons: done,
             // Kitab 1 — yeni başlayan: yalnız keçilmiş sözü ayədə tanımaq.
             // Səsdən ayə tapmaq və ayə tərcüməsi Kitab 2-dən qoşulur.
@@ -331,26 +175,26 @@ class PathHome extends StatelessWidget {
                     return ListView(
                       padding: const EdgeInsets.fromLTRB(16, 8, 16, 40),
                       children: [
-                        for (final u in _units) ...[
+                        for (final u in pathUnits) ...[
                           if (u.n == 1 && u.book > 1) _BookHeader(u.book),
                           _UnitBanner(
                             unit: u,
                             done: u.nodes
                                 .where(
                                   (n) =>
-                                      n.kind == _NodeKind.lesson &&
+                                      n.kind == PathNodeKind.lesson &&
                                       appState.isDone(n.lesson!),
                                 )
                                 .length,
                             total: u.nodes
-                                .where((n) => n.kind == _NodeKind.lesson)
+                                .where((n) => n.kind == PathNodeKind.lesson)
                                 .length,
                           ),
                           const SizedBox(height: 28),
                           for (var i = 0; i < u.nodes.length; i++)
                             // Təkrar yolun üstündə deyil — əvvəlki düyünün
                             // yanında, kənarda yan budaq kimi çəkilir.
-                            if (u.nodes[i].kind != _NodeKind.review)
+                            if (u.nodes[i].kind != PathNodeKind.review)
                               _row(
                                 context,
                                 u,
@@ -362,7 +206,7 @@ class PathHome extends StatelessWidget {
                         ],
                         Center(
                           child: Text(
-                            '${course.length} dərs · Mədinə metodu · Kitab 1–2',
+                            '${course.length} dərs · Mədinə metodu · Kitab 1–4',
                             textAlign: TextAlign.center,
                             style: ui(13, color: C.faint),
                           ),
@@ -514,7 +358,7 @@ class _BookHeader extends StatelessWidget {
 }
 
 class _UnitBanner extends StatelessWidget {
-  final _Unit unit;
+  final PathUnit unit;
   final int done, total;
   const _UnitBanner({
     required this.unit,
@@ -633,7 +477,7 @@ class _UnitBanner extends StatelessWidget {
 }
 
 class _PathNode extends StatefulWidget {
-  final _Node node;
+  final PathNode node;
   final LessonStatus status;
   final Color color;
   final VoidCallback onTap;
@@ -677,24 +521,22 @@ class _PathNodeState extends State<_PathNode>
     final done = st == LessonStatus.done;
 
     final base = switch (kind) {
-      _NodeKind.quran => P.gold,
-      _NodeKind.review => P.orange,
-      _NodeKind.chest => P.purple,
-      _NodeKind.lesson => widget.color,
+      PathNodeKind.quran => P.gold,
+      PathNodeKind.review => P.orange,
+      PathNodeKind.lesson => widget.color,
     };
     final mastered =
-        kind == _NodeKind.lesson && widget.levels >= Lesson.levelCount;
+        kind == PathNodeKind.lesson && widget.levels >= Lesson.levelCount;
     final face = locked ? P.locked : (mastered ? P.gold : base);
     final icon = switch (kind) {
-      _NodeKind.lesson =>
+      PathNodeKind.lesson =>
         mastered
             ? Icons.workspace_premium_rounded
             : done
             ? Icons.check_rounded
             : (locked ? Icons.lock_rounded : Icons.star_rounded),
-      _NodeKind.review => Icons.fitness_center_rounded,
-      _NodeKind.quran => Icons.auto_stories_rounded,
-      _NodeKind.chest => Icons.redeem_rounded,
+      PathNodeKind.review => Icons.fitness_center_rounded,
+      PathNodeKind.quran => Icons.auto_stories_rounded,
     };
 
     final chunky = Chunky(
@@ -744,7 +586,7 @@ class _PathNodeState extends State<_PathNode>
           );
 
     // Bitmiş dərs: ətrafında 3 hissəli səviyyə halqası.
-    final button = kind == _NodeKind.lesson && done
+    final button = kind == PathNodeKind.lesson && done
         ? LevelRing(widget.levels, color: P.gold, child: badged)
         : badged;
 

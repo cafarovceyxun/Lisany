@@ -137,6 +137,9 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   şəkilləri və app nişanı (`assets/branding/lisany_mark.png`, `LisanyMark` widget-i) `content/tools/build_brand_icons.py`
   ilə yaranır — PNG-ləri əl ilə dəyişmə. Render Inkscape iləndir: `qlmanage` şəffaf fonu ağ rəngləyir. Fon rəngi
   `#0B0D10` = `C.bg` (Android `@color/lisany_bg`, iOS LaunchScreen.storyboard) — temanı dəyişsən, üçünü də dəyiş.
+- **(2026-12-09) Dərs səsi Google Cloud Chirp3-HD Erinome-dur** (bütün kitablar, `app/tool/gen_tts_cloud.py`); ElevenLabs Asmaa artıq işlədilmir.
+  Chirp qısa sözə bəzən demək olar səssiz fayl qaytarır (فِي, pik 125) — generator pikə baxıb təkrar istəyir, onu götürmə.
+  İstisna: `فِي` (`fafed255.m4a`) istifadəçinin istəyi ilə Gemini TTS səsidir (`content/tts_gemini/`) — `--force` ilə üzərinə yazma.
 - **(2026-12-08) Ərəb TTS cümlə sonunda vəqf edir** (ذَلِكَ → "zəlik", بَيْتٌ → "beyt"). Həll: ardına
   köməkçi söz qoşub kəsmək. **Söz sərhədi vaxt damğası ilə kəsmə** — o, son saitin ortasına düşür
   (ölçüldü: kəsik nöqtəsində səs pikin 26–38%-i idi). Köməkçi sözdən əvvəlki sakit nöqtədən kəs
@@ -179,6 +182,20 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
 - **(2026-12-08) Paralel məzmun agentləri** lüğət sözlərini bir-birindən xəbərsiz seçir — Kitab 2-də
   ~25 toqquşma çıxdı. Qoşmazdan əvvəl `lessons/*.dart` üzrə `Vocab(id, ar)` təkrarını skriptlə yoxla;
   qoşulmamış bölmənin sözü focus-dadırsa `checkB2Lessons(..., alsoKnown: {...})`.
+- **(2026-12-09) Kitab 3–4 faylları yaradılandır** (`lessons/b3_*`, `b4_*`, `levels/levels_b3_*`, `levels_b4_*`):
+  əl ilə dəyişmə — `content/books_3_4.json`-u düzəlt, `python3 -I content/tools/build_books_3_4.py`, sonra `dart format`.
+  Kitab sərhədləri `bookFirstLesson`-dadır (`demo_data.dart`: 1, 24, 55, 72) — yeni kitab əlavə edəndə ora yaz.
+- **(2026-12-09) Yolun bölmələri `screens/path_units.dart`-dadır** (`pathUnits`), `path_home.dart`-da yox — nəticə ekranı
+  da onu oxuyur (`unitFinishedBy`). Sandıq düyünü yoxdur (heç vaxt açılmırdı). Bölmənin son dərsi **ilk dəfə** bitəndə
+  `ResultScreen` çıxışda `UnitCelebrationScreen`-i göstərir (Maşallah, lə quvvətə illə billəh); təkrar keçid bayram etmir.
+  Animasiya bir dəfə oynayır — dövr qoşma (`pumpAndSettle`).
+- **(2026-12-09) Qlobal `course` böyüyəndə təsadüfi testlər dəyişir:** `Random(seed)` ilə qurulan suallar `allVocab`/bütün
+  ayələrdən distraktor götürür, kurs dəyişəndə başqa sual düşür. Kitab 3–4 qoşulanda iki gizli xəta çıxdı: yüngül Quran
+  məşqi bəzən «yazılışı göstərilən söz» sualı seçmirdi (indi zəmanət var), `review_bank_test` match sualını nəzərə almırdı.
+- **(2026-12-09) Simulyatorda irəliləyiş qurmaq:** `simctl spawn booted defaults write com.cafarovceyxun.lisany …` app-ın
+  konteynerinə yazmır. Konteyner plist-inin tam yolunu ver (`simctl get_app_container … data`/Library/Preferences/
+  com.cafarovceyxun.lisany), app söndürülmüş halda; açar `flutter.lessonScores` = `["n|bal", …]`. Yenidən quraşdırma
+  konteyner yolunu dəyişə bilər.
 - **Choice (`ExKind.choice`) `promptAz`-ı göstərmir** — mənaya görə seçim (لَعَلَّ / لَيْتَ) lazımdırsa
   mənanı `label`-ə yaz və ya `pick` işlət.
 - **(2026-12-08) Yazma təmrini (`ExKind.type`)** app-ın öz klaviaturası ilədir (`widgets/arabic_keyboard.dart`),
@@ -267,6 +284,13 @@ buraxılış `app/tool/release_android.sh`, server `backend/oracle/`.
   (UserID, OtherUsageData) və API səbəblərini (UserDefaults, fayl tarixi) bəyan edir — yeni toplanan məlumat və ya
   «required reason» API-li paket əlavə edəndə onu da, App Store Connect-dəki məxfilik cavablarını da yenilə.
   `Runner.entitlements`-dəki `webcredentials:` + serverdəki AASA olmadan iOS-da giriş açarı işləmir.
+- **(2026-12-09) App Store Connect tələləri:** app id `6844906320`, əsas dil Turkish. Əsas ekran görüntüsü ölçüsü indi 6.1"/6.3"-dür
+  (1206 × 2622), 6.9" faylı qəbul etmir — `store/screenshots/iphone-6.3/`. Yaş reytinqində «Contests» ≠ None olanda Apple app-ı
+  Əfqanıstan və Mərakeşdə satmır. App Review bölməsi əlaqə məlumatı olmadan saxlanmır (PATCH 409), «Sign-in required» isə default
+  işarəlidir. `xcodebuild -exportArchive` (destination upload) Xcode → Accounts-da giriş olmadan «No Accounts with App Store
+  Connect Access» verir. **Xcode Cloud** üçün `app/ios/ci_scripts/ci_post_clone.sh` Flutter-i qurur (`ephemeral/` SwiftPM paketləri və
+  `Generated.xcconfig` git-də deyil) — lokal Flutter versiyasını dəyişəndə skriptdəki `FLUTTER_VERSION`-u da dəyiş; backend define-ları
+  workflow-un mühit dəyişənlərindəndir (`UPDATE_API_URL/KEY`). ASC səhifəsinin CSP-si yerli serverdən fetch-i bloklayır, ona görə ekran görüntülərini istifadəçi sürükləyir.
 - **Backend ünvanı build parametridir** (`--dart-define=UPDATE_API_URL/KEY`, mənbə
   `~/.lisany-release.env`). `flutter run` ilə adi build-də yeniləmə sistemi yoxdur. Bu normaldır.
 - **Supabase Cloud pulsuz planında fayl həddi 50 MB-dır**, APK isə ~130 MB — ona görə Oracle self-host.

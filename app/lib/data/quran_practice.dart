@@ -131,6 +131,11 @@ List<QuranQ> buildQuranPractice(
     if (!out.contains(c)) out.add(c);
   }
   // Yüngül məşq asandan başlayır: əvvəl yazılışı göstərilən sözü tapmaq.
+  // Kvotalar təsadüfən heç bir belə sual seçməyibsə, birini sonuncunun yerinə qoy.
+  if (easy && out.isNotEmpty && !out.any((c) => c.kind == QuranKind.spotWord)) {
+    final spot = cands.where((c) => c.kind == QuranKind.spotWord).firstOrNull;
+    if (spot != null) out[out.length - 1] = spot;
+  }
   if (easy) out.sort((a, b) => a.kind.index.compareTo(b.kind.index));
   return _spread(out);
 }

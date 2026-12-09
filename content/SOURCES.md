@@ -23,7 +23,7 @@ Supabase-dən yenidən çəkmək: `pull_supabase.py` (publishable açar ilə, RE
 |---|---|---|---|
 | Ayə qiraəti | EveryAyah — Abdullah Basfar 64kbps (`everyayah.com/data/Abdullah_Basfar_64kbps/SSSAAA.mp3`) | `audio/ayah/basfar/` (6236) | ≈ 0.9 GB |
 | Söz-söz | Quran.com CDN (`audio.qurancdn.com/wbw/SSS_AAA_WWW.mp3`) | `audio/wbw/SSS/` (77 429) | ≈ 4.0 GB |
-| Dərs cümlələri | ElevenLabs — Asmaa (Starter planı, kommersiya lisenziyası), `app/tool/gen_tts_elevenlabs.dart` (2026-12-08; əvvəl macOS Majed idi) | `app/assets/audio/tts/` (`manifest.json`: fayl → mətn) | — |
+| Dərs cümlələri | Google Cloud TTS `ar-XA-Chirp3-HD-Erinome`, sürət 0.90, `app/tool/gen_tts_cloud.py` — bütün kitablar, tək səs (2026-12-09; Kitab 1 əvvəl ElevenLabs Asmaa, ondan əvvəl macOS Majed idi). Nüsxələr: `content/tts_cloud_b1/`, `content/tts_cloud_b2/`, `content/tts_cloud_b34/` | `app/assets/audio/tts/` (`manifest.json`: fayl → mətn) | — |
 
 ```bash
 python3 -I content/tools/fetch_audio.py ayah|wbw|all [--only 31:11,14:52]   # davam etdirilə bilər
@@ -34,8 +34,8 @@ python3 -I content/tools/fetch_audio.py ayah|wbw|all [--only 31:11,14:52]   # da
 - App-a hələlik yalnız dərsdə lazım olan fayllar kopyalanır (`app/assets/audio/`; Dərs 1: 31:11, 14:52; Dərs 2: 32:6, 76:11). Tam toplu app paketinə sığmır: öz serverdən/CDN-dən endirilib keşlənməlidir.
 - Lisenziya: Quran.com söz səslərinin istifadə şərtləri yazılı şəkildə yoxlanmayıb (planda "açıq sual"). Yayımdan əvvəl təsdiqlənməlidir.
 - Quran üçün TTS istifadə olunmur.
-- Dərs cümlələri: `cd app && dart run tool/gen_tts.dart` (çatışmayanları yaradır; `--force` hamısını). Fayl adı mətnin FNV-1a həşidir (`lib/data/tts.dart`), ona görə insan səsi yazılanda eyni adla faylı əvəz etmək kifayətdir. Siyahı: nümunələr, lüğət sözləri, dinləmə təmrinləri.
-- **Majed (macOS) istifadə olunmur** (lisenziyası kommersiya yayımına icazə vermir) — `tool/gen_tts.dart` köhnə prototip skriptidir, app-dakı səslər ElevenLabs-dandır.
+- Dərs cümlələri: yeni mətnlər üçün manifest qur (fayl → mətn) və `python3 app/tool/gen_tts_cloud.py --manifest M --out content/tts_cloud_bN` işlət, sonra faylları və manifesti `app/assets/audio/tts/`-a köçür. Generator səssiz cavabı (Chirp qısa sözdə bəzən verir, məs. فِي) özü təkrar istəyir. İstisna: `فِي` (`fafed255.m4a`) Gemini TTS səsidir (`content/tts_gemini/`), `--force` ilə üzərinə yazma. Fayl adı mətnin FNV-1a həşidir (`lib/data/tts.dart`), ona görə insan səsi yazılanda eyni adla faylı əvəz etmək kifayətdir. Siyahı: nümunələr, lüğət sözləri, dinləmə təmrinləri.
+- **Majed (macOS) istifadə olunmur** (lisenziyası kommersiya yayımına icazə vermir) — `tool/gen_tts.dart` köhnə prototip skriptidir. `gen_tts_elevenlabs.dart` də artıq işlədilmir — onu `--force` ilə işlətsən Google səslərini Asmaa ilə əvəz edər.
 
 ## Quran say göstəriciləri
 

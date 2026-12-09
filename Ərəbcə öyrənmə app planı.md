@@ -31,7 +31,7 @@ Sonrakı səviyyələrdə əlimizdəki 2000-dən çox hədis oxu mətni kimi ist
 | Məzmun mənbəyi | Yol A (icazə ilə) və Yol B (orijinal məzmun) paralel | Bax: bölmə 3 |
 | Məzmunun saxlanması | "Məzmun kod kimi": JSON fayllar git-də, paketlər Cloudflare R2-də | Trafik (egress) pulsuzdur, app oflayn işləyir, versiyalar izlənir |
 | Backend | Supabase **yalnız** auth, irəliləyiş və səhv bildirişləri üçün | AnaMuslim-də Supabase egress limiti artıq aşılmışdı; ağır trafik R2-yə keçir |
-| Dərs audiosu | **(2026-12-08)** ElevenLabs, tək səs — Asmaa (fusha, qadın), sürət 0.85; Starter planı (kommersiya lisenziyası) | Təbii fusha; son hərəkə köməkçi söz + sakit nöqtədən kəsmə ilə saxlanır (`app/tool/gen_tts_elevenlabs.dart`). Majed, Habibi-TTS, edge-tts rədd edildi |
+| Dərs audiosu | **(2026-12-09)** Google Cloud TTS, tək səs — Chirp3-HD Erinome (fusha, qadın), sürət 0.90, bütün kitablar. (2026-12-08-də Kitab 1 ElevenLabs Asmaa idi — Kitab 2–4 Google ilə yarandığı üçün səs eyniləşdirildi) | Təbii fusha; son hərəkə köməkçi söz + sakit nöqtədən kəsmə ilə saxlanır (`app/tool/gen_tts_elevenlabs.dart`). Majed, Habibi-TTS, edge-tts rədd edildi |
 | Quran audiosu | Yalnız real qari: söz-söz + ayə | Quran üçün TTS qətiyyən istifadə edilmir |
 | Keyfiyyət | Çoxqatlı yoxlama: Claude → Gemini → avtomatik diakritizator → fərqlərin həlli | Müəllim olmadan səhvləri minimuma endirmək |
 | Təkrar sistemi | FSRS alqoritmi (`fsrs` Dart paketi, MIT lisenziyası) | Anki-də istifadə olunan müasir alqoritm, açıq mənbəlidir |
@@ -273,7 +273,7 @@ Rules:
 
 | Növ | Mənbə | Format | Yer |
 |---|---|---|---|
-| Dərs cümlələri və sözlər | ElevenLabs Asmaa (2026-12-08; əvvəlki plan: Azure Hamed/Zariyah) | M4A AAC 64 kbps, mono, 24 kHz | Hazırda app-ın içində: `app/assets/audio/tts/{fnv1a(mətn)}.m4a` (558 fayl, 12 MB) |
+| Dərs cümlələri və sözlər | Google Cloud Chirp3-HD Erinome (2026-12-09; əvvəl ElevenLabs Asmaa, ondan əvvəl plan: Azure Hamed/Zariyah) | M4A AAC 64 kbps, mono, 24 kHz | Hazırda app-ın içində: `app/assets/audio/tts/{fnv1a(mətn)}.m4a` (2026 fayl, ~44 MB) |
 | Quran — söz-söz | Əlimizdəki söz-söz audio (mənbə dəqiqləşdiriləcək) | MP3 və ya M4A | R2: `quran/wbw/{SSS}_{AAA}_{WWW}.mp3` |
 | Quran — ayə | Real qarilər (məsələn EveryAyah) | MP3 | R2 və ya mənbənin CDN-i |
 | Hədis (v2) | TTS, "süni səs" etiketi ilə | MP3 | R2 |
@@ -575,6 +575,27 @@ bitəndən sonra açılır. Fayllar: `lessons/b2_unitN.dart`, `levels/levels_b2_
 - [x] Yazma təmrini (2026-12-08): app-ın öz ərəb klaviaturası, «Ərəbcə yaz» (məna → söz, hərəkəsiz yoxlama); Təkrar → «Yazma» hissəsi, «Qarışıq»da da; dərsin 2-ci səviyyəsinə 2, 3-cü səviyyəsinə 3 yazma sualı
 - [x] Yolda təkrar ayrıca (2026-12-08): dərs xəttində deyil, yanında kiçik narıncı yan düyün; açılanda bölmənin öz təkrarı (bitmiş dərsləri, qarışıq), təkrar ekranının narıncı zolağı və fonu var
 
+### Kitab 3–4 və bölmə sonu (2026-12-09)
+
+Məzmun: `content/books_3_4.json` (Gemini sessiyası yazıb — Şəkərov, Kitab 3: 17 dərs, Kitab 4: 17 dərs;
+Yol B, orijinal cümlələr). App-da ümumi nömrə ilə davam edir: Kitab 3 = n 55–71, Kitab 4 = n 72–88
+(`bookFirstLesson`). Dart faylları yaradılandır: `content/tools/build_books_3_4.py` →
+`lessons/b{3,4}_unitN.dart`, `levels/levels_b{3,4}_unitN.dart`.
+
+- [x] JSON → Dart çevirici, 34 dərs × 3 səviyyə × 15 = 1530 təmrin, 340 nümunə, 272 söz; yolda 10 bölmə
+- [x] Struktur yoxlaması (`checkB2Lessons`): id-lər, lüğət təkrarı (Kitab 1–2 ilə 0 toqquşma), focus sözləri
+- [x] Quran: 68 ayə istinadı, vurğu sözləri `quran_repo_test`-də; Basfar + söz-söz səsləri app-a köçürüldü (472 fayl, ~27 MB)
+- [x] Yoldakı sandıq (hədiyyə) düyünü silindi — heç vaxt açılmırdı
+- [x] Bölmə bitəndə bayram ekranı (`widgets/unit_celebration.dart`): səkkizguşəli ulduz, dalğalar, konfetti,
+  «مَا شَاءَ اللَّهُ، لَا قُوَّةَ إِلَّا بِاللَّهِ» — bölmənin son dərsi ilk dəfə bitəndə, bir dəfə
+- [x] Kitab 3–4-ün TTS səsi — 811 fayl, Google Cloud `ar-XA-Chirp3-HD-Erinome` (Kitab 2 ilə eyni səs, sürət 0.90),
+  `content/tts_cloud_b34/`, app-a köçürüldü; bütün 2026 dərs mətninin səsi var (2026-12-09)
+- [x] Kitab 1-in səsi də Google Cloud Erinome ilə yeniləndi (558 fayl, `content/tts_cloud_b1/`) — bütün kurs tək səsdə (2026-12-09)
+- [ ] Kitab 1 Google səsini dinləyib yoxla: son hərəkə/tənvin eşidilirmi (Asmaa skriptində `أَيْضًا` hiyləsi vardı, Google skriptində yoxdur)
+- [ ] Ərəbşünas yoxlaması: hamısı `status: draft`. `order` təmrinlərində `إِنَّ` ilə başlayan 8 cümlə
+  (q55_44, q61_43, q73_13, q75_28, q77_28, q80_41, q86_27, q86_35) — alternativ söz sırası var? Dərs 75-in
+  `quranWord`-u (لَا) yalnız ikinci ayəyə (2:2) aiddir.
+
 ### APK yeniləmə sistemi (2026-12-08)
 
 Lisany-nin öz Supabase stack-ı (Oracle, `/opt/lisany`) + ayrı domen, `backend/README.md`.
@@ -594,7 +615,9 @@ Lisany-nin öz Supabase stack-ı (Oracle, `/opt/lisany`) + ayrı domen, `backend
   (versiya + build), `store_url`; app mağaza build-ində «App Store-da / Google Play-də yenilə» (iOS simulyatorda yoxlandı)
 - [x] Kanal miqrasiyası və yeni admin paneli Oracle-da (2026-12-09; SQL testi serverdə keçdi)
 - [x] Məxfilik səhifəsi canlıdır: https://lisany.cafarovceyxun.com/privacy (`backend/oracle/web/privacy.html`)
-- [ ] App Store Connect-də app yarananda App Store linkini admin panelinə yaz
+- [x] App Store Connect-də app yaradıldı (2026-12-09): Apple ID `6844906320`, link `https://apps.apple.com/app/id6844906320`
+      (vəziyyət və qalanlar: `store/app-store.md` → «Vəziyyət»)
+- [ ] App Store linkini admin panelinə yaz (App Store → Məcburi yeniləmə → Mağaza səhifəsi)
 - [ ] Mövcud test telefonu debug açarı ilə quraşdırılıb — release açarına keçəndə bir dəfə silib yenidən quraşdırmaq lazımdır
 
 ### Hesablar və paylaşma (2026-12-08)

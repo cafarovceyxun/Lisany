@@ -379,7 +379,7 @@ class ProgressScreen extends StatelessWidget {
       ('Morfologiya', 'Quranic Arabic Corpus — GPL'),
       ('Ayə qiraəti', 'Abdullah Basfar — EveryAyah.com'),
       ('Söz-söz səs', 'Quran.com'),
-      ('Dərs audiosu', 'ElevenLabs (elevenlabs.io) — sintetik səs'),
+      ('Dərs audiosu', 'Google Cloud Text-to-Speech — sintetik səs'),
       ('Şriftlər', 'Noto Naskh Arabic, Amiri Quran — OFL'),
       ('Metod', 'Mədinə metodu ardıcıllığı; cümlələr orijinaldır'),
     ];

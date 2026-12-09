@@ -5,8 +5,8 @@ import 'exercises.dart';
 
 /// Dərs cümlələrinin səsi (Quran deyil — Quran yalnız real qiraətlə).
 ///
-/// ElevenLabs sintetik səsi (Asmaa, Starter planı — kommersiya lisenziyası),
-/// `dart run tool/gen_tts_elevenlabs.dart`. Sonra insan səsi ilə əvəz oluna bilər —
+/// Google Cloud TTS sintetik səsi (`ar-XA-Chirp3-HD-Erinome`, sürət 0.90), bütün kitablar
+/// (2026-12-09-dan; əvvəl Kitab 1 ElevenLabs Asmaa idi): `python3 app/tool/gen_tts_cloud.py`. Sonra insan səsi ilə əvəz oluna bilər —
 /// fayl adı mətndən hesablandığı üçün eyni adla üzərinə yazmaq kifayətdir.
 const ttsVoiceNote = 'müvəqqəti sintetik səs';
 

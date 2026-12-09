@@ -4,6 +4,7 @@
 İstifadə (repo kökündən):
   python3 app/tool/gen_tts_cloud.py            # çatışmayan faylları yaradır
   python3 app/tool/gen_tts_cloud.py --force    # hamısını yenidən yaradır
+  python3 app/tool/gen_tts_cloud.py --manifest M --out content/tts_cloud_bN   # yalnız M-dəki mətnlər
 
 Açar `.env` (`GOOGLE_CLOUD_TTS_KEY` və ya `GEMINI_API_KEY`) faylından oxunur.
 Çıxış: `content/tts_cloud/<hash>.m4a` (24 kHz mono AAC 64 kbps) — ayrıca qovluq.
@@ -38,6 +39,8 @@ VOICE_NAME = "ar-XA-Chirp3-HD-Erinome"
 LANGUAGE_CODE = "ar-XA"
 SPEAKING_RATE = 0.90
 SAMPLE_RATE = 24000
+MIN_PEAK = 2000  # bundan sakit fayl səssiz sayılır
+MAX_SILENT_RETRIES = 8
 
 
 def load_api_key() -> str:
@@ -195,8 +198,15 @@ def main() -> int:
         def run_one(item: tuple[str, str]) -> None:
             nonlocal done_count
             fname, text = item
-            wav_bytes = synth_wav_bytes(key, text)
-            sr, samples = trim_and_fade(wav_bytes)
+            # Chirp3 qısa sözə (məs. فِي) bəzən demək olar səssiz fayl qaytarır
+            # (pik ~125, normalda 10 000+) — belə cavabı təkrar istə.
+            for _ in range(MAX_SILENT_RETRIES):
+                wav_bytes = synth_wav_bytes(key, text)
+                sr, samples = trim_and_fade(wav_bytes)
+                if max((abs(x) for x in samples), default=0) >= MIN_PEAK:
+                    break
+            else:
+                raise RuntimeError(f"{MAX_SILENT_RETRIES} cəhddə də səssiz cavab gəldi")
             write_m4a(samples, sr, out_dir / fname, tmp_dir)
             with lock:
                 done_count += 1

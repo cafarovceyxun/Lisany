@@ -17,6 +17,16 @@ import 'lessons/b2_unit7.dart';
 import 'lessons/b2_unit8.dart';
 import 'lessons/b2_unit9.dart';
 import 'lessons/b2_unit10.dart';
+import 'lessons/b3_unit1.dart';
+import 'lessons/b3_unit2.dart';
+import 'lessons/b3_unit3.dart';
+import 'lessons/b3_unit4.dart';
+import 'lessons/b3_unit5.dart';
+import 'lessons/b4_unit1.dart';
+import 'lessons/b4_unit2.dart';
+import 'lessons/b4_unit3.dart';
+import 'lessons/b4_unit4.dart';
+import 'lessons/b4_unit5.dart';
 import 'vocab_images.dart';
 
 export 'lessons/unit2.dart';
@@ -35,6 +45,16 @@ export 'lessons/b2_unit7.dart';
 export 'lessons/b2_unit8.dart';
 export 'lessons/b2_unit9.dart';
 export 'lessons/b2_unit10.dart';
+export 'lessons/b3_unit1.dart';
+export 'lessons/b3_unit2.dart';
+export 'lessons/b3_unit3.dart';
+export 'lessons/b3_unit4.dart';
+export 'lessons/b3_unit5.dart';
+export 'lessons/b4_unit1.dart';
+export 'lessons/b4_unit2.dart';
+export 'lessons/b4_unit3.dart';
+export 'lessons/b4_unit4.dart';
+export 'lessons/b4_unit5.dart';
 
 /// Bir dərsin bütün məzmunu. Cümlələr orijinaldır (plan: Yol B), sözlər
 /// Quranda işlənən sözlərdən seçilir. Quran mətni burada YAZILMIR — yalnız
@@ -108,8 +128,8 @@ class Lesson {
   List<Ex> get allExercises => [...exercises, ...level2, ...level3];
 }
 
-/// Hazır dərslər ardıcıllıqla: Kitab 1 — bütün 23 dərs, sonra Kitab 2
-/// (n 24-dən davam edir — [book1Lessons]).
+/// Hazır dərslər ardıcıllıqla: Kitab 1 — 23 dərs, Kitab 2 — n 24–54,
+/// Kitab 3 — n 55–71, Kitab 4 — n 72–88 (bax: [bookFirstLesson]).
 const course = <Lesson>[
   lesson1,
   lesson2,
@@ -166,6 +186,42 @@ const course = <Lesson>[
   lesson52,
   lesson53,
   lesson54,
+  // Kitab 3
+  lesson55,
+  lesson56,
+  lesson57,
+  lesson58,
+  lesson59,
+  lesson60,
+  lesson61,
+  lesson62,
+  lesson63,
+  lesson64,
+  lesson65,
+  lesson66,
+  lesson67,
+  lesson68,
+  lesson69,
+  lesson70,
+  lesson71,
+  // Kitab 4
+  lesson72,
+  lesson73,
+  lesson74,
+  lesson75,
+  lesson76,
+  lesson77,
+  lesson78,
+  lesson79,
+  lesson80,
+  lesson81,
+  lesson82,
+  lesson83,
+  lesson84,
+  lesson85,
+  lesson86,
+  lesson87,
+  lesson88,
 ];
 
 Lesson? lessonByN(int n) {

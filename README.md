@@ -40,7 +40,7 @@ Testlər: `flutter analyze && flutter test`.
 | Söz morfologiyası | [Quranic Arabic Corpus](https://corpus.quran.com) | GNU GPL; qeyri-kommersiya, mənbə göstərilir |
 | Ayə qiraəti | Abdullah Bəsfər — [EveryAyah](https://everyayah.com) | Pulsuz istifadə |
 | Söz-söz qiraət | [Quran.com](https://quran.com) audio CDN | Quran.com şərtləri |
-| Dərs cümlələrinin səsi | ElevenLabs (Asmaa səsi) | ElevenLabs kommersiya lisenziyası |
+| Dərs cümlələrinin səsi | Google Cloud Text-to-Speech (Chirp3-HD Erinome səsi) | Google Cloud şərtləri (yaradılan səs istifadəçiyə məxsusdur) |
 | Şriftlər | Amiri Quran, Noto Naskh Arabic, Inter | SIL OFL 1.1 (`app/assets/google_fonts/OFL-*.txt`) |
 | Lüğət şəkilləri | Layihə üçün yaradılıb (Gemini) | — |
 
