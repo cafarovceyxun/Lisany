@@ -1537,9 +1537,9 @@ const lesson28Level5 = <Ex>[
     ExKind.choice,
     promptAr: 'الْمَرْأَةُ الَّتِي ___ الْقُرْآنَ هِيَ أُمِّي.',
     tr: 'Quran oxuyan qadın mənim anamdır.',
-    options: ['قَرَأَتْ', 'قَرَأْنَ', 'قَرَأَ'],
+    options: ['قَرَأَتِ', 'قَرَأْنَ', 'قَرَأَ'],
     answer: 0,
-    hint: 'الَّتِي qadın cinsinə aiddir, ona görə fel də qadın cinsindədir: قَرَأَتْ.',
+    hint: 'الَّتِي qadın cinsinə aiddir, ona görə fel də qadın cinsindədir: قَرَأَتْ. İki sükun qarşılaşır: sükunlu son الـ-dan əvvəl kəsrə alır (قَرَأَتْ + الـ → قَرَأَتِ).',
     focus: ['الَّتِي', 'قَرَأَ', 'امْرَأَةٌ', 'قُرْآنٌ'],
   ),
   Ex(

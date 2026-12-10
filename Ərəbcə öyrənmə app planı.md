@@ -574,6 +574,9 @@ bitəndən sonra açılır. Fayllar: `lessons/b2_unitN.dart`, `levels/levels_b2_
 - [x] Quran məşqi yeni başlayana yüngül (2026-12-08): Kitab 1-də yalnız keçilmiş sözü ayədə tanımaq (yazılışı göstərilən sözü tap → mənası verilən sözü tap → işarələnmiş sözün mənası), 8 sual; qarinin səsindən söz/ayə tapmaq və ayə tərcüməsi Kitab 2-dən qoşulur
 - [x] Yazma təmrini (2026-12-08): app-ın öz ərəb klaviaturası, «Ərəbcə yaz» (məna → söz, hərəkəsiz yoxlama); Təkrar → «Yazma» hissəsi, «Qarışıq»da da; dərsin 2-ci səviyyəsinə 2, 3-cü səviyyəsinə 3 yazma sualı
 - [x] Yolda təkrar ayrıca (2026-12-08): dərs xəttində deyil, yanında kiçik narıncı yan düyün; açılanda bölmənin öz təkrarı (bitmiş dərsləri, qarışıq), təkrar ekranının narıncı zolağı və fonu var
+- [x] 5 səviyyə (2026-12-11): 88 dərsin hamısına 4–5-ci səviyyə (2640 yeni sual, Sonnet agentləri; id `q{n}_46–75`), bütün choice/ending suallarına tərcümə (`tr`), səhvdə izah (`explainOf`); yazma sualları 2–5-ci səviyyəyə paylanır (hər söz 3 dəfə); boşluq xətti `WidgetSpan`, söz bankında seçilən söz boz yer tutur. Agent iş qovluğu (`Lisany-agentler/`) 2026-12-11-də silindi — məzmunun mənbəyi Dart faylları və `content/books_3_4.json`-dur
+- [ ] 4–5-ci səviyyənin yeni dinləmə cümlələrinə TTS səsi (Chirp3-HD, pullu) — hələ yaradılmayıb, app «Cümləni oxu» rejiminə düşür
+- [ ] Ərəbşünas yoxlaması: 4–5-ci səviyyə — agentlərin qeyd etdiyi risk: bəzi `order` cümlələrində ön qoşmalı ifadə/zərf başqa yerə də keçə bilər (dəqiq müqayisə səhv sayır)
 
 ### Kitab 3–4 və bölmə sonu (2026-12-09)
 

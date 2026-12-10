@@ -143,13 +143,16 @@ Sayt APK linkini `lisany_releases`-dən götürür (dərc olunmuş, rollout 100%
 Saytdakı Dərs 1 demosu app-ın məlumatından yaranır: `cd app && dart run tool/build_web_demo.dart` → `oracle/web/demo/`.
 Yerləşdirmə (əvvəl `sudo cp -a site site.bak-<tarix>`):
 ```bash
-scp admin/index.html admin/app.js admin/apk.js admin/passkey.js lisany:/tmp/
-ssh lisany 'sudo install -d /opt/lisany/volumes/web/site/admin && \
-  sudo install -m 644 /tmp/{index.html,app.js,apk.js,passkey.js} /opt/lisany/volumes/web/site/admin/'
+scp admin/index.html admin/app.js admin/apk.js admin/passkey.js admin/vendor/supabase-2.119.2.js lisany:/tmp/
+ssh lisany 'sudo install -d /opt/lisany/volumes/web/site/admin/vendor && \
+  sudo install -m 644 /tmp/{index.html,app.js,apk.js,passkey.js} /opt/lisany/volumes/web/site/admin/ && \
+  sudo install -m 644 /tmp/supabase-2.119.2.js /opt/lisany/volumes/web/site/admin/vendor/'
 ssh lisany "rm -rf /tmp/site-new && mkdir /tmp/site-new"
 scp -r backend/oracle/web/index.html backend/oracle/web/media backend/oracle/web/demo lisany:/tmp/site-new/
 ssh lisany 'sudo cp -r /tmp/site-new/* /opt/lisany/volumes/web/site/'
 ```
+supabase-js CDN-dən gəlmir — `admin/vendor/`-dadır (versiya, SHA-256: `admin/vendor/README.md`); Caddyfile `/admin/`-ə
+`Content-Security-Policy` (`script-src 'self'`, `connect-src 'self'`) qoyur, ona görə panelə xarici skript/sorğu əlavə etsən CSP-ni də dəyiş.
 Lokal baxmaq: `site/` qovluğu qur (kökdə `index.html`, `media/`, `demo/`, `config.js`; `admin/` altında panel),
 `python3 -m http.server -d site`. `config.js`-də `url`-ə domeni yaz. Brauzer paneli `~/Desktop`-u oxumur — scratchpad-a köçür.
 

@@ -131,6 +131,10 @@ Gözlənilən reytinq: 4+. Kids kateqoriyasına **daxil etmə**: xarici linklər
 - «Does your app use encryption?» → **Yes**. App irəliləyişi AES-256-GCM, X25519 və Argon2id ilə şifrələyir (HTTPS-dən əlavə).
 - Exemptions (yalnız autentifikasiya / Apple OS şifrəsi) → **heç biri uyğun deyil**.
 - «Standard encryption algorithms instead of, or in addition to, Apple's» → **Yes**. Hamısı standart alqoritmlərdir, xüsusi alqoritm yoxdur.
+- **`ITSAppUsesNonExemptEncryption` Info.plist-də qəsdən yoxdur (2026-12-11).** Audit «hər build əl ilə təsdiq gözləyir»
+  deyə `false` təklif etdi, amma `false` Apple-a «istisna olmayan şifrələmə yoxdur» bəyannaməsidir — yuxarıdakı cavablarla
+  (AES-GCM/X25519/Argon2id, istisna yoxdur) ziddir, yanlış bəyannamə olar. Açarı yalnız ASC-də sual cavablanandan sonra qoy:
+  `true` (+ Apple sənəd tələb edibsə verdiyi `ITSEncryptionExportComplianceCode`). Qərar istifadəçinindir.
 - Fransa: App Store Connect Fransada paylama üçün ayrıca bəyannamə istəyə bilər. Hazırlıq yoxdursa, ilk buraxılışda
   Fransanı «Availability»-dən çıxarmaq olar. Ekranda soruşulanı oxu, bu bənd təxminidir.
 

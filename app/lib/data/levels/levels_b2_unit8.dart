@@ -1732,9 +1732,9 @@ const lesson49Level4 = <Ex>[
     label: 'Əmr forması',
     promptAr: '___ الْقَلَمَ يَا وَلَدُ.',
     tr: 'Qələmi götür, ey oğlan.',
-    options: ['خُذْ', 'يَأْخُذُ'],
+    options: ['خُذِ', 'يَأْخُذُ'],
     answer: 0,
-    hint: 'Əmrdə أَخَذَ-ın həmzəsi düşür: خُذْ; يَأْخُذُ xəbər formasıdır.',
+    hint: 'Əmrdə أَخَذَ-ın həmzəsi düşür: خُذْ; يَأْخُذُ xəbər formasıdır. İki sükun qarşılaşır: sükunlu son الـ-dan əvvəl kəsrə alır (خُذْ + الـ → خُذِ).',
     focus: ['أَخَذَ', 'خُذْ', 'قَلَمٌ', 'وَلَدٌ'],
   ),
   Ex(

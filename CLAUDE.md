@@ -120,6 +120,10 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   saxlayır.
 - **Sual həmzəsi + الـ = آلْ** (`آلْبَابُ جَدِيدٌ؟`), `أَالْبَابُ` yazma (Şəkərov, qrammatika 1-2, s. 122).
 - **Fel cəm fail-dən əvvəl gələndə təkdə qalır:** `ذَهَبَتِ الْبَنَاتُ`, `ذَهَبْنَ الْبَنَاتُ` yox.
+- **(2026-12-11) İltiqa-us-sakinəyn:** sükunlu son vəsl həmzəsindən (الـ, ابْن, اسْم…) əvvəl hərəkə alır — `قَرَأَتِ الْقُرْآنَ`,
+  `لَمْ يُفْتَحِ الْبَابُ`, `اُكْتُبِ الدَّرْسَ`, `هُمُ الَّذِينَ`, `كَتَبْتُمُ الدَّرْسَ`. `test/iltiqa_test.dart` bütün doldurulmuş
+  cümlələri yoxlayır (17 səhv tutdu, çoxu yeni L4–5-də). Düzəldəndə yalnız `options`/cümləni dəyiş — `focus` lüğətdəki əsas
+  formada (`خُذْ`) qalır, yoxsa `app_state_test` «lüğətdə yoxdur» deyir. Distraktorda da eyni hissə kəsrəli olsun ki, cavab kəsrədən tapılmasın.
 - **Qrammatika mənbəyi:** kökdəki 3 PDF (Elşən Şəkərov, Mədinə kursu qrammatikası 1-2, 3, 4).
   Ərəb mətni PDF-də köhnə şrift kodlaşmasındadır — mətn çıxarışında qarışıq çıxır, ərəbcəni
   səhifəni şəkil kimi açıb oxu; dərs başlıqları da şifrəlidir (`ÄßÐÑ` = "DƏRS").
@@ -255,6 +259,16 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   (`widgets/common.dart`) ilə dialoqa ver — route tam çıxanda silinir. Test: `account_test` «hesabı sil».
 - **Tam ekran səth `showDialog`/route olmalıdır**, vərəqin (bottom sheet) içində inline yox —
   vərəq bağlananda onunla birlikdə ölür.
+- **(2026-12-11) `_x ??= _load()` uğursuz Future-u ömürlük keşləyir** — bir dəfə yıxılan yükləmə app bağlanana qədər hər
+  çağırışda eyni xətanı verirdi. `.catchError((e, s) { _x = null; Error.throwWithStackTrace(e, s); })` ilə yaz
+  (`QuranRepo.load`, `AppUpdater.init`).
+- **(2026-12-11) Serverdən gələn Argon2id parametrlərinə güvənmə:** `unwrapDataKey` `m/t/p`-ni `KdfParams.fromWrap` ilə
+  yoxlayır (m ≤ 64 MiB, t ≤ 6, p ≤ 4). Defoltu bu həddən yuxarı qaldırsan, həddi də qaldır. Argon2id `Isolate.run`-dadır.
+- **(2026-12-11) iOS `ITSAppUsesNonExemptEncryption = false` yazma** — app AES-GCM/X25519 işlədir, `false` yanlış export
+  bəyannaməsidir (`store/app-store.md` §6).
+- **(2026-12-11) Admin paneli CDN işlətmir:** supabase-js `admin/vendor/`-dadır (versiya, SHA-256: `admin/vendor/README.md`),
+  Caddyfile `/admin/`-ə CSP qoyur (`script-src 'self'`, `connect-src 'self'`). Panelə xarici skript/sorğu əlavə etsən CSP-ni,
+  vendor faylını yeniləyəndə `backend/README.md`-dəki scp əmrini də dəyiş.
 
 ## APK yeniləmə (2026-12-08)
 

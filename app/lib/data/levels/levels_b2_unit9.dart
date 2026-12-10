@@ -558,9 +558,9 @@ const lesson51Level3 = <Ex>[
     label: 'Qız atdı',
     promptAr: 'الْبِنْتُ ___ الْحَجَرَ.',
     tr: 'Qız daşı atdı.',
-    options: ['رَمَتْ', 'رَمَى', 'رَمَيْتُ', 'رَمَوْا'],
+    options: ['رَمَتِ', 'رَمَى', 'رَمَيْتُ', 'رَمَوْا'],
     answer: 0,
-    hint: 'Qadın, 3-cü şəxs: رَمَتْ.',
+    hint: 'Qadın, 3-cü şəxs: رَمَتْ. İki sükun qarşılaşır: sükunlu son الـ-dan əvvəl kəsrə alır (رَمَتْ + الـ → رَمَتِ).',
     focus: ['رَمَى', 'بِنْتٌ', 'حَجَرٌ'],
   ),
   Ex(
@@ -818,9 +818,9 @@ const lesson52Level2 = <Ex>[
     label: 'Qız toxundu',
     promptAr: 'الْبِنْتُ ___ الْمَاءَ.',
     tr: 'Qız suya toxundu.',
-    options: ['مَسَّتْ', 'مَسَّ', 'مَسِسْتُ'],
+    options: ['مَسَّتِ', 'مَسَّ', 'مَسِسْتُ'],
     answer: 0,
-    hint: 'Qadın, 3-cü şəxs: مَسَّتْ.',
+    hint: 'Qadın, 3-cü şəxs: مَسَّتْ. İki sükun qarşılaşır: sükunlu son الـ-dan əvvəl kəsrə alır (مَسَّتْ + الـ → مَسَّتِ).',
     focus: ['مَسَّ', 'بِنْتٌ', 'مَاءٌ'],
   ),
 ];
@@ -1159,12 +1159,12 @@ const lesson50Level5 = <Ex>[
     promptAr: 'أَنْتُمْ ___ الْجَمَلَ وَنَحْنُ ___ الْحِمَارَ.',
     tr: 'Siz dəvəni satdınız, biz isə eşşəyi satdıq.',
     options: [
-      'بِعْتُمْ ... بِعْنَا',
+      'بِعْتُمُ ... بِعْنَا',
       'بِعْنَا ... بِعْتُمْ',
       'بِعْتُ ... بِعْتَ',
     ],
     answer: 0,
-    hint: 'أَنْتُمْ → بِعْتُمْ, نَحْنُ → بِعْنَا: sukunlu sonluqdan əvvəl əlif düşür və ب kəsrə alır.',
+    hint: 'أَنْتُمْ → بِعْتُمْ, نَحْنُ → بِعْنَا: sukunlu sonluqdan əvvəl əlif düşür və ب kəsrə alır. İki sükun qarşılaşır: sükunlu son الـ-dan əvvəl damma alır (بِعْتُمْ + الـ → بِعْتُمُ).',
     focus: ['جَمَلٌ', 'حِمَارٌ', 'أَنْتُمْ', 'نَحْنُ'],
   ),
   Ex(
@@ -1854,12 +1854,12 @@ const lesson52Level5 = <Ex>[
     promptAr: '___ الْبِنْتُ يَدَهَا وَ___ الْوَلَدُ يَدَهُ.',
     tr: 'Qız əlini uzatdı, oğlan da əlini uzatdı.',
     options: [
-      'مَدَّتْ ... مَدَّ',
+      'مَدَّتِ ... مَدَّ',
       'مَدَّ ... مَدَّتْ',
       'مَدَدْتُ ... مَدَدْتَ',
     ],
     answer: 0,
-    hint: '3-cü şəxsdə idğam qalır: qız — مَدَّتْ, oğlan — مَدَّ.',
+    hint: '3-cü şəxsdə idğam qalır: qız — مَدَّتْ, oğlan — مَدَّ. İki sükun qarşılaşır: sükunlu son الـ-dan əvvəl kəsrə alır (مَدَّتْ + الـ → مَدَّتِ).',
     focus: ['مَدَّ', 'بِنْتٌ', 'وَلَدٌ', 'يَدٌ'],
   ),
   Ex(

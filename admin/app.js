@@ -4,9 +4,12 @@
 // Admin yoxlaması serverdədir (RLS); burada yalnız UI-ı uyğunlaşdırırıq.
 // RLS bloklayanda PostgREST xəta yox, boş nəticə qaytarır — hər yazı .select() ilə gedir və
 // qayıdan sətir sayı yoxlanır (CLAUDE.md, Supabase tələləri).
-import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 import { inspectApk } from './apk.js';
 import { passkeyApi, passkeyError, passkeySupported, sessionMethods } from './passkey.js';
+
+// supabase-js 2.119.2 admin/vendor/-dadır (UMD, index.html-də app.js-dən əvvəl yüklənir): CDN-dən
+// versiyasız `@2` gətirmək hər yeni buraxılışı yoxlamadan admin sessiyasına buraxırdı. CSP: script-src 'self'.
+const { createClient } = window.supabase;
 
 // Serverdə (lisany-web) panel API ilə eyni domendədir — url boşdursa səhifənin öz ünvanı.
 const cfg = window.LISANY_ADMIN && { ...window.LISANY_ADMIN, url: window.LISANY_ADMIN.url || location.origin };
@@ -328,9 +331,13 @@ async function setRollout(r, v) {
 }
 
 async function removeDraft(r) {
-  if (!confirm(`Qaralama ${r.version_name} (${r.version_code}) və APK faylı silinsin?`)) return;
-  const { error: se } = await sb.storage.from(BUCKET).remove([r.apk_path]);
-  if (se) return msg('releases-msg', `Fayl silinmədi: ${se.message}`);
+  const what = r.apk_path ? ' və APK faylı' : '';
+  if (!confirm(`Qaralama ${r.version_name} (${r.version_code})${what} silinsin?`)) return;
+  // Mağaza (android_play / ios) qaralamasında fayl yoxdur, apk_path null-dur — storage-a toxunmuruq.
+  if (r.apk_path) {
+    const { error: se } = await sb.storage.from(BUCKET).remove([r.apk_path]);
+    if (se) return msg('releases-msg', `Fayl silinmədi: ${se.message}`);
+  }
   const { data, error } = await sb.from('lisany_releases').delete().eq('id', r.id).select();
   if (error || !data?.length) return msg('releases-msg', `Sətir silinmədi: ${error?.message ?? 'RLS'}`);
   await loadReleases();

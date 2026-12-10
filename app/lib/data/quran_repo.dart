@@ -28,8 +28,13 @@ class QuranRepo {
 
   static Future<QuranRepo>? _loading;
 
-  /// Bir dəfə yüklənir, sonra keşdən verilir.
-  static Future<QuranRepo> load() => _loading ??= _load();
+  /// Bir dəfə yüklənir, sonra keşdən verilir. Uğursuz yükləmə keşdə qalmır — növbəti
+  /// çağırış yenidən sınayır.
+  static Future<QuranRepo> load() =>
+      _loading ??= _load().catchError((Object e, StackTrace s) {
+        _loading = null;
+        Error.throwWithStackTrace(e, s);
+      });
 
   static Future<QuranRepo> _load() async {
     final data = await rootBundle.load('assets/quran/quran.json.gz');

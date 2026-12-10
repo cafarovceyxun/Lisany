@@ -42,8 +42,14 @@ class FakeApi implements AccountApi {
     if (!session) throw const AccountException('session');
   }
 
+  /// Verilibsə `init` bu xəta ilə yıxılır (klient qurula bilmədi).
+  Object? initFails;
+
   @override
-  Future<void> init() async {}
+  Future<void> init() async {
+    if (initFails != null) throw initFails!;
+  }
+
   @override
   bool get hasSession => session;
   @override
@@ -769,6 +775,20 @@ void main() {
       await acc.sync();
       await Future<void>.delayed(const Duration(milliseconds: 20));
       expect(pushed.length, n);
+    });
+
+    test('backend klienti qurulmasa hesab təklif olunmur', () async {
+      final broken = FakeApi()..initFails = StateError('storage');
+      final svc = AccountService(
+        api: broken,
+        state: state,
+        keyStore: MemoryKeyStore(),
+        kdf: KdfParams.fast,
+      );
+      await svc.init();
+      expect(svc.supported, isFalse);
+      expect(svc.signedIn, isFalse);
+      svc.dispose();
     });
 
     test('backend yoxdursa söndürülüb', () async {

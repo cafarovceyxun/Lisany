@@ -79,8 +79,12 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
   String? _syncedKey; // son sinxronlanan irəliləyişin [progressKey]-i
   int _rev = 0;
 
-  /// Backend qoşulmayıbsa (UPDATE_API_URL boş) false — UI hesabı təklif etmir.
-  bool get supported => _api != null;
+  /// Backend klienti qurula bilmədi ([init]-də `_a.init()` yıxıldı).
+  bool _initFailed = false;
+
+  /// Backend qoşulmayıbsa (UPDATE_API_URL boş) və ya [init] onu qura bilmədisə false — UI hesabı
+  /// təklif etmir. Yıxılmış klientlə qeydiyyat/giriş düymələri işləməz, ona görə görünməməlidir.
+  bool get supported => _api != null && !_initFailed;
 
   bool signedIn = false;
   AccountProfile profile = const AccountProfile();
@@ -100,7 +104,8 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
     try {
       await _a.init();
     } catch (_) {
-      // Backend-i qura bilmədik (yaddaş xətası və s.) — app hesabsız işləsin.
+      // Backend-i qura bilmədik (yaddaş xətası və s.) — app hesabsız işləsin, UI hesabı təklif etməsin.
+      _initFailed = true;
       return;
     }
     final wasActive = p.getBool(_kActive) ?? false;

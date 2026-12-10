@@ -73,6 +73,37 @@ void main() {
     expect(await loadKeys(s, 'u1'), isNull);
   });
 
+  test('serverdən gələn KDF parametrləri məhdudlaşdırılır', () async {
+    final k = await newAccountKeys();
+    final w = await wrapDataKey(k, 'parol12345', params: KdfParams.fast);
+    for (final bad in <Map<String, Object?>>[
+      {'m': 1 << 20}, // 1 GiB
+      {'t': 1000},
+      {'p': 16},
+      {'m': 0},
+      {'t': 0},
+      {'p': 0},
+      {'m': '64'},
+      {'t': null},
+    ]) {
+      await expectLater(
+        unwrapDataKey({...w, ...bad}, 'parol12345'),
+        throwsA(
+          isA<VaultException>().having(
+            (e) => e.code,
+            'code',
+            VaultException.corrupt,
+          ),
+        ),
+        reason: '$bad',
+      );
+    }
+    // Hədd daxilində (yuxarı sərhəd) qəbul olunur — yalnız yoxlama, Argon2id işlədilmir.
+    final edge = KdfParams.fromWrap({'m': 65536, 't': 6, 'p': 4});
+    expect(edge.memoryKiB, 65536);
+    expect(KdfParams.fromWrap({'m': 19456, 't': 2, 'p': 1}).iterations, 2);
+  });
+
   test('Argon2id standart parametrlərlə ağlabatan vaxtda', () async {
     final k = await newAccountKeys();
     final sw = Stopwatch()..start();

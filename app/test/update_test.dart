@@ -63,8 +63,20 @@ class FakePlatform implements UpdatePlatform {
   ApkInspection Function(String path)? inspectOverride;
   final events = StreamController<InstallEvent>.broadcast();
 
+  /// Verilibsə növbəti `appInfo` bir dəfə bu xətanı atır.
+  Object? appInfoError;
+
   @override
-  Future<AppVersion?> appInfo() async => AppVersion(
+  Future<AppVersion?> appInfo() async {
+    final err = appInfoError;
+    if (err != null) {
+      appInfoError = null;
+      throw err;
+    }
+    return _appInfo();
+  }
+
+  AppVersion _appInfo() => AppVersion(
     packageName: 'com.cafarovceyxun.lisany',
     versionCode: versionCode,
     versionName: '1.0.$versionCode',
@@ -327,6 +339,16 @@ void main() {
       );
     });
     tearDown(() => tmp.delete(recursive: true));
+
+    test('uğursuz init keşdə qalmır, təkrar çağırış yenidən sınayır', () async {
+      platform.appInfoError = StateError('kanal hazır deyil');
+      final u = make();
+      await expectLater(u.init(), throwsStateError);
+      expect(u.supported, isFalse);
+      await u.init();
+      expect(u.supported, isTrue);
+      expect(u.version?.versionCode, 5);
+    });
 
     test('backend yoxdursa söndürülür', () async {
       final u = AppUpdater(platform: platform, source: null);

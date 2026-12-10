@@ -13,6 +13,7 @@
 library;
 
 import 'dart:convert';
+import 'dart:isolate';
 
 import 'package:cryptography/cryptography.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
@@ -43,6 +44,29 @@ class KdfParams {
 
   /// Testlər üçün sürətli (təhlükəsiz deyil).
   static const fast = KdfParams(memoryKiB: 64, iterations: 1);
+
+  /// Serverdən gələn bağlamada qəbul edilən yuxarı hədd: m=1 GiB və ya t=1000 yazılmış bağlama
+  /// telefonu yaddaşsız qoyar / dəqiqələrlə dondurar (server və ya araya girən onu dəyişə bilər).
+  static const maxMemoryKiB = 65536, maxIterations = 6, maxParallelism = 4;
+
+  /// Bağlamadakı `m/t/p`. Tip səhvdirsə və ya həddən kənardırsa [VaultException.corrupt].
+  factory KdfParams.fromWrap(Map<String, Object?> w) {
+    final m = w['m'], t = w['t'], p = w['p'];
+    if (m is! int || t is! int || p is! int) {
+      throw const VaultException(VaultException.corrupt);
+    }
+    // Argon2: p ≥ 1, t ≥ 1, m ≥ 8·p KiB.
+    if (p < 1 || p > maxParallelism) {
+      throw const VaultException(VaultException.corrupt);
+    }
+    if (t < 1 || t > maxIterations) {
+      throw const VaultException(VaultException.corrupt);
+    }
+    if (m < 8 * p || m > maxMemoryKiB) {
+      throw const VaultException(VaultException.corrupt);
+    }
+    return KdfParams(memoryKiB: m, iterations: t, parallelism: p);
+  }
 }
 
 /// Hesabın açarları (telefonun yaddaşında).
@@ -98,13 +122,25 @@ Future<Object?> openJson(
 
 List<int> _random(int n) => SecretKeyData.random(length: n).bytes;
 
-Future<SecretKey> _passwordKey(String password, List<int> salt, KdfParams p) =>
-    Argon2id(
-      memory: p.memoryKiB,
-      iterations: p.iterations,
-      parallelism: p.parallelism,
+/// Argon2id saf Dart-dadır və m=19 MiB-da yüz millisaniyələrlə CPU tutur — ayrı isolate-da
+/// işləyir ki, UI (parol dialoqu, yüklənmə göstəricisi) donmasın.
+Future<SecretKey> _passwordKey(
+  String password,
+  List<int> salt,
+  KdfParams p,
+) async {
+  final m = p.memoryKiB, t = p.iterations, par = p.parallelism;
+  final bytes = await Isolate.run(() async {
+    final key = await Argon2id(
+      memory: m,
+      iterations: t,
+      parallelism: par,
       hashLength: 32,
     ).deriveKeyFromPassword(password: password, nonce: salt);
+    return key.extractBytes();
+  });
+  return SecretKeyData(bytes);
+}
 
 /// Yeni hesab açarları.
 Future<AccountKeys> newAccountKeys() async {
@@ -133,13 +169,10 @@ Future<Map<String, Object?>> wrapDataKey(
 }
 
 /// Bağlanmış məlumat açarını parolla açır. Parol səhvdirsə [VaultException.wrongPassword].
+/// `m/t/p` həddən kənardırsa ([KdfParams.fromWrap]) Argon2id işə düşmədən [VaultException.corrupt].
 Future<SecretKey> unwrapDataKey(Map<String, Object?> w, String password) async {
+  final p = KdfParams.fromWrap(w);
   try {
-    final p = KdfParams(
-      memoryKiB: w['m'] as int,
-      iterations: w['t'] as int,
-      parallelism: w['p'] as int,
-    );
     final kek = await _passwordKey(
       password,
       base64Decode(w['salt'] as String),

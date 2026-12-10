@@ -105,7 +105,12 @@ class AppUpdater extends ChangeNotifier with WidgetsBindingObserver {
   }.contains(_phase);
 
   /// Lokal vəziyyəti yükləyir (şəbəkəsiz, sürətli). Təkrar çağırış eyni Future-u qaytarır.
-  Future<void> init() => _init ??= _doInit();
+  /// Uğursuz cəhd keşdə qalmır — növbəti çağırış yenidən sınayır.
+  Future<void> init() =>
+      _init ??= _doInit().catchError((Object e, StackTrace s) {
+        _init = null;
+        Error.throwWithStackTrace(e, s);
+      });
 
   Future<void> _doInit() async {
     if (_source == null) return;

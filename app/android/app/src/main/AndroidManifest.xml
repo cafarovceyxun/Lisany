@@ -14,10 +14,14 @@
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <!-- allowBackup=false: hesab sessiyası və şifrələmə açarı (flutter_secure_storage) Keystore-a
+         bağlıdır, başqa cihaza bərpa olunmur — ehtiyatdan gələn yarımçıq vəziyyət açılmaz qalır;
+         sessiya tokeni də buludda ehtiyata düşməsin. İrəliləyiş hesabla sinxronlanır. -->
     <application
         android:label="Lisany"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="false">
         <activity
             android:name=".MainActivity"
             android:exported="true"

@@ -58,3 +58,9 @@ dist/
 
 # Admin panelinin lokal konfiqurasiyası (backend ünvanı + publishable açar)
 admin/config.js
+
+# Agent iş qovluqları (scratchpad, dump-lar) — repoya düşməsin
+Lisany-agentler/
+
+# Audit hesabatları — açıq boşluqların siyahısı var, açıq repoya düşməsin
+audit/

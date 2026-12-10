@@ -48,6 +48,12 @@
 		file_server
 	}
 
+	# Admin paneli: yalnız öz domenindən skript (supabase-js admin/vendor/-dadır, CDN yox) və sorğu.
+	# style 'unsafe-inline' — index.html-in <style> bloku və JS-in qoyduğu style atributları üçün.
+	# Giriş açarı (WebAuthn) brauzer API-sidir, connect-src tələb etmir; API eyni domendədir.
+	@adminPanel path /admin /admin/*
+	header @adminPanel Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+
 	header {
 		-Server
 		Strict-Transport-Security "max-age=31536000; includeSubDomains"

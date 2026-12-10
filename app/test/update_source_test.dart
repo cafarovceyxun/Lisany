@@ -154,6 +154,59 @@ void main() {
       },
     );
 
+    test(
+      'server ölçüdən çox göndərəndə endirmə dayanır, .part silinir',
+      () async {
+        // 1000 baytlıq buraxılış, server isə dayanmadan 64 KB-lıq parçalar göndərir.
+        final server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
+        server.listen((req) async {
+          final res = req.response;
+          try {
+            for (var i = 0; i < 200; i++) {
+              res.add(List<int>.filled(65536, 7));
+              await res.flush();
+            }
+            await res.close();
+          } catch (_) {
+            // müştəri bağlantını kəsdi — gözlənilən
+          }
+        });
+        final src = SupabaseUpdateSource.create(
+          'http://127.0.0.1:${server.port}',
+          'key',
+        )!;
+        final dir = await Directory.systemTemp.createTemp('dl');
+        final dest = File('${dir.path}/lisany-9.apk');
+        var maxSeen = 0;
+        await expectLater(
+          src.download(
+            const ReleaseInfo(
+              versionCode: 9,
+              versionName: '1.0.9',
+              apkPath: 'android/lisany-9.apk',
+              size: 1000,
+              sha256: _sha,
+            ),
+            dest,
+            onProgress: (got, _) => maxSeen = got,
+            cancel: CancelToken(),
+          ),
+          throwsA(
+            isA<UpdateException>().having(
+              (e) => e.kind,
+              'kind',
+              UpdateError.corrupt,
+            ),
+          ),
+        );
+        expect(maxSeen, lessThanOrEqualTo(1000));
+        expect(File('${dest.path}.part').existsSync(), isFalse);
+        expect(dest.existsSync(), isFalse);
+        await server.close(force: true);
+        await dir.delete(recursive: true);
+      },
+    );
+
     test('server xətası UpdateException(server) verir', () async {
       final server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
       server.listen((req) {

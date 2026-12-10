@@ -230,6 +230,9 @@ class SupabaseUpdateSource implements UpdateSource {
     }
 
     var received = start;
+    // Server buraxılışdakı ölçüdən çox göndərirsə (səhv fayl, sonsuz axın) diski doldurmayaq:
+    // həddi keçən kimi dayan, yarımçıq faylı sil. SHA yoxlaması bunu yalnız axın bitəndən sonra tutardı.
+    var overflow = false;
     final IOSink sink;
     try {
       sink = part.openWrite(mode: mode);
@@ -239,6 +242,10 @@ class SupabaseUpdateSource implements UpdateSource {
     try {
       await for (final chunk in res.timeout(const Duration(seconds: 30))) {
         if (cancel.isCancelled) break;
+        if (received + chunk.length > total) {
+          overflow = true;
+          break;
+        }
         sink.add(chunk);
         received += chunk.length;
         onProgress(received, total);
@@ -250,6 +257,10 @@ class SupabaseUpdateSource implements UpdateSource {
       throw UpdateException(UpdateError.network, '$e');
     } finally {
       await sink.close().catchError((_) {});
+    }
+    if (overflow) {
+      await part.delete().catchError((_) => part);
+      throw UpdateException(UpdateError.corrupt, 'more than $total bytes');
     }
     if (cancel.isCancelled) {
       throw const UpdateException(UpdateError.network, 'cancelled');
