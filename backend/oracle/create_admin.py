@@ -1,7 +1,9 @@
 # Serverdə işləyir (create_admin.sh göndərir): admin paneli hesabını yaradır və ya parolunu dəyişir.
 #   sudo python3 -I /tmp/lisany_create_admin.py <email>    # parol stdin-dən (heç vaxt argv-də deyil)
 #   sudo python3 -I /tmp/lisany_create_admin.py --check    # parolsuz: auth admin API-yə çatırıqmı
+#   sudo python3 -I /tmp/lisany_create_admin.py --lock <email>  # parolu heç kimin bilmədiyi təsadüfi dəyərlə əvəz et
 import json
+import secrets
 import re
 import subprocess
 import sys
@@ -57,14 +59,37 @@ def call(method, path, body=None):
         return e.code, msg
 
 
+def lock(email):
+    """Admin parolunu təsadüfi dəyərlə əvəz edir (heç yerə yazılmır) — giriş yalnız açarla qalır.
+    Hesabda giriş açarı yoxdursa etmir: yoxsa panelə yeganə yol SSH olardı."""
+    uid = psql("""select u.id from auth.users u join public.lisany_admins a on a.user_id = u.id
+                  where lower(u.email) = :'email';""", email=email)
+    if not uid:
+        sys.exit('Bu e-poçtla admin yoxdur')
+    keys = psql("select count(*) from auth.webauthn_credentials where user_id = :'uid';", uid=uid)
+    if keys == '0':
+        sys.exit('Hesabda giriş açarı yoxdur — əvvəl paneldə açar əlavə et və onunla girişi yoxla')
+    status, res = call('PUT', f'/admin/users/{uid}', {'password': secrets.token_urlsafe(48)})
+    if status != 200:
+        sys.exit(f'Auth xətası {status}: {res.get("msg") or res.get("error_code") or res}')
+    # Parolla açılmış köhnə sessiyalar da getsin (passkey sessiyaları yenidən giriş istəyəcək — normaldır).
+    psql("delete from auth.sessions where user_id = :'uid';", uid=uid)
+    print(f'{email}: parol bağlandı ({keys} giriş açarı var), bütün sessiyalar bağlandı')
+
+
 def main():
+    if len(sys.argv) == 3 and sys.argv[1] == '--lock':
+        return lock(sys.argv[2].strip().lower())
     if len(sys.argv) != 2:
-        sys.exit('İstifadə: create_admin.py <email> | --check')
+        sys.exit('İstifadə: create_admin.py <email> | --check | --lock <email>')
 
     if sys.argv[1] == '--check':
         status, _ = call('GET', '/admin/users?page=1&per_page=1')
         admins = psql('select count(*) from public.lisany_admins;')
-        print(f'auth admin API: {status}, admin sayı: {admins}')
+        keys = psql("""select coalesce(string_agg(u.email || ': ' || (select count(*) from auth.webauthn_credentials c
+                       where c.user_id = u.id) || ' açar', ', '), '-')
+                       from auth.users u join public.lisany_admins a on a.user_id = u.id;""")
+        print(f'auth admin API: {status}, admin sayı: {admins} ({keys})')
         sys.exit(0 if status == 200 else 1)
 
     email = sys.argv[1].strip().lower()

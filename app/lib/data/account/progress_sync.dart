@@ -3,9 +3,12 @@
 /// ```json
 /// {"v":1, "resetAt":"…", "lessonScores":{"1":90}, "lessonLevels":{"1":3}, "xp":120,
 ///  "streak":4, "lastStudyDay":"2026-12-08", "reviewDone":{"b1":"2026-12-08"},
-///  "mistakes":[{"l":1,"e":"q1_03","w":["بَيْتٌ"]}],
+///  "mistakes":[{"l":1,"e":"q1_03","w":["بَيْتٌ"],"t":"2026-12-08T10:00:00.000Z"}],
+///  "mistakesCleared":{"1|q1_02":"2026-12-08T11:00:00.000Z"},
 ///  "activity":{"k3x9a2":{"2026-12-08":{"a":40,"c":32}}}}
 /// ```
+/// `mistakesCleared` — düzəldilən səhvlərin silinmə vaxtı: səhv yalnız silinmədən sonra
+/// yenidən edilibsə (`t` daha yenidir) qalır, yoxsa birləşmə onu o biri cihazdan geri gətirərdi.
 /// `activity` — gündəlik fəaliyyət (`activity.dart`), müəllim paneli onu oxuyur.
 /// Ürəklər və görünüş rejimi cihaza aiddir, sinxronlanmır.
 library;
@@ -13,6 +16,7 @@ library;
 import 'dart:convert';
 
 import '../activity.dart';
+import '../course.dart';
 
 const progressVersion = 1;
 
@@ -43,14 +47,10 @@ Map<String, Object?> mergeProgress(
     (streak, day) = (x > y ? x : y, sa);
   }
 
-  final mistakes = <String, ({int l, String e, List<String> w})>{};
-  for (final m in [..._mistakes(a['mistakes']), ..._mistakes(b['mistakes'])]) {
-    final k = '${m.l}|${m.e}';
-    final old = mistakes[k];
-    mistakes[k] = old == null
-        ? m
-        : (l: m.l, e: m.e, w: {...old.w, ...m.w}.toList());
-  }
+  final (:mistakes, :cleared) = _mergeMistakes(
+    [..._mistakes(a['mistakes']), ..._mistakes(b['mistakes'])],
+    [a['mistakesCleared'], b['mistakesCleared']],
+  );
 
   final xa = _int(a['xp']), xb = _int(b['xp']);
   return {
@@ -62,9 +62,8 @@ Map<String, Object?> mergeProgress(
     'streak': streak,
     'lastStudyDay': ?day,
     'reviewDone': _maxStrings(a['reviewDone'], b['reviewDone']),
-    'mistakes': [
-      for (final m in mistakes.values) {'l': m.l, 'e': m.e, 'w': m.w},
-    ],
+    'mistakes': mistakes,
+    'mistakesCleared': cleared,
     'activity': activityToJson(
       mergeActivity(parseActivity(a['activity']), parseActivity(b['activity'])),
     ),
@@ -77,6 +76,7 @@ bool isEmptyProgress(Map<String, Object?> p) =>
     _map(p['lessonLevels']).isEmpty &&
     _int(p['xp']) == 0 &&
     _mistakes(p['mistakes']).isEmpty &&
+    _maxStrings(p['mistakesCleared'], null).isEmpty &&
     _map(p['reviewDone']).isEmpty &&
     parseActivity(p['activity']).isEmpty &&
     _str(p['resetAt']) == null;
@@ -85,6 +85,9 @@ bool isEmptyProgress(Map<String, Object?> p) =>
 Map<String, Object?> normalizeProgress(Map<String, Object?> p) {
   final reset = _str(p['resetAt']);
   final day = _str(p['lastStudyDay']);
+  final (:mistakes, :cleared) = _mergeMistakes(_mistakes(p['mistakes']), [
+    p['mistakesCleared'],
+  ]);
   return {
     'v': progressVersion,
     'resetAt': ?reset,
@@ -94,9 +97,8 @@ Map<String, Object?> normalizeProgress(Map<String, Object?> p) {
     'streak': _int(p['streak']),
     'lastStudyDay': ?day,
     'reviewDone': _maxStrings(p['reviewDone'], null),
-    'mistakes': [
-      for (final m in _mistakes(p['mistakes'])) {'l': m.l, 'e': m.e, 'w': m.w},
-    ],
+    'mistakes': mistakes,
+    'mistakesCleared': cleared,
     'activity': activityToJson(pruneActivity(parseActivity(p['activity']))),
   };
 }
@@ -144,7 +146,9 @@ Map<String, String> _maxStrings(Object? a, Object? b) {
   return {for (final k in keys) k: out[k]!};
 }
 
-List<({int l, String e, List<String> w})> _mistakes(Object? v) => [
+typedef _Mistake = ({int l, String e, List<String> w, String t});
+
+List<_Mistake> _mistakes(Object? v) => [
   if (v is List)
     for (final m in v)
       if (m is Map && m['l'] is int && m['e'] is String)
@@ -156,8 +160,47 @@ List<({int l, String e, List<String> w})> _mistakes(Object? v) => [
               for (final w in m['w'] as List)
                 if (w is String) w,
           ],
+          t: m['t'] is String ? m['t'] as String : '',
         ),
 ];
+
+/// Səhvləri silinmə qeydləri ilə birləşdirir: eyni təmrinin qeydləri bir olur (sözlər
+/// qoşulur, vaxt ən yenisidir); silinmədən sonra edilməyən səhv atılır. Silinmə qeydi
+/// yalnız səhv atılıbsa qalır (yenidən edilən səhvin qeydi lazım deyil).
+({List<Map<String, Object?>> mistakes, Map<String, String> cleared})
+_mergeMistakes(List<_Mistake> all, List<Object?> clearedMaps) {
+  var cleared = <String, String>{};
+  for (final c in clearedMaps) {
+    cleared = _maxStrings(c, cleared);
+  }
+  final byKey = <String, _Mistake>{};
+  for (final m in all) {
+    final k = '${m.l}|${m.e}';
+    final c = cleared[k];
+    // Düzəldilməzdən əvvəlki qeyd atılır.
+    if (c != null && m.t.compareTo(c) <= 0) continue;
+    final old = byKey[k];
+    byKey[k] = old == null
+        ? m
+        : (
+            l: m.l,
+            e: m.e,
+            w: {...old.w, ...m.w}.toList(),
+            t: m.t.compareTo(old.t) > 0 ? m.t : old.t,
+          );
+  }
+  for (final k in byKey.keys) {
+    cleared.remove(k);
+  }
+  final keys = cleared.keys.toList()..sort();
+  return (
+    mistakes: [
+      for (final m in byKey.values)
+        {'l': m.l, 'e': m.e, 'w': m.w, if (m.t.isNotEmpty) 't': m.t},
+    ],
+    cleared: {for (final k in keys) k: cleared[k]!},
+  );
+}
 
 /// Serverə AÇIQ gedən yeganə hissə — reytinq və dost profili üçün rəqəmlər
 /// (qalanı şifrəlidir, `vault.dart`).
@@ -166,7 +209,7 @@ Map<String, Object?> progressSummary(Map<String, Object?> p) {
   final levels = (n['lessonLevels'] as Map).cast<String, int>();
   return {
     'lessonsDone': (n['lessonScores'] as Map).length,
-    'crowns': levels.values.where((v) => v >= 3).length,
+    'crowns': levels.values.where((v) => v >= Lesson.levelCount).length,
     'xp': n['xp'],
     'streak': n['streak'],
     'lastStudyDay': ?n['lastStudyDay'],

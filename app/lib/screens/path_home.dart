@@ -93,7 +93,7 @@ class PathHome extends StatelessWidget {
         ? lessonByN(node.lesson!)
         : null;
     if (lesson != null && st != LessonStatus.locked) {
-      // Bitmiş dərs: səviyyə seçimi (2–3-cü səviyyə, təkrar, izah).
+      // Bitmiş dərs: səviyyə seçimi (2–5-ci səviyyə, təkrar, izah).
       // Müəllim baxışında hər dərs belə açılır — istənilən səviyyəyə baxmaq olur.
       if (st == LessonStatus.done || appState.teacherMode) {
         openLevelSheet(context, lesson);

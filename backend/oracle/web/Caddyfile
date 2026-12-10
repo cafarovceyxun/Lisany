@@ -25,7 +25,8 @@
 		reverse_proxy api-gw:8000
 	}
 
-	# Admin paneli (repo: admin/). config.js serverdə yaradılır (anon açar), git-də deyil.
+	# Kök: yükləmə saytı (repo: oracle/web/index.html, media/, demo/). /admin/: admin paneli (repo: admin/).
+	# config.js (kökdə) serverdə yaradılır (anon açar), git-də deyil — həm sayt, həm panel oxuyur.
 	# /privacy → privacy.html (repo: oracle/web/privacy.html) — App Store / Play üçün məxfilik siyasəti.
 	# iOS giriş açarı (passkey) üçün: Apple faylı uzantısız, application/json kimi istəyir.
 	@aasa path /.well-known/apple-app-site-association
@@ -35,9 +36,14 @@
 		file_server
 	}
 
+	# Köhnə link: sayt indi domenin kökündədir.
+	redir /download / 301
+	# Admin paneli /admin/-dədir (fayllar /srv/admin/). Slashsız ünvan da açılsın.
+	redir /admin /admin/ 308
+
 	handle {
 		root * /srv
-		try_files {path} {path}.html /index.html
+		try_files {path} {path}/index.html {path}.html /index.html
 		header Cache-Control "no-cache"
 		file_server
 	}

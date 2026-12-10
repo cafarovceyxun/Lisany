@@ -1,0 +1,184 @@
+===== 33
+1 {"id": "q33_01", "kind": "choice", "promptAr": "أَنَا ___ الْكِتَابَ.", "options": ["أَقْرَأُ", "تَقْرَأُ"], "answer": 0}
+1 {"id": "q33_02", "kind": "ending", "promptAr": "أَنْتِ ___", "options": ["تَكْتُبِينَ", "تَكْتُبُ", "تَكْتُبَ"], "answer": 0}
+1 {"id": "q33_03", "kind": "listen", "promptAr": "أَنَا أَكْتُبُ الدَّرْسَ.", "options": ["Mən dərsi yazıram.", "Mən dərsi yazdım.", "Sən dərsi yazırsan."], "answer": 0}
+1 {"id": "q33_04", "kind": "order", "promptAz": "Mən kitabı oxuyuram.", "options": ["أَقْرَأُ", "الْكِتَابَ", "أَنَا", "تَقْرَأُ"], "orderAnswer": "أَنَا أَقْرَأُ الْكِتَابَ"}
+1 {"id": "q33_05", "kind": "match", "pairs": {"يَكْتُبُ": "yazır", "يَقْرَأُ": "oxuyur", "يَسْمَعُ": "eşidir, dinləyir", "يَفْتَحُ": "açır"}}
+1 {"id": "q33_06", "kind": "choice", "promptAr": "هِيَ ___ الْمَاءَ.", "options": ["تَشْرَبُ", "يَشْرَبُ"], "answer": 0}
+1 {"id": "q33_07", "kind": "ending", "promptAr": "هُوَ ___", "options": ["يَنْظُرُ", "يَنْظُرَ", "يَنْظُرِ"], "answer": 0}
+1 {"id": "q33_08", "kind": "listen", "promptAr": "أَنْتِ تَكْتُبِينَ الرِّسَالَةَ.", "options": ["Sən (qadın) məktubu yazırsan.", "Sən (kişi) məktubu yazırsan.", "O məktubu yazır."], "answer": 0}
+1 {"id": "q33_09", "kind": "order", "promptAz": "O (qadın) su içir.", "options": ["الْمَاءَ", "تَشْرَبُ", "هِيَ", "يَشْرَبُ"], "orderAnswer": "هِيَ تَشْرَبُ الْمَاءَ"}
+1 {"id": "q33_10", "kind": "choice", "promptAr": "أَنْتَ ___ الْبَابَ.", "options": ["تَفْتَحُ", "أَفْتَحُ"], "answer": 0}
+1 {"id": "q33_11", "kind": "ending", "promptAr": "أَنَا ___", "options": ["أَسْمَعُ", "أَسْمَعَ", "أَسْمَعِ"], "answer": 0}
+1 {"id": "q33_12", "kind": "listen", "promptAr": "هُوَ يَأْكُلُ الطَّعَامَ.", "options": ["O yeməyi yeyir.", "O yeməyi yedi.", "Mən yeməyi yeyirəm."], "answer": 0}
+1 {"id": "q33_13", "kind": "pick", "promptAz": "baxır", "options": ["يَنْظُرُ", "يَشْرَبُ", "يَفْتَحُ"], "answer": 0}
+1 {"id": "q33_14", "kind": "choice", "promptAr": "نَحْنُ ___ الْقُرْآنَ.", "options": ["نَسْمَعُ", "يَسْمَعُ"], "answer": 0}
+1 {"id": "q33_15", "kind": "listen", "promptAr": "هِيَ تَقْرَأُ الْكِتَابَ.", "options": ["O (qadın) kitabı oxuyur.", "O (kişi) kitabı oxuyur.", "Mən kitabı oxuyuram."], "answer": 0}
+2 {"id": "q33_16", "kind": "choice", "promptAr": "الْوَلَدُ ___ الدَّرْسَ.", "options": ["يَكْتُبُ", "تَكْتُبُ"], "answer": 0}
+2 {"id": "q33_17", "kind": "ending", "promptAr": "أَنْتَ ___", "options": ["تَقْرَأُ", "تَقْرَأَ", "تَقْرَأِ"], "answer": 0}
+2 {"id": "q33_18", "kind": "order", "promptAz": "Biz kitabı oxuyuruq.", "options": ["نَقْرَأُ", "الْكِتَابَ", "نَحْنُ", "أَقْرَأُ"], "orderAnswer": "نَحْنُ نَقْرَأُ الْكِتَابَ"}
+2 {"id": "q33_19", "kind": "listen", "promptAr": "أَنَا لَا أَذْهَبُ إِلَى السُّوقِ.", "options": ["Mən bazara getmirəm.", "Mən bazara getdim.", "Sən bazara getmirsən."], "answer": 0}
+2 {"id": "q33_20", "kind": "match", "pairs": {"يَأْكُلُ": "yeyir", "يَشْرَبُ": "içir", "يَحْمِلُ": "daşıyır", "يَنْظُرُ": "baxır"}}
+2 {"id": "q33_21", "kind": "choice", "promptAr": "أَنْتِ ___ الْقُرْآنَ.", "options": ["تَسْمَعِينَ", "تَسْمَعُ"], "answer": 0}
+2 {"id": "q33_22", "kind": "ending", "promptAr": "هِيَ ___", "options": ["تَفْتَحُ", "تَفْتَحَ", "تَفْتَحِ"], "answer": 0}
+2 {"id": "q33_23", "kind": "listen", "promptAr": "أَخِي يَشْرَبُ الْمَاءَ.", "options": ["Qardaşım su içir.", "Qardaşım su içdi.", "Bacım su içir."], "answer": 0}
+2 {"id": "q33_24", "kind": "order", "promptAz": "Mən qapını açmıram.", "options": ["لَا", "أَفْتَحُ", "الْبَابَ", "أَنَا", "تَفْتَحُ"], "orderAnswer": "أَنَا لَا أَفْتَحُ الْبَابَ"}
+2 {"id": "q33_25", "kind": "pick", "promptAz": "sən (kişi) yazırsan", "options": ["تَكْتُبُ", "تَكْتُبِينَ", "أَكْتُبُ"], "answer": 0}
+2 {"id": "q33_26", "kind": "choice", "promptAr": "الْبِنْتُ ___ الْكِتَابَ.", "options": ["تَقْرَأُ", "يَقْرَأُ"], "answer": 0}
+2 {"id": "q33_27", "kind": "ending", "promptAr": "نَحْنُ ___", "options": ["نَنْظُرُ", "نَنْظُرَ", "نَنْظُرِ"], "answer": 0}
+2 {"id": "q33_28", "kind": "listen", "promptAr": "نَحْنُ نَفْتَحُ الْبَابَ.", "options": ["Biz qapını açırıq.", "Biz qapını açdıq.", "Mən qapını açıram."], "answer": 0}
+2 {"id": "q33_29", "kind": "order", "promptAz": "O (kişi) yeməyi yeyir.", "options": ["يَأْكُلُ", "الطَّعَامَ", "هُوَ", "تَأْكُلُ"], "orderAnswer": "هُوَ يَأْكُلُ الطَّعَامَ"}
+2 {"id": "q33_30", "kind": "match", "pairs": {"أَنَا": "mən", "أَنْتِ": "sən (qadın)", "نَحْنُ": "biz", "هُمْ": "onlar (kişi)"}}
+3 {"id": "q33_31", "kind": "choice", "promptAr": "أَنْتِ ___ الْقُرْآنَ فِي الْغُرْفَةِ.", "options": ["تَسْمَعِينَ", "تَسْمَعُ", "أَسْمَعُ", "يَسْمَعُ"], "answer": 0}
+3 {"id": "q33_32", "kind": "ending", "promptAr": "إِنَّ الرَّجُلَ يَأْكُلُ ___", "options": ["الطَّعَامَ", "الطَّعَامُ", "الطَّعَامِ"], "answer": 0}
+3 {"id": "q33_33", "kind": "listen", "promptAr": "إِنَّ الْوَلَدَ يَقْرَأُ الْكِتَابَ فِي الْمَسْجِدِ.", "options": ["Həqiqətən, oğlan kitabı məsciddə oxuyur.", "Həqiqətən, oğlan kitabı məsciddə oxudu.", "Oğlan kitabı evdə oxuyur."], "answer": 0}
+3 {"id": "q33_34", "kind": "order", "promptAz": "Həqiqətən, oğlan kitabı oxuyur.", "options": ["يَقْرَأُ", "الْكِتَابَ", "إِنَّ", "الْوَلَدَ", "الْوَلَدُ"], "orderAnswer": "إِنَّ الْوَلَدَ يَقْرَأُ الْكِتَابَ"}
+3 {"id": "q33_35", "kind": "choice", "promptAr": "هِيَ لَا ___ الْبَابَ.", "options": ["تَفْتَحُ", "يَفْتَحُ", "أَفْتَحُ", "نَفْتَحُ"], "answer": 0}
+3 {"id": "q33_36", "kind": "ending", "promptAr": "أَنْتَ ___", "options": ["تَشْرَبُ", "تَشْرَبَ", "تَشْرَبِ", "تَشْرَبِينَ"], "answer": 0}
+3 {"id": "q33_37", "kind": "listen", "promptAr": "الْبِنْتُ تَشْرَبُ الْمَاءَ وَالْوَلَدُ يَأْكُلُ الطَّعَامَ.", "options": ["Qız su içir, oğlan isə yemək yeyir.", "Qız yemək yeyir, oğlan su içir.", "Qız su içdi, oğlan yemək yedi."], "answer": 0}
+3 {"id": "q33_38", "kind": "order", "promptAz": "Sən (qadın) məktubu yazırsan.", "options": ["تَكْتُبِينَ", "الرِّسَالَةَ", "أَنْتِ", "تَكْتُبُ"], "orderAnswer": "أَنْتِ تَكْتُبِينَ الرِّسَالَةَ"}
+3 {"id": "q33_39", "kind": "pick", "promptAz": "o (qadın) açır", "options": ["تَفْتَحُ", "يَفْتَحُ", "أَفْتَحُ", "نَفْتَحُ"], "answer": 0}
+3 {"id": "q33_40", "kind": "match", "pairs": {"يَسْمَعُ": "eşidir, dinləyir", "يَنْظُرُ": "baxır", "يَشْرَبُ": "içir", "يَفْتَحُ": "açır"}}
+3 {"id": "q33_41", "kind": "choice", "promptAr": "إِنَّ أُخْتِي ___ الْكِتَابَ.", "options": ["تَقْرَأُ", "يَقْرَأُ", "أَقْرَأُ", "نَقْرَأُ"], "answer": 0}
+3 {"id": "q33_42", "kind": "ending", "promptAr": "أَنَا لَا ___", "options": ["أَذْهَبُ", "أَذْهَبَ", "أَذْهَبِ"], "answer": 0}
+3 {"id": "q33_43", "kind": "listen", "promptAr": "أَنْتَ لَا تَأْكُلُ الطَّعَامَ الْيَوْمَ.", "options": ["Sən bu gün yemək yemirsən.", "Sən bu gün yemək yedin.", "Mən bu gün yemək yemirəm."], "answer": 0}
+3 {"id": "q33_44", "kind": "order", "promptAz": "Biz bazara getmirik.", "options": ["نَذْهَبُ", "لَا", "إِلَى", "السُّوقِ", "نَحْنُ", "أَذْهَبُ"], "orderAnswer": "نَحْنُ لَا نَذْهَبُ إِلَى السُّوقِ"}
+3 {"id": "q33_45", "kind": "match", "pairs": {"أَنَا": "mən", "أَنْتَ": "sən (kişi)", "أَنْتِ": "sən (qadın)", "نَحْنُ": "biz"}}
+===== 34
+1 {"id": "q34_01", "kind": "choice", "promptAr": "غَدًا ___ إِلَى الْمَسْجِدِ.", "options": ["سَأَذْهَبُ", "ذَهَبْتُ"], "answer": 0}
+1 {"id": "q34_02", "kind": "ending", "promptAr": "سَوْفَ ___", "options": ["تَعْلَمُ", "تَعْلَمَ", "تَعْلَمِ"], "answer": 0}
+1 {"id": "q34_03", "kind": "listen", "promptAr": "سَأَذْهَبُ إِلَى السُّوقِ غَدًا.", "options": ["Sabah bazara gedəcəyəm.", "Dünən bazara getdim.", "Bu gün bazara gedirəm."], "answer": 0}
+1 {"id": "q34_04", "kind": "order", "promptAz": "Mən məscidə gedəcəyəm.", "options": ["سَوْفَ", "أَذْهَبُ", "إِلَى", "الْمَسْجِدِ", "ذَهَبْتُ"], "orderAnswer": "سَوْفَ أَذْهَبُ إِلَى الْمَسْجِدِ"}
+1 {"id": "q34_05", "kind": "match", "pairs": {"سَوْفَ": "tezliklə, -acaq/-əcək", "يَعْلَمُ": "bilir", "يَرْجِعُ": "qayıdır", "يَعْبُدُ": "ibadət edir"}}
+1 {"id": "q34_06", "kind": "choice", "promptAr": "هِيَ ___ إِلَى الْبَيْتِ غَدًا.", "options": ["سَتَرْجِعُ", "رَجَعَتْ"], "answer": 0}
+1 {"id": "q34_07", "kind": "ending", "promptAr": "سَوْفَ ___", "options": ["يَدْخُلُ", "يَدْخُلَ", "يَدْخُلِ"], "answer": 0}
+1 {"id": "q34_08", "kind": "listen", "promptAr": "سَوْفَ يَرْجِعُ أَبِي مِنْ مَكَّةَ.", "options": ["Atam Məkkədən qayıdacaq.", "Atam Məkkədən qayıtdı.", "Atam Məkkəyə gedir."], "answer": 0}
+1 {"id": "q34_09", "kind": "order", "promptAz": "Sən məktubu yazacaqsan.", "options": ["سَتَكْتُبُ", "الرِّسَالَةَ", "أَنْتَ", "كَتَبْتَ"], "orderAnswer": "أَنْتَ سَتَكْتُبُ الرِّسَالَةَ"}
+1 {"id": "q34_10", "kind": "choice", "promptAr": "الْيَوْمَ أَقْرَأُ، وَغَدًا ___.", "options": ["سَأَكْتُبُ", "كَتَبْتُ"], "answer": 0}
+1 {"id": "q34_11", "kind": "ending", "promptAr": "أَنَا سَوْفَ ___", "options": ["أَخْرُجُ", "أَخْرُجَ", "أَخْرُجِ"], "answer": 0}
+1 {"id": "q34_12", "kind": "listen", "promptAr": "سَوْفَ يَنْصُرُ اللَّهُ الْمُؤْمِنِينَ.", "options": ["Allah möminlərə yardım edəcək.", "Allah möminlərə yardım etdi.", "Mömin Allaha ibadət edəcək."], "answer": 0}
+1 {"id": "q34_13", "kind": "pick", "promptAz": "tezliklə, -acaq/-əcək", "options": ["سَوْفَ", "لَعَلَّ", "كَيْفَ"], "answer": 0}
+1 {"id": "q34_14", "kind": "choice", "promptAr": "نَحْنُ ___ إِلَى الْمَدِينَةِ غَدًا.", "options": ["سَنَذْهَبُ", "سَيَذْهَبُ"], "answer": 0}
+1 {"id": "q34_15", "kind": "listen", "promptAr": "سَيَدْخُلُ الرَّجُلُ الْمَسْجِدَ.", "options": ["Kişi məscidə girəcək.", "Kişi məsciddən çıxacaq.", "Kişi məscidə girdi."], "answer": 0}
+2 {"id": "q34_16", "kind": "choice", "promptAr": "غَدًا ___ الْوَلَدُ الْقُرْآنَ.", "options": ["سَيَسْمَعُ", "سَمِعَ"], "answer": 0}
+2 {"id": "q34_17", "kind": "ending", "promptAr": "سَوْفَ ___", "options": ["تَعْلَمُ", "تَعْلَمَ", "تَعْلَمِ"], "answer": 0}
+2 {"id": "q34_18", "kind": "order", "promptAz": "Mən evə qayıdacağam.", "options": ["سَوْفَ", "أَرْجِعُ", "إِلَى", "الْبَيْتِ", "رَجَعْتُ"], "orderAnswer": "سَوْفَ أَرْجِعُ إِلَى الْبَيْتِ"}
+2 {"id": "q34_19", "kind": "listen", "promptAr": "سَتَكْتُبُ الرِّسَالَةَ بَعْدَ الصَّلَاةِ.", "options": ["Sən məktubu namazdan sonra yazacaqsan.", "Sən məktubu namazdan əvvəl yazdın.", "Mən məktubu namazdan sonra yazıram."], "answer": 0}
+2 {"id": "q34_20", "kind": "match", "pairs": {"سَوْفَ": "tezliklə, -acaq/-əcək", "يَقُولُ": "deyir", "يَدْخُلُ": "daxil olur, girir", "يَخْرُجُ": "çıxır"}}
+2 {"id": "q34_21", "kind": "choice", "promptAr": "هِيَ ___ مِنَ الْغُرْفَةِ.", "options": ["سَتَخْرُجُ", "سَيَخْرُجُ"], "answer": 0}
+2 {"id": "q34_22", "kind": "ending", "promptAr": "هُوَ سَوْفَ ___", "options": ["يَعْبُدُ", "يَعْبُدَ", "يَعْبُدِ"], "answer": 0}
+2 {"id": "q34_23", "kind": "order", "promptAz": "Biz bazara gedəcəyik.", "options": ["نَحْنُ", "سَنَذْهَبُ", "إِلَى", "السُّوقِ", "سَيَذْهَبُ"], "orderAnswer": "نَحْنُ سَنَذْهَبُ إِلَى السُّوقِ"}
+2 {"id": "q34_24", "kind": "listen", "promptAr": "سَنَدْخُلُ الْمَدِينَةَ بَعْدَ سَاعَةٍ.", "options": ["Biz bir saatdan sonra şəhərə girəcəyik.", "Biz bir saatdan sonra şəhərdən çıxacağıq.", "Siz bir saatdan sonra şəhərə girəcəksiniz."], "answer": 0}
+2 {"id": "q34_25", "kind": "pick", "promptAz": "mən yazacağam", "options": ["سَأَكْتُبُ", "سَنَكْتُبُ", "سَتَكْتُبُ"], "answer": 0}
+2 {"id": "q34_26", "kind": "choice", "promptAr": "أَنْتِ ___ الْقُرْآنَ غَدًا.", "options": ["سَتَسْمَعِينَ", "سَتَسْمَعُ"], "answer": 0}
+2 {"id": "q34_27", "kind": "ending", "promptAr": "هِيَ سَوْفَ ___", "options": ["تَرْجِعُ", "تَرْجِعَ", "تَرْجِعِ"], "answer": 0}
+2 {"id": "q34_28", "kind": "listen", "promptAr": "الْيَوْمَ أَقْرَأُ، وَغَدًا سَأَكْتُبُ.", "options": ["Bu gün oxuyuram, sabah yazacağam.", "Bu gün yazıram, sabah oxuyacağam.", "Dünən oxudum, bu gün yazıram."], "answer": 0}
+2 {"id": "q34_29", "kind": "order", "promptAz": "O (kişi) Allaha ibadət edəcək.", "options": ["هُوَ", "سَيَعْبُدُ", "اللَّهَ", "سَتَعْبُدُ"], "orderAnswer": "هُوَ سَيَعْبُدُ اللَّهَ"}
+2 {"id": "q34_30", "kind": "match", "pairs": {"يَعْلَمُ": "bilir", "يَرْجِعُ": "qayıdır", "يَنْصُرُ": "yardım edir", "يَقُولُ": "deyir"}}
+3 {"id": "q34_31", "kind": "choice", "promptAr": "غَدًا ___ أَخِي إِلَى مَكَّةَ.", "options": ["سَيَذْهَبُ", "سَتَذْهَبُ", "سَأَذْهَبُ", "سَنَذْهَبُ"], "answer": 0}
+3 {"id": "q34_32", "kind": "ending", "promptAr": "سَيَدْخُلُ الرَّجُلُ ___", "options": ["الْمَسْجِدَ", "الْمَسْجِدُ", "الْمَسْجِدِ"], "answer": 0}
+3 {"id": "q34_33", "kind": "listen", "promptAr": "إِنَّ أَبِي سَيَرْجِعُ غَدًا.", "options": ["Həqiqətən, atam sabah qayıdacaq.", "Həqiqətən, atam dünən qayıtdı.", "Bəlkə atam sabah qayıdacaq."], "answer": 0}
+3 {"id": "q34_34", "kind": "order", "promptAz": "Həqiqətən, Allah möminlərə yardım edəcək.", "options": ["إِنَّ", "اللَّهَ", "سَيَنْصُرُ", "الْمُؤْمِنِينَ", "الْمُؤْمِنُونَ"], "orderAnswer": "إِنَّ اللَّهَ سَيَنْصُرُ الْمُؤْمِنِينَ"}
+3 {"id": "q34_35", "kind": "choice", "promptAr": "أَنْتَ ___ الْبَابَ غَدًا.", "options": ["سَتَفْتَحُ", "سَأَفْتَحُ", "سَيَفْتَحُ", "سَنَفْتَحُ"], "answer": 0}
+3 {"id": "q34_36", "kind": "ending", "promptAr": "نَحْنُ سَوْفَ ___", "options": ["نَخْرُجُ", "نَخْرُجَ", "نَخْرُجِ"], "answer": 0}
+3 {"id": "q34_37", "kind": "listen", "promptAr": "الْيَوْمَ لَا أَذْهَبُ إِلَى السُّوقِ، وَغَدًا سَأَذْهَبُ.", "options": ["Bu gün bazara getmirəm, sabah gedəcəyəm.", "Bu gün bazara gedirəm, sabah getməyəcəyəm.", "Dünən bazara getdim, bu gün getmirəm."], "answer": 0}
+3 {"id": "q34_38", "kind": "order", "promptAz": "O (qadın) otaqdan çıxacaq.", "options": ["هِيَ", "سَتَخْرُجُ", "مِنَ", "الْغُرْفَةِ", "سَيَخْرُجُ"], "orderAnswer": "هِيَ سَتَخْرُجُ مِنَ الْغُرْفَةِ"}
+3 {"id": "q34_39", "kind": "pick", "promptAz": "sən (qadın) deyəcəksən", "options": ["سَتَقُولِينَ", "سَتَقُولُ", "سَأَقُولُ", "سَنَقُولُ"], "answer": 0}
+3 {"id": "q34_40", "kind": "match", "pairs": {"يَعْبُدُ": "ibadət edir", "يَقُولُ": "deyir", "سَوْفَ": "tezliklə, -acaq/-əcək", "غَفُورٌ": "bağışlayan"}}
+3 {"id": "q34_41", "kind": "choice", "promptAr": "إِنَّ الْمُسْلِمَ ___ اللَّهَ.", "options": ["سَيَعْبُدُ", "سَتَعْبُدُ", "سَأَعْبُدُ", "سَنَعْبُدُ"], "answer": 0}
+3 {"id": "q34_42", "kind": "ending", "promptAr": "هُوَ لَا ___", "options": ["يَرْجِعُ", "يَرْجِعَ", "يَرْجِعِ"], "answer": 0}
+3 {"id": "q34_43", "kind": "listen", "promptAr": "سَوْفَ يَعْلَمُ الرَّجُلُ الْحَقَّ.", "options": ["Kişi həqiqəti biləcək.", "Kişi həqiqəti bildi.", "Kişi həqiqəti bilir."], "answer": 0}
+3 {"id": "q34_44", "kind": "order", "promptAz": "Mən Allaha ibadət edəcəyəm.", "options": ["أَنَا", "سَأَعْبُدُ", "اللَّهَ", "سَنَعْبُدُ"], "orderAnswer": "أَنَا سَأَعْبُدُ اللَّهَ"}
+3 {"id": "q34_45", "kind": "match", "pairs": {"أَنَا": "mən", "أَنْتَ": "sən (kişi)", "أَنْتِ": "sən (qadın)", "نَحْنُ": "biz"}}
+===== 35
+1 {"id": "q35_01", "kind": "choice", "promptAr": "___ اللَّهَ رَبِّي.", "options": ["إِنَّ", "أَنَّ"], "answer": 0}
+1 {"id": "q35_02", "kind": "choice", "promptAr": "قَالَ الرَّجُلُ: ___ الْبَيْتَ كَبِيرٌ.", "options": ["إِنَّ", "أَنَّ"], "answer": 0}
+1 {"id": "q35_03", "kind": "ending", "promptAr": "عَلِمْتُ أَنَّ الْمَسْجِدَ ___", "options": ["قَرِيبٌ", "قَرِيبًا", "قَرِيبٍ"], "answer": 0}
+1 {"id": "q35_04", "kind": "listen", "promptAr": "عَلِمْتُ أَنَّ الْمَسْجِدَ قَرِيبٌ.", "options": ["Bildim ki, məscid yaxındır.", "Həqiqətən, məscid yaxındır.", "Bəlkə məscid yaxındır."], "answer": 0}
+1 {"id": "q35_05", "kind": "order", "promptAz": "Həqiqətən, Allah mənim Rəbbimdir.", "options": ["إِنَّ", "اللَّهَ", "رَبِّي", "أَنَّ"], "orderAnswer": "إِنَّ اللَّهَ رَبِّي"}
+1 {"id": "q35_06", "kind": "match", "pairs": {"أَنَّ": "ki (bağlayıcı)", "قَالَ": "dedi", "يَشْهَدُ": "şahidlik edir", "يَظُنُّ": "güman edir"}}
+1 {"id": "q35_07", "kind": "choice", "promptAr": "أَشْهَدُ ___ اللَّهَ وَاحِدٌ.", "options": ["أَنَّ", "إِنَّ"], "answer": 0}
+1 {"id": "q35_08", "kind": "listen", "promptAr": "قَالَ الرَّجُلُ: إِنِّي مُسْلِمٌ.", "options": ["Kişi dedi: \"Mən müsəlmanam.\"", "Kişi bildi ki, mən müsəlmanam.", "Kişi dedi: \"Mən müsəlman deyiləm.\""], "answer": 0}
+1 {"id": "q35_09", "kind": "ending", "promptAr": "قَالَ الْمُعَلِّمُ: إِنَّ الدَّرْسَ ___", "options": ["سَهْلٌ", "سَهْلًا", "سَهْلٍ"], "answer": 0}
+1 {"id": "q35_10", "kind": "order", "promptAz": "Bilirəm ki, sən doğru danışansan.", "options": ["أَعْلَمُ", "أَنَّكَ", "صَادِقٌ", "إِنَّكَ"], "orderAnswer": "أَعْلَمُ أَنَّكَ صَادِقٌ"}
+1 {"id": "q35_11", "kind": "choice", "promptAr": "قَالَتِ الْمَرْأَةُ: ___ أَخِي فِي الْبَيْتِ.", "options": ["إِنَّ", "أَنَّ"], "answer": 0}
+1 {"id": "q35_12", "kind": "listen", "promptAr": "سَمِعْتُ أَنَّ الْبَيْتَ جَدِيدٌ.", "options": ["Eşitdim ki, ev yenidir.", "Həqiqətən, ev yenidir.", "Ev yeni deyil."], "answer": 0}
+1 {"id": "q35_13", "kind": "pick", "promptAz": "dedi", "options": ["قَالَ", "ذَهَبَ", "دَخَلَ"], "answer": 0}
+1 {"id": "q35_14", "kind": "ending", "promptAr": "أَشْهَدُ أَنَّ اللَّهَ ___", "options": ["وَاحِدٌ", "وَاحِدًا", "وَاحِدٍ"], "answer": 0}
+1 {"id": "q35_15", "kind": "listen", "promptAr": "يَعْلَمُ الْوَلَدُ أَنَّ أُمَّهُ فِي الْمَدِينَةِ.", "options": ["Oğlan bilir ki, anası şəhərdədir.", "Oğlan dedi: \"Anam şəhərdədir.\"", "Oğlan bildi ki, atası şəhərdədir."], "answer": 0}
+2 {"id": "q35_16", "kind": "choice", "promptAr": "قَالَ الْوَلَدُ: ___ أُمِّي فِي الْمَدِينَةِ.", "options": ["إِنَّ", "أَنَّ"], "answer": 0}
+2 {"id": "q35_17", "kind": "choice", "promptAr": "يَعْلَمُ الرَّجُلُ ___ الْبَابَ جَدِيدٌ.", "options": ["أَنَّ", "إِنَّ"], "answer": 0}
+2 {"id": "q35_18", "kind": "ending", "promptAr": "إِنَّ الرَّجُلَ ___", "options": ["صَادِقٌ", "صَادِقًا", "صَادِقٍ"], "answer": 0}
+2 {"id": "q35_19", "kind": "listen", "promptAr": "قَالَتِ الْبِنْتُ: إِنَّ أَبِي فِي الْبَيْتِ.", "options": ["Qız dedi: \"Atam evdədir.\"", "Qız bildi ki, atam evdədir.", "Qız dedi: \"Anam evdədir.\""], "answer": 0}
+2 {"id": "q35_20", "kind": "order", "promptAz": "Şəhadət edirəm ki, Allah birdir.", "options": ["أَشْهَدُ", "أَنَّ", "اللَّهَ", "وَاحِدٌ", "إِنَّ"], "orderAnswer": "أَشْهَدُ أَنَّ اللَّهَ وَاحِدٌ"}
+2 {"id": "q35_21", "kind": "match", "pairs": {"أَنَّ": "ki (bağlayıcı)", "إِنَّ": "həqiqətən", "قَالَ": "dedi", "يَعْرِفُ": "tanıyır"}}
+2 {"id": "q35_22", "kind": "choice", "promptAr": "أَعْرِفُ ___ أَخِي صَادِقٌ.", "options": ["أَنَّ", "إِنَّ"], "answer": 0}
+2 {"id": "q35_23", "kind": "ending", "promptAr": "أَظُنُّ أَنَّ الْبَيْتَ ___", "options": ["كَبِيرٌ", "كَبِيرًا", "كَبِيرٍ"], "answer": 0}
+2 {"id": "q35_24", "kind": "listen", "promptAr": "يَظُنُّ الْوَلَدُ أَنَّ الْمَسْجِدَ بَعِيدٌ.", "options": ["Oğlan güman edir ki, məscid uzaqdır.", "Oğlan bilir ki, məscid uzaqdır.", "Oğlan dedi: \"Məscid uzaqdır.\""], "answer": 0}
+2 {"id": "q35_25", "kind": "order", "promptAz": "Qadın dedi: \"Həqiqətən, o səxavətlidir.\"", "options": ["قَالَتِ", "الْمَرْأَةُ", "إِنَّهُ", "كَرِيمٌ", "أَنَّهُ"], "orderAnswer": "قَالَتِ الْمَرْأَةُ إِنَّهُ كَرِيمٌ"}
+2 {"id": "q35_26", "kind": "pick", "promptAz": "güman edir", "options": ["يَظُنُّ", "يَخَافُ", "يَفْعَلُ"], "answer": 0}
+2 {"id": "q35_27", "kind": "choice", "promptAr": "أَشْهَدُ ___ الْقُرْآنَ حَقٌّ.", "options": ["أَنَّ", "إِنَّ"], "answer": 0}
+2 {"id": "q35_28", "kind": "ending", "promptAr": "قَالَ الرَّجُلُ: إِنَّ الْمَدِينَةَ ___", "options": ["قَرِيبَةٌ", "قَرِيبَةً", "قَرِيبَةٍ"], "answer": 0}
+2 {"id": "q35_29", "kind": "listen", "promptAr": "قَالَ الْوَلَدُ: إِنِّي لَا أَخَافُ.", "options": ["Oğlan dedi: \"Mən qorxmuram.\"", "Oğlan bildi ki, qorxmur.", "Oğlan dedi: \"Mən qorxuram.\""], "answer": 0}
+2 {"id": "q35_30", "kind": "order", "promptAz": "Bilirəm ki, atam evdədir.", "options": ["أَعْلَمُ", "أَنَّ", "أَبِي", "فِي", "الْبَيْتِ", "إِنَّ"], "orderAnswer": "أَعْلَمُ أَنَّ أَبِي فِي الْبَيْتِ"}
+3 {"id": "q35_31", "kind": "choice", "promptAr": "عَلِمَ الرَّجُلُ ___ الدِّينَ يُسْرٌ.", "options": ["أَنَّ", "إِنَّ", "أَنَّهُ", "إِنَّهُ"], "answer": 0}
+3 {"id": "q35_32", "kind": "ending", "promptAr": "قَالَ الرَّجُلُ: إِنَّ اللَّهَ ___", "options": ["غَفُورٌ", "غَفُورًا", "غَفُورٍ"], "answer": 0}
+3 {"id": "q35_33", "kind": "listen", "promptAr": "قَالَ الْمُعَلِّمُ: إِنَّ الْعِلْمَ نُورٌ.", "options": ["Müəllim dedi: \"Həqiqətən, elm nurdur.\"", "Müəllim bildi ki, elm nurdur.", "Müəllim dedi: \"Elm yoxdur.\""], "answer": 0}
+3 {"id": "q35_34", "kind": "order", "promptAz": "Bilirəm ki, elm nurdur.", "options": ["أَعْلَمُ", "أَنَّ", "الْعِلْمَ", "نُورٌ", "إِنَّ", "الْعِلْمُ"], "orderAnswer": "أَعْلَمُ أَنَّ الْعِلْمَ نُورٌ"}
+3 {"id": "q35_35", "kind": "choice", "promptAr": "يَظُنُّ الْوَلَدُ ___ الْمَاءَ كَثِيرٌ.", "options": ["أَنَّ", "إِنَّ", "أَنَّهُ", "إِنَّهُ"], "answer": 0}
+3 {"id": "q35_36", "kind": "ending", "promptAr": "أَعْلَمُ أَنَّ اللَّهَ ___", "options": ["حَكِيمٌ", "حَكِيمًا", "حَكِيمٍ"], "answer": 0}
+3 {"id": "q35_37", "kind": "listen", "promptAr": "قَالَتِ الْمَرْأَةُ: إِنِّي أَعْلَمُ أَنَّ اللَّهَ غَفُورٌ.", "options": ["Qadın dedi: \"Mən bilirəm ki, Allah bağışlayandır.\"", "Qadın bildi ki, Allah bağışlayandır.", "Qadın dedi: \"Mən Allahı bilmirəm.\""], "answer": 0}
+3 {"id": "q35_38", "kind": "order", "promptAz": "Güman edirəm ki, şəhər uzaqdır.", "options": ["أَظُنُّ", "أَنَّ", "الْمَدِينَةَ", "بَعِيدَةٌ", "إِنَّ"], "orderAnswer": "أَظُنُّ أَنَّ الْمَدِينَةَ بَعِيدَةٌ"}
+3 {"id": "q35_39", "kind": "pick", "promptAz": "qorxur", "options": ["يَخَافُ", "يَظُنُّ", "يَذْكُرُ", "يَفْعَلُ"], "answer": 0}
+3 {"id": "q35_40", "kind": "match", "pairs": {"يَشْهَدُ": "şahidlik edir", "يَظُنُّ": "güman edir", "يَذْكُرُ": "xatırlayır, zikr edir", "يَفْعَلُ": "edir, yerinə yetirir"}}
+3 {"id": "q35_41", "kind": "choice", "promptAr": "قَالَتِ الْبِنْتُ: ___ أُخْتِي صَالِحَةٌ.", "options": ["إِنَّ", "أَنَّ", "إِنَّهَا", "أَنَّهَا"], "answer": 0}
+3 {"id": "q35_42", "kind": "ending", "promptAr": "عَلِمْتُ أَنَّ الْمَرْأَةَ ___", "options": ["صَالِحَةٌ", "صَالِحَةً", "صَالِحَةٍ"], "answer": 0}
+3 {"id": "q35_43", "kind": "listen", "promptAr": "يَذْكُرُ الرَّجُلُ أَنَّ الْخَيْرَ كَثِيرٌ.", "options": ["Kişi xatırlayır ki, xeyir çoxdur.", "Kişi dedi: \"Xeyir çoxdur.\"", "Kişi bilir ki, xeyir azdır."], "answer": 0}
+3 {"id": "q35_44", "kind": "order", "promptAz": "Eşitdim ki, qapı yenidir.", "options": ["سَمِعْتُ", "أَنَّ", "الْبَابَ", "جَدِيدٌ", "إِنَّ", "الْبَابُ"], "orderAnswer": "سَمِعْتُ أَنَّ الْبَابَ جَدِيدٌ"}
+3 {"id": "q35_45", "kind": "match", "pairs": {"إِنَّ": "həqiqətən", "أَنَّ": "ki (bağlayıcı)", "لَعَلَّ": "bəlkə, ola bilsin", "لَيْتَ": "kaş ki"}}
+===== 36
+1 {"id": "q36_01", "kind": "choice", "promptAr": "هُمْ ___ الدَّرْسَ.", "options": ["يَكْتُبُونَ", "يَكْتُبُ"], "answer": 0}
+1 {"id": "q36_02", "kind": "choice", "promptAr": "أَنْتُمْ ___ الْقُرْآنَ.", "options": ["تَسْمَعُونَ", "تَسْمَعُ"], "answer": 0}
+1 {"id": "q36_03", "kind": "ending", "promptAr": "هُنَّ ___", "options": ["يَكْتُبْنَ", "يَكْتُبُونَ", "يَكْتُبَانِ"], "answer": 0}
+1 {"id": "q36_04", "kind": "listen", "promptAr": "هُمْ يَكْتُبُونَ الدَّرْسَ.", "options": ["Onlar (kişilər) dərsi yazırlar.", "Onlar (qadınlar) dərsi yazırlar.", "Biz dərsi yazırıq."], "answer": 0}
+1 {"id": "q36_05", "kind": "order", "promptAz": "Siz (kişilər) Quranı dinləyirsiniz.", "options": ["أَنْتُمْ", "تَسْمَعُونَ", "الْقُرْآنَ", "تَسْمَعْنَ"], "orderAnswer": "أَنْتُمْ تَسْمَعُونَ الْقُرْآنَ"}
+1 {"id": "q36_06", "kind": "match", "pairs": {"هُمْ": "onlar (kişi)", "أَنْتِ": "sən (qadın)", "نَحْنُ": "biz", "أَنْتُمْ": "siz (kişi cəm)"}}
+1 {"id": "q36_07", "kind": "choice", "promptAr": "الْوَلَدَانِ ___ فِي الْمَسْجِدِ.", "options": ["يَذْهَبَانِ", "يَذْهَبُونَ"], "answer": 0}
+1 {"id": "q36_08", "kind": "ending", "promptAr": "أَنْتُمْ ___", "options": ["تَشْرَبُونَ", "تَشْرَبْنَ", "تَشْرَبَانِ"], "answer": 0}
+1 {"id": "q36_09", "kind": "listen", "promptAr": "هُنَّ يَذْهَبْنَ إِلَى السُّوقِ.", "options": ["Onlar (qadınlar) bazara gedirlər.", "Onlar (kişilər) bazara gedirlər.", "Biz bazara gedirik."], "answer": 0}
+1 {"id": "q36_10", "kind": "order", "promptAz": "Onlar (kişilər) Allaha ibadət edirlər.", "options": ["هُمْ", "يَعْبُدُونَ", "اللَّهَ", "يَعْبُدُ"], "orderAnswer": "هُمْ يَعْبُدُونَ اللَّهَ"}
+1 {"id": "q36_11", "kind": "choice", "promptAr": "الْبِنْتَانِ ___ الْمَاءَ.", "options": ["تَشْرَبَانِ", "يَشْرَبَانِ"], "answer": 0}
+1 {"id": "q36_12", "kind": "ending", "promptAr": "الْوَلَدَانِ ___", "options": ["يَكْتُبَانِ", "يَكْتُبُونَ", "يَكْتُبُ"], "answer": 0}
+1 {"id": "q36_13", "kind": "pick", "promptAz": "onlar (qadınlar) yazırlar", "options": ["يَكْتُبْنَ", "يَكْتُبُونَ", "تَكْتُبْنَ"], "answer": 0}
+1 {"id": "q36_14", "kind": "listen", "promptAr": "أَنْتُنَّ تَفْتَحْنَ الْبَابَ.", "options": ["Siz (qadınlar) qapını açırsınız.", "Siz (kişilər) qapını açırsınız.", "Onlar (qadınlar) qapını açırlar."], "answer": 0}
+1 {"id": "q36_15", "kind": "listen", "promptAr": "أَنْتُمْ تَنْظُرُونَ إِلَى الْقَمَرِ.", "options": ["Siz aya baxırsınız.", "Onlar aya baxırlar.", "Mən aya baxıram."], "answer": 0}
+2 {"id": "q36_16", "kind": "choice", "promptAr": "هُمْ لَا ___ إِلَى السُّوقِ.", "options": ["يَذْهَبُونَ", "يَذْهَبُ"], "answer": 0}
+2 {"id": "q36_17", "kind": "ending", "promptAr": "هُنَّ ___", "options": ["يَفْتَحْنَ", "يَفْتَحُونَ", "يَفْتَحَانِ"], "answer": 0}
+2 {"id": "q36_18", "kind": "order", "promptAz": "Onlar (qadınlar) otaqda yeyirlər.", "options": ["هُنَّ", "يَأْكُلْنَ", "فِي", "الْغُرْفَةِ", "يَأْكُلُونَ"], "orderAnswer": "هُنَّ يَأْكُلْنَ فِي الْغُرْفَةِ"}
+2 {"id": "q36_19", "kind": "listen", "promptAr": "الْمُسْلِمُونَ يَعْبُدُونَ اللَّهَ.", "options": ["Müsəlmanlar Allaha ibadət edirlər.", "Müsəlman Allaha ibadət edir.", "Müsəlmanlar Allahı eşidirlər."], "answer": 0}
+2 {"id": "q36_20", "kind": "match", "pairs": {"يَخْلُقُ": "yaradır", "يَرْزُقُ": "ruzi verir", "يَسْجُدُ": "səcdə edir", "يَغْفِرُ": "bağışlayır"}}
+2 {"id": "q36_21", "kind": "choice", "promptAr": "الْبِنْتَانِ ___ فِي الْغُرْفَةِ.", "options": ["تَدْخُلَانِ", "يَدْخُلَانِ"], "answer": 0}
+2 {"id": "q36_22", "kind": "ending", "promptAr": "أَنْتُمْ لَا ___", "options": ["تَسْمَعُونَ", "تَسْمَعُ", "تَسْمَعْنَ"], "answer": 0}
+2 {"id": "q36_23", "kind": "order", "promptAz": "Siz (qadınlar) yeməyi yeyirsiniz.", "options": ["أَنْتُنَّ", "تَأْكُلْنَ", "الطَّعَامَ", "تَأْكُلُونَ"], "orderAnswer": "أَنْتُنَّ تَأْكُلْنَ الطَّعَامَ"}
+2 {"id": "q36_24", "kind": "listen", "promptAr": "الْوَلَدَانِ يَفْتَحَانِ الْبَابَ.", "options": ["İki oğlan qapını açır.", "Oğlan qapını açır.", "İki qız qapını açır."], "answer": 0}
+2 {"id": "q36_25", "kind": "pick", "promptAz": "iki qız yazır", "options": ["تَكْتُبَانِ", "يَكْتُبَانِ", "تَكْتُبْنَ"], "answer": 0}
+2 {"id": "q36_26", "kind": "choice", "promptAr": "هُمْ ___ الْمَاءَ.", "options": ["يَشْرَبُونَ", "يَشْرَبْنَ"], "answer": 0}
+2 {"id": "q36_27", "kind": "ending", "promptAr": "أَنْتِ ___", "options": ["تَسْمَعِينَ", "تَسْمَعُونَ", "تَسْمَعْنَ"], "answer": 0}
+2 {"id": "q36_28", "kind": "listen", "promptAr": "هُنَّ لَا يَذْهَبْنَ إِلَى الْمَسْجِدِ الْيَوْمَ.", "options": ["Onlar (qadınlar) bu gün məscidə getmirlər.", "Onlar (kişilər) bu gün məscidə getmirlər.", "Onlar (qadınlar) dünən məscidə getdilər."], "answer": 0}
+2 {"id": "q36_29", "kind": "order", "promptAz": "Siz (kişilər) qapını açmırsınız.", "options": ["أَنْتُمْ", "لَا", "تَفْتَحُونَ", "الْبَابَ", "تَفْتَحْنَ"], "orderAnswer": "أَنْتُمْ لَا تَفْتَحُونَ الْبَابَ"}
+2 {"id": "q36_30", "kind": "match", "pairs": {"يَشْكُرُ": "şükür edir", "يَسْكُنُ": "yaşayır, sakitləşir", "يَمْلِكُ": "sahibdir, malikdir", "يَعْمَلُ": "iş görür, əməl edir"}}
+3 {"id": "q36_31", "kind": "choice", "promptAr": "الْمُسْلِمُونَ ___ اللَّهَ.", "options": ["يَعْبُدُونَ", "يَعْبُدُ", "يَعْبُدْنَ", "يَعْبُدَانِ"], "answer": 0}
+3 {"id": "q36_32", "kind": "ending", "promptAr": "هُمْ لَا ___", "options": ["يَدْخُلُونَ", "يَدْخُلْنَ", "يَدْخُلَانِ"], "answer": 0}
+3 {"id": "q36_33", "kind": "listen", "promptAr": "إِنَّ الْمُؤْمِنِينَ يَسْجُدُونَ لِلَّهِ.", "options": ["Həqiqətən, möminlər Allaha səcdə edirlər.", "Həqiqətən, möminlər Allahı eşidirlər.", "Həqiqətən, mömin Allaha səcdə edir."], "answer": 0}
+3 {"id": "q36_34", "kind": "order", "promptAz": "Həqiqətən, Allah yaradır və ruzi verir.", "options": ["إِنَّ", "اللَّهَ", "يَخْلُقُ", "وَيَرْزُقُ", "يَرْزُقُونَ"], "orderAnswer": "إِنَّ اللَّهَ يَخْلُقُ وَيَرْزُقُ"}
+3 {"id": "q36_35", "kind": "choice", "promptAr": "أَنْتُنَّ سَوْفَ ___", "options": ["تَذْهَبْنَ", "تَذْهَبُونَ", "تَذْهَبَانِ", "تَذْهَبُ"], "answer": 0}
+3 {"id": "q36_36", "kind": "ending", "promptAr": "هُمْ سَوْفَ ___", "options": ["يَخْرُجُونَ", "يَخْرُجْنَ", "يَخْرُجَانِ"], "answer": 0}
+3 {"id": "q36_37", "kind": "listen", "promptAr": "قَالَ الرَّجُلُ: إِنَّ النَّاسَ يَشْكُرُونَ اللَّهَ.", "options": ["Kişi dedi: \"Həqiqətən, insanlar Allaha şükür edirlər.\"", "Kişi dedi: \"Həqiqətən, insan Allaha şükür edir.\"", "Kişi bildi ki, insanlar Allaha şükür edirlər."], "answer": 0}
+3 {"id": "q36_38", "kind": "order", "promptAz": "Bilirəm ki, insanlar səcdə edirlər.", "options": ["أَعْلَمُ", "أَنَّ", "النَّاسَ", "يَسْجُدُونَ", "إِنَّ"], "orderAnswer": "أَعْلَمُ أَنَّ النَّاسَ يَسْجُدُونَ"}
+3 {"id": "q36_39", "kind": "pick", "promptAz": "siz (qadınlar) bağışlayırsınız", "options": ["تَغْفِرْنَ", "تَغْفِرُونَ", "يَغْفِرْنَ", "تَغْفِرَانِ"], "answer": 0}
+3 {"id": "q36_40", "kind": "match", "pairs": {"يَخْلُقُ": "yaradır", "يَرْزُقُ": "ruzi verir", "أَنْتُنَّ": "siz (qadın cəm)", "هُمْ": "onlar (kişi)"}}
+3 {"id": "q36_41", "kind": "choice", "promptAr": "الْبِنْتَانِ سَوْفَ ___ الْكِتَابَ.", "options": ["تَفْتَحَانِ", "يَفْتَحَانِ", "تَفْتَحْنَ", "تَفْتَحُونَ"], "answer": 0}
+3 {"id": "q36_42", "kind": "ending", "promptAr": "أَنْتِ سَوْفَ ___", "options": ["تَشْكُرِينَ", "تَشْكُرُونَ", "تَشْكُرْنَ"], "answer": 0}
+3 {"id": "q36_43", "kind": "listen", "promptAr": "هُنَّ سَوْفَ يَسْمَعْنَ الْقُرْآنَ فِي الْمَسْجِدِ.", "options": ["Onlar (qadınlar) Quranı məsciddə dinləyəcəklər.", "Onlar (kişilər) Quranı məsciddə dinləyəcəklər.", "Onlar (qadınlar) Quranı məsciddə dinlədilər."], "answer": 0}
+3 {"id": "q36_44", "kind": "order", "promptAz": "Onlar şəhərdə yaşamırlar.", "options": ["هُمْ", "لَا", "يَسْكُنُونَ", "فِي", "الْمَدِينَةِ", "يَسْكُنُ"], "orderAnswer": "هُمْ لَا يَسْكُنُونَ فِي الْمَدِينَةِ"}
+3 {"id": "q36_45", "kind": "match", "pairs": {"هُنَّ": "onlar (qadın)", "أَنْتُمْ": "siz (kişi cəm)", "يَسْجُدُ": "səcdə edir", "يَمْلِكُ": "sahibdir, malikdir"}}

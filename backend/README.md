@@ -5,7 +5,8 @@ Lisany-nin **öz** backend-i: ayrı Supabase, ayrı domen — **https://lisany.c
 (`anamuslim.cafarovceyxun.com`, `app_releases`, `apk` bucket-i) heç bir bağlılığı yoxdur.
 
 ```
-admin/index.html ──(admin girişi, APK yükləmə)──► Supabase (ayrı domen)
+admin/index.html (/admin/) ──(admin girişi, APK yükləmə)──► Supabase (ayrı domen)
+oracle/web/index.html (/) ──(yükləmə saytı, Dərs 1 demosu, son APK linki)──► Supabase (anon oxuma)
                                                    ├─ lisany_releases       hər build bir sətir
                                                    ├─ lisany_update_policy  məcburi yeniləmə həddi
                                                    ├─ lisany_admins         kim admindir
@@ -64,6 +65,37 @@ E-poçt `lisany_admin_emails`-ə yalnız yaranma anında yazılır, sonra silini
      "insert into public.lisany_admins (user_id) select id from auth.users where email = '<admin email>';"
    ```
 
+### Admin girişi: giriş açarı (2026-12-09)
+
+Panel giriş açarı (passkey, WebAuthn) ilə açılır: «Giriş açarı ilə daxil ol» → parol meneceri / Touch ID. Kod
+`admin/passkey.js` (GoTrue-nun beta `/auth/v1/passkeys` API-si, app hesabları da onu işlədir; supabase-js-də hələ yoxdur),
+açarlar panelin aşağısındakı «Giriş açarları» bölməsində əlavə olunur/silinir. Web origin
+`https://lisany.cafarovceyxun.com` artıq `WEBAUTHN_RP_ORIGINS`-dədir — panel başqa domendə (lokal) açarla işləməz.
+Ən azı iki açar saxla (Mac + telefon və ya sinxronlanan parol meneceri).
+
+Parol oğurlanmasın deyə iki server qapısı (klientdəki yoxlama heç nəyi qorumur). **Hər ikisi 2026-12-09-da tətbiq olunub**:
+admin hesabında 2 açar var (Apple Passwords, Google Password Manager), parol bağlıdır. Köhnə funksiyanın ehtiyatı
+serverdə `/opt/lisany/is_lisany_admin.bak-2026-12-09.sql`.
+1. **`20261209170000_lisany_admin_passkey_only.sql`** — `is_lisany_admin()` admin siyahısından əlavə JWT-nin `amr`-ında
+   `passkey` tələb edir. Bütün yazma RLS-i və storage siyasətləri bu funksiyadan keçir, yəni parolla açılmış sessiya
+   heç nə dəyişə bilmir. Test: `tests/lisany_admin_passkey_only_test.sql`.
+2. **Parolu bağlamaq** — `zsh backend/oracle/create_admin.sh --lock <email>`: parol heç yerə yazılmayan təsadüfi
+   dəyərlə əvəz olunur, bütün sessiyalar bağlanır. Hesabda açar yoxdursa skript imtina edir. Bu lazımdır, çünki
+   parolla girmiş sessiya GoTrue API-si ilə özünə **yeni açar** bağlaya bilər (bu RLS deyil, 1-ci qapı onu tutmur).
+   Sonra parol menecerindəki köhnə admin parolunu sil.
+
+`create_admin.sh --check` adminlərin açar sayını da göstərir.
+
+**Bərpa (bütün açarlar itib)** — SSH girişi olan hər kəs admindir, başqa yol yoxdur:
+1. `zsh backend/oracle/create_admin.sh <email>` — müvəqqəti parol qoyur.
+2. Paneldə «Parolla daxil ol» → «Giriş açarları» → «Açar əlavə et» (admin hüququ olmadan da işləyir; panel
+   «parolla girmisən» xəbərdarlığı göstərir — normaldır).
+3. Çıx, «Giriş açarı ilə daxil ol» ilə yoxla.
+4. `zsh backend/oracle/create_admin.sh --lock <email>` — parolu yenidən bağla.
+
+SSH də yoxdursa Oracle konsolundan serverə gir (bax «SSH»). Açarın şifrəsi yoxdur ki, «unudasan» — itən cihaz /
+parol meneceridir; itən açarı paneldən sil.
+
 ### Miqrasiya
 
 `supabase/migrations/20261208120000_lisany_releases.sql` artıq tətbiq olunub. Yeni miqrasiya:
@@ -102,14 +134,25 @@ RLS, 135 MB yükləmə, public link, Range, bağlı auth admin API, bağlı qeyd
 istifadəçiləri və faylı özü silir, sirr çap etmir. Supabase-i yeniləyəndə (`update.sh`) fayl həddi və
 envoy timeout-u itə bilər — bu testlə yoxla.
 
-### Admin panelini yeniləmək
+### Sayt və admin panelini yeniləmək
 
-Panel `admin/`-dən serverə `/opt/lisany/volumes/web/site/`-a köçürülür (`config.js` serverdə
-`setup-stack.sh` yaradıb, onu üstünə yazma):
+Domenin kökü (`/`) yükləmə saytıdır (`oracle/web/index.html`, `media/`, `demo/`), admin paneli `/admin/`-dədir
+(`admin/` → serverdə `/opt/lisany/volumes/web/site/admin/`). `/download` köhnə link kimi `/`-a yönlənir.
+`config.js` (anon açar) kökdədir, serverdə `setup-stack.sh` yaradıb — üstünə yazma; sayt da, panel də onu oxuyur.
+Sayt APK linkini `lisany_releases`-dən götürür (dərc olunmuş, rollout 100%), ona görə yeni buraxılışda saytı dəyişmək lazım deyil.
+Saytdakı Dərs 1 demosu app-ın məlumatından yaranır: `cd app && dart run tool/build_web_demo.dart` → `oracle/web/demo/`.
+Yerləşdirmə (əvvəl `sudo cp -a site site.bak-<tarix>`):
 ```bash
-scp admin/index.html admin/app.js admin/apk.js lisany:/tmp/
-ssh lisany 'sudo install -m 644 /tmp/{index.html,app.js,apk.js} /opt/lisany/volumes/web/site/'
+scp admin/index.html admin/app.js admin/apk.js admin/passkey.js lisany:/tmp/
+ssh lisany 'sudo install -d /opt/lisany/volumes/web/site/admin && \
+  sudo install -m 644 /tmp/{index.html,app.js,apk.js,passkey.js} /opt/lisany/volumes/web/site/admin/'
+ssh lisany "rm -rf /tmp/site-new && mkdir /tmp/site-new"
+scp -r backend/oracle/web/index.html backend/oracle/web/media backend/oracle/web/demo lisany:/tmp/site-new/
+ssh lisany 'sudo cp -r /tmp/site-new/* /opt/lisany/volumes/web/site/'
 ```
+Lokal baxmaq: `site/` qovluğu qur (kökdə `index.html`, `media/`, `demo/`, `config.js`; `admin/` altında panel),
+`python3 -m http.server -d site`. `config.js`-də `url`-ə domeni yaz. Brauzer paneli `~/Desktop`-u oxumur — scratchpad-a köçür.
+
 Panelin üç sekməsi var: **Android APK** (fayl yüklənir), **Google Play** və **App Store** (yalnız versiya +
 build nömrəsi; app istifadəçini `lisany_update_policy.store_url`-ə göndərir). App Store linki
 (`https://apps.apple.com/app/id…`) App Store Connect-də app yarananda App Store sekməsinin «Məcburi yeniləmə»
@@ -128,8 +171,53 @@ curl -sI https://lisany.cafarovceyxun.com/.well-known/apple-app-site-association
 AASA faylı olmasa `try_files` `/index.html`-i (HTML) qaytarır və iOS-da giriş açarı «domen təsdiqi» xətası verir.
 App ID: `G442RZYG7Y.com.cafarovceyxun.lisany` (Team ID + bundle id) — Team dəyişsə faylı da dəyiş.
 
-Lokal açmaq da olar: `admin/config.example.js` → `admin/config.js` (`url`-ə domeni yaz),
-`python3 -m http.server 8080 -d admin`. Hüquq serverdə (RLS) yoxlanır, səhifə heç nəyi qorumur.
+Hüquq serverdə (RLS) yoxlanır, admin səhifəsi heç nəyi qorumur.
+
+### Şəxsi sayt: `cafarovceyxun.com` (2026-12-09)
+
+Kök domen — layihələr səhifəsi (`oracle/home/index.html`), `/anamuslim/` — AnaMuslim səhifəsi
+(`oracle/home/anamuslim/`). Statikdir: skript, xarici şrift, izləmə yoxdur. `www` köklə yönlənir.
+Lisany stack-ı ilə əlaqəsi yoxdur: faylları **AnaMuslim Caddy-si** (`supabase-caddy`) birbaşa verir,
+`/opt/supabase/volumes/proxy/caddy/home/` → konteynerdə `/etc/caddy/home` (`duzelis` saytı kimi).
+Caddy bloku `oracle/home/Caddyfile.snippet`-dədir; serverdəki Caddyfile-ın sonuna əlavə olunub
+(ehtiyat: `Caddyfile.bak-2026-12-09-home`). O Caddyfile-da AnaMuslim API-si və başqa xidmətlər var —
+onu bütöv repoya köçürmə (sirr yollar var), yalnız öz blokunu dəyiş.
+Cloudflare: `@` və `www` A yazısı server IP-sinə, **DNS only** (boz bulud) — Caddy sertifikatı özü alır.
+
+Ekran görüntüləri AnaMuslim reposundan (`fastlane/screenshots/ios/6.9`) JPEG-ə çevrilib:
+`sips -s format jpeg -s formatOptions 78 -Z 1200 <png> --out oracle/home/anamuslim/media/<ad>.jpg`.
+Mağaza/GitHub/məxfilik linkləri AnaMuslim-in `fastlane/metadata/ios/*_url.txt`-i ilə eynidir.
+
+**«APK yüklə» düyməsi** ən son APK-nı AnaMuslim-in öz serverindən **yalnız oxuyur**: `app_releases`-in `android_apk`
+sətri (Play-siz `direct` build-in kanalı) → `apk` bucket-indəki `anamuslim-<versionCode>.apk` (adı `ApkStorage.kt`-dakı
+kimi), ölçüsü HEAD ilə. Yeni APK AnaMuslim-in admin panelindən (Ayarlar → «Buraxılış Bildirişi» → APK) dərc olunanda
+sayt özü yenilənir — burada heç nə dəyişmək lazım deyil. Sətir 0-dırsa və ya fayl yoxdursa düymə gizli qalır.
+Açar `/anamuslim/config.js`-dədir (`window.ANAMUSLIM_CONFIG = { url, anonKey }`), **yalnız serverdə**, git-də deyil;
+dəyəri AnaMuslim-in `SupabaseProvider.kt`-dakı açıq anon açarıdır. Faylları yeniləyəndə `config.js`-in üstünə yazılmır
+(`cp -r` onu silmir). AnaMuslim API-si `cafarovceyxun.com` mənşəyinə CORS icazəsi verir (yoxlanıb).
+
+Faylları yeniləmək (Caddy-ni yenidən yükləmək lazım deyil):
+```bash
+cd backend/oracle/home
+ssh lisany 'rm -rf /tmp/home-new && mkdir /tmp/home-new'
+scp -r index.html media anamuslim lisany:/tmp/home-new/
+ssh lisany 'sudo cp -r /tmp/home-new/. /opt/supabase/volumes/proxy/caddy/home/'
+```
+Caddy blokunu dəyişmək (əvvəl ehtiyat, sonra ayrıca konteynerdə yoxla, sonra reload):
+```bash
+ssh lisany 'D=/opt/supabase/volumes/proxy/caddy; sudo cp -a $D/Caddyfile $D/Caddyfile.bak-$(date +%F)-home'
+# serverdə /tmp/Caddyfile.candidate hazırla, sonra:
+ssh lisany 'sudo docker run --rm --network none -e PROXY_DOMAIN=anamuslim.cafarovceyxun.com \
+  -v /tmp/Caddyfile.candidate:/etc/caddy/Caddyfile:ro caddy:2 caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile'
+ssh lisany 'sudo cp /tmp/Caddyfile.candidate /opt/supabase/volumes/proxy/caddy/Caddyfile && \
+  sudo docker exec supabase-caddy caddy reload --config /etc/caddy/Caddyfile --adapter caddyfile'
+```
+`PROXY_DOMAIN` mühit dəyişənidir (AnaMuslim API domeni) — yoxlamada verilməsə Caddyfile boş ünvanla
+yanlış başa düşülür. Reload uğursuz olsa Caddy köhnə konfiqurasiyada qalır. Sonra yoxla:
+```bash
+curl -sI https://cafarovceyxun.com/ https://cafarovceyxun.com/anamuslim/ https://www.cafarovceyxun.com/
+curl -s -o /dev/null -w '%{http_code}\n' https://anamuslim.cafarovceyxun.com/auth/v1/health   # 401 (açarsız) — API sağdır
+```
 
 ### Release env faylı
 

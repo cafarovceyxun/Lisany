@@ -1,0 +1,1686 @@
+{
+ "lessons": {
+  "47": {
+   "level4": [
+    {
+     "id": "q47_46",
+     "kind": "choice",
+     "label": "Kişi cinsi ilə 11",
+     "promptAr": "فِي الْقَرْيَةِ ___ بَيْتًا.",
+     "options": [
+      "أَحَدَ عَشَرَ",
+      "إِحْدَى عَشْرَةَ"
+     ],
+     "answer": 0,
+     "hint": "بَيْتٌ kişi cinsindədir: أَحَدَ عَشَرَ; qadın cinsində إِحْدَى عَشْرَةَ olardı.",
+     "focus": [
+      "أَحَدَ عَشَرَ",
+      "بَيْتٌ"
+     ],
+     "tr": "Kənddə on bir ev var."
+    },
+    {
+     "id": "q47_47",
+     "kind": "ending",
+     "promptAr": "رَأَيْتُ فِي السُّوقِ ثَلَاثِينَ ___",
+     "options": [
+      "حِمَارًا",
+      "حِمَارٌ",
+      "حِمَارٍ"
+     ],
+     "answer": 0,
+     "hint": "Onluqdan sonra sayılan təkdə və mənsubdur — حِمَارًا.",
+     "focus": [
+      "ثَلَاثُونَ",
+      "حِمَارٌ"
+     ],
+     "tr": "Bazarda otuz eşşək gördüm."
+    },
+    {
+     "id": "q47_48",
+     "kind": "ending",
+     "promptAr": "فِي السُّوقِ أَلْفُ ___",
+     "options": [
+      "جَمَلٍ",
+      "جَمَلًا",
+      "جَمَلٌ"
+     ],
+     "answer": 0,
+     "hint": "أَلْفٌ izafə qurur: sayılan təkdə və məcrurdur — أَلْفُ جَمَلٍ.",
+     "focus": [
+      "أَلْفٌ",
+      "جَمَلٌ"
+     ],
+     "tr": "Bazarda min dəvə var."
+    },
+    {
+     "id": "q47_49",
+     "kind": "ending",
+     "promptAr": "قَرَأْتُ سِتَّةَ عَشَرَ ___",
+     "options": [
+      "كِتَابًا",
+      "كِتَابٌ",
+      "كِتَابٍ"
+     ],
+     "answer": 0,
+     "hint": "11–19-dan sonra sayılan təkdə və mənsubdur — كِتَابًا.",
+     "focus": [
+      "سِتَّةٌ",
+      "كِتَابٌ"
+     ],
+     "tr": "On altı kitab oxudum."
+    },
+    {
+     "id": "q47_50",
+     "kind": "choice",
+     "label": "Qadın isimlə 16",
+     "promptAr": "فِي الْبَحْرِ ___ سَفِينَةً.",
+     "options": [
+      "سِتَّ عَشْرَةَ",
+      "سِتَّةَ عَشَرَ"
+     ],
+     "answer": 0,
+     "hint": "سَفِينَةٌ qadın cinsindədir: təklik əks cinsdə olmur (سِتَّ), عَشْرَةَ qadın formasındadır.",
+     "focus": [
+      "سِتٌّ",
+      "سَفِينَةٌ"
+     ],
+     "tr": "Dənizdə on altı gəmi var."
+    },
+    {
+     "id": "q47_51",
+     "kind": "choice",
+     "label": "Mənsub halda 12",
+     "promptAr": "رَأَيْتُ ___ رَجُلًا فِي الْمَسْجِدِ.",
+     "options": [
+      "اثْنَيْ عَشَرَ",
+      "اثْنَا عَشَرَ"
+     ],
+     "answer": 0,
+     "hint": "Tamamlıq mənsubdur: 12-də اثْنَا → اثْنَيْ olur, عَشَرَ dəyişmir.",
+     "focus": [
+      "اثْنَا عَشَرَ",
+      "رَجُلٌ"
+     ],
+     "tr": "Məsciddə on iki kişi gördüm."
+    },
+    {
+     "id": "q47_52",
+     "kind": "choice",
+     "label": "Onluq cərrdə",
+     "promptAr": "ذَهَبْتُ إِلَى السُّوقِ مَعَ ___ رَجُلًا.",
+     "options": [
+      "عِشْرِينَ",
+      "عِشْرُونَ"
+     ],
+     "answer": 0,
+     "hint": "مَعَ-dən sonra məcrur halda onluq ـِينَ ilə bitir: عِشْرُونَ → عِشْرِينَ.",
+     "focus": [
+      "عِشْرُونَ",
+      "مَعَ",
+      "رَجُلٌ"
+     ],
+     "tr": "Bazara iyirmi kişi ilə getdim."
+    },
+    {
+     "id": "q47_53",
+     "kind": "choice",
+     "label": "Qadın isimlə 19",
+     "promptAr": "قَرَأَتِ الْبِنْتُ ___ آيَةً.",
+     "options": [
+      "تِسْعَ عَشْرَةَ",
+      "تِسْعَةَ عَشَرَ"
+     ],
+     "answer": 0,
+     "hint": "آيَةٌ qadın cinsindədir: تِسْعَ عَشْرَةَ.",
+     "focus": [
+      "تِسْعَةَ عَشَرَ",
+      "آيَةٌ",
+      "بِنْتٌ"
+     ],
+     "tr": "Qız on doqquz ayə oxudu."
+    },
+    {
+     "id": "q47_54",
+     "kind": "listen",
+     "promptAr": "فِي الْبَيْتِ ثَلَاثُونَ كِتَابًا وَأَرْبَعُونَ قَلَمًا.",
+     "options": [
+      "Evdə otuz kitab və qırx qələm var.",
+      "Evdə qırx kitab və otuz qələm var.",
+      "Evdə otuz kitab var."
+     ],
+     "answer": 0,
+     "hint": "ثَلَاثُونَ — otuz, أَرْبَعُونَ — qırx; kitab otuz, qələm qırxdır.",
+     "focus": [
+      "ثَلَاثُونَ",
+      "أَرْبَعُونَ"
+     ]
+    },
+    {
+     "id": "q47_55",
+     "kind": "listen",
+     "promptAr": "رَأَيْتُ إِحْدَى عَشْرَةَ سَفِينَةً فِي الْبَحْرِ.",
+     "options": [
+      "Dənizdə on bir gəmi gördüm.",
+      "Dənizdə on iki gəmi gördüm.",
+      "Gəmidə on bir kişi gördüm."
+     ],
+     "answer": 0,
+     "hint": "إِحْدَى عَشْرَةَ — on bir (qadın cinsi); سَفِينَةً — gəmi, فِي الْبَحْرِ — dənizdə.",
+     "focus": [
+      "أَحَدَ عَشَرَ",
+      "سَفِينَةٌ"
+     ]
+    },
+    {
+     "id": "q47_56",
+     "kind": "order",
+     "promptAz": "Evdə on bir otaq var.",
+     "options": [
+      "فِي",
+      "الْبَيْتِ",
+      "إِحْدَى",
+      "عَشْرَةَ",
+      "غُرْفَةً",
+      "أَحَدَ"
+     ],
+     "orderAnswer": "فِي الْبَيْتِ إِحْدَى عَشْرَةَ غُرْفَةً",
+     "hint": "غُرْفَةٌ qadındır: إِحْدَى عَشْرَةَ; sayılan təkdə və mənsubdur.",
+     "focus": [
+      "أَحَدَ عَشَرَ",
+      "غُرْفَةٌ"
+     ]
+    },
+    {
+     "id": "q47_57",
+     "kind": "order",
+     "promptAz": "Dənizdə on doqquz gəmi var.",
+     "options": [
+      "فِي",
+      "الْبَحْرِ",
+      "تِسْعَ",
+      "عَشْرَةَ",
+      "سَفِينَةً",
+      "تِسْعَةَ"
+     ],
+     "orderAnswer": "فِي الْبَحْرِ تِسْعَ عَشْرَةَ سَفِينَةً",
+     "hint": "سَفِينَةٌ qadındır: تِسْعَ عَشْرَةَ.",
+     "focus": [
+      "تِسْعَةَ عَشَرَ",
+      "سَفِينَةٌ"
+     ]
+    },
+    {
+     "id": "q47_58",
+     "kind": "order",
+     "promptAz": "Bizim min kitabımız var.",
+     "options": [
+      "عِنْدَنَا",
+      "أَلْفُ",
+      "كِتَابٍ",
+      "كِتَابًا"
+     ],
+     "orderAnswer": "عِنْدَنَا أَلْفُ كِتَابٍ",
+     "hint": "أَلْفُ + təkdə məcrur isim (izafə).",
+     "focus": [
+      "أَلْفٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q47_59",
+     "kind": "match",
+     "pairs": {
+      "اثْنَا عَشَرَ": "on iki",
+      "أَرْبَعُونَ": "qırx",
+      "مِائَةٌ": "yüz",
+      "أَلْفٌ": "min"
+     }
+    },
+    {
+     "id": "q47_60",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "promptAz": "min",
+     "options": [
+      "أَلْفٌ",
+      "مِائَةٌ",
+      "عِشْرُونَ"
+     ],
+     "answer": 0,
+     "hint": "أَلْفٌ — min; مِائَةٌ — yüz.",
+     "focus": [
+      "أَلْفٌ",
+      "مِائَةٌ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q47_61",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "إِنَّ فِي السَّنَةِ ___ شَهْرًا وَفِي الْبَيْتِ ___ غُرْفَةً.",
+     "options": [
+      "اثْنَيْ عَشَرَ ... إِحْدَى عَشْرَةَ",
+      "اثْنَا عَشَرَ ... إِحْدَى عَشْرَةَ",
+      "اثْنَيْ عَشَرَ ... أَحَدَ عَشَرَ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ-dən sonra 12 mənsub olur: اثْنَيْ عَشَرَ; غُرْفَةٌ qadındır — إِحْدَى عَشْرَةَ.",
+     "focus": [
+      "إِنَّ",
+      "اثْنَا عَشَرَ",
+      "أَحَدَ عَشَرَ",
+      "غُرْفَةٌ"
+     ],
+     "tr": "Həqiqətən, ildə on iki ay var, evdə isə on bir otaq var."
+    },
+    {
+     "id": "q47_62",
+     "kind": "choice",
+     "label": "Kişi və qadın",
+     "promptAr": "رَأَيْتُ ___ رَجُلًا وَ___ امْرَأَةً.",
+     "options": [
+      "ثَلَاثَةَ عَشَرَ ... ثَلَاثِينَ",
+      "ثَلَاثَ عَشْرَةَ ... ثَلَاثِينَ",
+      "ثَلَاثَةَ عَشَرَ ... ثَلَاثُونَ"
+     ],
+     "answer": 0,
+     "hint": "رَجُلٌ kişidir — ثَلَاثَةَ عَشَرَ; ثَلَاثُونَ tamamlıqda ثَلَاثِينَ olur.",
+     "focus": [
+      "ثَلَاثُونَ",
+      "رَجُلٌ",
+      "امْرَأَةٌ"
+     ],
+     "tr": "On üç kişi və otuz qadın gördüm."
+    },
+    {
+     "id": "q47_63",
+     "kind": "choice",
+     "label": "كَانَ-dan sonra",
+     "promptAr": "كَانَ فِي الْقَرْيَةِ ___ رَجُلًا.",
+     "options": [
+      "عِشْرُونَ",
+      "عِشْرِينَ"
+     ],
+     "answer": 0,
+     "hint": "كَانَ-ın ismi mərfudur: فِي الْقَرْيَةِ xəbərdir, عِشْرُونَ isə ismdir.",
+     "focus": [
+      "كَانَ",
+      "عِشْرُونَ",
+      "قَرْيَةٌ"
+     ],
+     "tr": "Kənddə iyirmi kişi var idi."
+    },
+    {
+     "id": "q47_64",
+     "kind": "choice",
+     "label": "أَنَّ-dən sonra",
+     "promptAr": "يَعْلَمُ الْوَلَدُ أَنَّ فِي الْبَيْتِ ___ كِتَابًا.",
+     "options": [
+      "ثَلَاثِينَ",
+      "ثَلَاثُونَ"
+     ],
+     "answer": 0,
+     "hint": "أَنَّ-dən sonra isim mənsub olur: ثَلَاثُونَ → ثَلَاثِينَ.",
+     "focus": [
+      "أَنَّ",
+      "ثَلَاثُونَ",
+      "كِتَابٌ"
+     ],
+     "tr": "Oğlan bilir ki, evdə otuz kitab var."
+    },
+    {
+     "id": "q47_65",
+     "kind": "ending",
+     "promptAr": "إِنَّ عِنْدَهُ ___ جَمَلًا.",
+     "options": [
+      "ثَلَاثِينَ",
+      "ثَلَاثُونَ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ-nin ismi mənsubdur: ثَلَاثِينَ.",
+     "focus": [
+      "إِنَّ",
+      "ثَلَاثُونَ",
+      "جَمَلٌ"
+     ],
+     "tr": "Həqiqətən, onun otuz dəvəsi var."
+    },
+    {
+     "id": "q47_66",
+     "kind": "ending",
+     "promptAr": "عِنْدِي مِائَةُ جَمَلٍ وَأَلْفُ ___",
+     "options": [
+      "نَاقَةٍ",
+      "نَاقَةً",
+      "نَاقَةٌ"
+     ],
+     "answer": 0,
+     "hint": "أَلْفٌ izafə qurur: sayılan təkdə və məcrurdur — نَاقَةٍ.",
+     "focus": [
+      "مِائَةٌ",
+      "أَلْفٌ",
+      "نَاقَةٌ"
+     ],
+     "tr": "Mənim yüz dəvəm və min dişi dəvəm var."
+    },
+    {
+     "id": "q47_67",
+     "kind": "ending",
+     "promptAr": "فِي الْبَلَدِ اثْنَتَا عَشْرَةَ ___",
+     "options": [
+      "مَدِينَةً",
+      "مَدِينَةٌ",
+      "مَدِينَةٍ"
+     ],
+     "answer": 0,
+     "hint": "Sayılan isim 11–19-dan sonra təkdə və mənsubdur — مَدِينَةً.",
+     "focus": [
+      "اثْنَا عَشَرَ",
+      "مَدِينَةٌ",
+      "بَلَدٌ"
+     ],
+     "tr": "Ölkədə on iki şəhər var."
+    },
+    {
+     "id": "q47_68",
+     "kind": "listen",
+     "promptAr": "كَانَ فِي الْقَرْيَةِ ثَلَاثَةَ عَشَرَ رَجُلًا وَعِشْرُونَ امْرَأَةً.",
+     "options": [
+      "Kənddə on üç kişi və iyirmi qadın var idi.",
+      "Kənddə on üç qadın və iyirmi kişi var idi.",
+      "Kənddə on üç kişi və iyirmi qadın var."
+     ],
+     "answer": 0,
+     "hint": "كَانَ — «var idi» (keçmiş); رَجُلًا — kişi, امْرَأَةً — qadın.",
+     "focus": [
+      "كَانَ",
+      "تِسْعَةَ عَشَرَ",
+      "عِشْرُونَ"
+     ]
+    },
+    {
+     "id": "q47_69",
+     "kind": "listen",
+     "promptAr": "قَرَأَ الْوَلَدُ أَرْبَعَ عَشْرَةَ آيَةً ثُمَّ ذَهَبَ إِلَى الْبَيْتِ.",
+     "options": [
+      "Oğlan on dörd ayə oxudu, sonra evə getdi.",
+      "Oğlan on dörd ayə oxudu, sonra evdən çıxdı.",
+      "Oğlan qırx ayə oxudu, sonra evə getdi."
+     ],
+     "answer": 0,
+     "hint": "أَرْبَعَ عَشْرَةَ — on dörd (qadın cinsi), أَرْبَعُونَ isə qırxdır; إِلَى الْبَيْتِ — evə.",
+     "focus": [
+      "قَرَأَ",
+      "ذَهَبَ",
+      "أَرْبَعُونَ"
+     ]
+    },
+    {
+     "id": "q47_70",
+     "kind": "order",
+     "promptAz": "Mənim on üç kitabım var idi.",
+     "options": [
+      "كَانَ",
+      "عِنْدِي",
+      "ثَلَاثَةَ",
+      "عَشَرَ",
+      "كِتَابًا",
+      "ثَلَاثَ"
+     ],
+     "orderAnswer": "كَانَ عِنْدِي ثَلَاثَةَ عَشَرَ كِتَابًا",
+     "hint": "كِتَابٌ kişi cinsindədir: ثَلَاثَةَ عَشَرَ; sayılan təkdə və mənsubdur.",
+     "focus": [
+      "كَانَ",
+      "عَشَرَةٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q47_71",
+     "kind": "order",
+     "promptAz": "Oğlan iyirmi qələm götürdü.",
+     "options": [
+      "أَخَذَ",
+      "الْوَلَدُ",
+      "عِشْرِينَ",
+      "قَلَمًا",
+      "عِشْرُونَ"
+     ],
+     "orderAnswer": "أَخَذَ الْوَلَدُ عِشْرِينَ قَلَمًا",
+     "hint": "Onluq tamamlıqdır, ona görə ـِينَ ilə gəlir; sayılan təkdə və mənsubdur.",
+     "focus": [
+      "أَخَذَ",
+      "عِشْرُونَ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q47_72",
+     "kind": "order",
+     "promptAz": "Şəhərdə on iki məscid və iyirmi bazar var.",
+     "options": [
+      "فِي",
+      "الْمَدِينَةِ",
+      "اثْنَا",
+      "عَشَرَ",
+      "مَسْجِدًا",
+      "وَعِشْرُونَ",
+      "سُوقًا",
+      "اثْنَيْ"
+     ],
+     "orderAnswer": "فِي الْمَدِينَةِ اثْنَا عَشَرَ مَسْجِدًا وَعِشْرُونَ سُوقًا",
+     "hint": "Burada saylar mübtədadır (mərfu): اثْنَا عَشَرَ və عِشْرُونَ; sayılanlar təkdə və mənsubdur.",
+     "focus": [
+      "اثْنَا عَشَرَ",
+      "عِشْرُونَ",
+      "مَسْجِدٌ",
+      "سُوقٌ"
+     ]
+    },
+    {
+     "id": "q47_73",
+     "kind": "match",
+     "pairs": {
+      "ثَلَاثُونَ": "otuz",
+      "أَحَدَ عَشَرَ": "on bir",
+      "تِسْعَةَ عَشَرَ": "on doqquz",
+      "مِائَةٌ": "yüz"
+     }
+    },
+    {
+     "id": "q47_74",
+     "kind": "pick",
+     "label": "Qadın cinsini seç",
+     "promptAz": "on beş (qadın cinsində)",
+     "options": [
+      "خَمْسَ عَشْرَةَ",
+      "خَمْسَةَ عَشَرَ",
+      "عِشْرُونَ"
+     ],
+     "answer": 0,
+     "hint": "Qadın isimlə 13–19-da təklik əks cinsdə olmur, عَشْرَةَ isə qadın formasındadır: خَمْسَ عَشْرَةَ.",
+     "focus": [
+      "خَمْسٌ",
+      "عَشْرٌ"
+     ]
+    },
+    {
+     "id": "q47_75",
+     "kind": "choice",
+     "label": "Qadın isimlə 12",
+     "promptAr": "رَأَيْتُ ___ امْرَأَةً فِي السُّوقِ.",
+     "options": [
+      "اثْنَتَيْ عَشْرَةَ",
+      "اثْنَتَا عَشْرَةَ",
+      "اثْنَيْ عَشَرَ",
+      "اثْنَا عَشَرَ"
+     ],
+     "answer": 0,
+     "hint": "امْرَأَةٌ qadındır, tamamlıq mənsubdur: اثْنَتَيْ عَشْرَةَ.",
+     "focus": [
+      "اثْنَا عَشَرَ",
+      "امْرَأَةٌ",
+      "سُوقٌ"
+     ],
+     "tr": "Bazarda on iki qadın gördüm."
+    }
+   ]
+  },
+  "48": {
+   "level4": [
+    {
+     "id": "q48_46",
+     "kind": "choice",
+     "label": "يَكُونُ-in xəbəri",
+     "promptAr": "يَكُونُ الْوَلَدُ ___ فِي الْبَيْتِ.",
+     "options": [
+      "سَعِيدًا",
+      "سَعِيدٌ"
+     ],
+     "answer": 0,
+     "hint": "يَكُونُ-in xəbəri mənsubdur — سَعِيدًا.",
+     "focus": [
+      "يَكُونُ",
+      "سَعِيدٌ"
+     ],
+     "tr": "Oğlan evdə xoşbəxt olur."
+    },
+    {
+     "id": "q48_47",
+     "kind": "choice",
+     "label": "«Ol» əmri",
+     "promptAr": "___ سَعِيدًا فِي بَيْتِكَ.",
+     "options": [
+      "كُنْ",
+      "كَانَ"
+     ],
+     "answer": 0,
+     "hint": "«Ol» əmri كُنْ-dir; كَانَ keçmiş zamandır («idi»).",
+     "focus": [
+      "كُنْ",
+      "سَعِيدٌ"
+     ],
+     "tr": "Evində xoşbəxt ol."
+    },
+    {
+     "id": "q48_48",
+     "kind": "choice",
+     "label": "أَخٌ mərfu halda",
+     "promptAr": "مَا زَالَ ___ صَغِيرًا.",
+     "options": [
+      "أَخُوهُ",
+      "أَخَاهُ",
+      "أَخِيهِ"
+     ],
+     "answer": 0,
+     "hint": "مَا زَالَ-ın ismi mərfudur: أَخٌ izafədə mərfu halda أَخُو olur — أَخُوهُ.",
+     "focus": [
+      "مَا زَالَ",
+      "أَخٌ",
+      "صَغِيرٌ"
+     ],
+     "tr": "Qardaşı hələ də balacadır."
+    },
+    {
+     "id": "q48_49",
+     "kind": "choice",
+     "label": "أَخٌ mənsub halda",
+     "promptAr": "رَأَيْتُ ___ فِي السُّوقِ.",
+     "options": [
+      "أَخَاكَ",
+      "أَخُوكَ"
+     ],
+     "answer": 0,
+     "hint": "Tamamlıq mənsubdur: أَخٌ izafədə mənsub halda أَخَا olur — أَخَاكَ.",
+     "focus": [
+      "أَخٌ",
+      "سُوقٌ"
+     ],
+     "tr": "Qardaşını bazarda gördüm."
+    },
+    {
+     "id": "q48_50",
+     "kind": "ending",
+     "promptAr": "ذَهَبَ الْوَلَدُ مَعَ ___",
+     "options": [
+      "أَبِيهِ",
+      "أَبُوهُ",
+      "أَبَاهُ"
+     ],
+     "answer": 0,
+     "hint": "مَعَ-dən sonra isim məcrurdur: أَبٌ izafədə məcrur halda أَبِي olur — أَبِيهِ.",
+     "focus": [
+      "مَعَ",
+      "أَبٌ",
+      "وَلَدٌ"
+     ],
+     "tr": "Oğlan atası ilə getdi."
+    },
+    {
+     "id": "q48_51",
+     "kind": "ending",
+     "promptAr": "أَصْبَحَ الْبَيْتُ ___",
+     "options": [
+      "قَدِيمًا",
+      "قَدِيمٌ",
+      "قَدِيمٍ"
+     ],
+     "answer": 0,
+     "hint": "أَصْبَحَ-ın xəbəri mənsubdur — قَدِيمًا.",
+     "focus": [
+      "أَصْبَحَ",
+      "قَدِيمٌ",
+      "بَيْتٌ"
+     ],
+     "tr": "Ev köhnə oldu."
+    },
+    {
+     "id": "q48_52",
+     "kind": "ending",
+     "promptAr": "كَانَ أَبُوكَ ___",
+     "options": [
+      "سَعِيدًا",
+      "سَعِيدٌ",
+      "سَعِيدٍ"
+     ],
+     "answer": 0,
+     "hint": "كَانَ-ın xəbəri mənsubdur — سَعِيدًا.",
+     "focus": [
+      "كَانَ",
+      "أَبٌ",
+      "سَعِيدٌ"
+     ],
+     "tr": "Atan xoşbəxt idi."
+    },
+    {
+     "id": "q48_53",
+     "kind": "listen",
+     "promptAr": "كُنَّا نَذْهَبُ إِلَى الْمَسْجِدِ مَعَ أَبِينَا.",
+     "options": [
+      "Atamızla birlikdə məscidə gedərdik.",
+      "Atamızla birlikdə məscidə getdik.",
+      "Atamız məscidə gedərdi."
+     ],
+     "answer": 0,
+     "hint": "كُنَّا + muzari — keçmişdə təkrarlanan hərəkət (gedərdik); كُنَّا «biz» deməkdir.",
+     "focus": [
+      "كُنَّا",
+      "أَبٌ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q48_54",
+     "kind": "listen",
+     "promptAr": "أَصْبَحَ الْقَصْرُ قَدِيمًا.",
+     "options": [
+      "Saray köhnə oldu.",
+      "Saray köhnədir.",
+      "Saray yeni oldu."
+     ],
+     "answer": 0,
+     "hint": "أَصْبَحَ — «oldu»; قَدِيمًا — köhnə.",
+     "focus": [
+      "أَصْبَحَ",
+      "قَصْرٌ",
+      "قَدِيمٌ"
+     ]
+    },
+    {
+     "id": "q48_55",
+     "kind": "order",
+     "promptAz": "Kənddə yaşayardım.",
+     "options": [
+      "كُنْتُ",
+      "أَسْكُنُ",
+      "فِي",
+      "قَرْيَةٍ",
+      "كُنَّا"
+     ],
+     "orderAnswer": "كُنْتُ أَسْكُنُ فِي قَرْيَةٍ",
+     "hint": "كُنْتُ + muzari — keçmişdə təkrarlanan hərəkət; فِي-dən sonra məcrur.",
+     "focus": [
+      "كُنْتُ",
+      "قَرْيَةٌ"
+     ]
+    },
+    {
+     "id": "q48_56",
+     "kind": "order",
+     "promptAz": "Qardaşın hələ də xəstədir.",
+     "options": [
+      "مَا",
+      "زَالَ",
+      "أَخُوكَ",
+      "مَرِيضًا",
+      "أَخَاكَ"
+     ],
+     "orderAnswer": "مَا زَالَ أَخُوكَ مَرِيضًا",
+     "hint": "مَا زَالَ-ın ismi mərfu (أَخُوكَ), xəbəri mənsubdur (مَرِيضًا).",
+     "focus": [
+      "مَا زَالَ",
+      "أَخٌ",
+      "مَرِيضٌ"
+     ]
+    },
+    {
+     "id": "q48_57",
+     "kind": "order",
+     "promptAz": "Oğlan xoşbəxt oldu.",
+     "options": [
+      "أَصْبَحَ",
+      "الْوَلَدُ",
+      "سَعِيدًا",
+      "سَعِيدٌ"
+     ],
+     "orderAnswer": "أَصْبَحَ الْوَلَدُ سَعِيدًا",
+     "hint": "أَصْبَحَ-ın ismi mərfu, xəbəri mənsubdur.",
+     "focus": [
+      "أَصْبَحَ",
+      "وَلَدٌ",
+      "سَعِيدٌ"
+     ]
+    },
+    {
+     "id": "q48_58",
+     "kind": "match",
+     "pairs": {
+      "كُنْتُمْ": "idiniz",
+      "سَعِيدٌ": "xoşbəxt",
+      "تُرَابٌ": "torpaq, toz",
+      "كُنْ": "ol"
+     }
+    },
+    {
+     "id": "q48_59",
+     "kind": "pick",
+     "label": "Şəxs formasını seç",
+     "promptAz": "idik",
+     "options": [
+      "كُنَّا",
+      "كُنْتُمْ",
+      "كُنْتُ"
+     ],
+     "answer": 0,
+     "hint": "كُنَّا — «idik» (biz); كُنْتُمْ — «idiniz»; كُنْتُ — «idim».",
+     "focus": [
+      "كُنَّا",
+      "كُنْتُمْ",
+      "كُنْتُ"
+     ]
+    },
+    {
+     "id": "q48_60",
+     "kind": "choice",
+     "label": "Xəbər ismə uyğun",
+     "promptAr": "أَصْبَحَتِ الْبِنْتُ ___",
+     "options": [
+      "سَعِيدَةً",
+      "سَعِيدًا"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mənsubdur və ismə cinsdə uyğundur: بِنْتٌ qadındır — سَعِيدَةً.",
+     "focus": [
+      "أَصْبَحَ",
+      "سَعِيدٌ",
+      "بِنْتٌ"
+     ],
+     "tr": "Qız xoşbəxt oldu."
+    }
+   ],
+   "level5": [
+    {
+     "id": "q48_61",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "كَانَ ___ يَأْمُرُ ___ بِالصَّلَاةِ.",
+     "options": [
+      "أَبُوكَ ... أَخَاكَ",
+      "أَبَاكَ ... أَخَاكَ",
+      "أَبُوكَ ... أَخُوكَ"
+     ],
+     "answer": 0,
+     "hint": "كَانَ-ın ismi mərfudur: أَبُوكَ; يَأْمُرُ-un tamamlığı mənsubdur: أَخَاكَ.",
+     "focus": [
+      "كَانَ",
+      "يَأْمُرُ",
+      "أَبٌ",
+      "أَخٌ"
+     ],
+     "tr": "Atan qardaşına namazı əmr edərdi."
+    },
+    {
+     "id": "q48_62",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "أَصْبَحَ ___ غَنِيًّا وَمَا زَالَ ___ كَرِيمًا.",
+     "options": [
+      "الرَّجُلُ ... أَخُوهُ",
+      "الرَّجُلَ ... أَخُوهُ",
+      "الرَّجُلُ ... أَخَاهُ"
+     ],
+     "answer": 0,
+     "hint": "أَصْبَحَ və مَا زَالَ-ın ismləri mərfudur: الرَّجُلُ، أَخُوهُ.",
+     "focus": [
+      "أَصْبَحَ",
+      "مَا زَالَ",
+      "غَنِيٌّ",
+      "كَرِيمٌ",
+      "أَخٌ"
+     ],
+     "tr": "Kişi varlı oldu, qardaşı isə hələ də səxavətlidir."
+    },
+    {
+     "id": "q48_63",
+     "kind": "choice",
+     "label": "إِنَّ + أَخٌ",
+     "promptAr": "إِنَّ ___ لَا يَزَالُ مَرِيضًا.",
+     "options": [
+      "أَخَاكَ",
+      "أَخُوكَ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ-dən sonra isim mənsubdur: أَخَاكَ.",
+     "focus": [
+      "إِنَّ",
+      "أَخٌ",
+      "مَرِيضٌ"
+     ],
+     "tr": "Həqiqətən, qardaşın hələ də xəstədir."
+    },
+    {
+     "id": "q48_64",
+     "kind": "choice",
+     "label": "لَمْ يَكُنْ",
+     "promptAr": "لَمْ يَكُنْ أَبُوكَ ___",
+     "options": [
+      "كَاذِبًا",
+      "كَاذِبٌ"
+     ],
+     "answer": 0,
+     "hint": "لَمْ يَكُنْ-in xəbəri mənsubdur — كَاذِبًا.",
+     "focus": [
+      "لَمْ",
+      "يَكُنْ",
+      "أَبٌ",
+      "كَاذِبٌ"
+     ],
+     "tr": "Atan yalançı deyildi."
+    },
+    {
+     "id": "q48_65",
+     "kind": "choice",
+     "label": "لَنْ-dən sonra",
+     "promptAr": "لَنْ ___ الْمُؤْمِنُ كَاذِبًا.",
+     "options": [
+      "يَكُونَ",
+      "يَكُونُ",
+      "يَكُنْ",
+      "كُنْ"
+     ],
+     "answer": 0,
+     "hint": "لَنْ-dən sonra muzari mənsub olur: يَكُونَ.",
+     "focus": [
+      "لَنْ",
+      "يَكُونُ",
+      "مُؤْمِنٌ",
+      "كَاذِبٌ"
+     ],
+     "tr": "Mömin heç vaxt yalançı olmayacaq."
+    },
+    {
+     "id": "q48_66",
+     "kind": "ending",
+     "promptAr": "كَانَ الْوَلَدُ يَذْهَبُ إِلَى بَيْتِ ___",
+     "options": [
+      "أَخِيهِ",
+      "أَخُوهُ",
+      "أَخَاهُ"
+     ],
+     "answer": 0,
+     "hint": "إِلَى-dən sonra isim məcrurdur: أَخٌ izafədə məcrur halda أَخِي olur — أَخِيهِ.",
+     "focus": [
+      "كَانَ",
+      "أَخٌ",
+      "بَيْتٌ"
+     ],
+     "tr": "Oğlan qardaşının evinə gedərdi."
+    },
+    {
+     "id": "q48_67",
+     "kind": "ending",
+     "promptAr": "مَا زَالَتِ السَّفِينَةُ ___",
+     "options": [
+      "كَبِيرَةً",
+      "كَبِيرَةٌ",
+      "كَبِيرَةٍ",
+      "كَبِيرًا"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mənsub və ismə cinsdə uyğundur: سَفِينَةٌ qadındır — كَبِيرَةً.",
+     "focus": [
+      "مَا زَالَ",
+      "سَفِينَةٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Gəmi hələ də böyükdür."
+    },
+    {
+     "id": "q48_68",
+     "kind": "ending",
+     "promptAr": "جَاءَ أَخُو الْوَلَدِ وَسَأَلَ عَنْ ___",
+     "options": [
+      "أَبِيهِ",
+      "أَبُوهُ",
+      "أَبَاهُ"
+     ],
+     "answer": 0,
+     "hint": "عَنْ-dən sonra isim məcrurdur: أَبِيهِ.",
+     "focus": [
+      "جَاءَ",
+      "سَأَلَ",
+      "أَبٌ",
+      "أَخٌ"
+     ],
+     "tr": "Oğlanın qardaşı gəldi və atasını soruşdu."
+    },
+    {
+     "id": "q48_69",
+     "kind": "listen",
+     "promptAr": "إِنَّ أَخَاكَ لَا يَزَالُ فِي الْبَيْتِ.",
+     "options": [
+      "Həqiqətən, qardaşın hələ də evdədir.",
+      "Həqiqətən, qardaşın evdə idi.",
+      "Qardaşın evdən çıxdı."
+     ],
+     "answer": 0,
+     "hint": "لَا يَزَالُ — «hələ də»; إِنَّ — «həqiqətən».",
+     "focus": [
+      "إِنَّ",
+      "أَخٌ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q48_70",
+     "kind": "listen",
+     "promptAr": "كُنْتُمْ تَشْكُرُونَ اللَّهَ فِي كُلِّ حَالٍ.",
+     "options": [
+      "Hər halda Allaha şükür edərdiniz.",
+      "Hər halda Allaha şükür etdiniz.",
+      "Hər halda Allaha şükür edirik."
+     ],
+     "answer": 0,
+     "hint": "كُنْتُمْ — «idiniz»; kontekstdə كَانَ + muzari — təkrarlanan hərəkət («edərdiniz»).",
+     "focus": [
+      "كُنْتُمْ",
+      "يَشْكُرُ",
+      "كُلُّ",
+      "حَالٌ"
+     ]
+    },
+    {
+     "id": "q48_71",
+     "kind": "order",
+     "promptAz": "Qardaşım hələ də Quran oxuyur.",
+     "options": [
+      "مَا",
+      "زَالَ",
+      "أَخِي",
+      "يَقْرَأُ",
+      "الْقُرْآنَ",
+      "أَخُو"
+     ],
+     "orderAnswer": "مَا زَالَ أَخِي يَقْرَأُ الْقُرْآنَ",
+     "hint": "مَا زَالَ-dan sonra isim (أَخِي) mərfudur; xəbər muzari felidir.",
+     "focus": [
+      "مَا زَالَ",
+      "أَخٌ",
+      "يَقْرَأُ",
+      "قُرْآنٌ"
+     ]
+    },
+    {
+     "id": "q48_72",
+     "kind": "order",
+     "promptAz": "Qardaşım varlı və xoşbəxt oldu.",
+     "options": [
+      "أَصْبَحَ",
+      "أَخِي",
+      "غَنِيًّا",
+      "وَسَعِيدًا",
+      "أَخُو"
+     ],
+     "orderAnswer": "أَصْبَحَ أَخِي غَنِيًّا وَسَعِيدًا",
+     "hint": "أَصْبَحَ-ın xəbərləri mənsubdur: غَنِيًّا وَسَعِيدًا.",
+     "focus": [
+      "أَصْبَحَ",
+      "أَخٌ",
+      "غَنِيٌّ",
+      "سَعِيدٌ"
+     ]
+    },
+    {
+     "id": "q48_73",
+     "kind": "order",
+     "promptAz": "Qardaşın hələ də balacadır.",
+     "options": [
+      "لَا",
+      "يَزَالُ",
+      "أَخُوكَ",
+      "صَغِيرًا",
+      "أَخَاكَ"
+     ],
+     "orderAnswer": "لَا يَزَالُ أَخُوكَ صَغِيرًا",
+     "hint": "لَا يَزَالُ-ın ismi mərfu (أَخُوكَ), xəbəri mənsubdur.",
+     "focus": [
+      "مَا زَالَ",
+      "أَخٌ",
+      "صَغِيرٌ"
+     ]
+    },
+    {
+     "id": "q48_74",
+     "kind": "match",
+     "pairs": {
+      "تُرَابٌ": "torpaq, toz",
+      "يَأْمُرُ": "əmr edir",
+      "يَكُونُ": "olur, olacaq",
+      "كُنْ": "ol"
+     }
+    },
+    {
+     "id": "q48_75",
+     "kind": "pick",
+     "label": "Cərr formasını seç",
+     "promptAz": "إِلَى + atan (məcrur halda)",
+     "options": [
+      "أَبِيكَ",
+      "أَبُوكَ",
+      "أَبَاكَ"
+     ],
+     "answer": 0,
+     "hint": "إِلَى-dən sonra məcrur: أَبٌ izafədə məcrur halda أَبِي olur — أَبِيكَ.",
+     "focus": [
+      "أَبٌ",
+      "إِلَى"
+     ]
+    }
+   ]
+  },
+  "49": {
+   "level4": [
+    {
+     "id": "q49_46",
+     "kind": "pick",
+     "label": "Muzarisini seç",
+     "promptAr": "بَدَأَ",
+     "options": [
+      "يَبْدَأُ",
+      "يَبْدِأُ",
+      "يَبْدُأُ"
+     ],
+     "answer": 0,
+     "hint": "Məhmuz fel adi qaydada hallanır: بَدَأَ — يَبْدَأُ.",
+     "focus": [
+      "بَدَأَ"
+     ]
+    },
+    {
+     "id": "q49_47",
+     "kind": "pick",
+     "label": "Muzarisini seç",
+     "promptAr": "وَرِثَ",
+     "options": [
+      "يَرِثُ",
+      "يَوْرِثُ",
+      "يَرَثُ"
+     ],
+     "answer": 0,
+     "hint": "Misal fel muzaridə و-nu itirir: وَرِثَ — يَرِثُ.",
+     "focus": [
+      "وَرِثَ"
+     ]
+    },
+    {
+     "id": "q49_48",
+     "kind": "choice",
+     "label": "«Bağışlayır» mənasında",
+     "promptAr": "___ الرَّجُلُ ابْنَهُ كِتَابًا.",
+     "options": [
+      "يَهَبُ",
+      "يَهِبُ"
+     ],
+     "answer": 0,
+     "hint": "وَهَبَ — يَهَبُ: و düşür, ه boğaz hərfi olduğundan fəthə gəlir.",
+     "focus": [
+      "وَهَبَ"
+     ],
+     "tr": "Kişi oğluna kitab bağışlayır."
+    },
+    {
+     "id": "q49_49",
+     "kind": "choice",
+     "label": "«Soruşdu» mənasında",
+     "promptAr": "___ الرَّجُلُ الْوَلَدَ عَنِ الْمِفْتَاحِ.",
+     "options": [
+      "سَأَلَ",
+      "وَصَلَ"
+     ],
+     "answer": 0,
+     "hint": "سَأَلَ — «soruşdu» (məhmuz fel); وَصَلَ — «çatdı».",
+     "focus": [
+      "سَأَلَ",
+      "وَصَلَ",
+      "مِفْتَاحٌ"
+     ],
+     "tr": "Kişi oğlandan açar haqqında soruşdu."
+    },
+    {
+     "id": "q49_50",
+     "kind": "choice",
+     "label": "Qadın fail",
+     "promptAr": "___ الْمَرْأَةُ إِلَى الْمَدِينَةِ.",
+     "options": [
+      "وَصَلَتِ",
+      "وَصَلَ"
+     ],
+     "answer": 0,
+     "hint": "Fail qadındır (الْمَرْأَةُ) — felə ت əlavə olunur: وَصَلَتِ.",
+     "focus": [
+      "وَصَلَ",
+      "امْرَأَةٌ",
+      "مَدِينَةٌ"
+     ],
+     "tr": "Qadın şəhərə çatdı."
+    },
+    {
+     "id": "q49_51",
+     "kind": "choice",
+     "label": "Əmr forması",
+     "promptAr": "___ الْقَلَمَ يَا وَلَدُ.",
+     "options": [
+      "خُذْ",
+      "يَأْخُذُ"
+     ],
+     "answer": 0,
+     "hint": "Əmrdə أَخَذَ-ın həmzəsi düşür: خُذْ; يَأْخُذُ xəbər formasıdır.",
+     "focus": [
+      "أَخَذَ",
+      "خُذْ",
+      "قَلَمٌ",
+      "وَلَدٌ"
+     ],
+     "tr": "Qələmi götür, ey oğlan."
+    },
+    {
+     "id": "q49_52",
+     "kind": "ending",
+     "promptAr": "وَضَعَ الْوَلَدُ الْقَلَمَ عَلَى ___",
+     "options": [
+      "الْبَابِ",
+      "الْبَابُ",
+      "الْبَابَ"
+     ],
+     "answer": 0,
+     "hint": "عَلَى-dən sonra isim məcrurdur — الْبَابِ.",
+     "focus": [
+      "وَضَعَ",
+      "عَلَى",
+      "بَابٌ"
+     ],
+     "tr": "Oğlan qələmi qapının üstünə qoydu."
+    },
+    {
+     "id": "q49_53",
+     "kind": "ending",
+     "promptAr": "أَمَرَ الْمَلِكُ ___",
+     "options": [
+      "الرَّجُلَ",
+      "الرَّجُلُ",
+      "الرَّجُلِ"
+     ],
+     "answer": 0,
+     "hint": "Tamamlıq mənsubdur — الرَّجُلَ.",
+     "focus": [
+      "أَمَرَ",
+      "مَلِكٌ",
+      "رَجُلٌ"
+     ],
+     "tr": "Padşah kişiyə əmr etdi."
+    },
+    {
+     "id": "q49_54",
+     "kind": "ending",
+     "promptAr": "وَرِثَ الْوَلَدُ ___ مِنْ أَبِيهِ",
+     "options": [
+      "مَالًا",
+      "مَالٌ",
+      "مَالٍ"
+     ],
+     "answer": 0,
+     "hint": "Tamamlıq qeyri-müəyyən və mənsubdur — مَالًا.",
+     "focus": [
+      "وَرِثَ",
+      "مَالٌ",
+      "أَبٌ"
+     ],
+     "tr": "Oğlan atasından mal miras aldı."
+    },
+    {
+     "id": "q49_55",
+     "kind": "listen",
+     "promptAr": "وَعَدَ الرَّجُلُ ابْنَهُ بِقَلَمٍ جَدِيدٍ.",
+     "options": [
+      "Kişi oğluna yeni qələm vəd etdi.",
+      "Kişi oğluna yeni qələm aldı.",
+      "Kişi oğluna yeni qələm vəd edir."
+     ],
+     "answer": 0,
+     "hint": "وَعَدَ — «vəd etdi» (keçmiş); muzari يَعِدُ olardı («vəd edir»).",
+     "focus": [
+      "وَعَدَ",
+      "قَلَمٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q49_56",
+     "kind": "listen",
+     "promptAr": "قَرَأْتُ الْكِتَابَ ثُمَّ وَضَعْتُهُ عَلَى السَّرِيرِ.",
+     "options": [
+      "Kitabı oxudum, sonra onu çarpayının üstünə qoydum.",
+      "Kitabı oxudum, sonra onu çarpayının altına qoydum.",
+      "Kitabı oxuyuram, sonra onu çarpayının üstünə qoyacağam."
+     ],
+     "answer": 0,
+     "hint": "عَلَى — «üstünə»; قَرَأْتُ və وَضَعْتُ keçmiş zamandır, ـتُ — «mən».",
+     "focus": [
+      "قَرَأَ",
+      "وَضَعَ",
+      "سَرِيرٌ"
+     ]
+    },
+    {
+     "id": "q49_57",
+     "kind": "order",
+     "promptAz": "Qadın evə çatdı.",
+     "options": [
+      "وَصَلَتِ",
+      "الْمَرْأَةُ",
+      "إِلَى",
+      "الْبَيْتِ",
+      "وَصَلَ"
+     ],
+     "orderAnswer": "وَصَلَتِ الْمَرْأَةُ إِلَى الْبَيْتِ",
+     "hint": "Qadın fail üçün وَصَلَتِ; إِلَى-dən sonra məcrur.",
+     "focus": [
+      "وَصَلَ",
+      "امْرَأَةٌ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q49_58",
+     "kind": "order",
+     "promptAz": "Atamdan yol haqqında soruşdum.",
+     "options": [
+      "سَأَلْتُ",
+      "أَبِي",
+      "عَنِ",
+      "الطَّرِيقِ",
+      "أَبُو"
+     ],
+     "orderAnswer": "سَأَلْتُ أَبِي عَنِ الطَّرِيقِ",
+     "hint": "سَأَلَ + تُ = سَأَلْتُ; عَنْ-dən sonra məcrur — الطَّرِيقِ.",
+     "focus": [
+      "سَأَلَ",
+      "أَبٌ",
+      "طَرِيقٌ"
+     ]
+    },
+    {
+     "id": "q49_59",
+     "kind": "order",
+     "promptAz": "Kitabı götür və onu çarpayının üstünə qoy.",
+     "options": [
+      "خُذِ",
+      "الْكِتَابَ",
+      "وَضَعْهُ",
+      "عَلَى",
+      "السَّرِيرِ",
+      "السَّرِيرَ"
+     ],
+     "orderAnswer": "خُذِ الْكِتَابَ وَضَعْهُ عَلَى السَّرِيرِ",
+     "hint": "Əmrdə أَخَذَ → خُذْ, وَضَعَ → ضَعْ (و və həmzə düşür); عَلَى-dən sonra məcrur.",
+     "focus": [
+      "أَخَذَ",
+      "وَضَعَ",
+      "كِتَابٌ",
+      "سَرِيرٌ"
+     ]
+    },
+    {
+     "id": "q49_60",
+     "kind": "match",
+     "pairs": {
+      "أَمَرَ": "əmr etdi",
+      "أَذِنَ": "icazə verdi",
+      "وَرِثَ": "miras aldı",
+      "وَهَبَ": "bağışladı"
+     }
+    }
+   ],
+   "level5": [
+    {
+     "id": "q49_61",
+     "kind": "choice",
+     "label": "«Götürür» və «tapır»",
+     "promptAr": "___ الرَّجُلُ الْكِتَابَ وَ___ الْوَلَدُ الْقَلَمَ.",
+     "options": [
+      "يَأْخُذُ ... يَجِدُ",
+      "يَأْخُذُ ... يَوْجِدُ",
+      "يَخُذُ ... يَجِدُ"
+     ],
+     "answer": 0,
+     "hint": "أَخَذَ — يَأْخُذُ (məhmuz, adi); وَجَدَ — يَجِدُ (misal, و düşür).",
+     "focus": [
+      "أَخَذَ",
+      "وَجَدَ",
+      "كِتَابٌ",
+      "قَلَمٌ"
+     ],
+     "tr": "Kişi kitabı götürür, oğlan isə qələmi tapır."
+    },
+    {
+     "id": "q49_62",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "قَرَأَتِ الْبِنْتُ ___ وَوَضَعَتْهُ عَلَى ___.",
+     "options": [
+      "الْكِتَابَ ... السَّرِيرِ",
+      "الْكِتَابُ ... السَّرِيرِ",
+      "الْكِتَابَ ... السَّرِيرَ"
+     ],
+     "answer": 0,
+     "hint": "Tamamlıq mənsubdur: الْكِتَابَ; عَلَى-dən sonra məcrur: السَّرِيرِ.",
+     "focus": [
+      "قَرَأَ",
+      "وَضَعَ",
+      "عَلَى",
+      "بِنْتٌ"
+     ],
+     "tr": "Qız kitabı oxudu və onu çarpayının üstünə qoydu."
+    },
+    {
+     "id": "q49_63",
+     "kind": "choice",
+     "label": "Qadın fail, misal fel",
+     "promptAr": "الْبِنْتُ لَا ___ الْقَلَمَ عَلَى السَّرِيرِ.",
+     "options": [
+      "تَجِدُ",
+      "يَجِدُ",
+      "تَوْجِدُ"
+     ],
+     "answer": 0,
+     "hint": "Fail qadındır — muzari ت ilə başlayır; misal fel olduğu üçün و düşür: تَجِدُ.",
+     "focus": [
+      "وَجَدَ",
+      "بِنْتٌ",
+      "قَلَمٌ"
+     ],
+     "tr": "Qız qələmi çarpayının üstündə tapmır."
+    },
+    {
+     "id": "q49_64",
+     "kind": "choice",
+     "label": "لَنْ-dən sonra",
+     "promptAr": "لَنْ ___ الرَّجُلُ الْكِتَابَ.",
+     "options": [
+      "يَجِدَ",
+      "يَجِدُ",
+      "يَجِدْ"
+     ],
+     "answer": 0,
+     "hint": "لَنْ-dən sonra muzari mənsub olur: يَجِدَ.",
+     "focus": [
+      "لَنْ",
+      "وَجَدَ",
+      "كِتَابٌ"
+     ],
+     "tr": "Kişi kitabı heç vaxt tapmayacaq."
+    },
+    {
+     "id": "q49_65",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "إِنَّ ___ يَسْأَلُ ___ عَنِ الطَّرِيقِ.",
+     "options": [
+      "الرَّجُلَ ... الْوَلَدَ",
+      "الرَّجُلُ ... الْوَلَدَ",
+      "الرَّجُلَ ... الْوَلَدُ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ-nin ismi mənsubdur (الرَّجُلَ); يَسْأَلُ-un tamamlığı da mənsubdur (الْوَلَدَ).",
+     "focus": [
+      "إِنَّ",
+      "سَأَلَ",
+      "رَجُلٌ",
+      "وَلَدٌ"
+     ],
+     "tr": "Həqiqətən, kişi oğlandan yol haqqında soruşur."
+    },
+    {
+     "id": "q49_66",
+     "kind": "ending",
+     "promptAr": "كَانَ الرَّجُلُ يَعِدُ ___ بِالْمَالِ.",
+     "options": [
+      "ابْنَهُ",
+      "ابْنُهُ",
+      "ابْنِهِ"
+     ],
+     "answer": 0,
+     "hint": "يَعِدُ-un tamamlığı mənsubdur — ابْنَهُ.",
+     "focus": [
+      "كَانَ",
+      "وَعَدَ",
+      "ابْنٌ",
+      "مَالٌ"
+     ],
+     "tr": "Kişi oğluna mal vəd edərdi."
+    },
+    {
+     "id": "q49_67",
+     "kind": "ending",
+     "promptAr": "يَقْرَأُ الْوَلَدُ الْكِتَابَ ثُمَّ يَضَعُهُ عَلَى ___",
+     "options": [
+      "السَّرِيرِ",
+      "السَّرِيرُ",
+      "السَّرِيرَ"
+     ],
+     "answer": 0,
+     "hint": "عَلَى-dən sonra isim məcrurdur — السَّرِيرِ.",
+     "focus": [
+      "قَرَأَ",
+      "وَضَعَ",
+      "سَرِيرٌ"
+     ],
+     "tr": "Oğlan kitabı oxuyur, sonra onu çarpayının üstünə qoyur."
+    },
+    {
+     "id": "q49_68",
+     "kind": "ending",
+     "promptAr": "وَصَلَ الرَّجُلُ إِلَى بَيْتِ ___",
+     "options": [
+      "أَخِيهِ",
+      "أَخُوهُ",
+      "أَخَاهُ"
+     ],
+     "answer": 0,
+     "hint": "إِلَى بَيْتِ-dən sonra məcrur: أَخٌ izafədə məcrur halda أَخِي olur — أَخِيهِ.",
+     "focus": [
+      "وَصَلَ",
+      "أَخٌ",
+      "بَيْتٌ"
+     ],
+     "tr": "Kişi qardaşının evinə çatdı."
+    },
+    {
+     "id": "q49_69",
+     "kind": "listen",
+     "promptAr": "كَانَ الرَّجُلُ يَأْخُذُ الْقَلَمَ وَيَكْتُبُ فِي الْكِتَابِ.",
+     "options": [
+      "Kişi qələmi götürüb kitabda yazardı.",
+      "Kişi qələmi götürüb kitabı oxuyardı.",
+      "Kişi qələmi götürüb kitabda yazdı."
+     ],
+     "answer": 0,
+     "hint": "كَانَ + muzari — təkrarlanan hərəkət («yazardı»); فِي الْكِتَابِ — kitabda.",
+     "focus": [
+      "كَانَ",
+      "أَخَذَ",
+      "كَتَبَ"
+     ]
+    },
+    {
+     "id": "q49_70",
+     "kind": "listen",
+     "promptAr": "لَمْ يَجِدِ الْوَلَدُ الْمِفْتَاحَ فَسَأَلَ أَبَاهُ.",
+     "options": [
+      "Oğlan açarı tapmadı və atasından soruşdu.",
+      "Oğlan açarı tapdı və atasından soruşdu.",
+      "Oğlan açarı tapmır, atasından soruşur."
+     ],
+     "answer": 0,
+     "hint": "لَمْ يَجِدْ — «tapmadı» (inkar); سَأَلَ — «soruşdu».",
+     "focus": [
+      "لَمْ",
+      "وَجَدَ",
+      "سَأَلَ",
+      "أَبٌ"
+     ]
+    },
+    {
+     "id": "q49_71",
+     "kind": "order",
+     "promptAz": "Qız kitabı götürdü və onu oxudu.",
+     "options": [
+      "أَخَذَتِ",
+      "الْبِنْتُ",
+      "الْكِتَابَ",
+      "وَقَرَأَتْهُ",
+      "أَخَذَ"
+     ],
+     "orderAnswer": "أَخَذَتِ الْبِنْتُ الْكِتَابَ وَقَرَأَتْهُ",
+     "hint": "Qadın fail üçün أَخَذَتِ; ـهُ əvəzliyi kitaba aiddir.",
+     "focus": [
+      "أَخَذَ",
+      "قَرَأَ",
+      "بِنْتٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q49_72",
+     "kind": "order",
+     "promptAz": "Qadın qələmi götürəcək, sonra onu çarpayının üstünə qoyacaq.",
+     "options": [
+      "سَوْفَ",
+      "تَأْخُذُ",
+      "الْمَرْأَةُ",
+      "الْقَلَمَ",
+      "ثُمَّ",
+      "تَضَعُهُ",
+      "عَلَى",
+      "السَّرِيرِ",
+      "يَأْخُذُ"
+     ],
+     "orderAnswer": "سَوْفَ تَأْخُذُ الْمَرْأَةُ الْقَلَمَ ثُمَّ تَضَعُهُ عَلَى السَّرِيرِ",
+     "hint": "سَوْفَ gələcəyi bildirir; وَضَعَ → تَضَعُ (و düşür); عَلَى-dən sonra məcrur.",
+     "focus": [
+      "سَوْفَ",
+      "أَخَذَ",
+      "وَضَعَ",
+      "امْرَأَةٌ",
+      "سَرِيرٌ"
+     ]
+    },
+    {
+     "id": "q49_73",
+     "kind": "order",
+     "promptAz": "Kişi şəhərə çatmadı.",
+     "options": [
+      "لَمْ",
+      "يَصِلِ",
+      "الرَّجُلُ",
+      "إِلَى",
+      "الْمَدِينَةِ",
+      "يَصِلُ"
+     ],
+     "orderAnswer": "لَمْ يَصِلِ الرَّجُلُ إِلَى الْمَدِينَةِ",
+     "hint": "لَمْ-dən sonra muzari məczum olur; وَصَلَ — يَصِلُ (و düşür).",
+     "focus": [
+      "لَمْ",
+      "وَصَلَ",
+      "رَجُلٌ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q49_74",
+     "kind": "match",
+     "pairs": {
+      "وَجَدَ": "tapdı",
+      "أَمَرَ": "əmr etdi",
+      "وَضَعَ": "qoydu",
+      "سَأَلَ": "soruşdu"
+     }
+    },
+    {
+     "id": "q49_75",
+     "kind": "pick",
+     "label": "Əmr formasını seç",
+     "promptAz": "götür",
+     "options": [
+      "خُذْ",
+      "يَأْخُذُ",
+      "أَخَذَ"
+     ],
+     "answer": 0,
+     "hint": "Əmrdə أَخَذَ-ın həmzəsi düşür: خُذْ («götür»).",
+     "focus": [
+      "أَخَذَ",
+      "خُذْ"
+     ]
+    }
+   ]
+  }
+ },
+ "tr": {
+  "q47_01": "Mənim on bir kitabım var.",
+  "q47_02": "Mənim otuz qələmim var.",
+  "q47_06": "Kənddə on beş ağac var.",
+  "q47_07": "İyirmi kişi gördüm.",
+  "q47_09": "Məsciddə on üç kişi var.",
+  "q47_12": "İldə on iki ay var.",
+  "q47_14": "Ölkədə on üç kənd var.",
+  "q47_16": "Məsciddə on bir kişi var.",
+  "q47_17": "Onun qırx dəvəsi var.",
+  "q47_21": "On iki kitab oxudum.",
+  "q47_22": "Otuz qadın gördüm.",
+  "q47_26": "Evdə on iki otaq var.",
+  "q47_27": "Mənim yüz kitabım var.",
+  "q47_29": "Kənddə otuz qadın var.",
+  "q47_31": "Həqiqətən, ildə on iki ay var.",
+  "q47_32": "Həqiqətən, kənddə iyirmi kişi var.",
+  "q47_35": "Kənddə on dörd ağac var.",
+  "q47_36": "Mənim yüz qələmim var.",
+  "q47_39": "Kaş ki, mənim iyirmi kitabım olaydı.",
+  "q47_40": "Onun otuz dəvəsi və qırx dişi dəvəsi var.",
+  "q47_43": "Şəhərdə on doqquz məscid var.",
+  "q48_01": "Mömin doğru danışan olur.",
+  "q48_02": "Ev hələ də böyükdür.",
+  "q48_06": "Doğru danışan ol.",
+  "q48_07": "Kişi varlı oldu.",
+  "q48_09": "Qardaşım bazara gedərdi.",
+  "q48_12": "Ev hələ də böyükdür.",
+  "q48_13": "Oğlan hələ də balacadır.",
+  "q48_16": "Mömin doğru danışan olur.",
+  "q48_17": "Saray hələ də gözəldir.",
+  "q48_21": "Qardaşım hələ də xəstədir.",
+  "q48_22": "Oğlan böyüdü.",
+  "q48_26": "Kişi oğluna namazı əmr edərdi.",
+  "q48_27": "Məscid hələ də yaxındır.",
+  "q48_29": "Siz doğru danışanlar idiniz.",
+  "q48_31": "Kişi kasıb idi, sonra varlı oldu.",
+  "q48_32": "İki kişi hələ də balacadır.",
+  "q48_35": "Oğlanın atası gəldi.",
+  "q48_36": "Qardaşının yanına getdim.",
+  "q48_39": "Həqiqətən, mömin yalançı olmaz.",
+  "q48_40": "Şəhər böyük oldu.",
+  "q48_41": "Atan hələ də məsciddədir.",
+  "q48_44": "Siz qafil idiniz.",
+  "q49_02": "Oğlan kitabı oxudu.",
+  "q49_03": "Oğlan atasından soruşdu.",
+  "q49_07": "Oğlan açarı tapmır.",
+  "q49_08": "Kişi açarı tapdı.",
+  "q49_12": "Kişi şəhərə çatdı.",
+  "q49_15": "Namaz başladı.",
+  "q49_17": "Kişi yolu tapmır.",
+  "q49_18": "Oğlan qələmi götürür.",
+  "q49_22": "Kişi evə çatır.",
+  "q49_23": "Kişi oğluna vəd edir.",
+  "q49_27": "Oğlan kişidən soruşdu.",
+  "q49_29": "Oğlan qələmi çarpayının üstünə qoyur.",
+  "q49_31": "Oğlan atasından yol haqqında soruşdu.",
+  "q49_32": "Kişi yeni bir kitab tapdı.",
+  "q49_35": "Kişi evdə açarı tapmır.",
+  "q49_36": "Mömin Quran oxuyur.",
+  "q49_39": "Kişi kitabı çarpayının üstünə qoydu.",
+  "q49_41": "İki kişi məscidə çatdı.",
+  "q49_43": "Qadın qardaşından soruşur."
+ }
+}

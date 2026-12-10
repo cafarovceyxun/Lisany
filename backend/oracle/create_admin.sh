@@ -1,7 +1,8 @@
 #!/usr/bin/env zsh
 # Admin paneli (https://lisany.cafarovceyxun.com) hesabını yaradır və ya parolunu dəyişir.
 #   zsh backend/oracle/create_admin.sh <email>
-#   zsh backend/oracle/create_admin.sh --check     # parolsuz yoxlama
+#   zsh backend/oracle/create_admin.sh --check     # parolsuz yoxlama (+ adminlərin açar sayı)
+#   zsh backend/oracle/create_admin.sh --lock <email>  # parolu bağla: giriş yalnız açarla (README → «Admin girişi: giriş açarı»)
 # Parolu SƏN yazırsan: ekranda görünmür, heç yerə yazılmır, serverə yalnız ssh stdin-i ilə gedir.
 set -euo pipefail
 
@@ -10,7 +11,9 @@ HOST=${LISANY_SSH:-lisany}
 DIR=${0:A:h}
 ARG=${1:-}
 
-[[ -n $ARG ]] || { echo "İstifadə: zsh backend/oracle/create_admin.sh <email> | --check"; exit 1; }
+[[ -n $ARG ]] || { echo "İstifadə: zsh backend/oracle/create_admin.sh <email> | --check | --lock <email>"; exit 1; }
+LOCK=
+if [[ $ARG == --lock ]]; then LOCK=1; ARG=${2:-}; fi
 if [[ $ARG != --check && ! $ARG =~ '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$' ]]; then
   echo "E-poçt düzgün deyil: $ARG"; exit 1
 fi
@@ -23,6 +26,11 @@ trap cleanup EXIT
 
 if [[ $ARG == --check ]]; then
   ssh $HOST "sudo python3 -I $REMOTE --check" </dev/null
+  exit
+fi
+if [[ -n $LOCK ]]; then
+  ssh $HOST "sudo python3 -I $REMOTE --lock '$ARG'" </dev/null
+  echo "Parol menecerindəki köhnə admin parolunu da sil — artıq heç nəyə yaramır."
   exit
 fi
 

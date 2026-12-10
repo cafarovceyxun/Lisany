@@ -13,6 +13,10 @@ class Ex {
   final ExKind kind;
   final String? promptAr, promptAz, hint;
 
+  /// Düzgün doldurulmuş cümlənin Azərbaycanca tərcüməsi — «Yoxla»dan sonra
+  /// göstərilir (boşluq doldurma / sonluq sualları).
+  final String? tr;
+
   /// Başlıq (verilməyibsə növə görə).
   final String? label;
   final List<String> options;
@@ -31,6 +35,7 @@ class Ex {
     this.promptAr,
     this.promptAz,
     this.hint,
+    this.tr,
     this.label,
     this.options = const [],
     this.answer = 0,
@@ -63,6 +68,7 @@ class Ex {
       promptAr: promptAr,
       promptAz: promptAz,
       hint: hint,
+      tr: tr,
       label: label,
       options: [for (final i in idx) options[i]],
       answer: idx.indexOf(answer),
@@ -119,6 +125,7 @@ Ex withMoreOptions(Ex e, List<(String, String)> pool, Random r) {
     promptAr: e.promptAr,
     promptAz: e.promptAz,
     hint: e.hint,
+    tr: e.tr,
     label: e.label,
     options: [...e.options, ...extra],
     answer: e.answer,
@@ -148,11 +155,25 @@ bool typeable(String w) =>
 Ex typeQuestion(String w) =>
     Ex('t:$w', ExKind.type, promptAz: gloss(w)!.$1, options: [w], focus: [w]);
 
-/// Dərsin 2–3-cü səviyyəsinə qoşulan yazma sualları (dərsin öz lüğətindən).
-List<Ex> typeQuizFor(Lesson l, int n, Random r) => [
-  for (final v in [...l.vocab]..shuffle(r))
-    if (typeable(v.ar)) typeQuestion(v.ar),
-].take(n).toList();
+/// Dərsin hər sözü 2–5-ci səviyyələr boyu neçə dəfə yazılır.
+const typingRepeats = 3;
+
+/// Dərsin [level] səviyyəsinə qoşulan yazma sualları (dərsin öz lüğətindən).
+/// Deterministikdir: `i`-ci sözün `k`-cı nüsxəsi `2 + (i + k) % 4`-cü
+/// səviyyəyə düşür — hər söz 2–5-ci səviyyələrdə cəmi [typingRepeats] dəfə,
+/// bir səviyyədə ən çox bir dəfə yazılır, səviyyələr bərabər uzunluqda qalır.
+List<Ex> typingFor(Lesson l, int level) {
+  if (level < 2 || level > 5) return const [];
+  final words = <String>{
+    for (final v in l.vocab)
+      if (typeable(v.ar)) v.ar,
+  }.toList();
+  return [
+    for (var i = 0; i < words.length; i++)
+      for (var k = 0; k < typingRepeats; k++)
+        if (2 + (i + k) % 4 == level) typeQuestion(words[i]),
+  ];
+}
 
 /// Səhv edilən sözlər üçün "mənasını seç" sualları (təkrar testi).
 /// Qayda işarələri (ـٌ kimi) söz deyil — onlar yalnız təmrinlərdə yoxlanır.
@@ -277,6 +298,38 @@ const _grammarGloss = <String, (String, String)>{
   'ـَاتٌ': ('qadın cəmi', 'Düzgün qadın cəmi (mərfu): صَالِحَاتٌ.'),
 };
 
+/// Səhv cavabdan sonra göstərilən izah. Müəllif izahı ([Ex.hint]) varsa o;
+/// yoxdursa sualın yoxladığı sözlərin mənası və qayda qeydi ([gloss]).
+/// Cütləşdirmədə [confused] — qarışdırılan ərəb sözləri.
+String? explainOf(Ex ex, {Iterable<String> confused = const []}) {
+  if (ex.hint != null) return ex.hint;
+  final words = ex.kind == ExKind.match ? confused : ex.focus;
+  final lines = <String>[
+    for (final w in words.toSet())
+      if (ex.pairs?[w] ?? gloss(w)?.$1 case final meaning?)
+        _grammarGloss[w] != null
+            ? '$w — $meaning: ${_grammarGloss[w]!.$2}'
+            : '$w — $meaning',
+  ];
+  if (lines.isEmpty) return null;
+  return ex.kind == ExKind.match
+      ? 'Qarışdırdığın sözlər:\n${lines.join('\n')}'
+      : lines.join('\n');
+}
+
+/// «Yoxla»dan sonra göstərilən tərcümə: boşluq/sonluq sualında cümlənin
+/// tərcüməsi ([Ex.tr]), cəm/kök sualında düzgün sözün mənası.
+String? translationOf(Ex ex) => switch (ex.kind) {
+  ExKind.choice || ExKind.ending => ex.tr,
+  ExKind.pick when ex.promptAr != null => switch (gloss(
+    ex.options[ex.answer],
+  )) {
+    final g? => '${ex.options[ex.answer]} — ${g.$1}',
+    _ => null,
+  },
+  _ => null,
+};
+
 /// Söz/qayda üçün (məna, izah). Lüğətdə yoxdursa null.
 (String, String)? gloss(String ar) {
   final g = _grammarGloss[ar];
@@ -295,6 +348,7 @@ const lesson1Exercises = <Ex>[
     'q01',
     ExKind.choice,
     promptAr: '___ هَذَا؟ هَذَا رَجُلٌ.',
+    tr: 'Bu kimdir? Bu kişidir.',
     options: ['مَنْ', 'مَا'],
     answer: 0,
     hint: 'İnsan haqqında soruşulur — مَنْ.',
@@ -304,6 +358,7 @@ const lesson1Exercises = <Ex>[
     'q02',
     ExKind.choice,
     promptAr: '___ هَذَا؟ هَذَا جَبَلٌ.',
+    tr: 'Bu nədir? Bu dağdır.',
     options: ['مَنْ', 'مَا'],
     answer: 1,
     hint: 'Əşya haqqında soruşulur — مَا.',
@@ -321,6 +376,7 @@ const lesson1Exercises = <Ex>[
     'q07',
     ExKind.choice,
     promptAr: '___ هَذَا؟ هَذَا وَلَدٌ.',
+    tr: 'Bu kimdir? Bu oğlandır.',
     options: ['مَا', 'مَنْ'],
     answer: 1,
     hint: 'Oğlan insandır — مَنْ.',
@@ -338,6 +394,7 @@ const lesson1Exercises = <Ex>[
     'q08',
     ExKind.choice,
     promptAr: 'أَهَذَا قَلَمٌ؟ ___، هَذَا قَلَمٌ.',
+    tr: 'Bu qələmdir? Bəli, bu qələmdir.',
     options: ['نَعَمْ', 'لَا'],
     answer: 0,
     hint: 'Cavab sualı təsdiqləyir — نَعَمْ (bəli).',
@@ -360,6 +417,7 @@ const lesson1Exercises = <Ex>[
     'q05',
     ExKind.ending,
     promptAr: 'هَذَا ___',
+    tr: 'Bu ulduzdur.',
     options: ['نَجْمٌ', 'نَجْمًا', 'نَجْمٍ'],
     answer: 0,
     hint: 'Xəbər mərfu olur — sonluq ـٌ.',
@@ -369,6 +427,7 @@ const lesson1Exercises = <Ex>[
     'q09',
     ExKind.choice,
     promptAr: 'أَهَذَا بَحْرٌ؟ ___، هَذَا جَبَلٌ.',
+    tr: 'Bu dənizdir? Xeyr, bu dağdır.',
     options: ['نَعَمْ', 'لَا'],
     answer: 1,
     hint: 'Dəniz soruşulur, amma bu dağdır — لَا (xeyr).',
@@ -394,6 +453,7 @@ const lesson1Exercises = <Ex>[
     'q14',
     ExKind.ending,
     promptAr: 'أَهَذَا ___؟',
+    tr: 'Bu kitabdır?',
     options: ['كِتَابًا', 'كِتَابٌ', 'كِتَابٍ'],
     answer: 1,
     hint: 'هَذَا-dan sonra gələn isim mərfu olur — sonluq ـٌ.',
@@ -425,6 +485,7 @@ const lesson2Exercises = <Ex>[
     ExKind.choice,
     label: 'Uzaqdakını göstər',
     promptAr: '___ جَمَلٌ.',
+    tr: 'O dəvədir.',
     options: ['هَذَا', 'ذَلِكَ'],
     answer: 1,
     hint: 'Dəvə uzaqdadır — ذَلِكَ.',
@@ -435,6 +496,7 @@ const lesson2Exercises = <Ex>[
     ExKind.choice,
     label: 'Yaxındakını göstər',
     promptAr: '___ حَجَرٌ.',
+    tr: 'Bu daşdır.',
     options: ['ذَلِكَ', 'هَذَا'],
     answer: 1,
     hint: 'Daş yaxındadır — هَذَا.',
@@ -460,6 +522,7 @@ const lesson2Exercises = <Ex>[
     'q2_05',
     ExKind.choice,
     promptAr: 'أَذَلِكَ نَهَرٌ؟ ___، ذَلِكَ نَهَرٌ.',
+    tr: 'O çaydır? Bəli, o çaydır.',
     options: ['نَعَمْ', 'لَا'],
     answer: 0,
     hint: 'Cavab sualı təsdiqləyir — نَعَمْ.',
@@ -487,6 +550,7 @@ const lesson2Exercises = <Ex>[
     'q2_08',
     ExKind.choice,
     promptAr: '___ ذَلِكَ؟ ذَلِكَ رَجُلٌ.',
+    tr: 'O kimdir? O kişidir.',
     options: ['مَا', 'مَنْ'],
     answer: 1,
     hint: 'İnsan haqqında soruşulur — مَنْ.',
@@ -496,6 +560,7 @@ const lesson2Exercises = <Ex>[
     'q2_09',
     ExKind.ending,
     promptAr: 'ذَلِكَ ___',
+    tr: 'O məsciddir.',
     options: ['مَسْجِدًا', 'مَسْجِدٌ', 'مَسْجِدٍ'],
     answer: 1,
     hint: 'Xəbər mərfu olur — sonluq ـٌ.',
@@ -521,6 +586,7 @@ const lesson2Exercises = <Ex>[
     'q2_12',
     ExKind.choice,
     promptAr: 'أَذَلِكَ بَيْتٌ؟ ___، ذَلِكَ مَسْجِدٌ.',
+    tr: 'O evdir? Xeyr, o məsciddir.',
     options: ['نَعَمْ', 'لَا'],
     answer: 1,
     hint: 'Ev soruşulur, amma o məsciddir — لَا.',
@@ -530,6 +596,7 @@ const lesson2Exercises = <Ex>[
     'q2_13',
     ExKind.ending,
     promptAr: 'أَذَلِكَ ___؟',
+    tr: 'O daşdır?',
     options: ['حَجَرٍ', 'حَجَرًا', 'حَجَرٌ'],
     answer: 2,
     hint: 'ذَلِكَ-dən sonra gələn isim mərfu olur — sonluq ـٌ.',
@@ -555,7 +622,7 @@ const lesson2Exercises = <Ex>[
   ),
 ];
 
-/// Dərs nömrəsi + səviyyə (1..3) → təmrinlər.
+/// Dərs nömrəsi + səviyyə (1..5) → təmrinlər.
 List<Ex> exercisesOf(int lesson, {int level = 1}) =>
     lessonByN(lesson)?.levelExercises(level) ?? const [];
 

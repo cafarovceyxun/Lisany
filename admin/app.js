@@ -6,6 +6,7 @@
 // qayıdan sətir sayı yoxlanır (CLAUDE.md, Supabase tələləri).
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 import { inspectApk } from './apk.js';
+import { passkeyApi, passkeyError, passkeySupported, sessionMethods } from './passkey.js';
 
 // Serverdə (lisany-web) panel API ilə eyni domendədir — url boşdursa səhifənin öz ünvanı.
 const cfg = window.LISANY_ADMIN && { ...window.LISANY_ADMIN, url: window.LISANY_ADMIN.url || location.origin };
@@ -18,6 +19,7 @@ let platform = 'android_apk';
 const isStore = () => platform !== 'android_apk';
 
 let sb;
+let pk;
 let releases = [];
 let apk = null; // { file, info }
 
@@ -57,6 +59,11 @@ async function start() {
     return;
   }
   sb = createClient(cfg.url, cfg.anonKey);
+  pk = passkeyApi(cfg.url, cfg.anonKey);
+  if (!passkeySupported()) {
+    $('passkey-login').disabled = true;
+    msg('login-msg', 'Bu brauzer giriş açarını (WebAuthn) dəstəkləmir.', 'warn');
+  }
   const { data } = await sb.auth.getSession();
   if (data.session) await afterLogin(data.session);
   else show('login');
@@ -74,6 +81,21 @@ $('login-form').addEventListener('submit', async (e) => {
   await afterLogin(data.session);
 });
 
+$('passkey-login').addEventListener('click', async () => {
+  msg('login-msg', '');
+  $('passkey-login').disabled = true;
+  try {
+    const res = await pk.signIn();
+    const { data, error } = await sb.auth.setSession({ access_token: res.access_token, refresh_token: res.refresh_token });
+    if (error) throw error;
+    await afterLogin(data.session);
+  } catch (e) {
+    msg('login-msg', `Açarla giriş alınmadı: ${passkeyError(e)}`);
+  } finally {
+    $('passkey-login').disabled = false;
+  }
+});
+
 $('signout').addEventListener('click', async () => {
   await sb.auth.signOut();
   location.reload();
@@ -81,16 +103,87 @@ $('signout').addEventListener('click', async () => {
 
 async function afterLogin(session) {
   show('login', false);
-  $('who').textContent = session.user.email;
+  const methods = sessionMethods(session.access_token);
+  const viaPasskey = methods.includes('passkey');
   show('signout');
-  const { data, error } = await sb.from('lisany_admins').select('user_id').eq('user_id', session.user.id);
-  if (error || !data?.length) {
-    show('not-admin');
+  // App hesabının açarı da eyni domenə (RP ID) bağlıdır — brauzer onu da təklif edir. Belə girişdə app hesabının
+  // açarlarını buradan idarə etmə (səhvən silinə bilər), sadəcə nə baş verdiyini de.
+  if (session.user.email?.endsWith('@lisany.invalid')) {
+    $('who').textContent = 'Lisany app hesabı';
+    show('app-account');
+    return;
+  }
+  $('who').textContent = `${session.user.email} · ${viaPasskey ? 'giriş açarı' : methods.join(', ') || '?'}`;
+  show('passkeys');
+  loadPasskeys();
+  // Qapı serverdədir: is_lisany_admin() admin siyahısını (və bağlanandan sonra açarla girişi) yoxlayır.
+  // Cədvəlin özü yox, funksiya soruşulur — panel serverin hökmünü göstərsin.
+  const [{ data: isAdmin, error }, { data: listed }] = await Promise.all([
+    sb.rpc('is_lisany_admin'),
+    sb.from('lisany_admins').select('user_id').eq('user_id', session.user.id),
+  ]);
+  if (error || !isAdmin) {
+    show(listed?.length && !viaPasskey ? 'need-passkey' : 'not-admin');
     return;
   }
   show('app');
   await selectPlatform(platform);
 }
+
+// ---------------------------------------------------------------- giriş açarları
+
+async function token() {
+  const { data: { session } } = await sb.auth.getSession();
+  return session?.access_token;
+}
+
+async function loadPasskeys() {
+  const tb = $('passkey-list');
+  let list;
+  try {
+    list = await pk.list(await token());
+  } catch (e) {
+    return msg('passkey-msg', `Açarlar yüklənmədi: ${e.message}`);
+  }
+  tb.replaceChildren();
+  if (!list.length) {
+    tb.append(el('tr', {}, el('td', { colSpan: 4, className: 'muted', textContent: 'Hələ açar yoxdur.' })));
+    return;
+  }
+  for (const p of list) {
+    const del = el('button', { className: 'danger', textContent: 'Sil' });
+    del.onclick = async () => {
+      if (list.length === 1 && !confirm('Bu SON açardır. Silsən, panelə yalnız parolla (o da bağlıdırsa — SSH ilə) girə bilərsən. Davam?')) return;
+      if (list.length > 1 && !confirm(`«${p.friendly_name ?? p.id}» açarı silinsin?`)) return;
+      try {
+        await pk.remove(await token(), p.id);
+        msg('passkey-msg', 'Açar silindi.', 'ok');
+      } catch (e) {
+        msg('passkey-msg', `Silinmədi: ${e.message}`);
+      }
+      loadPasskeys();
+    };
+    tb.append(el('tr', {},
+      el('td', { textContent: p.friendly_name ?? '—' }),
+      el('td', { className: 'small', textContent: date(p.created_at) }),
+      el('td', { className: 'small', textContent: date(p.last_used_at) }),
+      el('td', {}, del)));
+  }
+}
+
+$('passkey-add').addEventListener('click', async () => {
+  msg('passkey-msg', '');
+  $('passkey-add').disabled = true;
+  try {
+    const p = await pk.register(await token());
+    msg('passkey-msg', `Açar əlavə olundu (${p.friendly_name ?? 'adsız'}). İndi çıxıb «Giriş açarı ilə daxil ol» ilə yoxla.`, 'ok');
+  } catch (e) {
+    msg('passkey-msg', `Açar əlavə olunmadı: ${passkeyError(e)}`);
+  } finally {
+    $('passkey-add').disabled = false;
+  }
+  loadPasskeys();
+});
 
 // ---------------------------------------------------------------- kanal
 

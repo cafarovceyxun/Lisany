@@ -45,18 +45,37 @@ void main() {
     }
   });
 
-  test('2–3-cü səviyyəyə dərsin öz sözlərindən yazma sualları qoşulur', () {
+  test('2–5-ci səviyyəyə dərsin öz sözlərindən yazma sualları qoşulur', () {
     for (final l in course) {
-      final qs = typeQuizFor(l, 3, Random(1));
       final mine = {for (final v in l.vocab) v.ar};
-      for (final q in qs) {
-        expect(q.kind, ExKind.type);
-        expect(mine, contains(q.options.single), reason: q.id);
-        // Səhv qeydindən yenidən qurulur.
-        expect(questionById(l.n, q.id, Random(2))?.options, q.options);
+      final typeableWords = {
+        for (final v in l.vocab)
+          if (typeable(v.ar)) v.ar,
+      };
+      final times = <String, int>{};
+      expect(typingFor(l, 1), isEmpty);
+      for (var lv = 2; lv <= Lesson.levelCount; lv++) {
+        final qs = typingFor(l, lv);
+        final words = [for (final q in qs) q.options.single];
+        // Bir səviyyədə eyni söz iki dəfə yazılmır.
+        expect(words.toSet().length, words.length, reason: '${l.n}/$lv');
+        for (final q in qs) {
+          expect(q.kind, ExKind.type);
+          expect(mine, contains(q.options.single), reason: q.id);
+          // Səhv qeydindən yenidən qurulur.
+          expect(questionById(l.n, q.id, Random(2))?.options, q.options);
+          times.update(q.options.single, (n) => n + 1, ifAbsent: () => 1);
+        }
       }
+      // Hər söz 2–5-ci səviyyələr boyu düz 3 dəfə.
+      expect(times.keys.toSet(), typeableWords, reason: '${l.n}');
+      for (final e in times.entries) {
+        expect(e.value, typingRepeats, reason: '${l.n} ${e.key}');
+      }
+      // Səviyyələr təxminən bərabər uzunluqdadır.
+      final sizes = [for (var lv = 2; lv <= 5; lv++) typingFor(l, lv).length];
+      expect(sizes.reduce(max) - sizes.reduce(min), lessThanOrEqualTo(1));
     }
-    expect(typeQuizFor(lesson1, 2, Random(1)).length, 2);
   });
 
   test('bölmə təkrarı yalnız verilən dərslərdəndir', () {

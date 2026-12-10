@@ -63,9 +63,17 @@ class _VocabImageDialog extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            AspectRatio(
-              aspectRatio: 1,
-              child: Image.asset(asset, fit: BoxFit.cover),
+            // Kvadrat şəkil qalan hündürlüyə sığır: enli/alçaq ekranda (Android-də
+            // fırlanma, bölünmüş ekran) eni izləyəndə dialoq aşağıdan daşırdı.
+            // 512 px — şəkil faylının öz ölçüsü, ondan böyük bulanıqlaşır.
+            Flexible(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 512),
+                child: AspectRatio(
+                  aspectRatio: 1,
+                  child: Image.asset(asset, fit: BoxFit.cover),
+                ),
+              ),
             ),
             Padding(
               padding: const EdgeInsets.fromLTRB(16, 12, 16, 18),

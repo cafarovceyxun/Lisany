@@ -1,0 +1,2954 @@
+[
+ {
+  "n": 13,
+  "label": "Dərs 13",
+  "ar": "الْجَمْعُ",
+  "az": "Cəm — هَؤُلَاءِ / أُولَئِكَ / هُمْ / هُنَّ",
+  "objectives": [
+   "İnsanlar üçün cəm işarə əvəzlikləri: هَؤُلَاءِ (bunlar) və أُولَئِكَ (onlar)",
+   "Düzgün kişi cəmi (ـُونَ), düzgün qadın cəmi (ـَاتٌ) və qırıq cəm (رِجَالٌ، أَصْحَابٌ)",
+   "هُمْ (onlar — kişi) və هُنَّ (onlar — qadın) əvəzlikləri"
+  ],
+  "structure": "İnsanların (aqil) cəmini göstərmək üçün yaxında هَؤُلَاءِ (bunlar), uzaqda أُولَئِكَ (onlar) işlənir — hər ikisi həm kişi, həm qadın cəmində eynidir! Ərəb dilində üç cəm növü var: 1) düzgün kişi cəmi ـُونَ ilə (مُسْلِمٌ → مُسْلِمُونَ); 2) düzgün qadın cəmi ـَاتٌ ilə (مُسْلِمَةٌ → مُسْلِمَاتٌ); 3) sözün gövdəsi dəyişən qırıq cəm (رَجُلٌ → رِجَالٌ، صَاحِبٌ → أَصْحَابٌ). 3-cü şəxs cəm: kişilər üçün هُمْ, qadınlar üçün هُنَّ.",
+  "keyWords": [
+   [
+    "هَؤُلَاءِ",
+    "bunlar",
+    "yaxın, kişi və qadın"
+   ],
+   [
+    "أُولَئِكَ",
+    "onlar",
+    "uzaq, kişi və qadın"
+   ],
+   [
+    "هُمْ / هُنَّ",
+    "onlar",
+    "kişi cəmi · qadın cəmi"
+   ],
+   [
+    "ـُونَ / ـَاتٌ",
+    "düzgün cəm",
+    "مُؤْمِنُونَ · مُؤْمِنَاتٌ"
+   ]
+  ],
+  "examples": [
+   [
+    "مَنْ هَؤُلَاءِ الرِّجَالُ؟",
+    "Bu kişilər kimdir?"
+   ],
+   [
+    "هُمْ مُسْلِمُونَ صَالِحُونَ.",
+    "Onlar saleh müsəlmanlardır."
+   ],
+   [
+    "هَؤُلَاءِ أَصْحَابُ الرَّسُولِ.",
+    "Bunlar Rəsulun səhabələridir (dostlarıdır)."
+   ],
+   [
+    "أُولَئِكَ مُؤْمِنُونَ كِرَامٌ.",
+    "Onlar şərəfli möminlərdir."
+   ],
+   [
+    "مَنْ هَؤُلَاءِ الْبَنَاتُ؟",
+    "Bu qızlar kimdir?"
+   ],
+   [
+    "هُنَّ بَنَاتُ الْعَالِمِ.",
+    "Onlar alimin qızlarıdır."
+   ],
+   [
+    "أُولَئِكَ مُسْلِمَاتٌ صَالِحَاتٌ.",
+    "Onlar saleh müsəlman qadınlardır."
+   ],
+   [
+    "هَؤُلَاءِ أَنْبِيَاءُ اللَّهِ وَرُسُلُهُ.",
+    "Bunlar Allahın peyğəmbərləri və elçiləridir."
+   ],
+   [
+    "أَيْنَ أَصْحَابُ الْوَلَدِ؟",
+    "Oğlanın dostları haradadır?"
+   ],
+   [
+    "هُمْ فِي الْمَسْجِدِ الْكَبِيرِ.",
+    "Onlar böyük məsciddədirlər."
+   ]
+  ],
+  "vocab": [
+   [
+    "هَؤُلَاءِ",
+    "bunlar"
+   ],
+   [
+    "أُولَئِكَ",
+    "onlar (uzaq)"
+   ],
+   [
+    "هُمْ",
+    "onlar (kişi)"
+   ],
+   [
+    "هُنَّ",
+    "onlar (qadın)"
+   ],
+   [
+    "مُسْلِمٌ",
+    "müsəlman"
+   ],
+   [
+    "مُؤْمِنٌ",
+    "mömin"
+   ],
+   [
+    "نَبِيٌّ",
+    "peyğəmbər, nəbi"
+   ],
+   [
+    "صَاحِبٌ",
+    "dost, yoldaş"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək",
+   "شَمْسٌ": "günəş",
+   "قَمَرٌ": "ay",
+   "مَاءٌ": "su",
+   "كَبِيرٌ": "böyük",
+   "صَغِيرٌ": "kiçik",
+   "جَدِيدٌ": "yeni",
+   "قَدِيمٌ": "köhnə",
+   "قَرِيبٌ": "yaxın",
+   "فِي": "içində, -da/-də",
+   "عَلَى": "üstündə, üzərində",
+   "مِنْ": "-dan/-dən",
+   "إِلَى": "-a/-ə, tərəf",
+   "أَيْنَ": "harada?",
+   "سَمَاءٌ": "səma, göy",
+   "أَرْضٌ": "yer, torpaq",
+   "سُوقٌ": "bazar",
+   "رَسُولٌ": "elçi, rəsul",
+   "رَبٌّ": "Rəbb, sahib",
+   "اسْمٌ": "ad",
+   "ابْنٌ": "oğul",
+   "مِفْتَاحٌ": "açar",
+   "دِينٌ": "din",
+   "نَصْرٌ": "yardım, zəfər",
+   "تَحْتَ": "altında",
+   "هَذِهِ": "bu (qadın)",
+   "بِنْتٌ": "qız",
+   "أُمٌّ": "ana",
+   "أُخْتٌ": "bacı",
+   "يَدٌ": "əl",
+   "عَيْنٌ": "göz, bulaq",
+   "جَنَّةٌ": "bağça, cənnət",
+   "نَارٌ": "od, alov",
+   "تِلْكَ": "o (qadın, uzaq)",
+   "نَاقَةٌ": "dişi dəvə",
+   "شَجَرَةٌ": "ağac",
+   "مَدِينَةٌ": "şəhər",
+   "قَرْيَةٌ": "kənd, məntəqə",
+   "سَفِينَةٌ": "gəmi",
+   "آيَةٌ": "ayə, əlamət",
+   "سَاعَةٌ": "saat, vaxt",
+   "أَمَامَ": "önündə, qarşısında",
+   "خَلْفَ": "arxasında",
+   "حَدِيثٌ": "söz, xəbər, hədis",
+   "بَلَدٌ": "ölkə, yurd",
+   "مَلِكٌ": "hökmdar, padşah",
+   "مَالٌ": "mal, sərvət",
+   "دُنْيَا": "dünya",
+   "هُدًى": "hidayət, doğru yol",
+   "الَّذِي": "hansı ki, o kəs ki",
+   "عِنْدَ": "yanında, ...-da var",
+   "كَرِيمٌ": "səxavətli, şərəfli",
+   "عَظِيمٌ": "əzəmətli, böyük",
+   "حَكِيمٌ": "hikmətli",
+   "عَالِمٌ": "alim, bilən",
+   "صَالِحٌ": "saleh, yaxşı",
+   "بَعِيدٌ": "uzaq",
+   "أَبٌ": "ata",
+   "أَخٌ": "qardaş",
+   "مَعَ": "ilə, birlikdə",
+   "قَوْمٌ": "qövm, xalq",
+   "قَلْبٌ": "qəlb, ürək",
+   "عِلْمٌ": "elm, bilik",
+   "لُغَةٌ": "dil",
+   "وَاحِدٌ": "bir, tək",
+   "فِيهِ": "onun içində, onda (kişi)",
+   "فِيهَا": "onun içində, onda (qadın)",
+   "مِنْهُ": "ondan",
+   "أُحِبُّ": "sevirəm",
+   "يُحِبُّ": "sevir",
+   "خَيْرٌ": "xeyir, yaxşılıq",
+   "حَقٌّ": "haqq, həqiqət",
+   "سَلَامٌ": "salam, əmin-amanlıq",
+   "أَنْتِ": "sən (qadın)",
+   "الَّتِي": "hansı ki (qadın)",
+   "كَيْفَ": "necə?",
+   "حَالٌ": "hal, vəziyyət",
+   "امْرَأَةٌ": "qadın",
+   "ذَهَبَ": "getdi",
+   "خَرَجَ": "çıxdı",
+   "دَخَلَ": "daxil oldu, girdi",
+   "هَؤُلَاءِ": "bunlar",
+   "أُولَئِكَ": "onlar (uzaq)",
+   "هُمْ": "onlar (kişi)",
+   "هُنَّ": "onlar (qadın)",
+   "مُسْلِمٌ": "müsəlman",
+   "مُؤْمِنٌ": "mömin",
+   "نَبِيٌّ": "peyğəmbər, nəbi",
+   "صَاحِبٌ": "dost, yoldaş"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q13_01",
+     "kind": "choice",
+     "label": "Yaxındakı insanlar (cəm)",
+     "promptAr": "___ مُسْلِمُونَ.",
+     "options": [
+      "هَؤُلَاءِ",
+      "هَذَا",
+      "هَذِهِ"
+     ],
+     "answer": 0,
+     "hint": "İnsan cəmi üçün yaxın işarə هَؤُلَاءِ-dir.",
+     "focus": [
+      "هَؤُلَاءِ",
+      "مُسْلِمٌ"
+     ]
+    },
+    {
+     "id": "q13_02",
+     "kind": "choice",
+     "label": "Uzaqdakı insanlar (cəm)",
+     "promptAr": "___ أَصْحَابُ الرَّسُولِ.",
+     "options": [
+      "أُولَئِكَ",
+      "ذَلِكَ",
+      "تِلْكَ"
+     ],
+     "answer": 0,
+     "hint": "İnsan cəmi üçün uzaq işarə أُولَئِكَ-dir.",
+     "focus": [
+      "أُولَئِكَ",
+      "صَاحِبٌ"
+     ]
+    },
+    {
+     "id": "q13_03",
+     "kind": "listen",
+     "promptAr": "هُمْ مُسْلِمُونَ صَالِحُونَ.",
+     "options": [
+      "Onlar saleh müsəlmanlardır.",
+      "Bunlar alimin qızlarıdır.",
+      "Onlar böyük məsciddədirlər."
+     ],
+     "answer": 0,
+     "focus": [
+      "هُمْ",
+      "مُسْلِمٌ",
+      "صَالِحٌ"
+     ]
+    },
+    {
+     "id": "q13_04",
+     "kind": "choice",
+     "label": "Qadın cəmi əvəzliyi",
+     "promptAr": "هَؤُلَاءِ بَنَاتُ الْعَالِمِ. ___ صَالِحَاتٌ.",
+     "options": [
+      "هُنَّ",
+      "هُمْ"
+     ],
+     "answer": 0,
+     "hint": "Qadınlar üçün \"onlar\" هُنَّ-dir.",
+     "focus": [
+      "هُنَّ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q13_05",
+     "kind": "order",
+     "promptAz": "Bu kişilər kimdir?",
+     "options": [
+      "الرِّجَالُ؟",
+      "هَؤُلَاءِ",
+      "مَنْ"
+     ],
+     "orderAnswer": "مَنْ هَؤُلَاءِ الرِّجَالُ؟",
+     "focus": [
+      "مَنْ",
+      "هَؤُلَاءِ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q13_06",
+     "kind": "match",
+     "pairs": {
+      "هَؤُلَاءِ": "bunlar",
+      "أُولَئِكَ": "onlar (uzaq)",
+      "هُمْ": "onlar (kişi)",
+      "هُنَّ": "onlar (qadın)"
+     }
+    },
+    {
+     "id": "q13_07",
+     "kind": "ending",
+     "promptAr": "أُولَئِكَ ___",
+     "options": [
+      "مُؤْمِنُونَ",
+      "مُؤْمِنٌ",
+      "مُؤْمِنَةٌ"
+     ],
+     "answer": 0,
+     "hint": "أُولَئِكَ cəmdir — düzgün kişi cəmi ـُونَ ilə bitir (مُؤْمِنُونَ).",
+     "focus": [
+      "أُولَئِكَ",
+      "ـُونَ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q13_08",
+     "kind": "listen",
+     "promptAr": "هُنَّ بَنَاتُ الْعَالِمِ.",
+     "options": [
+      "Onlar kişinin oğullarıdır.",
+      "Onlar alimin qızlarıdır.",
+      "Bunlar Rəsulun dostlarıdır."
+     ],
+     "answer": 1,
+     "focus": [
+      "هُنَّ",
+      "بِنْتٌ",
+      "عَالِمٌ"
+     ]
+    },
+    {
+     "id": "q13_09",
+     "kind": "choice",
+     "label": "Düzgün qadın cəmi",
+     "promptAr": "هَؤُلَاءِ مُسْلِمَاتٌ ___.",
+     "options": [
+      "صَالِحَاتٌ",
+      "صَالِحُونَ",
+      "صَالِحَةٌ"
+     ],
+     "answer": 0,
+     "hint": "Qadın cəminin sifəti də ـَاتٌ alır — صَالِحَاتٌ.",
+     "focus": [
+      "ـَاتٌ",
+      "صَالِحٌ"
+     ]
+    },
+    {
+     "id": "q13_10",
+     "kind": "order",
+     "promptAz": "Onlar məsciddədirlər.",
+     "options": [
+      "الْمَسْجِدِ",
+      "فِي",
+      "هُمْ"
+     ],
+     "orderAnswer": "هُمْ فِي الْمَسْجِدِ",
+     "focus": [
+      "هُمْ",
+      "فِي",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q13_11",
+     "kind": "choice",
+     "promptAr": "___ بَنَاتٌ وَ___ أَوْلَادٌ.",
+     "options": [
+      "هَؤُلَاءِ ... هَؤُلَاءِ",
+      "هَذِهِ ... هَذَا"
+     ],
+     "answer": 0,
+     "hint": "هَؤُلَاءِ həm kişi, həm qadın insan cəmində işlənir.",
+     "focus": [
+      "هَؤُلَاءِ",
+      "بِنْتٌ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q13_12",
+     "kind": "listen",
+     "promptAr": "أُولَئِكَ مُؤْمِنُونَ كِرَامٌ.",
+     "options": [
+      "Onlar şərəfli möminlərdir.",
+      "Bunlar saleh qızlardır.",
+      "Onlar peyğəmbərlərdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "أُولَئِكَ",
+      "مُؤْمِنٌ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q13_13",
+     "kind": "ending",
+     "promptAr": "هَؤُلَاءِ أَصْحَابُ ___",
+     "options": [
+      "الرَّسُولِ",
+      "الرَّسُولُ",
+      "الرَّسُولَ"
+     ],
+     "answer": 0,
+     "hint": "أَصْحَابُ müzafdır, ardınca gələn الرَّسُولِ kəsrə (ـِ) alır.",
+     "focus": [
+      "صَاحِبٌ",
+      "رَسُولٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q13_14",
+     "kind": "order",
+     "promptAz": "Bunlar möminlərdir.",
+     "options": [
+      "مُؤْمِنُونَ",
+      "هَؤُلَاءِ",
+      "مُؤْمِنٌ"
+     ],
+     "orderAnswer": "هَؤُلَاءِ مُؤْمِنُونَ",
+     "focus": [
+      "هَؤُلَاءِ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q13_15",
+     "kind": "match",
+     "pairs": {
+      "مُسْلِمٌ": "müsəlman",
+      "مُؤْمِنٌ": "mömin",
+      "نَبِيٌّ": "peyğəmbər, nəbi",
+      "صَاحِبٌ": "dost, yoldaş"
+     }
+    }
+   ],
+   "2": [
+    {
+     "id": "q13_16",
+     "kind": "choice",
+     "label": "Cəm sifət",
+     "promptAr": "أُولَئِكَ رِجَالٌ ___.",
+     "options": [
+      "كِرَامٌ",
+      "كَرِيمٌ",
+      "كَرِيمَةٌ"
+     ],
+     "answer": 0,
+     "hint": "رِجَالٌ cəmdir, sifət də cəm olmalıdır — كِرَامٌ.",
+     "focus": [
+      "رَجُلٌ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q13_17",
+     "kind": "choice",
+     "label": "Kişi cəmi əvəzliyi",
+     "promptAr": "هَؤُلَاءِ مُؤْمِنُونَ، ___ فِي الْمَسْجِدِ.",
+     "options": [
+      "هُمْ",
+      "هُنَّ",
+      "هُوَ"
+     ],
+     "answer": 0,
+     "hint": "Kişilər cəmi üçün \"onlar\" هُمْ-dir.",
+     "focus": [
+      "هُمْ",
+      "مُؤْمِنٌ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q13_18",
+     "kind": "choice",
+     "label": "Qadın cəmi əvəzliyi",
+     "promptAr": "أُخْتِي وَأُمِّي فِي الْبَيْتِ. ___ صَالِحَاتٌ.",
+     "options": [
+      "هُنَّ",
+      "هُمْ",
+      "هُوَ"
+     ],
+     "answer": 0,
+     "hint": "İki qadın haqqında cəm — هُنَّ.",
+     "focus": [
+      "هُنَّ",
+      "أُخْتٌ",
+      "أُمٌّ",
+      "صَالِحٌ"
+     ]
+    },
+    {
+     "id": "q13_19",
+     "kind": "choice",
+     "label": "Qırıq cəm",
+     "promptAr": "هَؤُلَاءِ ___ اللَّهِ.",
+     "options": [
+      "أَنْبِيَاءُ",
+      "نَبِيٌّ",
+      "نَبِيَّةٌ"
+     ],
+     "answer": 0,
+     "hint": "هَؤُلَاءِ cəm göstərir — نَبِيٌّ-nin qırıq cəmi أَنْبِيَاءُ-dur.",
+     "focus": [
+      "هَؤُلَاءِ",
+      "نَبِيٌّ"
+     ]
+    },
+    {
+     "id": "q13_20",
+     "kind": "ending",
+     "promptAr": "هُمْ ___",
+     "options": [
+      "مُؤْمِنُونَ",
+      "مُؤْمِنَاتٌ",
+      "مُؤْمِنٌ"
+     ],
+     "answer": 0,
+     "hint": "هُمْ kişi cəmidir — xəbər düzgün kişi cəmi ـُونَ ilə bitir.",
+     "focus": [
+      "هُمْ",
+      "مُؤْمِنٌ",
+      "ـُونَ"
+     ]
+    },
+    {
+     "id": "q13_21",
+     "kind": "ending",
+     "promptAr": "هُنَّ ___",
+     "options": [
+      "مُسْلِمَاتٌ",
+      "مُسْلِمُونَ",
+      "مُسْلِمَةٌ"
+     ],
+     "answer": 0,
+     "hint": "هُنَّ qadın cəmidir — düzgün qadın cəmi ـَاتٌ ilə bitir.",
+     "focus": [
+      "هُنَّ",
+      "مُسْلِمٌ",
+      "ـَاتٌ"
+     ]
+    },
+    {
+     "id": "q13_22",
+     "kind": "ending",
+     "promptAr": "هَؤُلَاءِ أَصْحَابُ ___",
+     "options": [
+      "الْوَلَدِ",
+      "الْوَلَدُ",
+      "الْوَلَدَ"
+     ],
+     "answer": 0,
+     "hint": "أَصْحَابُ müzafdır, müzaf iləyh الْوَلَدِ kəsrə alır.",
+     "focus": [
+      "صَاحِبٌ",
+      "وَلَدٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q13_23",
+     "kind": "order",
+     "promptAz": "Bunlar saleh qızlardır.",
+     "options": [
+      "صَالِحَاتٌ",
+      "بَنَاتٌ",
+      "هَؤُلَاءِ"
+     ],
+     "orderAnswer": "هَؤُلَاءِ بَنَاتٌ صَالِحَاتٌ",
+     "focus": [
+      "هَؤُلَاءِ",
+      "بِنْتٌ",
+      "صَالِحٌ"
+     ]
+    },
+    {
+     "id": "q13_24",
+     "kind": "order",
+     "promptAz": "Kişinin dostları haradadır?",
+     "options": [
+      "الرَّجُلِ؟",
+      "أَصْحَابُ",
+      "أَيْنَ"
+     ],
+     "orderAnswer": "أَيْنَ أَصْحَابُ الرَّجُلِ؟",
+     "focus": [
+      "أَيْنَ",
+      "صَاحِبٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q13_25",
+     "kind": "order",
+     "promptAz": "Onlar şərəfli peyğəmbərlərdir.",
+     "options": [
+      "كِرَامٌ",
+      "أَنْبِيَاءُ",
+      "هُمْ"
+     ],
+     "orderAnswer": "هُمْ أَنْبِيَاءُ كِرَامٌ",
+     "focus": [
+      "هُمْ",
+      "نَبِيٌّ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q13_26",
+     "kind": "listen",
+     "promptAr": "هَؤُلَاءِ الْبَنَاتُ صَالِحَاتٌ.",
+     "options": [
+      "Bu qızlar salehdirlər.",
+      "Bu oğlanlar salehdirlər.",
+      "Bu qız salehdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "هَؤُلَاءِ",
+      "بِنْتٌ",
+      "صَالِحٌ"
+     ]
+    },
+    {
+     "id": "q13_27",
+     "kind": "listen",
+     "promptAr": "هُمْ أَصْحَابُ الرَّجُلِ الْكَرِيمِ.",
+     "options": [
+      "Onlar şərəfli kişinin dostlarıdır.",
+      "Bunlar şərəfli kişinin dostlarıdır.",
+      "Onlar şərəfli qadının dostlarıdır."
+     ],
+     "answer": 0,
+     "focus": [
+      "هُمْ",
+      "صَاحِبٌ",
+      "رَجُلٌ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q13_28",
+     "kind": "listen",
+     "promptAr": "هَؤُلَاءِ مُؤْمِنَاتٌ صَالِحَاتٌ.",
+     "options": [
+      "Bunlar saleh mömin qadınlardır.",
+      "Bunlar saleh mömin kişilərdir.",
+      "Onlar saleh mömin qadınlardır."
+     ],
+     "answer": 0,
+     "focus": [
+      "هَؤُلَاءِ",
+      "مُؤْمِنٌ",
+      "صَالِحٌ"
+     ]
+    },
+    {
+     "id": "q13_29",
+     "kind": "match",
+     "pairs": {
+      "كَرِيمٌ": "səxavətli, şərəfli",
+      "صَالِحٌ": "saleh, yaxşı",
+      "عَالِمٌ": "alim, bilən",
+      "مُؤْمِنٌ": "mömin"
+     }
+    },
+    {
+     "id": "q13_30",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "مُسْلِمٌ",
+     "options": [
+      "مُسْلِمُونَ",
+      "أَصْحَابٌ",
+      "بَنَاتٌ"
+     ],
+     "answer": 0,
+     "hint": "مُسْلِمٌ düzgün kişi cəmi ilə cəmlənir — مُسْلِمُونَ.",
+     "focus": [
+      "مُسْلِمٌ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q13_31",
+     "kind": "choice",
+     "label": "Kişi, qadın, yoxsa tək?",
+     "promptAr": "أَخَوَاتِي فِي الْبَيْتِ. ___ صَالِحَاتٌ.",
+     "options": [
+      "هُنَّ",
+      "هُمْ",
+      "هِيَ"
+     ],
+     "answer": 0,
+     "hint": "Bacılar — qadın cəmi. هِيَ tək qadındır.",
+     "focus": [
+      "هُنَّ",
+      "أُخْتٌ",
+      "صَالِحٌ"
+     ]
+    },
+    {
+     "id": "q13_32",
+     "kind": "choice",
+     "promptAr": "هَذَا رَجُلٌ وَ___ رِجَالٌ.",
+     "options": [
+      "هَؤُلَاءِ",
+      "هَذَا",
+      "هَذِهِ"
+     ],
+     "answer": 0,
+     "hint": "Tək üçün هَذَا, insan cəmi üçün هَؤُلَاءِ.",
+     "focus": [
+      "هَذَا",
+      "هَؤُلَاءِ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q13_33",
+     "kind": "choice",
+     "label": "Sifətin uyğunluğu",
+     "promptAr": "هَؤُلَاءِ الْمُسْلِمُونَ ___ فِي الْمَسْجِدِ.",
+     "options": [
+      "الصَّالِحُونَ",
+      "الصَّالِحُ",
+      "الصَّالِحَاتُ"
+     ],
+     "answer": 0,
+     "hint": "Sifət kişi cəmi isimə uyğunlaşır və ـُونَ alır.",
+     "focus": [
+      "مُسْلِمٌ",
+      "صَالِحٌ",
+      "ـُونَ"
+     ]
+    },
+    {
+     "id": "q13_34",
+     "kind": "choice",
+     "label": "Düzgün cümləni seç",
+     "promptAr": "أُولَئِكَ ___.",
+     "options": [
+      "بَنَاتٌ صَالِحَاتٌ",
+      "بَنَاتٌ صَالِحُونَ",
+      "بِنْتٌ صَالِحَاتٌ"
+     ],
+     "answer": 0,
+     "hint": "Qızlar qadın cəmidir — sifət də ـَاتٌ alır; tək və cəm qarışmaz.",
+     "focus": [
+      "أُولَئِكَ",
+      "بِنْتٌ",
+      "صَالِحٌ",
+      "ـَاتٌ"
+     ]
+    },
+    {
+     "id": "q13_35",
+     "kind": "ending",
+     "promptAr": "أُولَئِكَ أَصْحَابٌ ___",
+     "options": [
+      "كِرَامٌ",
+      "كَرِيمٌ",
+      "كَرِيمَةٌ",
+      "كَرِيمَاتٌ"
+     ],
+     "answer": 0,
+     "hint": "أَصْحَابٌ cəmdir; sifət də qırıq cəm كِرَامٌ olur.",
+     "focus": [
+      "صَاحِبٌ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q13_36",
+     "kind": "ending",
+     "promptAr": "هُمْ فِي ___ الْكَبِيرِ.",
+     "options": [
+      "الْمَسْجِدِ",
+      "الْمَسْجِدُ",
+      "الْمَسْجِدَ",
+      "الْمَسْجِدٌ"
+     ],
+     "answer": 0,
+     "hint": "فِي-dən sonra isim kəsrə alır, الـ ilə isə tənvin olmaz.",
+     "focus": [
+      "هُمْ",
+      "فِي",
+      "مَسْجِدٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q13_37",
+     "kind": "ending",
+     "promptAr": "هَؤُلَاءِ الرِّجَالُ ___",
+     "options": [
+      "مُسْلِمُونَ",
+      "مُسْلِمَاتٌ",
+      "مُسْلِمَةٌ",
+      "مُسْلِمٌ"
+     ],
+     "answer": 0,
+     "hint": "الرِّجَالُ kişi cəmidir — xəbər ـُونَ ilə bitir.",
+     "focus": [
+      "رَجُلٌ",
+      "مُسْلِمٌ",
+      "ـُونَ"
+     ]
+    },
+    {
+     "id": "q13_38",
+     "kind": "order",
+     "promptAz": "Bunlar mömin kişinin dostlarıdır.",
+     "options": [
+      "هَؤُلَاءِ",
+      "أَصْحَابُ",
+      "الرَّجُلِ",
+      "الْمُؤْمِنِ",
+      "هَذَا",
+      "الْمُؤْمِنُ"
+     ],
+     "orderAnswer": "هَؤُلَاءِ أَصْحَابُ الرَّجُلِ الْمُؤْمِنِ",
+     "hint": "الْمُؤْمِنِ sifətdir və الرَّجُلِ kimi kəsrə alır.",
+     "focus": [
+      "هَؤُلَاءِ",
+      "صَاحِبٌ",
+      "رَجُلٌ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q13_39",
+     "kind": "order",
+     "promptAz": "Bunlar mömin qadınlardır, onlar salehdirlər.",
+     "options": [
+      "هَؤُلَاءِ",
+      "مُؤْمِنَاتٌ،",
+      "هُنَّ",
+      "صَالِحَاتٌ",
+      "هُمْ"
+     ],
+     "orderAnswer": "هَؤُلَاءِ مُؤْمِنَاتٌ، هُنَّ صَالِحَاتٌ",
+     "focus": [
+      "هَؤُلَاءِ",
+      "مُؤْمِنٌ",
+      "هُنَّ",
+      "صَالِحٌ"
+     ]
+    },
+    {
+     "id": "q13_40",
+     "kind": "order",
+     "promptAz": "Rəsulun şərəfli səhabələri haradadır?",
+     "options": [
+      "أَيْنَ",
+      "أَصْحَابُ",
+      "الرَّسُولِ",
+      "الْكِرَامُ؟",
+      "الْكَرِيمُ؟",
+      "هَؤُلَاءِ"
+     ],
+     "orderAnswer": "أَيْنَ أَصْحَابُ الرَّسُولِ الْكِرَامُ؟",
+     "hint": "أَصْحَابُ cəmdir, sifət də cəm olmalıdır — الْكِرَامُ.",
+     "focus": [
+      "أَيْنَ",
+      "صَاحِبٌ",
+      "رَسُولٌ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q13_41",
+     "kind": "listen",
+     "promptAr": "هَؤُلَاءِ مُسْلِمُونَ كِرَامٌ.",
+     "options": [
+      "Bunlar şərəfli müsəlmanlardır.",
+      "Onlar şərəfli müsəlmanlardır.",
+      "Bunlar şərəfli müsəlman qadınlardır."
+     ],
+     "answer": 0,
+     "focus": [
+      "هَؤُلَاءِ",
+      "مُسْلِمٌ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q13_42",
+     "kind": "listen",
+     "promptAr": "هُنَّ بَنَاتُ الرَّجُلِ الْكَرِيمِ.",
+     "options": [
+      "Onlar şərəfli kişinin qızlarıdır.",
+      "Onlar şərəfli kişinin oğullarıdır.",
+      "Onlar şərəfli qadının qızlarıdır."
+     ],
+     "answer": 0,
+     "focus": [
+      "هُنَّ",
+      "بِنْتٌ",
+      "رَجُلٌ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q13_43",
+     "kind": "listen",
+     "promptAr": "أَيْنَ أَصْحَابُ الْوَلَدِ الصَّغِيرِ؟",
+     "options": [
+      "Kiçik oğlanın dostları haradadır?",
+      "Kiçik oğlanın dostu haradadır?",
+      "Kiçik oğlanların dostları haradadır?"
+     ],
+     "answer": 0,
+     "focus": [
+      "أَيْنَ",
+      "صَاحِبٌ",
+      "وَلَدٌ",
+      "صَغِيرٌ"
+     ]
+    },
+    {
+     "id": "q13_44",
+     "kind": "match",
+     "pairs": {
+      "صَالِحٌ": "saleh, yaxşı",
+      "كَرِيمٌ": "səxavətli, şərəfli",
+      "عَظِيمٌ": "əzəmətli, böyük",
+      "حَكِيمٌ": "hikmətli"
+     }
+    },
+    {
+     "id": "q13_45",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "صَاحِبٌ",
+     "options": [
+      "أَصْحَابٌ",
+      "أَنْبِيَاءُ",
+      "أُمَّهَاتٌ"
+     ],
+     "answer": 0,
+     "hint": "صَاحِبٌ qırıq cəmlə أَصْحَابٌ olur.",
+     "focus": [
+      "صَاحِبٌ"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "n": 14,
+  "label": "Dərs 14",
+  "ar": "أَنْتُمْ وَنَحْنُ",
+  "az": "Cəm əvəzlikləri — أَنْتُمْ، نَحْنُ، ـكُمْ، ـنَا، أَيُّ",
+  "objectives": [
+   "أَنْتُمْ (siz) və نَحْنُ (biz) müstəqil əvəzlikləri",
+   "ـكُمْ (sizin) və ـنَا (bizim) bitişik mənsubiyyət şəkilçiləri",
+   "أَيُّ (hansı?) sual sözü və keçmiş zamanda cəm felləri (ذَهَبْتُمْ، ذَهَبْنَا)"
+  ],
+  "structure": "Bir neçə nəfərə (kişilər və ya qarışıq qrup) müraciətdə أَنْتُمْ (siz) və ـكُمْ (sizin) işlənir: مَا دِينُكُمْ؟ (Sizin dininiz nədir?). Cavabda نَحْنُ (biz) və ـنَا (bizim) deyilir: نَحْنُ مُسْلِمُونَ، رَبُّنَا اللَّهُ. أَيُّ (hansı?) sözü həmişə müzaf olur — ardınca gələn isim məcrur (ـٍ / ـِ) olur: أَيُّ يَوْمٍ؟ / فِي أَيِّ بَلَدٍ؟ Keçmiş zamanda \"siz getdiniz\" ذَهَبْتُمْ, \"biz getdik\" ذَهَبْنَا olur.",
+  "keyWords": [
+   [
+    "أَنْتُمْ / ـكُمْ",
+    "siz / sizin",
+    "أَيْنَ بَيْتُكُمْ؟"
+   ],
+   [
+    "نَحْنُ / ـنَا",
+    "biz / bizim",
+    "رَبُّنَا اللَّهُ"
+   ],
+   [
+    "أَيُّ",
+    "hansı?",
+    "أَيُّ بَلَدٍ؟ (sonrakı ـٍ)"
+   ],
+   [
+    "ذَهَبْتُمْ / ذَهَبْنَا",
+    "getdiniz / getdik",
+    "keçmiş zaman cəm"
+   ]
+  ],
+  "examples": [
+   [
+    "مَنْ أَنْتُمْ يَا إِخْوَتِي؟",
+    "Ey qardaşlarım, siz kimsiniz?"
+   ],
+   [
+    "نَحْنُ عِبَادُ اللَّهِ، نَحْنُ مُسْلِمُونَ.",
+    "Biz Allahın qullarıyıq, biz müsəlmanıq."
+   ],
+   [
+    "مَنْ رَبُّكُمْ وَمَا دِينُكُمْ؟",
+    "Rəbbiniz kimdir və dininiz nədir?"
+   ],
+   [
+    "رَبُّنَا اللَّهُ وَدِينُنَا الْإِسْلَامُ.",
+    "Rəbbimiz Allahdır və dinimiz İslamdır."
+   ],
+   [
+    "أَيْنَ بَيْتُكُمْ؟",
+    "Sizin eviniz haradadır?"
+   ],
+   [
+    "بَيْتُنَا قَرِيبٌ مِنَ الْمَسْجِدِ.",
+    "Bizim evimiz məscidə yaxındır."
+   ],
+   [
+    "مِنْ أَيِّ بَلَدٍ أَنْتُمْ؟",
+    "Siz hansı ölkədənsiniz?"
+   ],
+   [
+    "نَحْنُ مِنْ بَلَدٍ بَعِيدٍ.",
+    "Biz uzaq bir ölkədənik."
+   ],
+   [
+    "أَيْنَ ذَهَبْتُمْ؟ ذَهَبْنَا إِلَى السُّوقِ.",
+    "Haraya getdiniz? Bazara getdik."
+   ],
+   [
+    "النَّاسُ فُقَرَاءُ إِلَى اللَّهِ، وَاللَّهُ هُوَ الْغَنِيُّ.",
+    "İnsanlar Allaha möhtacdır (fəqirdir), Allah isə zəngindir."
+   ]
+  ],
+  "vocab": [
+   [
+    "أَنْتُمْ",
+    "siz (kişi cəm)"
+   ],
+   [
+    "نَحْنُ",
+    "biz"
+   ],
+   [
+    "أَيُّ",
+    "hansı?"
+   ],
+   [
+    "نَاسٌ",
+    "insanlar"
+   ],
+   [
+    "عَبْدٌ",
+    "qul, bəndə"
+   ],
+   [
+    "شَهِيدٌ",
+    "şahid, şəhid"
+   ],
+   [
+    "غَنِيٌّ",
+    "zəngin, varlı"
+   ],
+   [
+    "فَقِيرٌ",
+    "kasıb, fəqir"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək",
+   "شَمْسٌ": "günəş",
+   "قَمَرٌ": "ay",
+   "مَاءٌ": "su",
+   "كَبِيرٌ": "böyük",
+   "صَغِيرٌ": "kiçik",
+   "جَدِيدٌ": "yeni",
+   "قَدِيمٌ": "köhnə",
+   "قَرِيبٌ": "yaxın",
+   "فِي": "içində, -da/-də",
+   "عَلَى": "üstündə, üzərində",
+   "مِنْ": "-dan/-dən",
+   "إِلَى": "-a/-ə, tərəf",
+   "أَيْنَ": "harada?",
+   "سَمَاءٌ": "səma, göy",
+   "أَرْضٌ": "yer, torpaq",
+   "سُوقٌ": "bazar",
+   "رَسُولٌ": "elçi, rəsul",
+   "رَبٌّ": "Rəbb, sahib",
+   "اسْمٌ": "ad",
+   "ابْنٌ": "oğul",
+   "مِفْتَاحٌ": "açar",
+   "دِينٌ": "din",
+   "نَصْرٌ": "yardım, zəfər",
+   "تَحْتَ": "altında",
+   "هَذِهِ": "bu (qadın)",
+   "بِنْتٌ": "qız",
+   "أُمٌّ": "ana",
+   "أُخْتٌ": "bacı",
+   "يَدٌ": "əl",
+   "عَيْنٌ": "göz, bulaq",
+   "جَنَّةٌ": "bağça, cənnət",
+   "نَارٌ": "od, alov",
+   "تِلْكَ": "o (qadın, uzaq)",
+   "نَاقَةٌ": "dişi dəvə",
+   "شَجَرَةٌ": "ağac",
+   "مَدِينَةٌ": "şəhər",
+   "قَرْيَةٌ": "kənd, məntəqə",
+   "سَفِينَةٌ": "gəmi",
+   "آيَةٌ": "ayə, əlamət",
+   "سَاعَةٌ": "saat, vaxt",
+   "أَمَامَ": "önündə, qarşısında",
+   "خَلْفَ": "arxasında",
+   "حَدِيثٌ": "söz, xəbər, hədis",
+   "بَلَدٌ": "ölkə, yurd",
+   "مَلِكٌ": "hökmdar, padşah",
+   "مَالٌ": "mal, sərvət",
+   "دُنْيَا": "dünya",
+   "هُدًى": "hidayət, doğru yol",
+   "الَّذِي": "hansı ki, o kəs ki",
+   "عِنْدَ": "yanında, ...-da var",
+   "كَرِيمٌ": "səxavətli, şərəfli",
+   "عَظِيمٌ": "əzəmətli, böyük",
+   "حَكِيمٌ": "hikmətli",
+   "عَالِمٌ": "alim, bilən",
+   "صَالِحٌ": "saleh, yaxşı",
+   "بَعِيدٌ": "uzaq",
+   "أَبٌ": "ata",
+   "أَخٌ": "qardaş",
+   "مَعَ": "ilə, birlikdə",
+   "قَوْمٌ": "qövm, xalq",
+   "قَلْبٌ": "qəlb, ürək",
+   "عِلْمٌ": "elm, bilik",
+   "لُغَةٌ": "dil",
+   "وَاحِدٌ": "bir, tək",
+   "فِيهِ": "onun içində, onda (kişi)",
+   "فِيهَا": "onun içində, onda (qadın)",
+   "مِنْهُ": "ondan",
+   "أُحِبُّ": "sevirəm",
+   "يُحِبُّ": "sevir",
+   "خَيْرٌ": "xeyir, yaxşılıq",
+   "حَقٌّ": "haqq, həqiqət",
+   "سَلَامٌ": "salam, əmin-amanlıq",
+   "أَنْتِ": "sən (qadın)",
+   "الَّتِي": "hansı ki (qadın)",
+   "كَيْفَ": "necə?",
+   "حَالٌ": "hal, vəziyyət",
+   "امْرَأَةٌ": "qadın",
+   "ذَهَبَ": "getdi",
+   "خَرَجَ": "çıxdı",
+   "دَخَلَ": "daxil oldu, girdi",
+   "هَؤُلَاءِ": "bunlar",
+   "أُولَئِكَ": "onlar (uzaq)",
+   "هُمْ": "onlar (kişi)",
+   "هُنَّ": "onlar (qadın)",
+   "مُسْلِمٌ": "müsəlman",
+   "مُؤْمِنٌ": "mömin",
+   "نَبِيٌّ": "peyğəmbər, nəbi",
+   "صَاحِبٌ": "dost, yoldaş",
+   "أَنْتُمْ": "siz (kişi cəm)",
+   "نَحْنُ": "biz",
+   "أَيُّ": "hansı?",
+   "نَاسٌ": "insanlar",
+   "عَبْدٌ": "qul, bəndə",
+   "شَهِيدٌ": "şahid, şəhid",
+   "غَنِيٌّ": "zəngin, varlı",
+   "فَقِيرٌ": "kasıb, fəqir"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q14_01",
+     "kind": "choice",
+     "label": "\"Siz kimsiniz?\"",
+     "promptAr": "مَنْ ___؟ نَحْنُ مُسْلِمُونَ.",
+     "options": [
+      "أَنْتُمْ",
+      "أَنْتَ",
+      "هُمْ"
+     ],
+     "answer": 0,
+     "hint": "Cavab نَحْنُ (biz) olduğu üçün sualda أَنْتُمْ (siz) olur.",
+     "focus": [
+      "أَنْتُمْ",
+      "نَحْنُ"
+     ]
+    },
+    {
+     "id": "q14_02",
+     "kind": "choice",
+     "label": "\"Bizim Rəbbimiz\"",
+     "promptAr": "___ اللَّهُ.",
+     "options": [
+      "رَبُّنَا",
+      "رَبُّكُمْ",
+      "رَبُّهُ"
+     ],
+     "answer": 0,
+     "hint": "1-ci şəxs cəm mənsubiyyət şəkilçisi ـنَا-dır — رَبُّنَا.",
+     "focus": [
+      "ـنَا",
+      "رَبٌّ"
+     ]
+    },
+    {
+     "id": "q14_03",
+     "kind": "listen",
+     "promptAr": "مِنْ أَيِّ بَلَدٍ أَنْتُمْ؟",
+     "options": [
+      "Siz hansı ölkədənsiniz?",
+      "Sizin eviniz haradadır?",
+      "Siz haraya getdiniz?"
+     ],
+     "answer": 0,
+     "focus": [
+      "أَيُّ",
+      "بَلَدٌ",
+      "أَنْتُمْ"
+     ]
+    },
+    {
+     "id": "q14_04",
+     "kind": "ending",
+     "promptAr": "مِنْ أَيِّ ___ أَنْتُمْ؟",
+     "options": [
+      "بَلَدٍ",
+      "بَلَدٌ",
+      "بَلَدًا"
+     ],
+     "answer": 0,
+     "hint": "أَيُّ müzafdır, ardınca gələn isim məcrur (ـٍ) olur.",
+     "focus": [
+      "أَيُّ",
+      "ـٍ",
+      "بَلَدٌ"
+     ]
+    },
+    {
+     "id": "q14_05",
+     "kind": "order",
+     "promptAz": "Biz müsəlmanıq.",
+     "options": [
+      "مُسْلِمُونَ",
+      "أَنْتُمْ",
+      "نَحْنُ"
+     ],
+     "orderAnswer": "نَحْنُ مُسْلِمُونَ",
+     "focus": [
+      "نَحْنُ",
+      "مُسْلِمٌ"
+     ]
+    },
+    {
+     "id": "q14_06",
+     "kind": "match",
+     "pairs": {
+      "أَنْتُمْ": "siz (kişi cəm)",
+      "نَحْنُ": "biz",
+      "أَيُّ": "hansı?",
+      "نَاسٌ": "insanlar"
+     }
+    },
+    {
+     "id": "q14_07",
+     "kind": "choice",
+     "label": "\"Sizin eviniz\"",
+     "promptAr": "أَيْنَ ___ يَا إِخْوَتِي؟",
+     "options": [
+      "بَيْتُكُمْ",
+      "بَيْتُكَ",
+      "بَيْتُنَا"
+     ],
+     "answer": 0,
+     "hint": "Cəm müraciətdə \"sizin\" ـكُمْ olur — بَيْتُكُمْ.",
+     "focus": [
+      "ـكُمْ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q14_08",
+     "kind": "listen",
+     "promptAr": "نَحْنُ عِبَادُ اللَّهِ.",
+     "options": [
+      "Biz Allahın qullarıyıq.",
+      "Siz məscidə getdiniz.",
+      "İnsanlar bazardadır."
+     ],
+     "answer": 0,
+     "focus": [
+      "نَحْنُ",
+      "عَبْدٌ"
+     ]
+    },
+    {
+     "id": "q14_09",
+     "kind": "choice",
+     "label": "Keçmiş zaman: \"biz getdik\"",
+     "promptAr": "أَيْنَ ذَهَبْتُمْ؟ ___ إِلَى الْمَسْجِدِ.",
+     "options": [
+      "ذَهَبْنَا",
+      "ذَهَبْتُمْ",
+      "ذَهَبَ"
+     ],
+     "answer": 0,
+     "hint": "نَحْنُ ilə keçmiş zaman fel ـنَا alır — ذَهَبْنَا.",
+     "focus": [
+      "ذَهَبَ",
+      "ـنَا"
+     ]
+    },
+    {
+     "id": "q14_10",
+     "kind": "order",
+     "promptAz": "Rəbbiniz kimdir?",
+     "options": [
+      "رَبُّكُمْ؟",
+      "مَنْ",
+      "مَا"
+     ],
+     "orderAnswer": "مَنْ رَبُّكُمْ؟",
+     "focus": [
+      "مَنْ",
+      "رَبٌّ",
+      "ـكُمْ"
+     ]
+    },
+    {
+     "id": "q14_11",
+     "kind": "choice",
+     "promptAr": "هَؤُلَاءِ الرِّجَالُ ___.",
+     "options": [
+      "شُهَدَاءُ",
+      "شَهِيدٌ"
+     ],
+     "answer": 0,
+     "hint": "الرِّجَالُ cəmdir — cəm xəbər شُهَدَاءُ.",
+     "focus": [
+      "شَهِيدٌ",
+      "هَؤُلَاءِ"
+     ]
+    },
+    {
+     "id": "q14_12",
+     "kind": "listen",
+     "promptAr": "بَيْتُنَا قَرِيبٌ مِنَ الْمَسْجِدِ.",
+     "options": [
+      "Bizim evimiz məscidə yaxındır.",
+      "Sizin eviniz uzaqdır.",
+      "Biz bazara getdik."
+     ],
+     "answer": 0,
+     "focus": [
+      "ـنَا",
+      "بَيْتٌ",
+      "قَرِيبٌ"
+     ]
+    },
+    {
+     "id": "q14_13",
+     "kind": "ending",
+     "promptAr": "فِي أَيِّ ___ بَيْتُكُمْ؟",
+     "options": [
+      "مَدِينَةٍ",
+      "مَدِينَةٌ",
+      "مَدِينَةً"
+     ],
+     "answer": 0,
+     "hint": "أَيِّ-dən sonra isim kəsrə (ـٍ) alır — مَدِينَةٍ.",
+     "focus": [
+      "أَيُّ",
+      "ـٍ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q14_14",
+     "kind": "order",
+     "promptAz": "Bazara getdik.",
+     "options": [
+      "إِلَى",
+      "السُّوقِ",
+      "ذَهَبْنَا"
+     ],
+     "orderAnswer": "ذَهَبْنَا إِلَى السُّوقِ",
+     "focus": [
+      "ذَهَبَ",
+      "إِلَى",
+      "سُوقٌ"
+     ]
+    },
+    {
+     "id": "q14_15",
+     "kind": "match",
+     "pairs": {
+      "عَبْدٌ": "qul, bəndə",
+      "شَهِيدٌ": "şahid, şəhid",
+      "غَنِيٌّ": "zəngin, varlı",
+      "فَقِيرٌ": "kasıb, fəqir"
+     }
+    }
+   ],
+   "2": [
+    {
+     "id": "q14_16",
+     "kind": "choice",
+     "label": "\"Biz\" ilə cəm",
+     "promptAr": "نَحْنُ ___ اللَّهِ.",
+     "options": [
+      "عِبَادُ",
+      "عَبْدُ"
+     ],
+     "answer": 0,
+     "hint": "نَحْنُ cəmdir — عَبْدٌ-in cəmi عِبَادٌ (müzafda عِبَادُ).",
+     "focus": [
+      "نَحْنُ",
+      "عَبْدٌ"
+     ]
+    },
+    {
+     "id": "q14_17",
+     "kind": "choice",
+     "label": "\"Sizin kitabınız\"",
+     "promptAr": "أَيْنَ ___ يَا أَصْحَابِي؟",
+     "options": [
+      "كِتَابُكُمْ",
+      "كِتَابُكَ",
+      "كِتَابُنَا"
+     ],
+     "answer": 0,
+     "hint": "Bir neçə nəfərə müraciətdə ـكُمْ işlənir.",
+     "focus": [
+      "ـكُمْ",
+      "كِتَابٌ",
+      "صَاحِبٌ"
+     ]
+    },
+    {
+     "id": "q14_18",
+     "kind": "choice",
+     "label": "\"Bizim evimizdə\"",
+     "promptAr": "نَحْنُ فِي ___.",
+     "options": [
+      "بَيْتِنَا",
+      "بَيْتِكُمْ",
+      "بَيْتِي"
+     ],
+     "answer": 0,
+     "hint": "نَحْنُ ilə mənsubiyyət ـنَا olur; فِي-dən sonra kəsrə: بَيْتِنَا.",
+     "focus": [
+      "نَحْنُ",
+      "ـنَا",
+      "بَيْتٌ",
+      "فِي"
+     ]
+    },
+    {
+     "id": "q14_19",
+     "kind": "choice",
+     "label": "Keçmiş zaman: \"siz çıxdınız\"",
+     "promptAr": "أَنْتُمْ ___ مِنَ الْبَيْتِ.",
+     "options": [
+      "خَرَجْتُمْ",
+      "خَرَجْنَا",
+      "خَرَجَ"
+     ],
+     "answer": 0,
+     "hint": "أَنْتُمْ ilə keçmiş zaman felinin sonu ـتُمْ olur.",
+     "focus": [
+      "أَنْتُمْ",
+      "خَرَجَ"
+     ]
+    },
+    {
+     "id": "q14_20",
+     "kind": "ending",
+     "promptAr": "مِنْ أَيِّ ___ خَرَجْتُمْ؟",
+     "options": [
+      "بَابٍ",
+      "بَابٌ",
+      "بَابًا"
+     ],
+     "answer": 0,
+     "hint": "أَيُّ müzafdır, ardınca gələn isim məcrur (ـٍ) olur.",
+     "focus": [
+      "أَيُّ",
+      "بَابٌ",
+      "ـٍ"
+     ]
+    },
+    {
+     "id": "q14_21",
+     "kind": "ending",
+     "promptAr": "نَحْنُ عِبَادُ ___",
+     "options": [
+      "اللَّهِ",
+      "اللَّهُ",
+      "اللَّهَ"
+     ],
+     "answer": 0,
+     "hint": "عِبَادُ müzafdır, müzaf iləyh اللَّهِ kəsrə alır.",
+     "focus": [
+      "عَبْدٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q14_22",
+     "kind": "ending",
+     "promptAr": "بَابُنَا ___",
+     "options": [
+      "كَبِيرٌ",
+      "كَبِيرٍ",
+      "كَبِيرًا"
+     ],
+     "answer": 0,
+     "hint": "بَابُنَا mübtədadır, xəbəri mərfu — ـٌ.",
+     "focus": [
+      "ـنَا",
+      "بَابٌ",
+      "كَبِيرٌ",
+      "ـٌ"
+     ]
+    },
+    {
+     "id": "q14_23",
+     "kind": "order",
+     "promptAz": "Sizin kitabınız haradadır?",
+     "options": [
+      "كِتَابُكُمْ؟",
+      "أَيْنَ",
+      "مَنْ"
+     ],
+     "orderAnswer": "أَيْنَ كِتَابُكُمْ؟",
+     "focus": [
+      "أَيْنَ",
+      "كِتَابٌ",
+      "ـكُمْ"
+     ]
+    },
+    {
+     "id": "q14_24",
+     "kind": "order",
+     "promptAz": "Biz bu şəhərdənik.",
+     "options": [
+      "الْمَدِينَةِ",
+      "هَذِهِ",
+      "مِنْ",
+      "نَحْنُ"
+     ],
+     "orderAnswer": "نَحْنُ مِنْ هَذِهِ الْمَدِينَةِ",
+     "focus": [
+      "نَحْنُ",
+      "مِنْ",
+      "هَذِهِ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q14_25",
+     "kind": "order",
+     "promptAz": "Siz məscidə getdiniz?",
+     "options": [
+      "الْمَسْجِدِ؟",
+      "إِلَى",
+      "أَذَهَبْتُمْ"
+     ],
+     "orderAnswer": "أَذَهَبْتُمْ إِلَى الْمَسْجِدِ؟",
+     "focus": [
+      "أَ",
+      "ذَهَبَ",
+      "إِلَى",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q14_26",
+     "kind": "listen",
+     "promptAr": "نَحْنُ فِي بَيْتِنَا.",
+     "options": [
+      "Biz evimizdəyik.",
+      "Siz evinizdəsiniz.",
+      "Onlar evdədirlər."
+     ],
+     "answer": 0,
+     "focus": [
+      "نَحْنُ",
+      "فِي",
+      "بَيْتٌ",
+      "ـنَا"
+     ]
+    },
+    {
+     "id": "q14_27",
+     "kind": "listen",
+     "promptAr": "مِنْ أَيِّ بَابٍ خَرَجْتُمْ؟",
+     "options": [
+      "Siz hansı qapıdan çıxdınız?",
+      "Biz hansı qapıdan çıxdıq?",
+      "Sizin qapınız haradadır?"
+     ],
+     "answer": 0,
+     "focus": [
+      "أَيُّ",
+      "بَابٌ",
+      "خَرَجَ"
+     ]
+    },
+    {
+     "id": "q14_28",
+     "kind": "listen",
+     "promptAr": "كِتَابُنَا عِنْدَكُمْ.",
+     "options": [
+      "Bizim kitabımız sizdədir.",
+      "Sizin kitabınız bizdədir.",
+      "Bizim kitabımız evdədir."
+     ],
+     "answer": 0,
+     "focus": [
+      "كِتَابٌ",
+      "ـنَا",
+      "عِنْدَ",
+      "ـكُمْ"
+     ]
+    },
+    {
+     "id": "q14_29",
+     "kind": "match",
+     "pairs": {
+      "أَيْنَ": "harada?",
+      "عِنْدَ": "yanında, ...-da var",
+      "مَعَ": "ilə, birlikdə",
+      "إِلَى": "-a/-ə, tərəf"
+     }
+    },
+    {
+     "id": "q14_30",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "غَنِيٌّ",
+     "options": [
+      "أَغْنِيَاءُ",
+      "فُقَرَاءُ",
+      "شُهَدَاءُ"
+     ],
+     "answer": 0,
+     "hint": "غَنِيٌّ-nin qırıq cəmi أَغْنِيَاءُ-dur.",
+     "focus": [
+      "غَنِيٌّ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q14_31",
+     "kind": "choice",
+     "promptAr": "أَنْتُمْ مُسْلِمُونَ وَنَحْنُ ___.",
+     "options": [
+      "مُسْلِمُونَ",
+      "مُسْلِمٌ",
+      "مُسْلِمَةٌ"
+     ],
+     "answer": 0,
+     "hint": "نَحْنُ cəmdir, xəbər də cəm olur.",
+     "focus": [
+      "أَنْتُمْ",
+      "نَحْنُ",
+      "مُسْلِمٌ"
+     ]
+    },
+    {
+     "id": "q14_32",
+     "kind": "choice",
+     "label": "Mübtəda mərfu olmalıdır",
+     "promptAr": "هَؤُلَاءِ ___ مِنْ بَلَدٍ بَعِيدٍ.",
+     "options": [
+      "أَصْحَابُنَا",
+      "أَصْحَابِنَا",
+      "صَاحِبُنَا"
+     ],
+     "answer": 0,
+     "hint": "هَؤُلَاءِ cəmdir; mübtəda cəm və mərfu: أَصْحَابُنَا (bizim dostlarımız).",
+     "focus": [
+      "هَؤُلَاءِ",
+      "صَاحِبٌ",
+      "ـنَا",
+      "بَلَدٌ"
+     ]
+    },
+    {
+     "id": "q14_33",
+     "kind": "choice",
+     "promptAr": "أَيْنَ ___؟ نَحْنُ فِي الْمَسْجِدِ.",
+     "options": [
+      "أَنْتُمْ",
+      "نَحْنُ",
+      "هُمْ"
+     ],
+     "answer": 0,
+     "hint": "Cavabda \"biz\" (نَحْنُ) olduğu üçün sual \"siz\" (أَنْتُمْ) ilədir.",
+     "focus": [
+      "أَيْنَ",
+      "أَنْتُمْ",
+      "نَحْنُ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q14_34",
+     "kind": "choice",
+     "label": "Cəm əvəzlikləri",
+     "promptAr": "هَذِهِ بَنَاتُنَا، ___ صَالِحَاتٌ.",
+     "options": [
+      "هُنَّ",
+      "هُمْ",
+      "نَحْنُ"
+     ],
+     "answer": 0,
+     "hint": "Qızlar haqqında \"onlar\" — qadın cəmi هُنَّ.",
+     "focus": [
+      "هُنَّ",
+      "بِنْتٌ",
+      "ـنَا"
+     ]
+    },
+    {
+     "id": "q14_35",
+     "kind": "ending",
+     "promptAr": "خَرَجْنَا مِنَ ___ الْكَبِيرِ.",
+     "options": [
+      "الْبَيْتِ",
+      "الْبَيْتُ",
+      "الْبَيْتَ",
+      "الْبَيْتٌ"
+     ],
+     "answer": 0,
+     "hint": "مِنْ-dən sonra isim kəsrə alır, الـ ilə isə tənvin olmaz.",
+     "focus": [
+      "خَرَجَ",
+      "مِنْ",
+      "بَيْتٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q14_36",
+     "kind": "ending",
+     "promptAr": "مَعَ أَيِّ ___ ذَهَبْتُمْ؟",
+     "options": [
+      "رَجُلٍ",
+      "رَجُلٌ",
+      "رَجُلًا",
+      "رَجُلِ"
+     ],
+     "answer": 0,
+     "hint": "أَيُّ özü müzafdır — ardınca tənvinli məcrur isim gəlir: رَجُلٍ.",
+     "focus": [
+      "أَيُّ",
+      "رَجُلٌ",
+      "ـٍ",
+      "مَعَ"
+     ]
+    },
+    {
+     "id": "q14_37",
+     "kind": "ending",
+     "promptAr": "مَنْ رَبُّكُمْ؟ رَبُّنَا ___",
+     "options": [
+      "اللَّهُ",
+      "اللَّهِ",
+      "اللَّهَ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mərfudur: رَبُّنَا اللَّهُ.",
+     "focus": [
+      "مَنْ",
+      "رَبٌّ",
+      "ـنَا",
+      "ـُ"
+     ]
+    },
+    {
+     "id": "q14_38",
+     "kind": "order",
+     "promptAz": "Biz Allahın qullarıyıq və dinimiz İslamdır.",
+     "options": [
+      "نَحْنُ",
+      "عِبَادُ",
+      "اللَّهِ",
+      "وَدِينُنَا",
+      "الْإِسْلَامُ",
+      "دِينُكُمْ",
+      "أَنْتُمْ"
+     ],
+     "orderAnswer": "نَحْنُ عِبَادُ اللَّهِ وَدِينُنَا الْإِسْلَامُ",
+     "focus": [
+      "نَحْنُ",
+      "عَبْدٌ",
+      "دِينٌ",
+      "ـنَا"
+     ]
+    },
+    {
+     "id": "q14_39",
+     "kind": "order",
+     "promptAz": "Siz hansı şəhərdən çıxdınız?",
+     "options": [
+      "مِنْ",
+      "أَيِّ",
+      "مَدِينَةٍ",
+      "خَرَجْتُمْ؟",
+      "مَدِينَةٌ",
+      "خَرَجْنَا؟"
+     ],
+     "orderAnswer": "مِنْ أَيِّ مَدِينَةٍ خَرَجْتُمْ؟",
+     "hint": "أَيِّ-dən sonra ـٍ, \"siz\" üçün feldə ـتُمْ.",
+     "focus": [
+      "أَيُّ",
+      "مَدِينَةٌ",
+      "خَرَجَ",
+      "ـٍ"
+     ]
+    },
+    {
+     "id": "q14_40",
+     "kind": "order",
+     "promptAz": "Sizin eviniz bizim evimizdən uzaqdır.",
+     "options": [
+      "بَيْتُكُمْ",
+      "بَعِيدٌ",
+      "مِنْ",
+      "بَيْتِنَا",
+      "قَرِيبٌ",
+      "بَيْتُنَا"
+     ],
+     "orderAnswer": "بَيْتُكُمْ بَعِيدٌ مِنْ بَيْتِنَا",
+     "focus": [
+      "بَيْتٌ",
+      "ـكُمْ",
+      "بَعِيدٌ",
+      "ـنَا"
+     ]
+    },
+    {
+     "id": "q14_41",
+     "kind": "listen",
+     "promptAr": "أَنْتُمْ مِنْ بَلَدٍ بَعِيدٍ وَنَحْنُ مِنْ بَلَدٍ قَرِيبٍ.",
+     "options": [
+      "Siz uzaq ölkədənsiniz, biz isə yaxın ölkədənik.",
+      "Biz uzaq ölkədənik, siz isə yaxın ölkədənsiniz.",
+      "Siz uzaq ölkədənsiniz, onlar isə yaxın ölkədəndirlər."
+     ],
+     "answer": 0,
+     "focus": [
+      "أَنْتُمْ",
+      "نَحْنُ",
+      "بَلَدٌ",
+      "بَعِيدٌ",
+      "قَرِيبٌ"
+     ]
+    },
+    {
+     "id": "q14_42",
+     "kind": "listen",
+     "promptAr": "ذَهَبْتُمْ إِلَى السُّوقِ وَذَهَبْنَا إِلَى الْمَسْجِدِ.",
+     "options": [
+      "Siz bazara getdiniz, biz isə məscidə getdik.",
+      "Biz bazara getdik, siz isə məscidə getdiniz.",
+      "Siz məscidə getdiniz, biz isə bazara getdik."
+     ],
+     "answer": 0,
+     "focus": [
+      "ذَهَبَ",
+      "سُوقٌ",
+      "مَسْجِدٌ",
+      "إِلَى"
+     ]
+    },
+    {
+     "id": "q14_43",
+     "kind": "listen",
+     "promptAr": "بَيْتُكُمْ أَمَامَ الْمَسْجِدِ وَبَيْتُنَا خَلْفَ الْمَسْجِدِ.",
+     "options": [
+      "Sizin eviniz məscidin önündədir, bizim evimiz isə arxasındadır.",
+      "Bizim evimiz məscidin önündədir, sizin eviniz isə arxasındadır.",
+      "Sizin eviniz məscidin altındadır, bizim evimiz isə arxasındadır."
+     ],
+     "answer": 0,
+     "focus": [
+      "بَيْتٌ",
+      "ـكُمْ",
+      "ـنَا",
+      "أَمَامَ",
+      "خَلْفَ"
+     ]
+    },
+    {
+     "id": "q14_44",
+     "kind": "match",
+     "pairs": {
+      "خَلْفَ": "arxasında",
+      "أَمَامَ": "önündə, qarşısında",
+      "تَحْتَ": "altında",
+      "عِنْدَ": "yanında, ...-da var"
+     }
+    },
+    {
+     "id": "q14_45",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "فَقِيرٌ",
+     "options": [
+      "فُقَرَاءُ",
+      "أَغْنِيَاءُ",
+      "أَصْحَابٌ"
+     ],
+     "answer": 0,
+     "hint": "فَقِيرٌ-un qırıq cəmi فُقَرَاءُ-dur.",
+     "focus": [
+      "فَقِيرٌ"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "n": 15,
+  "label": "Dərs 15",
+  "ar": "أَنْتُنَّ / قَبْلَ وَبَعْدَ",
+  "az": "Qadın cəminə müraciət və zaman zərfləri",
+  "objectives": [
+   "أَنْتُنَّ (siz — qadınlar) və ـكُنَّ (sizin — qadınlar) şəkilçisi",
+   "Keçmiş zamanda qadın cəmi felləri: ذَهَبْتُنَّ (getdiniz), ذَهَبْنَ (getdilər)",
+   "قَبْلَ (əvvəl) və بَعْدَ (sonra) zaman zərfləri"
+  ],
+  "structure": "Qadınlar qrupuna müraciət edəndə أَنْتُنَّ (siz) və ـكُنَّ (sizin) işlənir: مَنْ أَنْتُنَّ يَا أَخَوَاتِي؟ أَيْنَ بَيْتُكُنَّ؟ Keçmiş zamanda qadın cəmi: 2-ci şəxs ذَهَبْتُنَّ (siz getdiniz), 3-cü şəxs ذَهَبْنَ (onlar getdilər). Diqqət: fel cəm isimdən ƏVVƏL gələndə cəm şəkilçisi almır — ذَهَبَتِ الْبَنَاتُ; isim əvvəldə olanda və ya ayrıca deyilməyəndə ذَهَبْنَ: الْبَنَاتُ ذَهَبْنَ. قَبْلَ (əvvəl) və بَعْدَ (sonra) zaman zərfləridir və ardınca gələn ismi məcrur (ـِ) edirlər: بَعْدَ الصَّلَاةِ (namazdan sonra), قَبْلَ الْفَجْرِ (sübhdən əvvəl).",
+  "keyWords": [
+   [
+    "أَنْتُنَّ / ـكُنَّ",
+    "siz / sizin (qadın)",
+    "أَيْنَ أُمُّكُنَّ؟"
+   ],
+   [
+    "ذَهَبْتُنَّ / ذَهَبْنَ",
+    "getdiniz / getdilər",
+    "qadın cəmi feli"
+   ],
+   [
+    "قَبْلَ",
+    "əvvəl",
+    "قَبْلَ الْفَجْرِ (sonrakı ـِ)"
+   ],
+   [
+    "بَعْدَ",
+    "sonra",
+    "بَعْدَ الصَّلَاةِ (sonrakı ـِ)"
+   ]
+  ],
+  "examples": [
+   [
+    "مَنْ أَنْتُنَّ يَا بَنَاتُ؟",
+    "Ey qızlar, siz kimsiniz?"
+   ],
+   [
+    "نَحْنُ بَنَاتُ الرَّجُلِ الصَّالِحِ.",
+    "Biz saleh kişinin qızlarıyıq."
+   ],
+   [
+    "أَيْنَ بَيْتُكُنَّ يَا أَخَوَاتِي؟",
+    "Ey bacılarım, sizin eviniz haradadır?"
+   ],
+   [
+    "بَيْتُنَا أَمَامَ الْمَسْجِدِ.",
+    "Bizim evimiz məscidin önündədir."
+   ],
+   [
+    "أَخَرَجْتُنَّ مِنَ الْبَيْتِ قَبْلَ الْفَجْرِ؟",
+    "Evdən sübhdən əvvəl çıxdınız?"
+   ],
+   [
+    "لَا، خَرَجْنَا بَعْدَ صَلَاةِ الْفَجْرِ.",
+    "Xeyr, sübh namazından sonra çıxdıq."
+   ],
+   [
+    "أَيْنَ ذَهَبَتِ الْبَنَاتُ؟",
+    "Qızlar haraya getdilər?"
+   ],
+   [
+    "ذَهَبْنَ إِلَى بَيْتِ أُمِّهِنَّ.",
+    "Onlar analarının evinə getdilər."
+   ],
+   [
+    "النَّهَارُ بَعْدَ اللَّيْلِ.",
+    "Gündüz gecədən sonradır."
+   ],
+   [
+    "خَرَجَ أَبِي فِي النَّهَارِ وَدَخَلَ قَبْلَ اللَّيْلِ.",
+    "Atam gündüz çıxdı və gecədən əvvəl girdi."
+   ]
+  ],
+  "vocab": [
+   [
+    "أَنْتُنَّ",
+    "siz (qadın cəm)"
+   ],
+   [
+    "قَبْلَ",
+    "əvvəl"
+   ],
+   [
+    "بَعْدَ",
+    "sonra"
+   ],
+   [
+    "صَلَاةٌ",
+    "namaz, dua"
+   ],
+   [
+    "فَجْرٌ",
+    "sübh, fəcr"
+   ],
+   [
+    "لَيْلٌ",
+    "gecə"
+   ],
+   [
+    "نَهَارٌ",
+    "gündüz"
+   ],
+   [
+    "يَوْمٌ",
+    "gün"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək",
+   "شَمْسٌ": "günəş",
+   "قَمَرٌ": "ay",
+   "مَاءٌ": "su",
+   "كَبِيرٌ": "böyük",
+   "صَغِيرٌ": "kiçik",
+   "جَدِيدٌ": "yeni",
+   "قَدِيمٌ": "köhnə",
+   "قَرِيبٌ": "yaxın",
+   "فِي": "içində, -da/-də",
+   "عَلَى": "üstündə, üzərində",
+   "مِنْ": "-dan/-dən",
+   "إِلَى": "-a/-ə, tərəf",
+   "أَيْنَ": "harada?",
+   "سَمَاءٌ": "səma, göy",
+   "أَرْضٌ": "yer, torpaq",
+   "سُوقٌ": "bazar",
+   "رَسُولٌ": "elçi, rəsul",
+   "رَبٌّ": "Rəbb, sahib",
+   "اسْمٌ": "ad",
+   "ابْنٌ": "oğul",
+   "مِفْتَاحٌ": "açar",
+   "دِينٌ": "din",
+   "نَصْرٌ": "yardım, zəfər",
+   "تَحْتَ": "altında",
+   "هَذِهِ": "bu (qadın)",
+   "بِنْتٌ": "qız",
+   "أُمٌّ": "ana",
+   "أُخْتٌ": "bacı",
+   "يَدٌ": "əl",
+   "عَيْنٌ": "göz, bulaq",
+   "جَنَّةٌ": "bağça, cənnət",
+   "نَارٌ": "od, alov",
+   "تِلْكَ": "o (qadın, uzaq)",
+   "نَاقَةٌ": "dişi dəvə",
+   "شَجَرَةٌ": "ağac",
+   "مَدِينَةٌ": "şəhər",
+   "قَرْيَةٌ": "kənd, məntəqə",
+   "سَفِينَةٌ": "gəmi",
+   "آيَةٌ": "ayə, əlamət",
+   "سَاعَةٌ": "saat, vaxt",
+   "أَمَامَ": "önündə, qarşısında",
+   "خَلْفَ": "arxasında",
+   "حَدِيثٌ": "söz, xəbər, hədis",
+   "بَلَدٌ": "ölkə, yurd",
+   "مَلِكٌ": "hökmdar, padşah",
+   "مَالٌ": "mal, sərvət",
+   "دُنْيَا": "dünya",
+   "هُدًى": "hidayət, doğru yol",
+   "الَّذِي": "hansı ki, o kəs ki",
+   "عِنْدَ": "yanında, ...-da var",
+   "كَرِيمٌ": "səxavətli, şərəfli",
+   "عَظِيمٌ": "əzəmətli, böyük",
+   "حَكِيمٌ": "hikmətli",
+   "عَالِمٌ": "alim, bilən",
+   "صَالِحٌ": "saleh, yaxşı",
+   "بَعِيدٌ": "uzaq",
+   "أَبٌ": "ata",
+   "أَخٌ": "qardaş",
+   "مَعَ": "ilə, birlikdə",
+   "قَوْمٌ": "qövm, xalq",
+   "قَلْبٌ": "qəlb, ürək",
+   "عِلْمٌ": "elm, bilik",
+   "لُغَةٌ": "dil",
+   "وَاحِدٌ": "bir, tək",
+   "فِيهِ": "onun içində, onda (kişi)",
+   "فِيهَا": "onun içində, onda (qadın)",
+   "مِنْهُ": "ondan",
+   "أُحِبُّ": "sevirəm",
+   "يُحِبُّ": "sevir",
+   "خَيْرٌ": "xeyir, yaxşılıq",
+   "حَقٌّ": "haqq, həqiqət",
+   "سَلَامٌ": "salam, əmin-amanlıq",
+   "أَنْتِ": "sən (qadın)",
+   "الَّتِي": "hansı ki (qadın)",
+   "كَيْفَ": "necə?",
+   "حَالٌ": "hal, vəziyyət",
+   "امْرَأَةٌ": "qadın",
+   "ذَهَبَ": "getdi",
+   "خَرَجَ": "çıxdı",
+   "دَخَلَ": "daxil oldu, girdi",
+   "هَؤُلَاءِ": "bunlar",
+   "أُولَئِكَ": "onlar (uzaq)",
+   "هُمْ": "onlar (kişi)",
+   "هُنَّ": "onlar (qadın)",
+   "مُسْلِمٌ": "müsəlman",
+   "مُؤْمِنٌ": "mömin",
+   "نَبِيٌّ": "peyğəmbər, nəbi",
+   "صَاحِبٌ": "dost, yoldaş",
+   "أَنْتُمْ": "siz (kişi cəm)",
+   "نَحْنُ": "biz",
+   "أَيُّ": "hansı?",
+   "نَاسٌ": "insanlar",
+   "عَبْدٌ": "qul, bəndə",
+   "شَهِيدٌ": "şahid, şəhid",
+   "غَنِيٌّ": "zəngin, varlı",
+   "فَقِيرٌ": "kasıb, fəqir",
+   "أَنْتُنَّ": "siz (qadın cəm)",
+   "قَبْلَ": "əvvəl",
+   "بَعْدَ": "sonra",
+   "صَلَاةٌ": "namaz, dua",
+   "فَجْرٌ": "sübh, fəcr",
+   "لَيْلٌ": "gecə",
+   "نَهَارٌ": "gündüz",
+   "يَوْمٌ": "gün"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q15_01",
+     "kind": "choice",
+     "label": "Qadınlar qrupuna müraciət",
+     "promptAr": "مَنْ ___ يَا بَنَاتُ؟",
+     "options": [
+      "أَنْتُنَّ",
+      "أَنْتُمْ",
+      "أَنْتِ"
+     ],
+     "answer": 0,
+     "hint": "Qızlara (qadın cəmi) müraciətdə أَنْتُنَّ işlənir.",
+     "focus": [
+      "أَنْتُنَّ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q15_02",
+     "kind": "choice",
+     "label": "Qadın cəmi üçün \"sizin\"",
+     "promptAr": "أَيْنَ ___ يَا أَخَوَاتِي؟",
+     "options": [
+      "بَيْتُكُنَّ",
+      "بَيْتُكُمْ",
+      "بَيْتُكِ"
+     ],
+     "answer": 0,
+     "hint": "Qadın cəmində \"sizin\" şəkilçisi ـكُنَّ-dir — بَيْتُكُنَّ.",
+     "focus": [
+      "ـكُنَّ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q15_03",
+     "kind": "listen",
+     "promptAr": "خَرَجْنَا بَعْدَ صَلَاةِ الْفَجْرِ.",
+     "options": [
+      "Sübh namazından sonra çıxdıq.",
+      "Sübhdən əvvəl çıxdıq.",
+      "Gecədən sonra evə girdik."
+     ],
+     "answer": 0,
+     "focus": [
+      "بَعْدَ",
+      "صَلَاةٌ",
+      "فَجْرٌ"
+     ]
+    },
+    {
+     "id": "q15_04",
+     "kind": "ending",
+     "promptAr": "خَرَجَ الرَّجُلُ بَعْدَ ___",
+     "options": [
+      "الصَّلَاةِ",
+      "الصَّلَاةُ",
+      "الصَّلَاةَ"
+     ],
+     "answer": 0,
+     "hint": "بَعْدَ zərfindən sonra isim məcrur (ـِ) olur.",
+     "focus": [
+      "بَعْدَ",
+      "صَلَاةٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q15_05",
+     "kind": "order",
+     "promptAz": "Gündüz gecədən sonradır.",
+     "options": [
+      "اللَّيْلِ",
+      "بَعْدَ",
+      "النَّهَارُ"
+     ],
+     "orderAnswer": "النَّهَارُ بَعْدَ اللَّيْلِ",
+     "focus": [
+      "نَهَارٌ",
+      "بَعْدَ",
+      "لَيْلٌ"
+     ]
+    },
+    {
+     "id": "q15_06",
+     "kind": "match",
+     "pairs": {
+      "أَنْتُنَّ": "siz (qadın cəm)",
+      "قَبْلَ": "əvvəl",
+      "بَعْدَ": "sonra",
+      "صَلَاةٌ": "namaz, dua"
+     }
+    },
+    {
+     "id": "q15_07",
+     "kind": "ending",
+     "promptAr": "دَخَلَ الْوَلَدُ قَبْلَ ___",
+     "options": [
+      "اللَّيْلِ",
+      "اللَّيْلُ",
+      "اللَّيْلَ"
+     ],
+     "answer": 0,
+     "hint": "قَبْلَ zərfindən sonra isim kəsrə (ـِ) alır — اللَّيْلِ.",
+     "focus": [
+      "قَبْلَ",
+      "لَيْلٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q15_08",
+     "kind": "choice",
+     "label": "Qadın cəmi feli (3-cü şəxs)",
+     "promptAr": "أَيْنَ الْبَنَاتُ؟ ___ إِلَى الْبَيْتِ.",
+     "options": [
+      "ذَهَبْنَ",
+      "ذَهَبَ",
+      "ذَهَبَتْ"
+     ],
+     "answer": 0,
+     "hint": "Qadın cəmində 3-cü şəxs keçmiş zaman فَعَلْنَ (ذَهَبْنَ) olur.",
+     "focus": [
+      "ذَهَبَ",
+      "هُنَّ"
+     ]
+    },
+    {
+     "id": "q15_09",
+     "kind": "listen",
+     "promptAr": "مَنْ أَنْتُنَّ يَا بَنَاتُ؟",
+     "options": [
+      "Ey qızlar, siz kimsiniz?",
+      "Ey qardaşlar, siz kimsiniz?",
+      "Qızlar haraya getdilər?"
+     ],
+     "answer": 0,
+     "focus": [
+      "أَنْتُنَّ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q15_10",
+     "kind": "order",
+     "promptAz": "Sübhdən əvvəl çıxdınız?",
+     "options": [
+      "قَبْلَ",
+      "الْفَجْرِ؟",
+      "أَخَرَجْتُنَّ"
+     ],
+     "orderAnswer": "أَخَرَجْتُنَّ قَبْلَ الْفَجْرِ؟",
+     "focus": [
+      "قَبْلَ",
+      "فَجْرٌ",
+      "خَرَجَ"
+     ]
+    },
+    {
+     "id": "q15_11",
+     "kind": "choice",
+     "promptAr": "الْفَجْرُ ___ النَّهَارِ.",
+     "options": [
+      "قَبْلَ",
+      "بَعْدَ"
+     ],
+     "answer": 0,
+     "hint": "Sübh gündüzdən əvvəldir — قَبْلَ.",
+     "focus": [
+      "فَجْرٌ",
+      "قَبْلَ",
+      "نَهَارٌ"
+     ]
+    },
+    {
+     "id": "q15_12",
+     "kind": "listen",
+     "promptAr": "أَيْنَ بَيْتُكُنَّ يَا أَخَوَاتِي؟",
+     "options": [
+      "Ey bacılarım, sizin eviniz haradadır?",
+      "Ey qardaşlarım, eviniz haradadır?",
+      "Bizim evimiz məscidin önündədir."
+     ],
+     "answer": 0,
+     "focus": [
+      "ـكُنَّ",
+      "أَيْنَ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q15_13",
+     "kind": "ending",
+     "promptAr": "خَرَجَ قَبْلَ ___",
+     "options": [
+      "الْفَجْرِ",
+      "الْفَجْرُ",
+      "الْفَجْرَ"
+     ],
+     "answer": 0,
+     "hint": "قَبْلَ-dən sonra isim məcrur (ـِ) olur.",
+     "focus": [
+      "قَبْلَ",
+      "فَجْرٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q15_14",
+     "kind": "order",
+     "promptAz": "Namazdan sonra çıxdım.",
+     "options": [
+      "بَعْدَ",
+      "الصَّلَاةِ",
+      "خَرَجْتُ"
+     ],
+     "orderAnswer": "خَرَجْتُ بَعْدَ الصَّلَاةِ",
+     "focus": [
+      "خَرَجَ",
+      "بَعْدَ",
+      "صَلَاةٌ"
+     ]
+    },
+    {
+     "id": "q15_15",
+     "kind": "match",
+     "pairs": {
+      "فَجْرٌ": "sübh, fəcr",
+      "لَيْلٌ": "gecə",
+      "نَهَارٌ": "gündüz",
+      "يَوْمٌ": "gün"
+     }
+    }
+   ],
+   "2": [
+    {
+     "id": "q15_16",
+     "kind": "choice",
+     "label": "\"Siz getdiniz\" (qadınlar)",
+     "promptAr": "أَنْتُنَّ ___ إِلَى السُّوقِ بَعْدَ الصَّلَاةِ.",
+     "options": [
+      "ذَهَبْتُنَّ",
+      "ذَهَبْنَ",
+      "ذَهَبْتُمْ"
+     ],
+     "answer": 0,
+     "hint": "أَنْتُنَّ ilə felin sonu ـتُنَّ olur. ذَهَبْنَ — \"onlar getdilər\".",
+     "focus": [
+      "أَنْتُنَّ",
+      "ذَهَبَ",
+      "بَعْدَ",
+      "صَلَاةٌ"
+     ]
+    },
+    {
+     "id": "q15_17",
+     "kind": "choice",
+     "label": "İsim əvvəldə",
+     "promptAr": "الْبَنَاتُ ___ مِنَ الْبَيْتِ.",
+     "options": [
+      "خَرَجْنَ",
+      "خَرَجَتْ",
+      "خَرَجْنَا"
+     ],
+     "answer": 0,
+     "hint": "İsim əvvəldə olanda fel cəmə uyğunlaşır — خَرَجْنَ.",
+     "focus": [
+      "بِنْتٌ",
+      "خَرَجَ",
+      "هُنَّ"
+     ]
+    },
+    {
+     "id": "q15_18",
+     "kind": "choice",
+     "label": "Fel əvvəldə",
+     "promptAr": "خَرَجَتِ ___ مِنَ الْبَيْتِ.",
+     "options": [
+      "الْبَنَاتُ",
+      "الْوَلَدُ",
+      "الرَّجُلُ"
+     ],
+     "answer": 0,
+     "hint": "Fel fail-dən əvvəl gələndə tək qalır, amma qadın cinsinə uyğun gəlməlidir.",
+     "focus": [
+      "خَرَجَ",
+      "بِنْتٌ",
+      "وَلَدٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q15_19",
+     "kind": "choice",
+     "label": "قَبْلَ və بَعْدَ",
+     "promptAr": "النَّهَارُ ___ اللَّيْلِ، وَاللَّيْلُ بَعْدَ النَّهَارِ.",
+     "options": [
+      "قَبْلَ",
+      "بَعْدَ"
+     ],
+     "answer": 0,
+     "hint": "İkinci hissə \"gecə gündüzdən sonradır\" deyir, deməli birinci boşluq \"əvvəl\" — قَبْلَ.",
+     "focus": [
+      "نَهَارٌ",
+      "قَبْلَ",
+      "بَعْدَ",
+      "لَيْلٌ"
+     ]
+    },
+    {
+     "id": "q15_20",
+     "kind": "ending",
+     "promptAr": "أَيْنَ ذَهَبْتُنَّ قَبْلَ ___؟",
+     "options": [
+      "الصَّلَاةِ",
+      "الصَّلَاةُ",
+      "الصَّلَاةَ"
+     ],
+     "answer": 0,
+     "hint": "قَبْلَ-dən sonra isim məcrur (ـِ) olur.",
+     "focus": [
+      "قَبْلَ",
+      "صَلَاةٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q15_21",
+     "kind": "ending",
+     "promptAr": "بَيْتُكُنَّ أَمَامَ ___",
+     "options": [
+      "الْمَسْجِدِ",
+      "الْمَسْجِدُ",
+      "الْمَسْجِدَ"
+     ],
+     "answer": 0,
+     "hint": "أَمَامَ zərfdir — sonrakı isim kəsrə alır.",
+     "focus": [
+      "ـكُنَّ",
+      "أَمَامَ",
+      "مَسْجِدٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q15_22",
+     "kind": "ending",
+     "promptAr": "فِي أَيِّ ___ ذَهَبْتُنَّ؟",
+     "options": [
+      "يَوْمٍ",
+      "يَوْمٌ",
+      "يَوْمًا"
+     ],
+     "answer": 0,
+     "hint": "أَيُّ müzafdır, ardınca gələn isim ـٍ alır.",
+     "focus": [
+      "أَيُّ",
+      "يَوْمٌ",
+      "ـٍ"
+     ]
+    },
+    {
+     "id": "q15_23",
+     "kind": "order",
+     "promptAz": "Qızlar bazara getdilər.",
+     "options": [
+      "السُّوقِ",
+      "إِلَى",
+      "ذَهَبْنَ",
+      "الْبَنَاتُ"
+     ],
+     "orderAnswer": "الْبَنَاتُ ذَهَبْنَ إِلَى السُّوقِ",
+     "focus": [
+      "بِنْتٌ",
+      "ذَهَبَ",
+      "إِلَى",
+      "سُوقٌ"
+     ]
+    },
+    {
+     "id": "q15_24",
+     "kind": "order",
+     "promptAz": "Sübh namazından əvvəl çıxdıq.",
+     "options": [
+      "الْفَجْرِ",
+      "صَلَاةِ",
+      "قَبْلَ",
+      "خَرَجْنَا"
+     ],
+     "orderAnswer": "خَرَجْنَا قَبْلَ صَلَاةِ الْفَجْرِ",
+     "focus": [
+      "خَرَجَ",
+      "قَبْلَ",
+      "صَلَاةٌ",
+      "فَجْرٌ"
+     ]
+    },
+    {
+     "id": "q15_25",
+     "kind": "order",
+     "promptAz": "Ey qızlar, siz haraya getdiniz?",
+     "options": [
+      "بَنَاتُ؟",
+      "يَا",
+      "ذَهَبْتُنَّ",
+      "أَيْنَ"
+     ],
+     "orderAnswer": "أَيْنَ ذَهَبْتُنَّ يَا بَنَاتُ؟",
+     "focus": [
+      "أَيْنَ",
+      "ذَهَبَ",
+      "يَا",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q15_26",
+     "kind": "listen",
+     "promptAr": "ذَهَبَتِ الْبَنَاتُ إِلَى الْمَسْجِدِ.",
+     "options": [
+      "Qızlar məscidə getdilər.",
+      "Oğlanlar məscidə getdilər.",
+      "Qız məsciddədir."
+     ],
+     "answer": 0,
+     "focus": [
+      "ذَهَبَ",
+      "بِنْتٌ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q15_27",
+     "kind": "listen",
+     "promptAr": "النَّهَارُ قَبْلَ اللَّيْلِ.",
+     "options": [
+      "Gündüz gecədən əvvəldir.",
+      "Gündüz gecədən sonradır.",
+      "Gecə gündüzdən əvvəldir."
+     ],
+     "answer": 0,
+     "focus": [
+      "نَهَارٌ",
+      "قَبْلَ",
+      "لَيْلٌ"
+     ]
+    },
+    {
+     "id": "q15_28",
+     "kind": "listen",
+     "promptAr": "أَيْنَ بَيْتُكُنَّ؟ بَيْتُنَا أَمَامَ الْمَسْجِدِ.",
+     "options": [
+      "Sizin eviniz haradadır? Bizim evimiz məscidin önündədir.",
+      "Sizin eviniz haradadır? Bizim evimiz məscidin arxasındadır.",
+      "Sizin eviniz haradadır? Bizim evimiz məscidə yaxındır."
+     ],
+     "answer": 0,
+     "focus": [
+      "أَيْنَ",
+      "بَيْتٌ",
+      "ـكُنَّ",
+      "أَمَامَ"
+     ]
+    },
+    {
+     "id": "q15_29",
+     "kind": "match",
+     "pairs": {
+      "قَبْلَ": "əvvəl",
+      "بَعْدَ": "sonra",
+      "أَمَامَ": "önündə, qarşısında",
+      "خَلْفَ": "arxasında"
+     }
+    },
+    {
+     "id": "q15_30",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "يَوْمٌ",
+     "options": [
+      "أَيَّامٌ",
+      "صَلَوَاتٌ",
+      "أَخَوَاتٌ"
+     ],
+     "answer": 0,
+     "hint": "يَوْمٌ-un cəmi أَيَّامٌ-dır.",
+     "focus": [
+      "يَوْمٌ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q15_31",
+     "kind": "choice",
+     "label": "Üç şəxs, üç forma",
+     "promptAr": "أَنَا ذَهَبْتُ، وَنَحْنُ ذَهَبْنَا، وَهُنَّ ___.",
+     "options": [
+      "ذَهَبْنَ",
+      "ذَهَبْتُنَّ",
+      "ذَهَبَتْ"
+     ],
+     "answer": 0,
+     "hint": "هُنَّ (onlar, qadın) ilə felin sonu ـنَ olur. ـتُنَّ — \"siz\".",
+     "focus": [
+      "ذَهَبَ",
+      "هُنَّ",
+      "نَحْنُ"
+     ]
+    },
+    {
+     "id": "q15_32",
+     "kind": "choice",
+     "label": "Cins uyğunluğu",
+     "promptAr": "ذَهَبَ ___ إِلَى السُّوقِ.",
+     "options": [
+      "الرِّجَالُ",
+      "الْمَرْأَةُ",
+      "الْبِنْتُ"
+     ],
+     "answer": 0,
+     "hint": "ذَهَبَ kişi cinsindədir, deməli fail də kişidir: الرِّجَالُ.",
+     "focus": [
+      "ذَهَبَ",
+      "رَجُلٌ",
+      "بِنْتٌ",
+      "سُوقٌ"
+     ]
+    },
+    {
+     "id": "q15_33",
+     "kind": "choice",
+     "promptAr": "أَيْنَ ذَهَبْتُمْ يَا رِجَالُ؟ وَأَيْنَ ___ يَا بَنَاتُ؟",
+     "options": [
+      "ذَهَبْتُنَّ",
+      "ذَهَبْتُمْ",
+      "ذَهَبْنَ"
+     ],
+     "answer": 0,
+     "hint": "Qızlara müraciət — \"siz\" qadın cəmi: ذَهَبْتُنَّ.",
+     "focus": [
+      "أَيْنَ",
+      "ذَهَبَ",
+      "أَنْتُنَّ",
+      "أَنْتُمْ"
+     ]
+    },
+    {
+     "id": "q15_34",
+     "kind": "choice",
+     "label": "Fail mərfudur",
+     "promptAr": "ذَهَبَتِ ___ إِلَى الْمَسْجِدِ.",
+     "options": [
+      "الْبَنَاتُ",
+      "الْبَنَاتِ",
+      "الْبَنَاتَ"
+     ],
+     "answer": 0,
+     "hint": "Fail həmişə mərfudur (ـُ).",
+     "focus": [
+      "ذَهَبَ",
+      "بِنْتٌ",
+      "مَسْجِدٌ",
+      "ـُ"
+     ]
+    },
+    {
+     "id": "q15_35",
+     "kind": "ending",
+     "promptAr": "خَرَجْتُنَّ بَعْدَ ___ الْفَجْرِ.",
+     "options": [
+      "صَلَاةِ",
+      "صَلَاةُ",
+      "صَلَاةَ",
+      "صَلَاةٌ"
+     ],
+     "answer": 0,
+     "hint": "بَعْدَ-dən sonra müzaf kəsrə alır (ـِ) və tənvin olmur.",
+     "focus": [
+      "خَرَجَ",
+      "بَعْدَ",
+      "صَلَاةٌ",
+      "فَجْرٌ"
+     ]
+    },
+    {
+     "id": "q15_36",
+     "kind": "ending",
+     "promptAr": "خَرَجَ أَبِي مِنَ الْبَيْتِ بَعْدَ ___",
+     "options": [
+      "اللَّيْلِ",
+      "اللَّيْلُ",
+      "اللَّيْلَ",
+      "اللَّيْلٌ"
+     ],
+     "answer": 0,
+     "hint": "بَعْدَ zərfindən sonra isim kəsrə alır.",
+     "focus": [
+      "خَرَجَ",
+      "أَبٌ",
+      "بَعْدَ",
+      "لَيْلٌ"
+     ]
+    },
+    {
+     "id": "q15_37",
+     "kind": "ending",
+     "promptAr": "مِنْ أَيِّ ___ خَرَجْتُنَّ قَبْلَ الْفَجْرِ؟",
+     "options": [
+      "بَيْتٍ",
+      "بَيْتٌ",
+      "بَيْتًا",
+      "بَيْتَ"
+     ],
+     "answer": 0,
+     "hint": "أَيِّ-dən sonra ـٍ gəlir.",
+     "focus": [
+      "أَيُّ",
+      "بَيْتٌ",
+      "ـٍ",
+      "قَبْلَ"
+     ]
+    },
+    {
+     "id": "q15_38",
+     "kind": "order",
+     "promptAz": "Siz sübhdən əvvəl bazara getdiniz?",
+     "options": [
+      "أَذَهَبْتُنَّ",
+      "إِلَى",
+      "السُّوقِ",
+      "قَبْلَ",
+      "الْفَجْرِ؟",
+      "ذَهَبْتُمْ",
+      "بَعْدَ"
+     ],
+     "orderAnswer": "أَذَهَبْتُنَّ إِلَى السُّوقِ قَبْلَ الْفَجْرِ؟",
+     "focus": [
+      "أَ",
+      "ذَهَبَ",
+      "سُوقٌ",
+      "قَبْلَ",
+      "فَجْرٌ"
+     ]
+    },
+    {
+     "id": "q15_39",
+     "kind": "order",
+     "promptAz": "Qızlar namazdan sonra evə getdilər.",
+     "options": [
+      "ذَهَبَتِ",
+      "الْبَنَاتُ",
+      "إِلَى",
+      "الْبَيْتِ",
+      "بَعْدَ",
+      "الصَّلَاةِ",
+      "ذَهَبْتُنَّ",
+      "قَبْلَ"
+     ],
+     "orderAnswer": "ذَهَبَتِ الْبَنَاتُ إِلَى الْبَيْتِ بَعْدَ الصَّلَاةِ",
+     "hint": "Fel fail-dən əvvəl gələndə tək qalır: ذَهَبَتِ الْبَنَاتُ.",
+     "focus": [
+      "ذَهَبَ",
+      "بِنْتٌ",
+      "بَيْتٌ",
+      "بَعْدَ",
+      "صَلَاةٌ"
+     ]
+    },
+    {
+     "id": "q15_40",
+     "kind": "order",
+     "promptAz": "Qızlar gecədən əvvəl evdən çıxdılar.",
+     "options": [
+      "الْبَنَاتُ",
+      "خَرَجْنَ",
+      "مِنَ",
+      "الْبَيْتِ",
+      "قَبْلَ",
+      "اللَّيْلِ",
+      "خَرَجْتُنَّ",
+      "بَعْدَ"
+     ],
+     "orderAnswer": "الْبَنَاتُ خَرَجْنَ مِنَ الْبَيْتِ قَبْلَ اللَّيْلِ",
+     "hint": "İsim əvvəldə olanda fel cəmə uyğunlaşır: الْبَنَاتُ خَرَجْنَ.",
+     "focus": [
+      "بِنْتٌ",
+      "خَرَجَ",
+      "بَيْتٌ",
+      "قَبْلَ",
+      "لَيْلٌ"
+     ]
+    },
+    {
+     "id": "q15_41",
+     "kind": "listen",
+     "promptAr": "خَرَجَتِ الْبَنَاتُ قَبْلَ الْفَجْرِ.",
+     "options": [
+      "Qızlar sübhdən əvvəl çıxdılar.",
+      "Qızlar sübhdən sonra çıxdılar.",
+      "Siz sübhdən əvvəl çıxdınız."
+     ],
+     "answer": 0,
+     "focus": [
+      "خَرَجَ",
+      "بِنْتٌ",
+      "قَبْلَ",
+      "فَجْرٌ"
+     ]
+    },
+    {
+     "id": "q15_42",
+     "kind": "listen",
+     "promptAr": "أَيْنَ ذَهَبْتُنَّ؟ ذَهَبْنَا إِلَى بَيْتِ أُمِّنَا.",
+     "options": [
+      "Haraya getdiniz? Anamızın evinə getdik.",
+      "Haraya getdik? Anamızın evinə getdiniz.",
+      "Haraya getdilər? Analarının evinə getdilər."
+     ],
+     "answer": 0,
+     "focus": [
+      "أَيْنَ",
+      "ذَهَبَ",
+      "أَنْتُنَّ",
+      "بَيْتٌ",
+      "أُمٌّ"
+     ]
+    },
+    {
+     "id": "q15_43",
+     "kind": "listen",
+     "promptAr": "ذَهَبْتُنَّ إِلَى الْمَسْجِدِ قَبْلَ الْفَجْرِ وَذَهَبْنَ بَعْدَ الْفَجْرِ.",
+     "options": [
+      "Siz sübhdən əvvəl məscidə getdiniz, onlar isə sübhdən sonra getdilər.",
+      "Siz sübhdən sonra məscidə getdiniz, onlar isə sübhdən əvvəl getdilər.",
+      "Biz sübhdən əvvəl məscidə getdik, onlar isə sübhdən sonra getdilər."
+     ],
+     "answer": 0,
+     "focus": [
+      "ذَهَبَ",
+      "مَسْجِدٌ",
+      "قَبْلَ",
+      "بَعْدَ",
+      "فَجْرٌ"
+     ]
+    },
+    {
+     "id": "q15_44",
+     "kind": "match",
+     "pairs": {
+      "أَنْتُنَّ": "siz (qadın cəm)",
+      "أَنْتُمْ": "siz (kişi cəm)",
+      "نَحْنُ": "biz",
+      "هُنَّ": "onlar (qadın)"
+     }
+    },
+    {
+     "id": "q15_45",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "صَلَاةٌ",
+     "options": [
+      "صَلَوَاتٌ",
+      "أَيَّامٌ",
+      "أَخَوَاتٌ"
+     ],
+     "answer": 0,
+     "hint": "صَلَاةٌ düzgün qadın cəmi ilə cəmlənir — صَلَوَاتٌ.",
+     "focus": [
+      "صَلَاةٌ"
+     ]
+    }
+   ]
+  }
+ }
+]

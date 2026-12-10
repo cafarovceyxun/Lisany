@@ -1,0 +1,4564 @@
+[
+ {
+  "n": 78,
+  "label": "Kitab 4 · Dərs 7",
+  "ar": "بَابُ افْعَلَّ وَعَسَى",
+  "az": "اِفْعَلَّ / اِفْعَالَّ babları, رَأَى və عَسَى",
+  "objectives": [
+   "IX (اِفْعَلَّ) və XI (اِفْعَالَّ) bablarının rəng və zahiri əlamət dəyişikliyi bildirməsini mənimsəmək",
+   "رَأَى felinin gözlə görmək (1 məful) və qəlblə bilmək/saymaq (2 məful) fərqini ayırmaq",
+   "Ümid bildirən عَسَى naqis felini أَنْ + mənsub muzari xəbəri ilə düzgün qurmaq"
+  ],
+  "structure": "IX bab (اِفْعَلَّ – يَفْعَلُّ – اِفْعِلَالٌ) rəng və ya zahiri əlamətin yaranmasını bildirir və həmişə təsirsiz (lazım) olur: اِحْمَرَّ (qızardı), اِصْفَرَّ (saraldı), اِخْضَرَّ (yaşıllaşdı), اِبْيَضَّ (ağardı), اِسْوَدَّ (qaraldı). Sükunlu əvəzlik qoşulduqda şəddə açılır: اِحْمَرَرْتُ، يَخْضَرِرْنَ. XI bab (اِفْعَالَّ – يَفْعَالُّ) əlavə əliflə rəngin daha güclü və qalıcı olduğunu göstərir: اِحْمَارَّ (qıpqırmızı oldu), اِخْضَارَّ (yamyaşıl oldu). رَأَى feli gözlə görmək mənasında 1 məful alır (رَأَيْتُ الْقَمَرَ), qəlblə bilmək/hesab etmək mənasında isə 2 məful alır (رَأَيْتُ الْعِلْمَ نُورًا). عَسَى ümid bildirən camid naqis feldir; mərfu isim və adətən أَنْ + mənsub muzaridən ibarət xəbər alır: عَسَى اللَّهُ أَنْ يَرْحَمَنَا.",
+  "keyWords": [
+   [
+    "اِفْعَلَّ – يَفْعَلُّ – اِفْعِلَالٌ",
+    "IX bab qəlibi (rəng/əlamət)",
+    "Həmişə lazım feldir; ismi-fail: مُفْعَلٌّ"
+   ],
+   [
+    "اِفْعَالَّ – يَفْعَالُّ – اِفْعِيلَالٌ",
+    "XI bab qəlibi (güclü rəng)",
+    "Rəngin intensivliyini və qalıcılığını bildirir"
+   ],
+   [
+    "اِبْيَضَّتِ الْوُجُوهُ",
+    "üzlər ağardı",
+    "Qeyri-aqil cəm üçün müənnəs tək işlənir"
+   ],
+   [
+    "رَأَيْتُ الْقَمَرَ",
+    "ayı gördüm",
+    "Gözlə görmək (بَصَرِيَّةٌ) — 1 məful"
+   ],
+   [
+    "رَأَيْتُ الْعِلْمَ نُورًا",
+    "elmin nur olduğunu bildim",
+    "Qəlblə bilmək (قَلْبِيَّةٌ) — 2 məful"
+   ],
+   [
+    "عَسَى رَبُّنَا أَنْ يَرْحَمَنَا",
+    "ola bilsin Rəbbimiz bizə rəhm etsin",
+    "Ümid feli: mərfu isim + أَنْ + mənsub muzari"
+   ]
+  ],
+  "examples": [
+   [
+    "اِخْضَرَّتِ الْأَرْضُ بَعْدَ نُزُولِ الْمَطَرِ.",
+    "Yağış yağdıqdan sonra yer yaşıllaşdı."
+   ],
+   [
+    "اِصْفَرَّ وَرَقُ الشَّجَرَةِ قَبْلَ الشِّتَاءِ.",
+    "Qışdan əvvəl ağacın yarpağı saraldı."
+   ],
+   [
+    "اِحْمَرَّ وَجْهُ الطَّالِبِ مِنَ الْخَجَلِ.",
+    "Utandığından tələbənin üzü qızardı."
+   ],
+   [
+    "اِسْوَدَّتِ السَّمَاءُ وَاقْتَرَبَ الْمَطَرُ.",
+    "Səma qaraldı və yağış yaxınlaşdı."
+   ],
+   [
+    "اِخْضَارَّتِ الْحَدِيقَةُ بِالْمَاءِ الْكَثِيرِ.",
+    "Bağça bol su ilə yamyaşıl oldu."
+   ],
+   [
+    "رَأَيْتُ الْقَمَرَ فِي السَّمَاءِ لَيْلًا.",
+    "Gecə səmada ayı gördüm."
+   ],
+   [
+    "رَأَى الْعَالِمُ الْعِلْمَ نُورًا لِلْقَلْبِ.",
+    "Alim elmin qəlb üçün nur olduğunu bildi."
+   ],
+   [
+    "يَرَى الْمُؤْمِنُ الصِّدْقَ سَبِيلَ السَّلَامَةِ.",
+    "Mömin doğruluğu salamatlıq yolu hesab edir."
+   ],
+   [
+    "عَسَى اللَّهُ أَنْ يَشْفِيَ الْمَرِيضَ قَرِيبًا.",
+    "Ola bilsin ki, Allah tezliklə xəstəyə şəfa versin."
+   ],
+   [
+    "عَسَى الطَّالِبُ أَنْ يَنْجَحَ فِي دَرْسِهِ.",
+    "Ola bilsin ki, tələbə dərsində uğur qazansın."
+   ]
+  ],
+  "vocab": [
+   [
+    "اِبْيَضَّ",
+    "ağardı"
+   ],
+   [
+    "اِسْوَدَّ",
+    "qaraldı"
+   ],
+   [
+    "اِحْمَرَّ",
+    "qızardı"
+   ],
+   [
+    "اِصْفَرَّ",
+    "saraldı"
+   ],
+   [
+    "اِخْضَرَّ",
+    "yaşıllaşdı"
+   ],
+   [
+    "عَسَى",
+    "ola bilsin, bəlkə (ümid)"
+   ],
+   [
+    "رَأَى",
+    "gördü / bildi"
+   ],
+   [
+    "وَجْهٌ",
+    "üz, sifət"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək",
+   "شَمْسٌ": "günəş",
+   "قَمَرٌ": "ay",
+   "مَاءٌ": "su",
+   "كَبِيرٌ": "böyük",
+   "صَغِيرٌ": "kiçik",
+   "جَدِيدٌ": "yeni",
+   "قَدِيمٌ": "köhnə",
+   "قَرِيبٌ": "yaxın",
+   "فِي": "içində, -da/-də",
+   "عَلَى": "üstündə, üzərində",
+   "مِنْ": "-dan/-dən",
+   "إِلَى": "-a/-ə, tərəf",
+   "أَيْنَ": "harada?",
+   "سَمَاءٌ": "səma, göy",
+   "أَرْضٌ": "yer, torpaq",
+   "سُوقٌ": "bazar",
+   "رَسُولٌ": "elçi, rəsul",
+   "رَبٌّ": "Rəbb, sahib",
+   "اسْمٌ": "ad",
+   "ابْنٌ": "oğul",
+   "مِفْتَاحٌ": "açar",
+   "دِينٌ": "din",
+   "نَصْرٌ": "yardım, zəfər",
+   "تَحْتَ": "altında",
+   "هَذِهِ": "bu (qadın)",
+   "بِنْتٌ": "qız",
+   "أُمٌّ": "ana",
+   "أُخْتٌ": "bacı",
+   "يَدٌ": "əl",
+   "عَيْنٌ": "göz, bulaq",
+   "جَنَّةٌ": "bağça, cənnət",
+   "نَارٌ": "od, alov",
+   "تِلْكَ": "o (qadın, uzaq)",
+   "نَاقَةٌ": "dişi dəvə",
+   "شَجَرَةٌ": "ağac",
+   "مَدِينَةٌ": "şəhər",
+   "قَرْيَةٌ": "kənd, məntəqə",
+   "سَفِينَةٌ": "gəmi",
+   "آيَةٌ": "ayə, əlamət",
+   "سَاعَةٌ": "saat, vaxt",
+   "أَمَامَ": "önündə, qarşısında",
+   "خَلْفَ": "arxasında",
+   "حَدِيثٌ": "söz, xəbər, hədis",
+   "بَلَدٌ": "ölkə, yurd",
+   "مَلِكٌ": "hökmdar, padşah",
+   "مَالٌ": "mal, sərvət",
+   "دُنْيَا": "dünya",
+   "هُدًى": "hidayət, doğru yol",
+   "الَّذِي": "hansı ki, o kəs ki",
+   "عِنْدَ": "yanında, ...-da var",
+   "كَرِيمٌ": "səxavətli, şərəfli",
+   "عَظِيمٌ": "əzəmətli, böyük",
+   "حَكِيمٌ": "hikmətli",
+   "عَالِمٌ": "alim, bilən",
+   "صَالِحٌ": "saleh, yaxşı",
+   "بَعِيدٌ": "uzaq",
+   "أَبٌ": "ata",
+   "أَخٌ": "qardaş",
+   "مَعَ": "ilə, birlikdə",
+   "قَوْمٌ": "qövm, xalq",
+   "قَلْبٌ": "qəlb, ürək",
+   "عِلْمٌ": "elm, bilik",
+   "لُغَةٌ": "dil",
+   "وَاحِدٌ": "bir, tək",
+   "فِيهِ": "onun içində, onda (kişi)",
+   "فِيهَا": "onun içində, onda (qadın)",
+   "مِنْهُ": "ondan",
+   "أُحِبُّ": "sevirəm",
+   "يُحِبُّ": "sevir",
+   "خَيْرٌ": "xeyir, yaxşılıq",
+   "حَقٌّ": "haqq, həqiqət",
+   "سَلَامٌ": "salam, əmin-amanlıq",
+   "أَنْتِ": "sən (qadın)",
+   "الَّتِي": "hansı ki (qadın)",
+   "كَيْفَ": "necə?",
+   "حَالٌ": "hal, vəziyyət",
+   "امْرَأَةٌ": "qadın",
+   "ذَهَبَ": "getdi",
+   "خَرَجَ": "çıxdı",
+   "دَخَلَ": "daxil oldu, girdi",
+   "هَؤُلَاءِ": "bunlar",
+   "أُولَئِكَ": "onlar (uzaq)",
+   "هُمْ": "onlar (kişi)",
+   "هُنَّ": "onlar (qadın)",
+   "مُسْلِمٌ": "müsəlman",
+   "مُؤْمِنٌ": "mömin",
+   "نَبِيٌّ": "peyğəmbər, nəbi",
+   "صَاحِبٌ": "dost, yoldaş",
+   "أَنْتُمْ": "siz (kişi cəm)",
+   "نَحْنُ": "biz",
+   "أَيُّ": "hansı?",
+   "نَاسٌ": "insanlar",
+   "عَبْدٌ": "qul, bəndə",
+   "شَهِيدٌ": "şahid, şəhid",
+   "غَنِيٌّ": "zəngin, varlı",
+   "فَقِيرٌ": "kasıb, fəqir",
+   "أَنْتُنَّ": "siz (qadın cəm)",
+   "قَبْلَ": "əvvəl",
+   "بَعْدَ": "sonra",
+   "صَلَاةٌ": "namaz, dua",
+   "فَجْرٌ": "sübh, fəcr",
+   "لَيْلٌ": "gecə",
+   "نَهَارٌ": "gündüz",
+   "يَوْمٌ": "gün",
+   "قَصْرٌ": "saray, qəsr",
+   "ثَمَرٌ": "meyvə, bəhrə",
+   "طَعَامٌ": "yemək, qida",
+   "لِبَاسٌ": "geyim, libas",
+   "سَبِيلٌ": "yol",
+   "صِرَاطٌ": "doğru yol, sirat",
+   "طَرِيقٌ": "cığır, yol",
+   "كَلِمَةٌ": "kəlmə, söz",
+   "قَيِّمٌ": "doğru, dəyərli",
+   "مَرْفُوعٌ": "uca, hündür",
+   "مُطَهَّرٌ": "pak, təmizlənmiş",
+   "وَاسِعٌ": "geniş",
+   "كَثِيرٌ": "çox",
+   "قَلِيلٌ": "az",
+   "جَمِيلٌ": "gözəl",
+   "سَرِيرٌ": "taxt, çarpayı",
+   "كَمْ": "neçə?",
+   "هَذَانِ": "bu ikisi (kişi)",
+   "هَاتَانِ": "bu ikisi (qadın)",
+   "اثْنَانِ": "iki",
+   "أُذُنٌ": "qulaq",
+   "رِجْلٌ": "ayaq",
+   "شَهْرٌ": "ay (təqvim)",
+   "سَنَةٌ": "il",
+   "ثَلَاثَةٌ": "üç",
+   "أَرْبَعَةٌ": "dörd",
+   "خَمْسَةٌ": "beş",
+   "سِتَّةٌ": "altı",
+   "سَبْعَةٌ": "yeddi",
+   "ثَمَانِيَةٌ": "səkkiz",
+   "تِسْعَةٌ": "doqquz",
+   "عَشَرَةٌ": "on",
+   "ثَلَاثٌ": "üç (qadın isimlə)",
+   "أَرْبَعٌ": "dörd (qadın isimlə)",
+   "خَمْسٌ": "beş (qadın isimlə)",
+   "سِتٌّ": "altı (qadın isimlə)",
+   "سَبْعٌ": "yeddi (qadın isimlə)",
+   "عَشْرٌ": "on (qadın isimlə)",
+   "غُرْفَةٌ": "otaq",
+   "دَرَجَةٌ": "dərəcə, pillə",
+   "كُلُّ": "hər, bütün",
+   "بَعْضُ": "bəzi, bir qismi",
+   "لَوْنٌ": "rəng",
+   "نُورٌ": "nur, işıq",
+   "ظُلْمَةٌ": "qaranlıq",
+   "رَحْمَةٌ": "rəhmət, mərhəmət",
+   "حِكْمَةٌ": "hikmət",
+   "نِعْمَةٌ": "nemət",
+   "أَبْيَضُ": "ağ",
+   "أَسْوَدُ": "qara",
+   "أَخْضَرُ": "yaşıl",
+   "أَحْمَرُ": "qırmızı",
+   "أَصْفَرُ": "sarı",
+   "أَكْبَرُ": "daha böyük, ən böyük",
+   "أَحْسَنُ": "daha gözəl, ən yaxşı",
+   "جَهَنَّمُ": "Cəhənnəm",
+   "إِبْرَاهِيمُ": "İbrahim",
+   "يُوسُفُ": "Yusuf",
+   "مَرْيَمُ": "Məryəm",
+   "مَكَّةُ": "Məkkə",
+   "مِصْرُ": "Misir",
+   "فِرْعَوْنُ": "Firon",
+   "سُلَيْمَانُ": "Süleyman",
+   "إِسْمَاعِيلُ": "İsmail",
+   "إِنَّ": "həqiqətən, şübhəsiz",
+   "لَعَلَّ": "bəlkə, ola bilsin",
+   "لَكِنَّ": "lakin, amma",
+   "كَأَنَّ": "sanki, elə bil",
+   "لَيْتَ": "kaş ki",
+   "غَفُورٌ": "bağışlayan",
+   "عُسْرٌ": "çətinlik",
+   "يُسْرٌ": "asanlıq",
+   "لَيْسَ": "deyil",
+   "لَسْتُ": "deyiləm",
+   "مَرِيضٌ": "xəstə",
+   "صَادِقٌ": "doğru danışan, sadiq",
+   "كَاذِبٌ": "yalançı",
+   "ظَالِمٌ": "zalım",
+   "غَافِلٌ": "qafil, xəbərsiz",
+   "جَاهِلٌ": "cahil, bilməyən",
+   "أَصْغَرُ": "daha kiçik",
+   "أَقْرَبُ": "daha yaxın",
+   "أَكْثَرُ": "daha çox",
+   "أَقَلُّ": "daha az",
+   "أَعْلَى": "daha uca, ən uca",
+   "أَعْلَمُ": "daha yaxşı bilən",
+   "أَعْظَمُ": "daha əzəmətli",
+   "أَحَبُّ": "daha sevimli",
+   "كَتَبَ": "yazdı",
+   "ظَلَمَ": "zülm etdi",
+   "فَتَحَ": "açdı",
+   "أَكَلَ": "yedi",
+   "شَرِبَ": "içdi",
+   "خَلَقَ": "yaratdı",
+   "سَمِعَ": "eşitdi",
+   "رَجَعَ": "qayıtdı",
+   "قَرَأَ": "oxudu",
+   "أَخَذَ": "götürdü, aldı",
+   "جَاءَ": "gəldi",
+   "سَأَلَ": "soruşdu",
+   "ضَرَبَ": "vurdu, misal çəkdi",
+   "نَزَلَ": "endi, nazil oldu",
+   "قُرْآنٌ": "Quran",
+   "رِزْقٌ": "ruzi, nemət",
+   "ظَنَّ": "zənn etdi",
+   "حَسِبَ": "zənn etdi, hesab etdi",
+   "وَجَدَ": "tapdı",
+   "زَعَمَ": "iddia etdi",
+   "جَعَلَ": "etdi, qıldı",
+   "مَسْحُورٌ": "sehrlənmiş",
+   "لُؤْلُؤٌ": "mirvari",
+   "ضَعِيفٌ": "zəif",
+   "كَانَ": "idi, oldu",
+   "كَانَتْ": "idi (qadın)",
+   "كُنْتُ": "idim",
+   "كُنَّا": "idik",
+   "خَبِيرٌ": "xəbərdar, hər şeydən xəbəri olan",
+   "خَائِفٌ": "qorxan",
+   "قَوِيٌّ": "güclü",
+   "فَاسِقٌ": "fasiq, itaətsiz",
+   "نَصَرَ": "kömək etdi, yardım etdi",
+   "صَدَقَ": "doğru dedi",
+   "رَزَقَ": "ruzi verdi",
+   "قَتَلَ": "öldürdü",
+   "شَكَرَ": "şükür etdi",
+   "عَبَدَ": "ibadət etdi, qulluq etdi",
+   "ذَكَرَ": "zikr etdi, xatırladı",
+   "عَمِلَ": "etdi, işlədi",
+   "رَحِمَ": "rəhm etdi",
+   "أَخْرَجَ": "çıxartdı",
+   "أَعْطَى": "verdi",
+   "عَلَّمَ": "öyrətdi",
+   "أَرْسَلَ": "göndərdi",
+   "نَجَّى": "xilas etdi, qurtardı",
+   "أَطْعَمَ": "yedizdirdi",
+   "عَنْ": "dan/dən, haqqında",
+   "يَكْتُبُ": "yazır",
+   "يَقْرَأُ": "oxuyur",
+   "يَسْمَعُ": "eşidir, dinləyir",
+   "يَحْمِلُ": "daşıyır",
+   "يَفْتَحُ": "açır",
+   "يَنْظُرُ": "baxır",
+   "يَأْكُلُ": "yeyir",
+   "يَشْرَبُ": "içir",
+   "سَوْفَ": "tezliklə, -acaq/-əcək (gələcək ədatı)",
+   "يَعْلَمُ": "bilir",
+   "يَرْجِعُ": "qayıdır",
+   "يَعْبُدُ": "ibadət edir",
+   "يَنْصُرُ": "yardım edir",
+   "يَحْكُمُ": "hökm verir, hökm edir",
+   "يَدْخُلُ": "daxil olur, girir",
+   "يَخْرُجُ": "çıxır",
+   "أَنَّ": "ki (bağlayıcı), həqiqətən",
+   "قَالَ": "dedi",
+   "يَشْهَدُ": "şahidlik edir",
+   "يَظُنُّ": "güman edir",
+   "يَخَافُ": "qorxur",
+   "يَعْرِفُ": "tanıyır",
+   "يَفْعَلُ": "edir, yerinə yetirir",
+   "يَذْكُرُ": "xatırlayır, zikr edir",
+   "يَخْلُقُ": "yaradır",
+   "يَرْزُقُ": "ruzi verir",
+   "يَسْجُدُ": "səcdə edir",
+   "يَشْكُرُ": "şükür edir",
+   "يَغْفِرُ": "bağışlayır",
+   "يَسْكُنُ": "yaşayır, sakitləşir",
+   "يَمْلِكُ": "sahibdir, malikdir",
+   "يَعْمَلُ": "iş görür, əməl edir",
+   "اِقْرَأْ": "oxu",
+   "اُكْتُبْ": "yaz",
+   "اِذْهَبْ": "get",
+   "اُنْظُرْ": "bax, diqqətlə nəzər sal",
+   "اُعْبُدْ": "ibadət et",
+   "اِصْبِرْ": "səbr et",
+   "اُسْجُدْ": "səcdə et",
+   "خُذْ": "götür, al",
+   "لَمْ": "-mədi (keçmiş inkarı)",
+   "لَنْ": "heç vaxt, -mayacaq",
+   "قَدْ": "artıq; bəlkə",
+   "تَنْهَرْ": "qovma, azarlama",
+   "تَحْزَنْ": "qüssələnmə, kədərlənmə",
+   "تُشْرِكْ": "şərik qoşma",
+   "تَقْرَبُوا": "yaxınlaşmayın",
+   "تَقْهَرْ": "xor görmə, əzmə",
+   "بَيْضَاءُ": "ağ (qadın cinsi)",
+   "صَفْرَاءُ": "sarı (qadın cinsi)",
+   "بِيضٌ": "ağlar (cəm)",
+   "حُمْرٌ": "qırmızılar (cəm)",
+   "سُودٌ": "qaralar (cəm)",
+   "خُضْرٌ": "yaşıllar (cəm)",
+   "زُرْقٌ": "göy-gözlər, mavilər (cəm)",
+   "عُمْيٌ": "korlar (cəm)",
+   "أَنْ": "ki; -mək (məsdər ədatı)",
+   "يُرِيدُ": "istəyir",
+   "يَسْتَطِيعُ": "bacarır, gücü çatır",
+   "يَنْبَغِي": "yaraşır, lazımdır",
+   "أَخَافُ": "qorxuram",
+   "يُخَفِّفُ": "yüngülləşdirir",
+   "يَتُوبُ": "tövbə edir, tövbəni qəbul edir",
+   "يَهْدِي": "doğru yola yönəldir",
+   "يَعْبُدُوا": "ibadət etsinlər",
+   "تَقُولُوا": "deyəsiniz, deməyin",
+   "تَخَافُوا": "qorxmayın",
+   "تَحْزَنُوا": "kədərlənməyin",
+   "تَشْكُرُوا": "şükür edəsiniz",
+   "يَظْلِمَ": "zülm etmək",
+   "تَتَّقُوا": "təqva sahibi olasınız",
+   "تَقْتُلُوا": "öldürməyin",
+   "تَصْبِرُوا": "səbr edəsiniz",
+   "أَبَدًا": "heç vaxt, əbədi",
+   "غَدًا": "sabah",
+   "تَنَالُوا": "əldə edəsiniz, çatasınız",
+   "نُؤْمِنَ": "iman gətirək",
+   "تَسْتَطِيعَ": "bacarasan",
+   "يَضُرُّوا": "ziyan verə bilsinlər",
+   "يَخْلُقُوا": "yarada bilsinlər",
+   "جَنَّتَانِ": "iki cənnət (bağ)",
+   "عَيْنَيْنِ": "iki göz",
+   "رَجُلَيْنِ": "iki kişi",
+   "وَالِدَيْنِ": "ata-ana, valideynlər",
+   "زَوْجَيْنِ": "iki cüt",
+   "شَهْرَيْنِ": "iki ay",
+   "أُخْتَيْنِ": "iki bacı",
+   "بَحْرَيْنِ": "iki dəniz",
+   "لَمَّا": "hələ … məyib",
+   "يَلِدْ": "doğur (لَمْ يَلِدْ — doğmayıb)",
+   "يَكُنْ": "olur (لَمْ يَكُنْ — olmadı)",
+   "يَجِدْ": "tapır (لَمْ يَجِدْ — tapmadı)",
+   "يَذُوقُوا": "dadırlar (لَمْ يَذُوقُوا — dadmadılar)",
+   "يَدْخُلْ": "daxil olur (لَمْ يَدْخُلْ — girmədi)",
+   "يَعْلَمْ": "bilir (لَمْ يَعْلَمْ — bilmədi)",
+   "يَرْحَمْ": "rəhm edir (لَمْ يَرْحَمْ — rəhm etmədi)",
+   "يَظْلِمُ": "zülm edir",
+   "يَصْبِرُ": "səbr edir",
+   "يَرْحَمُ": "rəhm edir",
+   "يَقْتُلُ": "öldürür",
+   "يَضْرِبُ": "vurur, misal çəkir",
+   "يَبْعَثُ": "dirildir, göndərir",
+   "يَحْزَنُ": "qəmlənir",
+   "يَخْلُدُ": "əbədi qalır",
+   "مُفْلِحٌ": "nicat tapan, uğur qazanan",
+   "صَابِرٌ": "səbirli, səbr edən",
+   "مُحْسِنٌ": "yaxşılıq edən",
+   "كَافِرٌ": "kafir, inkar edən",
+   "خَاسِرٌ": "ziyana uğrayan",
+   "شَاكِرٌ": "şükür edən",
+   "سَاجِدٌ": "səcdə edən",
+   "مُشْرِكٌ": "Allaha ortaq qoşan",
+   "أَحَدَ عَشَرَ": "on bir",
+   "اثْنَا عَشَرَ": "on iki",
+   "تِسْعَةَ عَشَرَ": "on doqquz",
+   "عِشْرُونَ": "iyirmi",
+   "ثَلَاثُونَ": "otuz",
+   "أَرْبَعُونَ": "qırx",
+   "مِائَةٌ": "yüz",
+   "أَلْفٌ": "min",
+   "يَكُونُ": "olur, olacaq",
+   "كُنْ": "ol",
+   "كُنْتُمْ": "idiniz",
+   "مَا زَالَ": "hələ də",
+   "أَصْبَحَ": "oldu, sabaha çıxdı",
+   "يَأْمُرُ": "əmr edir",
+   "تُرَابٌ": "torpaq, toz",
+   "سَعِيدٌ": "xoşbəxt",
+   "أَمَرَ": "əmr etdi",
+   "أَذِنَ": "icazə verdi",
+   "بَدَأَ": "başladı",
+   "وَعَدَ": "vəd etdi",
+   "وَصَلَ": "çatdı, bağladı",
+   "وَضَعَ": "qoydu",
+   "وَرِثَ": "miras aldı",
+   "وَهَبَ": "bağışladı",
+   "يَقُولُ": "deyir",
+   "قُلْتُ": "dedim",
+   "قَامَ": "qalxdı, ayağa durdu",
+   "خَافَ": "qorxdu",
+   "زَادَ": "artırdı, çoxaltdı",
+   "سَارَ": "yeridi, yol getdi",
+   "طَافَ": "dövrə vurdu, tavaf etdi",
+   "مَاتَ": "öldü",
+   "دَعَا": "çağırdı, dua etdi",
+   "رَمَى": "atdı",
+   "نَسِيَ": "unutdu",
+   "مَشَى": "yeridi",
+   "هَدَى": "doğru yola yönəltdi",
+   "بَنَى": "tikdi, qurdu",
+   "رَضِيَ": "razı oldu",
+   "نَجَا": "xilas oldu",
+   "حَجَّ": "həcc etdi",
+   "مَسَّ": "toxundu",
+   "رَدَّ": "qaytardı",
+   "ضَلَّ": "azdı, sapdı",
+   "مَدَّ": "uzatdı, yaydı",
+   "مَرَّ": "keçdi",
+   "صَدَّ": "mane oldu, çevirdi",
+   "حَلَّ": "endi, yerləşdi",
+   "هُمَا": "o ikisi",
+   "أَنْتُمَا": "siz ikiniz",
+   "قَالَا": "o ikisi dedi",
+   "قَالَتَا": "o ikisi (qadın) dedi",
+   "كَانَتَا": "o ikisi (qadın) idi",
+   "اِذْهَبَا": "ikiniz gedin",
+   "يَسْجُدَانِ": "o ikisi səcdə edir",
+   "تَجْرِيَانِ": "o ikisi axır (qadın)",
+   "مُبِينٌ": "açıq-aydın",
+   "أَلِيمٌ": "ağrılı, şiddətli",
+   "عَزِيزٌ": "qüdrətli, əziz",
+   "رَحِيمٌ": "rəhmli",
+   "سَمِيعٌ": "eşidən",
+   "بَصِيرٌ": "görən",
+   "قَدِيرٌ": "gücü hər şeyə çatan",
+   "عَلِيمٌ": "hər şeyi bilən",
+   "فَتًى": "gənc, igid",
+   "قَاضٍ": "qazi, hakim",
+   "دَاعٍ": "çağıran, dəvətçi",
+   "هَادٍ": "yol göstərən",
+   "عَصًا": "əsa",
+   "مُوسَى": "Musa (peyğəmbər)",
+   "عِيسَى": "İsa (peyğəmbər)",
+   "مُصْطَفًى": "seçilmiş",
+   "لَدَى": "yanında, qatında",
+   "هَيْهَاتَ": "nə uzaqdır! heç vaxt",
+   "آمِينَ": "qəbul et! (amin)",
+   "أُفٍّ": "uf! (bezginlik)",
+   "شَتَّانَ": "nə böyük fərq var!",
+   "فَاكِهَةٌ": "meyvə",
+   "قِنْدِيلٌ": "çıraq, fənər",
+   "أَحَدٌ": "bir kəs, kimsə",
+   "كُتِبَ": "yazıldı, fərz edildi",
+   "خُلِقَ": "yaradıldı",
+   "غُلِبَ": "məğlub edildi",
+   "سُئِلَ": "soruşuldu",
+   "إِمَّا": "ya, ya da",
+   "عَرَبِيٌّ": "ərəb, ərəbcə",
+   "تَمْرٌ": "xurma (cins)",
+   "دَرْسٌ": "dərs",
+   "خَالِقٌ": "yaradan",
+   "عَابِدٌ": "ibadət edən",
+   "حَافِظٌ": "qoruyan, mühafizə edən",
+   "نَاصِرٌ": "yardım edən",
+   "كَاتِبٌ": "yazan, katib",
+   "قَائِمٌ": "ayaq üstə duran",
+   "صَائِمٌ": "oruc tutan",
+   "بَشَرٌ": "bəşər, insan",
+   "مَكْتُوبٌ": "yazılmış",
+   "مَفْتُوحٌ": "açılmış, açıq",
+   "مَعْلُومٌ": "məlum, bilinən",
+   "مَحْمُودٌ": "təriflənmiş",
+   "مَنْصُورٌ": "yardım edilmiş, qalib",
+   "مَسْرُورٌ": "sevincli, şad",
+   "مَمْنُوعٌ": "qadağan edilmiş",
+   "مَحْرُومٌ": "məhrum edilmiş",
+   "مَطْلَعٌ": "doğma vaxtı/yeri",
+   "مَقَامٌ": "məqam, durulan yer",
+   "مَشْرِقٌ": "şərq, günçıxan",
+   "مَغْرِبٌ": "qərb, günbatan",
+   "مَجْلِسٌ": "məclis, oturulan yer",
+   "مَوْعِدٌ": "vəd vaxtı/yeri, görüş",
+   "مَدْخَلٌ": "giriş, daxil olma yeri",
+   "مَخْرَجٌ": "çıxış, qurtuluş yolu",
+   "مِيزَانٌ": "tərəzi, ölçü",
+   "مِصْبَاحٌ": "çıraq, lampa",
+   "مِكْيَالٌ": "ölçü qabı, çəki",
+   "مِرْصَادٌ": "gözətçi yeri, pusqu",
+   "مِنْشَارٌ": "mişar",
+   "مِسْطَرَةٌ": "xətkeş",
+   "مِكْنَسَةٌ": "süpürgə",
+   "مِرْآةٌ": "güzgü",
+   "الَّذِينَ": "o kəslər ki (kişi cəm)",
+   "اللَّاتِي": "o qadınlar ki (cəm)",
+   "اللَّذَانِ": "o iki kəs ki (kişi)",
+   "اللَّتَانِ": "o iki qadın ki",
+   "أَيُّهَا": "ey (kişi nida)",
+   "أَيَّتُهَا": "ey (qadın nida)",
+   "نَفْسٌ": "nəfs, can, öz",
+   "مُتَّقٍ": "müttəqi, Allahdan qorxan",
+   "كِلَا": "hər ikisi (kişi)",
+   "كِلْتَا": "hər ikisi (qadın)",
+   "أَتَى": "gəldi",
+   "يَأْتِي": "gəlir",
+   "اِئْتِ": "gəl! (əmr)",
+   "عَذَابٌ": "əzab",
+   "مُعَلِّمٌ": "müəllim",
+   "طَالِبٌ": "tələbə",
+   "شَرَعَ": "başladı (başlanğıc feli)",
+   "طَفِقَ": "başladı (dərhal)",
+   "جُمْلَةٌ": "cümlə",
+   "فِعْلٌ": "fel, iş",
+   "حَرْفٌ": "hərf, ədat",
+   "وَرَقٌ": "yarpaq, vərəq",
+   "خَلْقٌ": "yaradılış, məxluq",
+   "سِرَاجٌ": "çıraq, işıq",
+   "ضَيْفٌ": "qonaq",
+   "حَدِيقَةٌ": "bağça, park",
+   "حَقِيبَةٌ": "çanta",
+   "مُبْتَدَأٌ": "mübtəda",
+   "خَبَرٌ": "xəbər",
+   "نَخْلٌ": "xurma ağacı",
+   "أَمْرٌ": "iş, əmr",
+   "شَجَاعَةٌ": "igidlik, cəsarət",
+   "صَبَاحًا": "səhər vaxtı",
+   "مَسَاءً": "axşam vaxtı",
+   "أَمْسِ": "dünən",
+   "الْآنَ": "indi",
+   "حَيْثُ": "harada ki",
+   "فَوْقَ": "üstündə, yuxarısında",
+   "بَيْنَ": "arasında",
+   "لَوْ": "əgər (kaş, olsaydı)",
+   "فَلْيَعْمَلْ": "qoy əməl etsin",
+   "تَخَفْ": "qorxma (məczum)",
+   "يَنْجَحُ": "uğur qazanır",
+   "نَجَحَ": "uğur qazandı",
+   "اِجْتَهِدْ": "çalış! səy göstər!",
+   "رَأْسٌ": "baş",
+   "أَلَمٌ": "ağrı, acı",
+   "سَلَامَةٌ": "salamatlıq, təhlükəsizlik",
+   "إِذَا": "…anda, …dığı zaman",
+   "فَرَغَ": "bitirdi, boşaldı",
+   "مَرِضَ": "xəstələndi",
+   "شَفَى": "şəfa verdi",
+   "يَشْفِي": "şəfa verir",
+   "شِفَاءٌ": "şəfa, sağalma",
+   "صَبَاحٌ": "səhər",
+   "مَطَرٌ": "yağış",
+   "إِنْ": "əgər (şərt)",
+   "مَتَى": "nə vaxt, nə zaman",
+   "أَيْنَمَا": "harada olursa",
+   "حَتَّى": "-ə qədər, hətta",
+   "شَرٌّ": "şər, pislik",
+   "مِثْقَالٌ": "ağırlıq, çəki",
+   "ذَرَّةٌ": "zərrə",
+   "كُتَيِّبٌ": "kitabça (təsğir)",
+   "سَبَّحَ": "təsbih etdi, pak saydı",
+   "نَزَّلَ": "endirdi (hissə-hissə)",
+   "كَذَّبَ": "yalanladı",
+   "بَشَّرَ": "müjdələdi",
+   "كَلَّمَ": "danışdı (biri ilə)",
+   "تَعْلِيمٌ": "təlim, öyrətmə",
+   "تَسْبِيحٌ": "təsbih",
+   "حَمْدٌ": "həmd, tərif",
+   "أَنْزَلَ": "endirdi (nazil etdi)",
+   "أَسْلَمَ": "təslim oldu, müsəlman oldu",
+   "أَكْرَمَ": "hörmət etdi, ikram etdi",
+   "أَحْيَا": "diriltdi",
+   "أَمَاتَ": "öldürdü",
+   "أَوْشَكَ": "az qaldı ki",
+   "إِسْلَامٌ": "İslam, təslimiyyət",
+   "إِحْسَانٌ": "yaxşılıq, ehsan",
+   "لَقَدْ": "həqiqətən, and olsun ki",
+   "أَمْسَى": "axşamladı, oldu",
+   "إِيَّاكَ": "sən çəkin! / yalnız sənə",
+   "كَذِبٌ": "yalan",
+   "كَسَلٌ": "tənbəllik",
+   "صِدْقٌ": "doğruluq, sədaqət",
+   "جَلَسَ": "oturdu",
+   "إِنْسَانٌ": "insan",
+   "جَاهَدَ": "çalışdı, cihad etdi",
+   "قَاتَلَ": "vuruşdu, döyüşdü",
+   "سَافَرَ": "səfər etdi",
+   "نَادَى": "səslədi, nida etdi",
+   "بَارَكَ": "bərəkət verdi",
+   "سَابَقَ": "yarışdı",
+   "عَالَمُونَ": "aləmlər",
+   "أَهْلُونَ": "ailələr, əhillər",
+   "تَعَلَّمَ": "öyrəndi",
+   "تَكَلَّمَ": "danışdı",
+   "تَذَكَّرَ": "xatırladı, ibrət aldı",
+   "تَفَكَّرَ": "düşündü, təfəkkür etdi",
+   "تَوَكَّلَ": "təvəkkül etdi, güvəndi",
+   "تَقَبَّلَ": "qəbul etdi",
+   "تَنَزَّلَ": "endi, nazil oldu",
+   "وَكِيلٌ": "vəkil, etibarlı himayədar",
+   "تَعَاوَنَ": "bir-birinə yardım etdi",
+   "تَسَاءَلَ": "bir-birindən soruşdu",
+   "تَقَابَلَ": "görüşdü, üz-üzə gəldi",
+   "تَنَازَعَ": "mübahisə etdi, çəkişdi",
+   "رَيْبٌ": "şübhə, şəkk",
+   "إِلَهٌ": "ilah, məbud",
+   "نِصْفٌ": "yarı",
+   "تَعَاوُنٌ": "əməkdaşlıq, yardımlaşma",
+   "اِنْشَقَّ": "yarıldı, şaqqalandı",
+   "اِنْطَلَقَ": "yola düşdü, getdi",
+   "اِنْقَلَبَ": "döndü, çevrildi",
+   "اِنْكَسَرَ": "sındı, qırıldı",
+   "اِنْفَتَحَ": "açıldı (öz-özünə)",
+   "لَوْلَا": "olmasaydı",
+   "أَبَوَانِ": "valideynlər (ata-ana)",
+   "ظِلٌّ": "kölgə",
+   "اِقْتَرَبَ": "yaxınlaşdı",
+   "اِجْتَمَعَ": "toplaşdı, yığışdı",
+   "اِسْتَمَعَ": "diqqətlə dinlədi",
+   "اِهْتَدَى": "hidayət tapdı",
+   "اِتَّقَى": "təqvalı oldu, çəkindi",
+   "غَفَّارٌ": "çox bağışlayan",
+   "رَزَّاقٌ": "bol ruzi verən",
+   "شَكُورٌ": "çox şükr edən / qarşılıq verən",
+   "اِبْيَضَّ": "ağardı",
+   "اِسْوَدَّ": "qaraldı",
+   "اِحْمَرَّ": "qızardı",
+   "اِصْفَرَّ": "saraldı",
+   "اِخْضَرَّ": "yaşıllaşdı",
+   "عَسَى": "ola bilsin, bəlkə (ümid)",
+   "رَأَى": "gördü / bildi",
+   "وَجْهٌ": "üz, sifət"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q78_01",
+     "kind": "choice",
+     "label": "IX babda uyğun rəng felini seçin",
+     "promptAr": "___ وَرَقُ الشَّجَرَةِ.",
+     "options": [
+      "اِصْفَرَّ",
+      "صَفْرَاءُ",
+      "أَصْفَرُ"
+     ],
+     "answer": 0,
+     "hint": "Cümlənin başında «saraldı» mənasında IX bab feli (اِفْعَلَّ) lazımdır.",
+     "focus": [
+      "اِصْفَرَّ",
+      "وَرَقٌ",
+      "شَجَرَةٌ"
+     ]
+    },
+    {
+     "id": "q78_02",
+     "kind": "choice",
+     "label": "«yaşıllaşdı» felinin müənnəs formasını seçin",
+     "promptAr": "___ الْأَرْضُ بِالْمَطَرِ.",
+     "options": [
+      "اِخْضَرَّ",
+      "اِخْضَرَّتِ",
+      "اِخْضَرُّوا"
+     ],
+     "answer": 1,
+     "hint": "الْأَرْضُ müənnəs isimdir; buna görə fel تِ sonluğu ilə اِخْضَرَّتِ olur.",
+     "focus": [
+      "اِخْضَرَّ",
+      "أَرْضٌ",
+      "مَطَرٌ"
+     ]
+    },
+    {
+     "id": "q78_03",
+     "kind": "choice",
+     "label": "Ümid bildirən naqis feli seçin",
+     "promptAr": "___ اللَّهُ أَنْ يَرْحَمَنَا.",
+     "options": [
+      "لَيْسَ",
+      "رَأَى",
+      "عَسَى"
+     ],
+     "answer": 2,
+     "hint": "«Ola bilsin ki» ümid mənasını verən və xəbəri أَنْ + muzari olan fel عَسَى-dir.",
+     "focus": [
+      "عَسَى",
+      "أَنْ",
+      "يَرْحَمُ"
+     ]
+    },
+    {
+     "id": "q78_04",
+     "kind": "choice",
+     "label": "Gözlə görmək mənasında رَأَى felini tamamlayın",
+     "promptAr": "رَأَيْتُ ___ فِي السَّمَاءِ.",
+     "options": [
+      "الْقَمَرَ",
+      "الْقَمَرُ",
+      "الْقَمَرِ"
+     ],
+     "answer": 0,
+     "hint": "رَأَى gözlə görmək mənasında 1 mənsub məful alır: الْقَمَرَ.",
+     "focus": [
+      "رَأَى",
+      "قَمَرٌ",
+      "ـَ"
+     ]
+    },
+    {
+     "id": "q78_05",
+     "kind": "ending",
+     "promptAr": "اِحْمَرَّ ___ الطَّالِبِ.",
+     "options": [
+      "وَجْهَ",
+      "وَجْهُ",
+      "وَجْهِ"
+     ],
+     "answer": 1,
+     "hint": "اِحْمَرَّ lazım feldir, وَجْهُ onun mərfu failidir.",
+     "focus": [
+      "اِحْمَرَّ",
+      "وَجْهٌ",
+      "ـُ"
+     ]
+    },
+    {
+     "id": "q78_06",
+     "kind": "ending",
+     "promptAr": "عَسَى ___ أَنْ يَنْجَحَ.",
+     "options": [
+      "الطَّالِبَ",
+      "الطَّالِبِ",
+      "الطَّالِبُ"
+     ],
+     "answer": 2,
+     "hint": "عَسَى-nın ismi كَانَ kimi mərfu olur: الطَّالِبُ.",
+     "focus": [
+      "عَسَى",
+      "طَالِبٌ",
+      "ـُ"
+     ]
+    },
+    {
+     "id": "q78_07",
+     "kind": "ending",
+     "promptAr": "عَسَى اللَّهُ أَنْ ___ لَنَا.",
+     "options": [
+      "يَغْفِرَ",
+      "يَغْفِرُ",
+      "يَغْفِرْ"
+     ],
+     "answer": 0,
+     "hint": "أَنْ ədatından sonra gələn muzari fəthə ilə mənsub olur: يَغْفِرَ.",
+     "focus": [
+      "عَسَى",
+      "أَنْ",
+      "يَغْفِرُ"
+     ]
+    },
+    {
+     "id": "q78_08",
+     "kind": "listen",
+     "promptAr": "اِخْضَرَّتِ الْحَدِيقَةُ فِي الصَّبَاحِ.",
+     "options": [
+      "Bağça səhər yaşıllaşdı.",
+      "Bağça səhər saraldı.",
+      "Bağça səhər qaraldı."
+     ],
+     "answer": 0,
+     "focus": [
+      "اِخْضَرَّ",
+      "حَدِيقَةٌ",
+      "صَبَاحٌ"
+     ]
+    },
+    {
+     "id": "q78_09",
+     "kind": "listen",
+     "promptAr": "رَأَيْتُ الْعِلْمَ نُورًا.",
+     "options": [
+      "Nurun yanında alimi gördüm.",
+      "Elmin nur olduğunu bildim.",
+      "Elmi kitabdan öyrəndim."
+     ],
+     "answer": 1,
+     "focus": [
+      "رَأَى",
+      "عِلْمٌ",
+      "نُورٌ"
+     ]
+    },
+    {
+     "id": "q78_10",
+     "kind": "listen",
+     "promptAr": "عَسَى الْمَرِيضُ أَنْ يَرْجِعَ إِلَى بَيْتِهِ.",
+     "options": [
+      "Xəstə evinə qayıtmadı.",
+      "Xəstə evindən çıxdı.",
+      "Ola bilsin ki, xəstə evinə qayıtsın."
+     ],
+     "answer": 2,
+     "focus": [
+      "عَسَى",
+      "مَرِيضٌ",
+      "يَرْجِعُ"
+     ]
+    },
+    {
+     "id": "q78_11",
+     "kind": "order",
+     "promptAz": "Səma qaraldı.",
+     "options": [
+      "اِسْوَدَّتِ",
+      "السَّمَاءُ",
+      "اِبْيَضَّتِ"
+     ],
+     "orderAnswer": "اِسْوَدَّتِ السَّمَاءُ",
+     "hint": "Əvvəlcə müənnəs fel (اِسْوَدَّتِ), sonra mərfu fail (السَّمَاءُ) gəlir.",
+     "focus": [
+      "اِسْوَدَّ",
+      "سَمَاءٌ"
+     ]
+    },
+    {
+     "id": "q78_12",
+     "kind": "order",
+     "promptAz": "Doğru danışan oğlanı gördüm.",
+     "options": [
+      "رَأَيْتُ",
+      "الْوَلَدَ",
+      "الصَّادِقَ",
+      "الْوَلَدُ"
+     ],
+     "orderAnswer": "رَأَيْتُ الْوَلَدَ الصَّادِقَ",
+     "hint": "Gözlə görmək mənasında رَأَى bir mənsub məful (الْوَلَدَ) və onunla uzlaşan sifət (الصَّادِقَ) alır.",
+     "focus": [
+      "رَأَى",
+      "وَلَدٌ",
+      "صَادِقٌ"
+     ]
+    },
+    {
+     "id": "q78_13",
+     "kind": "match",
+     "pairs": {
+      "اِبْيَضَّ": "ağardı",
+      "اِسْوَدَّ": "qaraldı",
+      "اِحْمَرَّ": "qızardı",
+      "اِخْضَرَّ": "yaşıllaşdı"
+     }
+    },
+    {
+     "id": "q78_14",
+     "kind": "pick",
+     "label": "IX babın düzgün muzari formasını seçin",
+     "promptAz": "«اِصْفَرَّ» felinin indiki zamanı (مُضَارِعٌ) hansıdır?",
+     "options": [
+      "يَصْفِرُ",
+      "يَصْفَرُّ",
+      "يُصَفِّرُ"
+     ],
+     "answer": 1,
+     "hint": "IX babda (اِفْعَلَّ) muzari qəlibi يَفْعَلُّ olur: اِصْفَرَّ ← يَصْفَرُّ.",
+     "focus": [
+      "اِصْفَرَّ"
+     ]
+    },
+    {
+     "id": "q78_15",
+     "kind": "pick",
+     "label": "İki məfullu (qəlbi) رَأَى cümləsini tapın",
+     "promptAz": "Hansı cümlədə رَأَى «qəlblə bilmək/saymaq» mənasındadır?",
+     "options": [
+      "رَأَيْتُ الشَّمْسَ.",
+      "رَأَى الْوَلَدُ الْجَمَلَ.",
+      "رَأَيْتُ الصِّدْقَ خَيْرًا."
+     ],
+     "answer": 2,
+     "hint": "Qəlbi رَأَى iki məful alır: الصِّدْقَ (1-ci məful) və خَيْرًا (2-ci məful).",
+     "focus": [
+      "رَأَى",
+      "صِدْقٌ",
+      "خَيْرٌ"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "q78_16",
+     "kind": "choice",
+     "label": "Qeyri-aqil cəm üçün uyğun feli seçin",
+     "promptAr": "___ وُجُوهُ الْمُؤْمِنِينَ.",
+     "options": [
+      "اِبْيَضَّتَا",
+      "اِبْيَضَّتْ",
+      "اِبْيَضُّوا"
+     ],
+     "answer": 1,
+     "hint": "وُجُوهٌ (وَجْهٌ sözünün cəmi) qeyri-aqil cəmdir; fel müənnəs tək (اِبْيَضَّتْ) olur.",
+     "focus": [
+      "اِبْيَضَّ",
+      "وَجْهٌ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q78_17",
+     "kind": "choice",
+     "label": "XI babda güclü rəng felini seçin",
+     "promptAr": "___ الْحَدِيقَةُ كَثِيرًا بَعْدَ الْمَطَرِ.",
+     "options": [
+      "اِخْضَارَّتِ",
+      "خَضْرَاءُ",
+      "أَخْضَرُ"
+     ],
+     "answer": 0,
+     "hint": "XI bab (اِفْعَالَّ) rəngin çox güclü və qalıcı olduğunu bildirir: اِخْضَارَّتِ.",
+     "focus": [
+      "اِخْضَرَّ",
+      "حَدِيقَةٌ",
+      "مَطَرٌ"
+     ]
+    },
+    {
+     "id": "q78_18",
+     "kind": "choice",
+     "label": "رَأَى felinin indiki zaman formasını seçin",
+     "promptAr": "___ الْمُؤْمِنُ الصَّبْرَ خَيْرًا.",
+     "options": [
+      "يَرْأَى",
+      "رَأَوْا",
+      "يَرَى"
+     ],
+     "answer": 2,
+     "hint": "رَأَى felinin muzarisində həmzə düşür: رَأَى ← يَرَى.",
+     "focus": [
+      "رَأَى",
+      "مُؤْمِنٌ",
+      "خَيْرٌ"
+     ]
+    },
+    {
+     "id": "q78_19",
+     "kind": "choice",
+     "label": "عَسَى xəbərində düzgün bağlayıcını seçin",
+     "promptAr": "عَسَى الضَّيْفُ ___ يَصِلَ غَدًا.",
+     "options": [
+      "أَنْ",
+      "لَمْ",
+      "مَا"
+     ],
+     "answer": 0,
+     "hint": "عَسَى felinin xəbəri adətən أَنْ + mənsub muzari ilə gəlir.",
+     "focus": [
+      "عَسَى",
+      "ضَيْفٌ",
+      "أَنْ"
+     ]
+    },
+    {
+     "id": "q78_20",
+     "kind": "ending",
+     "promptAr": "رَأَى الْمُعَلِّمُ الطَّالِبَ ___.",
+     "options": [
+      "صَادِقٌ",
+      "صَادِقًا",
+      "صَادِقٍ"
+     ],
+     "answer": 1,
+     "hint": "Burada رَأَى qəlblə bilmək mənasındadır; 2-ci məful mənsub olur: صَادِقًا.",
+     "focus": [
+      "رَأَى",
+      "صَادِقٌ",
+      "ـًا"
+     ]
+    },
+    {
+     "id": "q78_21",
+     "kind": "ending",
+     "promptAr": "يَخْضَرُّ ___ فِي الرَّبِيعِ.",
+     "options": [
+      "الشَّجَرَ",
+      "الشَّجَرِ",
+      "الشَّجَرُ"
+     ],
+     "answer": 2,
+     "hint": "يَخْضَرُّ lazım feldir, الشَّجَرُ onun mərfu failidir.",
+     "focus": [
+      "اِخْضَرَّ",
+      "شَجَرَةٌ",
+      "ـُ"
+     ]
+    },
+    {
+     "id": "q78_22",
+     "kind": "ending",
+     "promptAr": "عَسَى الْمُؤْمِنُونَ أَنْ ___ رَحْمَةَ اللَّهِ.",
+     "options": [
+      "يَنَالُوا",
+      "يَنَالُونَ",
+      "يَنَالُ"
+     ],
+     "answer": 0,
+     "hint": "أَنْ beş feldə (الْأَفْعَالُ الْخَمْسَةُ) son ن hərfini salır: يَنَالُوا.",
+     "focus": [
+      "عَسَى",
+      "أَنْ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q78_23",
+     "kind": "listen",
+     "promptAr": "اِحْمَارَّ ثَمَرُ الشَّجَرَةِ تَحْتَ الشَّمْسِ.",
+     "options": [
+      "Ağacın meyvəsi günəş altında qıpqırmızı oldu.",
+      "Ağacın meyvəsi günəş altında saraldı.",
+      "Ağacın yarpağı günəş altında yaşıllaşdı."
+     ],
+     "answer": 0,
+     "focus": [
+      "اِحْمَرَّ",
+      "ثَمَرٌ",
+      "شَمْسٌ"
+     ]
+    },
+    {
+     "id": "q78_24",
+     "kind": "listen",
+     "promptAr": "رَأَيْنَا الصِّدْقَ طَرِيقَ النَّجَاحِ.",
+     "options": [
+      "Yolda doğru danışan adamı gördük.",
+      "Doğruluğu uğur yolu hesab etdik.",
+      "Doğru yol barədə kitab oxuduq."
+     ],
+     "answer": 1,
+     "focus": [
+      "رَأَى",
+      "صِدْقٌ",
+      "طَرِيقٌ"
+     ]
+    },
+    {
+     "id": "q78_25",
+     "kind": "listen",
+     "promptAr": "عَسَى الْمَطَرُ أَنْ يَنْزِلَ قَبْلَ الْمَسَاءِ.",
+     "options": [
+      "Axşamdan əvvəl yağış kəsdi.",
+      "Yağış axşamdan sonra yağdı.",
+      "Ola bilsin ki, axşamdan əvvəl yağış yağsın."
+     ],
+     "answer": 2,
+     "focus": [
+      "عَسَى",
+      "مَطَرٌ",
+      "نَزَلَ"
+     ]
+    },
+    {
+     "id": "q78_26",
+     "kind": "order",
+     "promptAz": "Elmin nur olduğunu bildim.",
+     "options": [
+      "رَأَيْتُ",
+      "الْعِلْمَ",
+      "نُورًا",
+      "نُورٌ"
+     ],
+     "orderAnswer": "رَأَيْتُ الْعِلْمَ نُورًا",
+     "hint": "Qəlbi رَأَى iki mənsub məful tələb edir: الْعِلْمَ və نُورًا.",
+     "focus": [
+      "رَأَى",
+      "عِلْمٌ",
+      "نُورٌ"
+     ]
+    },
+    {
+     "id": "q78_27",
+     "kind": "order",
+     "promptAz": "Ola bilsin ki, tələbələr dərsdə uğur qazansınlar.",
+     "options": [
+      "عَسَى",
+      "الطُّلَّابُ",
+      "أَنْ",
+      "يَنْجَحُوا",
+      "فِي",
+      "الدَّرْسِ"
+     ],
+     "orderAnswer": "عَسَى الطُّلَّابُ أَنْ يَنْجَحُوا فِي الدَّرْسِ",
+     "hint": "عَسَى + mərfu isim (الطُّلَّابُ) + أَنْ + mənsub muzari (يَنْجَحُوا) + فِي الدَّرْسِ.",
+     "focus": [
+      "عَسَى",
+      "طَالِبٌ",
+      "يَنْجَحُ"
+     ]
+    },
+    {
+     "id": "q78_28",
+     "kind": "match",
+     "pairs": {
+      "اِصْفَرَّ": "saraldı",
+      "عَسَى": "ola bilsin, bəlkə (ümid)",
+      "رَأَى": "gördü / bildi",
+      "وَجْهٌ": "üz, sifət"
+     }
+    },
+    {
+     "id": "q78_29",
+     "kind": "pick",
+     "label": "IX babın məsdərini tapın",
+     "promptAz": "«اِخْضَرَّ» felinin məsdəri (اِفْعِلَالٌ qəlibi) hansıdır?",
+     "options": [
+      "خُضْرَةٌ",
+      "اِخْضِرَارٌ",
+      "تَخْضِيرٌ"
+     ],
+     "answer": 1,
+     "hint": "IX babın qiyasi məsdəri اِفْعِلَالٌ qəlibindədir: اِخْضَرَّ ← اِخْضِرَارٌ.",
+     "focus": [
+      "اِخْضَرَّ"
+     ]
+    },
+    {
+     "id": "q78_30",
+     "kind": "pick",
+     "label": "IX və XI bab arasındakı fərqi seçin",
+     "promptAz": "«Qıpqırmızı oldu» (daha güclü və qalıcı rəng) ifadəsi hansıdır?",
+     "options": [
+      "حَمُرَ",
+      "اِحْمَرَّ",
+      "اِحْمَارَّ"
+     ],
+     "answer": 2,
+     "hint": "XI bab (اِفْعَالَّ) əlavə əliflə rəngin daha güclü və qalıcı olduğunu bildirir: اِحْمَارَّ.",
+     "focus": [
+      "اِحْمَرَّ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q78_31",
+     "kind": "choice",
+     "label": "نَ əvəzliyi ilə şəddənin açılmasını (فَكُّ الْإِدْغَامِ) seçin",
+     "promptAr": "الْأَوْرَاقُ ___ فِي الْخَرِيفِ.",
+     "options": [
+      "اِصْفَرَرْنَ",
+      "اِصْفَرَّنَ",
+      "اِصْفَرْنَ"
+     ],
+     "answer": 0,
+     "hint": "نَ əvəzliyi qoşulduqda IX babda şəddə açılır (فَكُّ الْإِدْغَامِ): اِصْفَرَرْنَ.",
+     "focus": [
+      "اِصْفَرَّ",
+      "وَرَقٌ"
+     ]
+    },
+    {
+     "id": "q78_32",
+     "kind": "choice",
+     "label": "IX babın ismi-failini seçin",
+     "promptAr": "وَجْهُ الْوَلَدِ ___ مِنَ الشَّمْسِ.",
+     "options": [
+      "مُحَمَّرٌ",
+      "مُحْمَرٌّ",
+      "حَامِرٌ"
+     ],
+     "answer": 1,
+     "hint": "IX babın (اِفْعَلَّ) ismi-fail qəlibi مُفْعَلٌّ olur: اِحْمَرَّ ← مُحْمَرٌّ.",
+     "focus": [
+      "اِحْمَرَّ",
+      "وَجْهٌ",
+      "شَمْسٌ"
+     ]
+    },
+    {
+     "id": "q78_33",
+     "kind": "choice",
+     "label": "عَسَى-nın tam fel (تَامَّةٌ) işlənməsini tamamlayın",
+     "promptAr": "عَسَى ___ يَنْزِلَ الْمَطَرُ غَدًا.",
+     "options": [
+      "أَنَّ",
+      "لَنْ",
+      "أَنْ"
+     ],
+     "answer": 2,
+     "hint": "عَسَى birbaşa أَنْ + muzari ilə gəldikdə tam fel sayılır: عَسَى أَنْ يَنْزِلَ.",
+     "focus": [
+      "عَسَى",
+      "أَنْ",
+      "مَطَرٌ"
+     ]
+    },
+    {
+     "id": "q78_34",
+     "kind": "choice",
+     "label": "Qəlbi رَأَى ilə cəm məfulu tamamlayın",
+     "promptAr": "رَأَيْتُ الْمُعَلِّمِينَ ___.",
+     "options": [
+      "مُحْسِنِينَ",
+      "مُحْسِنُونَ",
+      "مُحْسِنًا"
+     ],
+     "answer": 0,
+     "hint": "2-ci məful həm mənsub, həm də الْمُعَلِّمِينَ ilə cəmdə uzlaşmalıdır: مُحْسِنِينَ.",
+     "focus": [
+      "رَأَى",
+      "مُعَلِّمٌ",
+      "مُحْسِنٌ"
+     ]
+    },
+    {
+     "id": "q78_35",
+     "kind": "ending",
+     "promptAr": "عَسَى اللَّهُ أَنْ يَشْفِيَ ___.",
+     "options": [
+      "الْمَرِيضُ",
+      "الْمَرِيضَ",
+      "الْمَرِيضِ"
+     ],
+     "answer": 1,
+     "hint": "الْمَرِيضَ sözü يَشْفِيَ felinin mənsub məfuludur.",
+     "focus": [
+      "عَسَى",
+      "يَشْفِي",
+      "مَرِيضٌ"
+     ]
+    },
+    {
+     "id": "q78_36",
+     "kind": "ending",
+     "promptAr": "رَأَيْتُ الْقُرْآنَ ___ لِلنَّاسِ.",
+     "options": [
+      "نُورٌ",
+      "نُورٍ",
+      "نُورًا"
+     ],
+     "answer": 2,
+     "hint": "رَأَى qəlblə bilmək mənasında 2-ci məfulu mənsub edir: نُورًا.",
+     "focus": [
+      "رَأَى",
+      "قُرْآنٌ",
+      "نُورٌ"
+     ]
+    },
+    {
+     "id": "q78_37",
+     "kind": "ending",
+     "promptAr": "عَسَى الْمُعَلِّمَانِ أَنْ ___ إِلَى الْمَسْجِدِ.",
+     "options": [
+      "يَرْجِعَا",
+      "يَرْجِعَانِ",
+      "يَرْجِعُوا"
+     ],
+     "answer": 0,
+     "hint": "أَنْ ikilik muzaridə (يَرْجِعَانِ) ن hərfini salır: يَرْجِعَا.",
+     "focus": [
+      "عَسَى",
+      "أَنْ",
+      "يَرْجِعُ"
+     ]
+    },
+    {
+     "id": "q78_38",
+     "kind": "listen",
+     "promptAr": "عَسَى رَبُّنَا أَنْ يَرْزُقَنَا عِلْمًا نَافِعًا.",
+     "options": [
+      "Ola bilsin ki, Rəbbimiz bizə faydalı elm ruzi versin.",
+      "Rəbbimiz bizə böyük sərvət verdi.",
+      "Ola bilsin ki, biz yeni elm öyrənək."
+     ],
+     "answer": 0,
+     "focus": [
+      "عَسَى",
+      "رَبٌّ",
+      "يَرْزُقُ"
+     ]
+    },
+    {
+     "id": "q78_39",
+     "kind": "listen",
+     "promptAr": "لَا تَرَى الْعَيْنُ النَّجْمَ فِي النَّهَارِ.",
+     "options": [
+      "Göz gecə ulduzu görür.",
+      "Göz gündüz ulduzu görmür.",
+      "Qəlb gündüz nuru bilmir."
+     ],
+     "answer": 1,
+     "focus": [
+      "رَأَى",
+      "عَيْنٌ",
+      "نَجْمٌ"
+     ]
+    },
+    {
+     "id": "q78_40",
+     "kind": "listen",
+     "promptAr": "اِبْيَضَّتِ الْوُجُوهُ مِنَ الْفَرَحِ وَالْإِيمَانِ.",
+     "options": [
+      "Üzlər kədərdən qaraldı.",
+      "Üzlər günəşdən qızardı.",
+      "Üzlər sevincdən və imandan ağardı."
+     ],
+     "answer": 2,
+     "focus": [
+      "اِبْيَضَّ",
+      "وَجْهٌ"
+     ]
+    },
+    {
+     "id": "q78_41",
+     "kind": "order",
+     "promptAz": "Ola bilsin ki, möminlər rəhmətə çatsınlar.",
+     "options": [
+      "عَسَى",
+      "الْمُؤْمِنُونَ",
+      "أَنْ",
+      "يَنَالُوا",
+      "الرَّحْمَةَ",
+      "يَنَالُونَ"
+     ],
+     "orderAnswer": "عَسَى الْمُؤْمِنُونَ أَنْ يَنَالُوا الرَّحْمَةَ",
+     "hint": "الْمُؤْمِنُونَ mərfu isimdir; أَنْ-dan sonra ن düşərək يَنَالُوا olur.",
+     "focus": [
+      "عَسَى",
+      "مُؤْمِنٌ",
+      "رَحْمَةٌ"
+     ]
+    },
+    {
+     "id": "q78_42",
+     "kind": "order",
+     "promptAz": "Alim səbri salamatlıq yolu hesab edir.",
+     "options": [
+      "يَرَى",
+      "الْعَالِمُ",
+      "الصَّبْرَ",
+      "سَبِيلَ",
+      "السَّلَامَةِ"
+     ],
+     "orderAnswer": "يَرَى الْعَالِمُ الصَّبْرَ سَبِيلَ السَّلَامَةِ",
+     "hint": "يَرَى + fail (الْعَالِمُ) + 1-ci məful (الصَّبْرَ) + 2-ci məful (سَبِيلَ السَّلَامَةِ).",
+     "focus": [
+      "رَأَى",
+      "عَالِمٌ",
+      "سَبِيلٌ",
+      "سَلَامَةٌ"
+     ]
+    },
+    {
+     "id": "q78_43",
+     "kind": "match",
+     "pairs": {
+      "اِحْمَرَّ": "qızardı",
+      "اِخْضَرَّ": "yaşıllaşdı",
+      "رَأَى": "gördü / bildi",
+      "عَسَى": "ola bilsin, bəlkə (ümid)"
+     }
+    },
+    {
+     "id": "q78_44",
+     "kind": "pick",
+     "label": "عَسَى ilə düzgün qurulmuş cümləni seçin",
+     "promptAz": "عَسَى haqqında hansı cümlə doğrudur?",
+     "options": [
+      "عَسَى اللَّهَ أَنْ يَرْحَمَ الْمُؤْمِنِينَ.",
+      "عَسَى اللَّهُ أَنْ يَرْحَمَ الْمُؤْمِنِينَ.",
+      "يَعْسَى اللَّهُ أَنْ يَغْفِرَ لَنَا."
+     ],
+     "answer": 1,
+     "hint": "عَسَى camid feldir (muzarisi yoxdur), ismi mərfu (اللَّهُ), xəbəri isə أَنْ + mənsub muzari olur.",
+     "focus": [
+      "عَسَى",
+      "أَنْ",
+      "يَرْحَمُ"
+     ]
+    },
+    {
+     "id": "q78_45",
+     "kind": "pick",
+     "label": "Şəddəsi açılmış düzgün muzarini tapın",
+     "promptAz": "«اِسْوَدَّ» felinin 3-cü şəxs müənnəs cəm indiki zamanı (هُنَّ) hansıdır?",
+     "options": [
+      "يَسْوَدَّنَ",
+      "يَسْوَدْنَ",
+      "يَسْوَدِدْنَ"
+     ],
+     "answer": 2,
+     "hint": "نَ əvəzliyi qoşulduqda şəddə açılır və qoşalaşan üçüncü kök hərfinin birincisi kəsrəli olur (يَفْعَلِلْنَ): يَسْوَدِدْنَ.",
+     "focus": [
+      "اِسْوَدَّ",
+      "هُنَّ"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "n": 79,
+  "label": "Kitab 4 · Dərs 8",
+  "ar": "بَابُ اسْتَفْعَلَ وَنَوَاصِبُ الْمُضَارِعِ",
+  "az": "اِسْتَفْعَلَ babı (X bab), كَيْ, إِذَنْ və جَعَلَ",
+  "objectives": [
+   "X babın (اِسْتَفْعَلَ – يَسْتَفْعِلُ – اِسْتِفْعَالٌ) əsasən «istəmək/tələb etmək» mənasını və feli sifətlərini öyrənmək",
+   "Muzarini nasb edən كَيْ və إِذَنْ ədatlarını (xüsusən إِذَنْ-in 3 şərtini) düzgün tətbiq etmək",
+   "جَعَلَ felinin üç fərqli mənasını (yaratmaq, çevirmək, başlamaq) və qrammatik tələblərini ayırmaq"
+  ],
+  "structure": "X bab (اِسْتَفْعَلَ – يَسْتَفْعِلُ – اِسْتَفْعِلْ – اِسْتِفْعَالٌ) əsasən «istəmək, tələb etmək» bildirir: اِسْتَغْفَرَ (bağışlanma dilədi), اِسْتَعَانَ (kömək istədi; məsdəri: اِسْتِعَانَةٌ), اِسْتَجَابَ (cavab verdi), اِسْتَقْبَلَ (qarşıladı), اِسْتَكْبَرَ (təkəbbür etdi). İsmi-faili مُسْتَفْعِلٌ (مُسْتَغْفِرٌ), ismi-məfulu مُسْتَفْعَلٌ (مُسْتَقْبَلٌ) olur. Muzarini nasb edənlər أَنْ، لَنْ، كَيْ və إِذَنْ-dir. كَيْ məqsəd bildirir (جِئْتُ لِكَيْ أَتَعَلَّمَ). إِذَنْ 3 şərtlə nasb edir: başda gəlsin, gələcək bildirsin və fasiləsiz olsun (إِذَنْ تَنْجَحَ). جَعَلَ 3 mənadadır: yaratmaq (1 məful), çevirmək (2 məful: جَعَلَ اللَّهُ الْقُرْآنَ نُورًا) və başlamaq (أَنْ-sız muzari: جَعَلَ الطَّالِبُ يَقْرَأُ).",
+  "keyWords": [
+   [
+    "اِسْتَفْعَلَ – يَسْتَفْعِلُ – اِسْتِفْعَالٌ",
+    "X bab qəlibi (istəmək)",
+    "Əcvəf fellərdə məsdər اِسْتِفَالَةٌ (اِسْتِعَانَةٌ)"
+   ],
+   [
+    "مُسْتَفْعِلٌ / مُسْتَفْعَلٌ",
+    "ismi-fail / ismi-məful",
+    "مُسْتَغْفِرٌ (diləyən), مُسْتَقْبَلٌ (qarşılanan)"
+   ],
+   [
+    "كَيْ / لِكَيْ",
+    "üçün, ki (məqsəd)",
+    "Sonrakı muzarini nasb edir (كَيْ أَتَعَلَّمَ)"
+   ],
+   [
+    "إِذَنْ تَنْجَحَ",
+    "elə isə uğur qazanarsan",
+    "Başda + gələcək + fasiləsiz olduqda nasb edir"
+   ],
+   [
+    "جَعَلَ اللَّهُ الْأَرْضَ وَاسِعَةً",
+    "Allah yeri geniş etdi",
+    "Çevirmək/etmək mənası — 2 mənsub məful"
+   ],
+   [
+    "جَعَلَ الطَّالِبُ يَكْتُبُ",
+    "tələbə yazmağa başladı",
+    "Başlanğıc feli — xəbəri أَنْ-sız muzaridir"
+   ]
+  ],
+  "examples": [
+   [
+    "اِسْتَغْفَرَ الْمُؤْمِنُ رَبَّهُ فِي الصَّبَاحِ وَالْمَسَاءِ.",
+    "Mömin səhər və axşam Rəbbindən bağışlanma dilədi."
+   ],
+   [
+    "نَسْتَعِينُ بِاللَّهِ فِي كُلِّ أَمْرٍ.",
+    "Hər işdə Allahdan kömək istəyirik."
+   ],
+   [
+    "اِسْتَجَابَ اللَّهُ لِلْمُؤْمِنِ الصَّادِقِ.",
+    "Allah sadiq möminin duasına cavab verdi."
+   ],
+   [
+    "اِسْتَقْبَلَ الْأَبُ الضَّيْفَ فِي الْبَيْتِ.",
+    "Ata qonağı evdə qarşıladı."
+   ],
+   [
+    "اِسْتَكْبَرَ الظَّالِمُ وَلَمْ يَسْمَعِ الْحَقَّ.",
+    "Zalım təkəbbür etdi və haqqı dinləmədi."
+   ],
+   [
+    "سَافَرَ الطَّالِبُ لِكَيْ يَتَعَلَّمَ اللُّغَةَ الْعَرَبِيَّةَ.",
+    "Tələbə ərəb dilini öyrənmək üçün səfər etdi."
+   ],
+   [
+    "سَأَجْتَهِدُ فِي دَرْسِي. — إِذَنْ تَنْجَحَ!",
+    "Dərsimdə çalışacağam. — Elə isə uğur qazanarsan!"
+   ],
+   [
+    "جَعَلَ اللَّهُ الظُّلُمَاتِ وَالنُّورَ.",
+    "Allah zülmətləri və nuru yaratdı."
+   ],
+   [
+    "جَعَلَ اللَّهُ الْقُرْآنَ هُدًى وَرَحْمَةً.",
+    "Allah Quranı hidayət və rəhmət etdi."
+   ],
+   [
+    "جَعَلَ الطَّالِبُ يَقْرَأُ الدَّرْسَ بِصَوْتٍ عَالٍ.",
+    "Tələbə dərsi uca səslə oxumağa başladı."
+   ]
+  ],
+  "vocab": [
+   [
+    "اِسْتَغْفَرَ",
+    "bağışlanma dilədi"
+   ],
+   [
+    "اِسْتَكْبَرَ",
+    "təkəbbür etdi"
+   ],
+   [
+    "اِسْتَعَانَ",
+    "kömək istədi"
+   ],
+   [
+    "اِسْتَجَابَ",
+    "cavab verdi, qəbul etdi"
+   ],
+   [
+    "اِسْتَقْبَلَ",
+    "qarşıladı, üz tutdu"
+   ],
+   [
+    "كَيْ",
+    "üçün, ki (məqsəd)"
+   ],
+   [
+    "إِذَنْ",
+    "elə isə, onda"
+   ],
+   [
+    "اِسْتِغْفَارٌ",
+    "istiğfar, bağışlanma diləmə"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək",
+   "شَمْسٌ": "günəş",
+   "قَمَرٌ": "ay",
+   "مَاءٌ": "su",
+   "كَبِيرٌ": "böyük",
+   "صَغِيرٌ": "kiçik",
+   "جَدِيدٌ": "yeni",
+   "قَدِيمٌ": "köhnə",
+   "قَرِيبٌ": "yaxın",
+   "فِي": "içində, -da/-də",
+   "عَلَى": "üstündə, üzərində",
+   "مِنْ": "-dan/-dən",
+   "إِلَى": "-a/-ə, tərəf",
+   "أَيْنَ": "harada?",
+   "سَمَاءٌ": "səma, göy",
+   "أَرْضٌ": "yer, torpaq",
+   "سُوقٌ": "bazar",
+   "رَسُولٌ": "elçi, rəsul",
+   "رَبٌّ": "Rəbb, sahib",
+   "اسْمٌ": "ad",
+   "ابْنٌ": "oğul",
+   "مِفْتَاحٌ": "açar",
+   "دِينٌ": "din",
+   "نَصْرٌ": "yardım, zəfər",
+   "تَحْتَ": "altında",
+   "هَذِهِ": "bu (qadın)",
+   "بِنْتٌ": "qız",
+   "أُمٌّ": "ana",
+   "أُخْتٌ": "bacı",
+   "يَدٌ": "əl",
+   "عَيْنٌ": "göz, bulaq",
+   "جَنَّةٌ": "bağça, cənnət",
+   "نَارٌ": "od, alov",
+   "تِلْكَ": "o (qadın, uzaq)",
+   "نَاقَةٌ": "dişi dəvə",
+   "شَجَرَةٌ": "ağac",
+   "مَدِينَةٌ": "şəhər",
+   "قَرْيَةٌ": "kənd, məntəqə",
+   "سَفِينَةٌ": "gəmi",
+   "آيَةٌ": "ayə, əlamət",
+   "سَاعَةٌ": "saat, vaxt",
+   "أَمَامَ": "önündə, qarşısında",
+   "خَلْفَ": "arxasında",
+   "حَدِيثٌ": "söz, xəbər, hədis",
+   "بَلَدٌ": "ölkə, yurd",
+   "مَلِكٌ": "hökmdar, padşah",
+   "مَالٌ": "mal, sərvət",
+   "دُنْيَا": "dünya",
+   "هُدًى": "hidayət, doğru yol",
+   "الَّذِي": "hansı ki, o kəs ki",
+   "عِنْدَ": "yanında, ...-da var",
+   "كَرِيمٌ": "səxavətli, şərəfli",
+   "عَظِيمٌ": "əzəmətli, böyük",
+   "حَكِيمٌ": "hikmətli",
+   "عَالِمٌ": "alim, bilən",
+   "صَالِحٌ": "saleh, yaxşı",
+   "بَعِيدٌ": "uzaq",
+   "أَبٌ": "ata",
+   "أَخٌ": "qardaş",
+   "مَعَ": "ilə, birlikdə",
+   "قَوْمٌ": "qövm, xalq",
+   "قَلْبٌ": "qəlb, ürək",
+   "عِلْمٌ": "elm, bilik",
+   "لُغَةٌ": "dil",
+   "وَاحِدٌ": "bir, tək",
+   "فِيهِ": "onun içində, onda (kişi)",
+   "فِيهَا": "onun içində, onda (qadın)",
+   "مِنْهُ": "ondan",
+   "أُحِبُّ": "sevirəm",
+   "يُحِبُّ": "sevir",
+   "خَيْرٌ": "xeyir, yaxşılıq",
+   "حَقٌّ": "haqq, həqiqət",
+   "سَلَامٌ": "salam, əmin-amanlıq",
+   "أَنْتِ": "sən (qadın)",
+   "الَّتِي": "hansı ki (qadın)",
+   "كَيْفَ": "necə?",
+   "حَالٌ": "hal, vəziyyət",
+   "امْرَأَةٌ": "qadın",
+   "ذَهَبَ": "getdi",
+   "خَرَجَ": "çıxdı",
+   "دَخَلَ": "daxil oldu, girdi",
+   "هَؤُلَاءِ": "bunlar",
+   "أُولَئِكَ": "onlar (uzaq)",
+   "هُمْ": "onlar (kişi)",
+   "هُنَّ": "onlar (qadın)",
+   "مُسْلِمٌ": "müsəlman",
+   "مُؤْمِنٌ": "mömin",
+   "نَبِيٌّ": "peyğəmbər, nəbi",
+   "صَاحِبٌ": "dost, yoldaş",
+   "أَنْتُمْ": "siz (kişi cəm)",
+   "نَحْنُ": "biz",
+   "أَيُّ": "hansı?",
+   "نَاسٌ": "insanlar",
+   "عَبْدٌ": "qul, bəndə",
+   "شَهِيدٌ": "şahid, şəhid",
+   "غَنِيٌّ": "zəngin, varlı",
+   "فَقِيرٌ": "kasıb, fəqir",
+   "أَنْتُنَّ": "siz (qadın cəm)",
+   "قَبْلَ": "əvvəl",
+   "بَعْدَ": "sonra",
+   "صَلَاةٌ": "namaz, dua",
+   "فَجْرٌ": "sübh, fəcr",
+   "لَيْلٌ": "gecə",
+   "نَهَارٌ": "gündüz",
+   "يَوْمٌ": "gün",
+   "قَصْرٌ": "saray, qəsr",
+   "ثَمَرٌ": "meyvə, bəhrə",
+   "طَعَامٌ": "yemək, qida",
+   "لِبَاسٌ": "geyim, libas",
+   "سَبِيلٌ": "yol",
+   "صِرَاطٌ": "doğru yol, sirat",
+   "طَرِيقٌ": "cığır, yol",
+   "كَلِمَةٌ": "kəlmə, söz",
+   "قَيِّمٌ": "doğru, dəyərli",
+   "مَرْفُوعٌ": "uca, hündür",
+   "مُطَهَّرٌ": "pak, təmizlənmiş",
+   "وَاسِعٌ": "geniş",
+   "كَثِيرٌ": "çox",
+   "قَلِيلٌ": "az",
+   "جَمِيلٌ": "gözəl",
+   "سَرِيرٌ": "taxt, çarpayı",
+   "كَمْ": "neçə?",
+   "هَذَانِ": "bu ikisi (kişi)",
+   "هَاتَانِ": "bu ikisi (qadın)",
+   "اثْنَانِ": "iki",
+   "أُذُنٌ": "qulaq",
+   "رِجْلٌ": "ayaq",
+   "شَهْرٌ": "ay (təqvim)",
+   "سَنَةٌ": "il",
+   "ثَلَاثَةٌ": "üç",
+   "أَرْبَعَةٌ": "dörd",
+   "خَمْسَةٌ": "beş",
+   "سِتَّةٌ": "altı",
+   "سَبْعَةٌ": "yeddi",
+   "ثَمَانِيَةٌ": "səkkiz",
+   "تِسْعَةٌ": "doqquz",
+   "عَشَرَةٌ": "on",
+   "ثَلَاثٌ": "üç (qadın isimlə)",
+   "أَرْبَعٌ": "dörd (qadın isimlə)",
+   "خَمْسٌ": "beş (qadın isimlə)",
+   "سِتٌّ": "altı (qadın isimlə)",
+   "سَبْعٌ": "yeddi (qadın isimlə)",
+   "عَشْرٌ": "on (qadın isimlə)",
+   "غُرْفَةٌ": "otaq",
+   "دَرَجَةٌ": "dərəcə, pillə",
+   "كُلُّ": "hər, bütün",
+   "بَعْضُ": "bəzi, bir qismi",
+   "لَوْنٌ": "rəng",
+   "نُورٌ": "nur, işıq",
+   "ظُلْمَةٌ": "qaranlıq",
+   "رَحْمَةٌ": "rəhmət, mərhəmət",
+   "حِكْمَةٌ": "hikmət",
+   "نِعْمَةٌ": "nemət",
+   "أَبْيَضُ": "ağ",
+   "أَسْوَدُ": "qara",
+   "أَخْضَرُ": "yaşıl",
+   "أَحْمَرُ": "qırmızı",
+   "أَصْفَرُ": "sarı",
+   "أَكْبَرُ": "daha böyük, ən böyük",
+   "أَحْسَنُ": "daha gözəl, ən yaxşı",
+   "جَهَنَّمُ": "Cəhənnəm",
+   "إِبْرَاهِيمُ": "İbrahim",
+   "يُوسُفُ": "Yusuf",
+   "مَرْيَمُ": "Məryəm",
+   "مَكَّةُ": "Məkkə",
+   "مِصْرُ": "Misir",
+   "فِرْعَوْنُ": "Firon",
+   "سُلَيْمَانُ": "Süleyman",
+   "إِسْمَاعِيلُ": "İsmail",
+   "إِنَّ": "həqiqətən, şübhəsiz",
+   "لَعَلَّ": "bəlkə, ola bilsin",
+   "لَكِنَّ": "lakin, amma",
+   "كَأَنَّ": "sanki, elə bil",
+   "لَيْتَ": "kaş ki",
+   "غَفُورٌ": "bağışlayan",
+   "عُسْرٌ": "çətinlik",
+   "يُسْرٌ": "asanlıq",
+   "لَيْسَ": "deyil",
+   "لَسْتُ": "deyiləm",
+   "مَرِيضٌ": "xəstə",
+   "صَادِقٌ": "doğru danışan, sadiq",
+   "كَاذِبٌ": "yalançı",
+   "ظَالِمٌ": "zalım",
+   "غَافِلٌ": "qafil, xəbərsiz",
+   "جَاهِلٌ": "cahil, bilməyən",
+   "أَصْغَرُ": "daha kiçik",
+   "أَقْرَبُ": "daha yaxın",
+   "أَكْثَرُ": "daha çox",
+   "أَقَلُّ": "daha az",
+   "أَعْلَى": "daha uca, ən uca",
+   "أَعْلَمُ": "daha yaxşı bilən",
+   "أَعْظَمُ": "daha əzəmətli",
+   "أَحَبُّ": "daha sevimli",
+   "كَتَبَ": "yazdı",
+   "ظَلَمَ": "zülm etdi",
+   "فَتَحَ": "açdı",
+   "أَكَلَ": "yedi",
+   "شَرِبَ": "içdi",
+   "خَلَقَ": "yaratdı",
+   "سَمِعَ": "eşitdi",
+   "رَجَعَ": "qayıtdı",
+   "قَرَأَ": "oxudu",
+   "أَخَذَ": "götürdü, aldı",
+   "جَاءَ": "gəldi",
+   "سَأَلَ": "soruşdu",
+   "ضَرَبَ": "vurdu, misal çəkdi",
+   "نَزَلَ": "endi, nazil oldu",
+   "قُرْآنٌ": "Quran",
+   "رِزْقٌ": "ruzi, nemət",
+   "ظَنَّ": "zənn etdi",
+   "حَسِبَ": "zənn etdi, hesab etdi",
+   "وَجَدَ": "tapdı",
+   "زَعَمَ": "iddia etdi",
+   "جَعَلَ": "etdi, qıldı",
+   "مَسْحُورٌ": "sehrlənmiş",
+   "لُؤْلُؤٌ": "mirvari",
+   "ضَعِيفٌ": "zəif",
+   "كَانَ": "idi, oldu",
+   "كَانَتْ": "idi (qadın)",
+   "كُنْتُ": "idim",
+   "كُنَّا": "idik",
+   "خَبِيرٌ": "xəbərdar, hər şeydən xəbəri olan",
+   "خَائِفٌ": "qorxan",
+   "قَوِيٌّ": "güclü",
+   "فَاسِقٌ": "fasiq, itaətsiz",
+   "نَصَرَ": "kömək etdi, yardım etdi",
+   "صَدَقَ": "doğru dedi",
+   "رَزَقَ": "ruzi verdi",
+   "قَتَلَ": "öldürdü",
+   "شَكَرَ": "şükür etdi",
+   "عَبَدَ": "ibadət etdi, qulluq etdi",
+   "ذَكَرَ": "zikr etdi, xatırladı",
+   "عَمِلَ": "etdi, işlədi",
+   "رَحِمَ": "rəhm etdi",
+   "أَخْرَجَ": "çıxartdı",
+   "أَعْطَى": "verdi",
+   "عَلَّمَ": "öyrətdi",
+   "أَرْسَلَ": "göndərdi",
+   "نَجَّى": "xilas etdi, qurtardı",
+   "أَطْعَمَ": "yedizdirdi",
+   "عَنْ": "dan/dən, haqqında",
+   "يَكْتُبُ": "yazır",
+   "يَقْرَأُ": "oxuyur",
+   "يَسْمَعُ": "eşidir, dinləyir",
+   "يَحْمِلُ": "daşıyır",
+   "يَفْتَحُ": "açır",
+   "يَنْظُرُ": "baxır",
+   "يَأْكُلُ": "yeyir",
+   "يَشْرَبُ": "içir",
+   "سَوْفَ": "tezliklə, -acaq/-əcək (gələcək ədatı)",
+   "يَعْلَمُ": "bilir",
+   "يَرْجِعُ": "qayıdır",
+   "يَعْبُدُ": "ibadət edir",
+   "يَنْصُرُ": "yardım edir",
+   "يَحْكُمُ": "hökm verir, hökm edir",
+   "يَدْخُلُ": "daxil olur, girir",
+   "يَخْرُجُ": "çıxır",
+   "أَنَّ": "ki (bağlayıcı), həqiqətən",
+   "قَالَ": "dedi",
+   "يَشْهَدُ": "şahidlik edir",
+   "يَظُنُّ": "güman edir",
+   "يَخَافُ": "qorxur",
+   "يَعْرِفُ": "tanıyır",
+   "يَفْعَلُ": "edir, yerinə yetirir",
+   "يَذْكُرُ": "xatırlayır, zikr edir",
+   "يَخْلُقُ": "yaradır",
+   "يَرْزُقُ": "ruzi verir",
+   "يَسْجُدُ": "səcdə edir",
+   "يَشْكُرُ": "şükür edir",
+   "يَغْفِرُ": "bağışlayır",
+   "يَسْكُنُ": "yaşayır, sakitləşir",
+   "يَمْلِكُ": "sahibdir, malikdir",
+   "يَعْمَلُ": "iş görür, əməl edir",
+   "اِقْرَأْ": "oxu",
+   "اُكْتُبْ": "yaz",
+   "اِذْهَبْ": "get",
+   "اُنْظُرْ": "bax, diqqətlə nəzər sal",
+   "اُعْبُدْ": "ibadət et",
+   "اِصْبِرْ": "səbr et",
+   "اُسْجُدْ": "səcdə et",
+   "خُذْ": "götür, al",
+   "لَمْ": "-mədi (keçmiş inkarı)",
+   "لَنْ": "heç vaxt, -mayacaq",
+   "قَدْ": "artıq; bəlkə",
+   "تَنْهَرْ": "qovma, azarlama",
+   "تَحْزَنْ": "qüssələnmə, kədərlənmə",
+   "تُشْرِكْ": "şərik qoşma",
+   "تَقْرَبُوا": "yaxınlaşmayın",
+   "تَقْهَرْ": "xor görmə, əzmə",
+   "بَيْضَاءُ": "ağ (qadın cinsi)",
+   "صَفْرَاءُ": "sarı (qadın cinsi)",
+   "بِيضٌ": "ağlar (cəm)",
+   "حُمْرٌ": "qırmızılar (cəm)",
+   "سُودٌ": "qaralar (cəm)",
+   "خُضْرٌ": "yaşıllar (cəm)",
+   "زُرْقٌ": "göy-gözlər, mavilər (cəm)",
+   "عُمْيٌ": "korlar (cəm)",
+   "أَنْ": "ki; -mək (məsdər ədatı)",
+   "يُرِيدُ": "istəyir",
+   "يَسْتَطِيعُ": "bacarır, gücü çatır",
+   "يَنْبَغِي": "yaraşır, lazımdır",
+   "أَخَافُ": "qorxuram",
+   "يُخَفِّفُ": "yüngülləşdirir",
+   "يَتُوبُ": "tövbə edir, tövbəni qəbul edir",
+   "يَهْدِي": "doğru yola yönəldir",
+   "يَعْبُدُوا": "ibadət etsinlər",
+   "تَقُولُوا": "deyəsiniz, deməyin",
+   "تَخَافُوا": "qorxmayın",
+   "تَحْزَنُوا": "kədərlənməyin",
+   "تَشْكُرُوا": "şükür edəsiniz",
+   "يَظْلِمَ": "zülm etmək",
+   "تَتَّقُوا": "təqva sahibi olasınız",
+   "تَقْتُلُوا": "öldürməyin",
+   "تَصْبِرُوا": "səbr edəsiniz",
+   "أَبَدًا": "heç vaxt, əbədi",
+   "غَدًا": "sabah",
+   "تَنَالُوا": "əldə edəsiniz, çatasınız",
+   "نُؤْمِنَ": "iman gətirək",
+   "تَسْتَطِيعَ": "bacarasan",
+   "يَضُرُّوا": "ziyan verə bilsinlər",
+   "يَخْلُقُوا": "yarada bilsinlər",
+   "جَنَّتَانِ": "iki cənnət (bağ)",
+   "عَيْنَيْنِ": "iki göz",
+   "رَجُلَيْنِ": "iki kişi",
+   "وَالِدَيْنِ": "ata-ana, valideynlər",
+   "زَوْجَيْنِ": "iki cüt",
+   "شَهْرَيْنِ": "iki ay",
+   "أُخْتَيْنِ": "iki bacı",
+   "بَحْرَيْنِ": "iki dəniz",
+   "لَمَّا": "hələ … məyib",
+   "يَلِدْ": "doğur (لَمْ يَلِدْ — doğmayıb)",
+   "يَكُنْ": "olur (لَمْ يَكُنْ — olmadı)",
+   "يَجِدْ": "tapır (لَمْ يَجِدْ — tapmadı)",
+   "يَذُوقُوا": "dadırlar (لَمْ يَذُوقُوا — dadmadılar)",
+   "يَدْخُلْ": "daxil olur (لَمْ يَدْخُلْ — girmədi)",
+   "يَعْلَمْ": "bilir (لَمْ يَعْلَمْ — bilmədi)",
+   "يَرْحَمْ": "rəhm edir (لَمْ يَرْحَمْ — rəhm etmədi)",
+   "يَظْلِمُ": "zülm edir",
+   "يَصْبِرُ": "səbr edir",
+   "يَرْحَمُ": "rəhm edir",
+   "يَقْتُلُ": "öldürür",
+   "يَضْرِبُ": "vurur, misal çəkir",
+   "يَبْعَثُ": "dirildir, göndərir",
+   "يَحْزَنُ": "qəmlənir",
+   "يَخْلُدُ": "əbədi qalır",
+   "مُفْلِحٌ": "nicat tapan, uğur qazanan",
+   "صَابِرٌ": "səbirli, səbr edən",
+   "مُحْسِنٌ": "yaxşılıq edən",
+   "كَافِرٌ": "kafir, inkar edən",
+   "خَاسِرٌ": "ziyana uğrayan",
+   "شَاكِرٌ": "şükür edən",
+   "سَاجِدٌ": "səcdə edən",
+   "مُشْرِكٌ": "Allaha ortaq qoşan",
+   "أَحَدَ عَشَرَ": "on bir",
+   "اثْنَا عَشَرَ": "on iki",
+   "تِسْعَةَ عَشَرَ": "on doqquz",
+   "عِشْرُونَ": "iyirmi",
+   "ثَلَاثُونَ": "otuz",
+   "أَرْبَعُونَ": "qırx",
+   "مِائَةٌ": "yüz",
+   "أَلْفٌ": "min",
+   "يَكُونُ": "olur, olacaq",
+   "كُنْ": "ol",
+   "كُنْتُمْ": "idiniz",
+   "مَا زَالَ": "hələ də",
+   "أَصْبَحَ": "oldu, sabaha çıxdı",
+   "يَأْمُرُ": "əmr edir",
+   "تُرَابٌ": "torpaq, toz",
+   "سَعِيدٌ": "xoşbəxt",
+   "أَمَرَ": "əmr etdi",
+   "أَذِنَ": "icazə verdi",
+   "بَدَأَ": "başladı",
+   "وَعَدَ": "vəd etdi",
+   "وَصَلَ": "çatdı, bağladı",
+   "وَضَعَ": "qoydu",
+   "وَرِثَ": "miras aldı",
+   "وَهَبَ": "bağışladı",
+   "يَقُولُ": "deyir",
+   "قُلْتُ": "dedim",
+   "قَامَ": "qalxdı, ayağa durdu",
+   "خَافَ": "qorxdu",
+   "زَادَ": "artırdı, çoxaltdı",
+   "سَارَ": "yeridi, yol getdi",
+   "طَافَ": "dövrə vurdu, tavaf etdi",
+   "مَاتَ": "öldü",
+   "دَعَا": "çağırdı, dua etdi",
+   "رَمَى": "atdı",
+   "نَسِيَ": "unutdu",
+   "مَشَى": "yeridi",
+   "هَدَى": "doğru yola yönəltdi",
+   "بَنَى": "tikdi, qurdu",
+   "رَضِيَ": "razı oldu",
+   "نَجَا": "xilas oldu",
+   "حَجَّ": "həcc etdi",
+   "مَسَّ": "toxundu",
+   "رَدَّ": "qaytardı",
+   "ضَلَّ": "azdı, sapdı",
+   "مَدَّ": "uzatdı, yaydı",
+   "مَرَّ": "keçdi",
+   "صَدَّ": "mane oldu, çevirdi",
+   "حَلَّ": "endi, yerləşdi",
+   "هُمَا": "o ikisi",
+   "أَنْتُمَا": "siz ikiniz",
+   "قَالَا": "o ikisi dedi",
+   "قَالَتَا": "o ikisi (qadın) dedi",
+   "كَانَتَا": "o ikisi (qadın) idi",
+   "اِذْهَبَا": "ikiniz gedin",
+   "يَسْجُدَانِ": "o ikisi səcdə edir",
+   "تَجْرِيَانِ": "o ikisi axır (qadın)",
+   "مُبِينٌ": "açıq-aydın",
+   "أَلِيمٌ": "ağrılı, şiddətli",
+   "عَزِيزٌ": "qüdrətli, əziz",
+   "رَحِيمٌ": "rəhmli",
+   "سَمِيعٌ": "eşidən",
+   "بَصِيرٌ": "görən",
+   "قَدِيرٌ": "gücü hər şeyə çatan",
+   "عَلِيمٌ": "hər şeyi bilən",
+   "فَتًى": "gənc, igid",
+   "قَاضٍ": "qazi, hakim",
+   "دَاعٍ": "çağıran, dəvətçi",
+   "هَادٍ": "yol göstərən",
+   "عَصًا": "əsa",
+   "مُوسَى": "Musa (peyğəmbər)",
+   "عِيسَى": "İsa (peyğəmbər)",
+   "مُصْطَفًى": "seçilmiş",
+   "لَدَى": "yanında, qatında",
+   "هَيْهَاتَ": "nə uzaqdır! heç vaxt",
+   "آمِينَ": "qəbul et! (amin)",
+   "أُفٍّ": "uf! (bezginlik)",
+   "شَتَّانَ": "nə böyük fərq var!",
+   "فَاكِهَةٌ": "meyvə",
+   "قِنْدِيلٌ": "çıraq, fənər",
+   "أَحَدٌ": "bir kəs, kimsə",
+   "كُتِبَ": "yazıldı, fərz edildi",
+   "خُلِقَ": "yaradıldı",
+   "غُلِبَ": "məğlub edildi",
+   "سُئِلَ": "soruşuldu",
+   "إِمَّا": "ya, ya da",
+   "عَرَبِيٌّ": "ərəb, ərəbcə",
+   "تَمْرٌ": "xurma (cins)",
+   "دَرْسٌ": "dərs",
+   "خَالِقٌ": "yaradan",
+   "عَابِدٌ": "ibadət edən",
+   "حَافِظٌ": "qoruyan, mühafizə edən",
+   "نَاصِرٌ": "yardım edən",
+   "كَاتِبٌ": "yazan, katib",
+   "قَائِمٌ": "ayaq üstə duran",
+   "صَائِمٌ": "oruc tutan",
+   "بَشَرٌ": "bəşər, insan",
+   "مَكْتُوبٌ": "yazılmış",
+   "مَفْتُوحٌ": "açılmış, açıq",
+   "مَعْلُومٌ": "məlum, bilinən",
+   "مَحْمُودٌ": "təriflənmiş",
+   "مَنْصُورٌ": "yardım edilmiş, qalib",
+   "مَسْرُورٌ": "sevincli, şad",
+   "مَمْنُوعٌ": "qadağan edilmiş",
+   "مَحْرُومٌ": "məhrum edilmiş",
+   "مَطْلَعٌ": "doğma vaxtı/yeri",
+   "مَقَامٌ": "məqam, durulan yer",
+   "مَشْرِقٌ": "şərq, günçıxan",
+   "مَغْرِبٌ": "qərb, günbatan",
+   "مَجْلِسٌ": "məclis, oturulan yer",
+   "مَوْعِدٌ": "vəd vaxtı/yeri, görüş",
+   "مَدْخَلٌ": "giriş, daxil olma yeri",
+   "مَخْرَجٌ": "çıxış, qurtuluş yolu",
+   "مِيزَانٌ": "tərəzi, ölçü",
+   "مِصْبَاحٌ": "çıraq, lampa",
+   "مِكْيَالٌ": "ölçü qabı, çəki",
+   "مِرْصَادٌ": "gözətçi yeri, pusqu",
+   "مِنْشَارٌ": "mişar",
+   "مِسْطَرَةٌ": "xətkeş",
+   "مِكْنَسَةٌ": "süpürgə",
+   "مِرْآةٌ": "güzgü",
+   "الَّذِينَ": "o kəslər ki (kişi cəm)",
+   "اللَّاتِي": "o qadınlar ki (cəm)",
+   "اللَّذَانِ": "o iki kəs ki (kişi)",
+   "اللَّتَانِ": "o iki qadın ki",
+   "أَيُّهَا": "ey (kişi nida)",
+   "أَيَّتُهَا": "ey (qadın nida)",
+   "نَفْسٌ": "nəfs, can, öz",
+   "مُتَّقٍ": "müttəqi, Allahdan qorxan",
+   "كِلَا": "hər ikisi (kişi)",
+   "كِلْتَا": "hər ikisi (qadın)",
+   "أَتَى": "gəldi",
+   "يَأْتِي": "gəlir",
+   "اِئْتِ": "gəl! (əmr)",
+   "عَذَابٌ": "əzab",
+   "مُعَلِّمٌ": "müəllim",
+   "طَالِبٌ": "tələbə",
+   "شَرَعَ": "başladı (başlanğıc feli)",
+   "طَفِقَ": "başladı (dərhal)",
+   "جُمْلَةٌ": "cümlə",
+   "فِعْلٌ": "fel, iş",
+   "حَرْفٌ": "hərf, ədat",
+   "وَرَقٌ": "yarpaq, vərəq",
+   "خَلْقٌ": "yaradılış, məxluq",
+   "سِرَاجٌ": "çıraq, işıq",
+   "ضَيْفٌ": "qonaq",
+   "حَدِيقَةٌ": "bağça, park",
+   "حَقِيبَةٌ": "çanta",
+   "مُبْتَدَأٌ": "mübtəda",
+   "خَبَرٌ": "xəbər",
+   "نَخْلٌ": "xurma ağacı",
+   "أَمْرٌ": "iş, əmr",
+   "شَجَاعَةٌ": "igidlik, cəsarət",
+   "صَبَاحًا": "səhər vaxtı",
+   "مَسَاءً": "axşam vaxtı",
+   "أَمْسِ": "dünən",
+   "الْآنَ": "indi",
+   "حَيْثُ": "harada ki",
+   "فَوْقَ": "üstündə, yuxarısında",
+   "بَيْنَ": "arasında",
+   "لَوْ": "əgər (kaş, olsaydı)",
+   "فَلْيَعْمَلْ": "qoy əməl etsin",
+   "تَخَفْ": "qorxma (məczum)",
+   "يَنْجَحُ": "uğur qazanır",
+   "نَجَحَ": "uğur qazandı",
+   "اِجْتَهِدْ": "çalış! səy göstər!",
+   "رَأْسٌ": "baş",
+   "أَلَمٌ": "ağrı, acı",
+   "سَلَامَةٌ": "salamatlıq, təhlükəsizlik",
+   "إِذَا": "…anda, …dığı zaman",
+   "فَرَغَ": "bitirdi, boşaldı",
+   "مَرِضَ": "xəstələndi",
+   "شَفَى": "şəfa verdi",
+   "يَشْفِي": "şəfa verir",
+   "شِفَاءٌ": "şəfa, sağalma",
+   "صَبَاحٌ": "səhər",
+   "مَطَرٌ": "yağış",
+   "إِنْ": "əgər (şərt)",
+   "مَتَى": "nə vaxt, nə zaman",
+   "أَيْنَمَا": "harada olursa",
+   "حَتَّى": "-ə qədər, hətta",
+   "شَرٌّ": "şər, pislik",
+   "مِثْقَالٌ": "ağırlıq, çəki",
+   "ذَرَّةٌ": "zərrə",
+   "كُتَيِّبٌ": "kitabça (təsğir)",
+   "سَبَّحَ": "təsbih etdi, pak saydı",
+   "نَزَّلَ": "endirdi (hissə-hissə)",
+   "كَذَّبَ": "yalanladı",
+   "بَشَّرَ": "müjdələdi",
+   "كَلَّمَ": "danışdı (biri ilə)",
+   "تَعْلِيمٌ": "təlim, öyrətmə",
+   "تَسْبِيحٌ": "təsbih",
+   "حَمْدٌ": "həmd, tərif",
+   "أَنْزَلَ": "endirdi (nazil etdi)",
+   "أَسْلَمَ": "təslim oldu, müsəlman oldu",
+   "أَكْرَمَ": "hörmət etdi, ikram etdi",
+   "أَحْيَا": "diriltdi",
+   "أَمَاتَ": "öldürdü",
+   "أَوْشَكَ": "az qaldı ki",
+   "إِسْلَامٌ": "İslam, təslimiyyət",
+   "إِحْسَانٌ": "yaxşılıq, ehsan",
+   "لَقَدْ": "həqiqətən, and olsun ki",
+   "أَمْسَى": "axşamladı, oldu",
+   "إِيَّاكَ": "sən çəkin! / yalnız sənə",
+   "كَذِبٌ": "yalan",
+   "كَسَلٌ": "tənbəllik",
+   "صِدْقٌ": "doğruluq, sədaqət",
+   "جَلَسَ": "oturdu",
+   "إِنْسَانٌ": "insan",
+   "جَاهَدَ": "çalışdı, cihad etdi",
+   "قَاتَلَ": "vuruşdu, döyüşdü",
+   "سَافَرَ": "səfər etdi",
+   "نَادَى": "səslədi, nida etdi",
+   "بَارَكَ": "bərəkət verdi",
+   "سَابَقَ": "yarışdı",
+   "عَالَمُونَ": "aləmlər",
+   "أَهْلُونَ": "ailələr, əhillər",
+   "تَعَلَّمَ": "öyrəndi",
+   "تَكَلَّمَ": "danışdı",
+   "تَذَكَّرَ": "xatırladı, ibrət aldı",
+   "تَفَكَّرَ": "düşündü, təfəkkür etdi",
+   "تَوَكَّلَ": "təvəkkül etdi, güvəndi",
+   "تَقَبَّلَ": "qəbul etdi",
+   "تَنَزَّلَ": "endi, nazil oldu",
+   "وَكِيلٌ": "vəkil, etibarlı himayədar",
+   "تَعَاوَنَ": "bir-birinə yardım etdi",
+   "تَسَاءَلَ": "bir-birindən soruşdu",
+   "تَقَابَلَ": "görüşdü, üz-üzə gəldi",
+   "تَنَازَعَ": "mübahisə etdi, çəkişdi",
+   "رَيْبٌ": "şübhə, şəkk",
+   "إِلَهٌ": "ilah, məbud",
+   "نِصْفٌ": "yarı",
+   "تَعَاوُنٌ": "əməkdaşlıq, yardımlaşma",
+   "اِنْشَقَّ": "yarıldı, şaqqalandı",
+   "اِنْطَلَقَ": "yola düşdü, getdi",
+   "اِنْقَلَبَ": "döndü, çevrildi",
+   "اِنْكَسَرَ": "sındı, qırıldı",
+   "اِنْفَتَحَ": "açıldı (öz-özünə)",
+   "لَوْلَا": "olmasaydı",
+   "أَبَوَانِ": "valideynlər (ata-ana)",
+   "ظِلٌّ": "kölgə",
+   "اِقْتَرَبَ": "yaxınlaşdı",
+   "اِجْتَمَعَ": "toplaşdı, yığışdı",
+   "اِسْتَمَعَ": "diqqətlə dinlədi",
+   "اِهْتَدَى": "hidayət tapdı",
+   "اِتَّقَى": "təqvalı oldu, çəkindi",
+   "غَفَّارٌ": "çox bağışlayan",
+   "رَزَّاقٌ": "bol ruzi verən",
+   "شَكُورٌ": "çox şükr edən / qarşılıq verən",
+   "اِبْيَضَّ": "ağardı",
+   "اِسْوَدَّ": "qaraldı",
+   "اِحْمَرَّ": "qızardı",
+   "اِصْفَرَّ": "saraldı",
+   "اِخْضَرَّ": "yaşıllaşdı",
+   "عَسَى": "ola bilsin, bəlkə (ümid)",
+   "رَأَى": "gördü / bildi",
+   "وَجْهٌ": "üz, sifət",
+   "اِسْتَغْفَرَ": "bağışlanma dilədi",
+   "اِسْتَكْبَرَ": "təkəbbür etdi",
+   "اِسْتَعَانَ": "kömək istədi",
+   "اِسْتَجَابَ": "cavab verdi, qəbul etdi",
+   "اِسْتَقْبَلَ": "qarşıladı, üz tutdu",
+   "كَيْ": "üçün, ki (məqsəd)",
+   "إِذَنْ": "elə isə, onda",
+   "اِسْتِغْفَارٌ": "istiğfar, bağışlanma diləmə"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q79_01",
+     "kind": "choice",
+     "label": "X babda «bağışlanma dilədi» felini seçin",
+     "promptAr": "___ الْمُسْلِمُ رَبَّهُ.",
+     "options": [
+      "اِسْتَغْفَرَ",
+      "غَفَرَ",
+      "غَفُورٌ"
+     ],
+     "answer": 0,
+     "hint": "غَفَرَ «bağışladı», X bab اِسْتَغْفَرَ isə «bağışlanma dilədi» deməkdir.",
+     "focus": [
+      "اِسْتَغْفَرَ",
+      "مُسْلِمٌ",
+      "رَبٌّ"
+     ]
+    },
+    {
+     "id": "q79_02",
+     "kind": "choice",
+     "label": "Məqsəd bildirən nasb ədatını seçin",
+     "promptAr": "جِئْتُ ___ أَتَعَلَّمَ اللُّغَةَ الْعَرَبِيَّةَ.",
+     "options": [
+      "لَمْ",
+      "كَيْ",
+      "مِنْ"
+     ],
+     "answer": 1,
+     "hint": "«Öyrənmək üçün» məqsəd mənasını كَيْ ədatı verir və muzarini nasb edir.",
+     "focus": [
+      "كَيْ",
+      "تَعَلَّمَ",
+      "لُغَةٌ"
+     ]
+    },
+    {
+     "id": "q79_03",
+     "kind": "choice",
+     "label": "«kömək istədi» felinin muzarisini seçin",
+     "promptAr": "نَحْنُ ___ بِاللَّهِ.",
+     "options": [
+      "نَسْتَعِنُ",
+      "نَسْتَعَانُ",
+      "نَسْتَعِينُ"
+     ],
+     "answer": 2,
+     "hint": "اِسْتَعَانَ əcvəf felinin muzarisi يَسْتَعِينُ (bizim üçün: نَسْتَعِينُ) olur.",
+     "focus": [
+      "اِسْتَعَانَ",
+      "نَحْنُ"
+     ]
+    },
+    {
+     "id": "q79_04",
+     "kind": "choice",
+     "label": "Başlanğıc feli جَعَلَ üçün uyğun xəbəri seçin",
+     "promptAr": "جَعَلَ الْمَطَرُ ___.",
+     "options": [
+      "يَنْزِلُ",
+      "أَنْ يَنْزِلَ",
+      "نَزَلَ"
+     ],
+     "answer": 0,
+     "hint": "Başlanğıc feli olan جَعَلَ xəbər kimi أَنْ-sız mərfu muzari tələb edir.",
+     "focus": [
+      "جَعَلَ",
+      "مَطَرٌ",
+      "نَزَلَ"
+     ]
+    },
+    {
+     "id": "q79_05",
+     "kind": "ending",
+     "promptAr": "ذَهَبَ إِلَى الْمَسْجِدِ كَيْ ___ الْقُرْآنَ.",
+     "options": [
+      "يَقْرَأُ",
+      "يَقْرَأَ",
+      "يَقْرَأْ"
+     ],
+     "answer": 1,
+     "hint": "كَيْ muzarini fəthə ilə mənsub edir: يَقْرَأَ.",
+     "focus": [
+      "كَيْ",
+      "يَقْرَأُ",
+      "ـَ"
+     ]
+    },
+    {
+     "id": "q79_06",
+     "kind": "ending",
+     "promptAr": "سَأَزُورُكَ غَدًا. — إِذَنْ ___!",
+     "options": [
+      "أُكْرِمُكَ",
+      "أُكْرِمْكَ",
+      "أُكْرِمَكَ"
+     ],
+     "answer": 2,
+     "hint": "إِذَنْ 3 şərti ödədiyi üçün (başda, gələcək, fasiləsiz) muzarini nasb edir: أُكْرِمَكَ.",
+     "focus": [
+      "إِذَنْ",
+      "أَكْرَمَ",
+      "ـَ"
+     ]
+    },
+    {
+     "id": "q79_07",
+     "kind": "ending",
+     "promptAr": "اِسْتَقْبَلَ الرَّجُلُ ___.",
+     "options": [
+      "الضَّيْفَ",
+      "الضَّيْفُ",
+      "الضَّيْفِ"
+     ],
+     "answer": 0,
+     "hint": "اِسْتَقْبَلَ təsirli feldir; الضَّيْفَ onun mənsub məfuludur.",
+     "focus": [
+      "اِسْتَقْبَلَ",
+      "ضَيْفٌ",
+      "ـَ"
+     ]
+    },
+    {
+     "id": "q79_08",
+     "kind": "listen",
+     "promptAr": "اِسْتَجَابَ اللَّهُ لِلْمُؤْمِنِينَ.",
+     "options": [
+      "Allah möminlərə cavab verdi.",
+      "Möminlər təkəbbür etdilər.",
+      "Möminlər qonaqları qarşıladılar."
+     ],
+     "answer": 0,
+     "focus": [
+      "اِسْتَجَابَ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q79_09",
+     "kind": "listen",
+     "promptAr": "جَعَلَ الطَّالِبُ يَكْتُبُ الدَّرْسَ.",
+     "options": [
+      "Tələbə dərsi bitirdi.",
+      "Tələbə dərsi yazmağa başladı.",
+      "Tələbə dərsi oxumaq istədi."
+     ],
+     "answer": 1,
+     "focus": [
+      "جَعَلَ",
+      "طَالِبٌ",
+      "يَكْتُبُ"
+     ]
+    },
+    {
+     "id": "q79_10",
+     "kind": "listen",
+     "promptAr": "الِاسْتِغْفَارُ سَبِيلُ الرَّحْمَةِ.",
+     "options": [
+      "Təkəbbür mərhəmət yoludur.",
+      "Səfər rəhmət yoludur.",
+      "İstiğfar rəhmət yoludur."
+     ],
+     "answer": 2,
+     "focus": [
+      "اِسْتِغْفَارٌ",
+      "سَبِيلٌ",
+      "رَحْمَةٌ"
+     ]
+    },
+    {
+     "id": "q79_11",
+     "kind": "order",
+     "promptAz": "Qonağı qarşıladım.",
+     "options": [
+      "اِسْتَقْبَلْتُ",
+      "الضَّيْفَ",
+      "الضَّيْفُ"
+     ],
+     "orderAnswer": "اِسْتَقْبَلْتُ الضَّيْفَ",
+     "hint": "Fel (اِسْتَقْبَلْتُ) + mənsub məful (الضَّيْفَ).",
+     "focus": [
+      "اِسْتَقْبَلَ",
+      "ضَيْفٌ"
+     ]
+    },
+    {
+     "id": "q79_12",
+     "kind": "order",
+     "promptAz": "Öyrənmək üçün gəldim.",
+     "options": [
+      "جِئْتُ",
+      "كَيْ",
+      "أَتَعَلَّمَ",
+      "أَتَعَلَّمُ"
+     ],
+     "orderAnswer": "جِئْتُ كَيْ أَتَعَلَّمَ",
+     "hint": "كَيْ ədatından sonra mənsub muzari (أَتَعَلَّمَ) gəlir.",
+     "focus": [
+      "جَاءَ",
+      "كَيْ",
+      "تَعَلَّمَ"
+     ]
+    },
+    {
+     "id": "q79_13",
+     "kind": "match",
+     "pairs": {
+      "اِسْتَغْفَرَ": "bağışlanma dilədi",
+      "اِسْتَكْبَرَ": "təkəbbür etdi",
+      "اِسْتَعَانَ": "kömək istədi",
+      "اِسْتَجَابَ": "cavab verdi, qəbul etdi"
+     }
+    },
+    {
+     "id": "q79_14",
+     "kind": "pick",
+     "label": "X babın əmr formasını seçin",
+     "promptAz": "«اِسْتَغْفَرَ» felinin əmr forması (اِسْتَفْعِلْ) hansıdır?",
+     "options": [
+      "اِسْتَغْفَرْ",
+      "اِسْتَغْفِرْ",
+      "اِغْفِرْ"
+     ],
+     "answer": 1,
+     "hint": "X babda əmr اِسْتَفْعِلْ qəlibindədir: اِسْتَغْفِرْ (bağışlanma dilə!).",
+     "focus": [
+      "اِسْتَغْفَرَ"
+     ]
+    },
+    {
+     "id": "q79_15",
+     "kind": "pick",
+     "label": "X babın ismi-failini tapın",
+     "promptAz": "«Bağışlanma diləyən» (اِسْمُ الْفَاعِلِ) hansıdır?",
+     "options": [
+      "مُسْتَغْفَرٌ",
+      "اِسْتِغْفَارٌ",
+      "مُسْتَغْفِرٌ"
+     ],
+     "answer": 2,
+     "hint": "X babın ismi-faili sondan əvvəlki hərfi kəsrəli olan مُسْتَفْعِلٌ qəlibidir: مُسْتَغْفِرٌ.",
+     "focus": [
+      "اِسْتَغْفَرَ",
+      "اِسْتِغْفَارٌ"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "q79_16",
+     "kind": "choice",
+     "label": "Əcvəf X babın əmr formasını seçin",
+     "promptAr": "___ بِاللَّهِ يَا أَخِي!",
+     "options": [
+      "اِسْتَعِنْ",
+      "اِسْتَعِينْ",
+      "اِسْتَعَانْ"
+     ],
+     "answer": 0,
+     "hint": "İki sükun yanaşı düşməsin deyə ي hərfi düşür: يَسْتَعِينُ ← اِسْتَعِنْ.",
+     "focus": [
+      "اِسْتَعَانَ",
+      "أَخٌ",
+      "يَا"
+     ]
+    },
+    {
+     "id": "q79_17",
+     "kind": "choice",
+     "label": "كَيْ ilə beş felin (الْأَفْعَالُ الْخَمْسَةُ) nasbını seçin",
+     "promptAr": "اِجْتَهِدُوا لِكَيْ ___ فِي حَيَاتِكُمْ.",
+     "options": [
+      "تَنْجَحُونَ",
+      "تَنْجَحُوا",
+      "تَنْجَحَ"
+     ],
+     "answer": 1,
+     "hint": "لِكَيْ cəm muzaridə son ن hərfini salır: تَنْجَحُوا.",
+     "focus": [
+      "كَيْ",
+      "اِجْتَهِدْ",
+      "يَنْجَحُ"
+     ]
+    },
+    {
+     "id": "q79_18",
+     "kind": "choice",
+     "label": "X babın ismi-məfulunu seçin",
+     "promptAr": "الضَّيْفُ ___ بِفَرَحٍ فِي بَيْتِنَا.",
+     "options": [
+      "مُسْتَقْبِلٌ",
+      "اِسْتِقْبَالٌ",
+      "مُسْتَقْبَلٌ"
+     ],
+     "answer": 2,
+     "hint": "«Qarşılanan» ismi-məfulu sondan əvvəlki hərfi fəthəli olan مُسْتَفْعَلٌ qəlibidir: مُسْتَقْبَلٌ.",
+     "focus": [
+      "اِسْتَقْبَلَ",
+      "ضَيْفٌ"
+     ]
+    },
+    {
+     "id": "q79_19",
+     "kind": "choice",
+     "label": "2 məfullu جَعَلَ (çevirmək/etmək) cümləsini tamamlayın",
+     "promptAr": "جَعَلَ اللَّهُ الْأَرْضَ ___.",
+     "options": [
+      "وَاسِعَةً",
+      "وَاسِعَةٌ",
+      "وَاسِعَةٍ"
+     ],
+     "answer": 0,
+     "hint": "«Etmək/çevirmək» mənasında جَعَلَ 2-ci məfulu da mənsub edir: وَاسِعَةً.",
+     "focus": [
+      "جَعَلَ",
+      "أَرْضٌ",
+      "وَاسِعٌ"
+     ]
+    },
+    {
+     "id": "q79_20",
+     "kind": "ending",
+     "promptAr": "اِقْرَؤُوا الْقُرْآنَ كَيْ ___.",
+     "options": [
+      "تَهْتَدُونَ",
+      "تَهْتَدُوا",
+      "تَهْتَدِي"
+     ],
+     "answer": 1,
+     "hint": "كَيْ beş feldə ن-i salmaqla nasb edir: تَهْتَدُوا.",
+     "focus": [
+      "كَيْ",
+      "اِهْتَدَى",
+      "قُرْآنٌ"
+     ]
+    },
+    {
+     "id": "q79_21",
+     "kind": "ending",
+     "promptAr": "سَأَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ. — إِذَنْ ___ الْقُرْآنَ جَيِّدًا!",
+     "options": [
+      "تَفْهَمُ",
+      "تَفْهَمْ",
+      "تَفْهَمَ"
+     ],
+     "answer": 2,
+     "hint": "إِذَنْ cavabın başında, gələcək mənada və fasiləsiz gəldiyi üçün muzari mənsub olur: تَفْهَمَ.",
+     "focus": [
+      "إِذَنْ",
+      "تَعَلَّمَ",
+      "قُرْآنٌ"
+     ]
+    },
+    {
+     "id": "q79_22",
+     "kind": "ending",
+     "promptAr": "جَعَلَ الْمُعَلِّمُ ___ الدَّرْسَ.",
+     "options": [
+      "يَقْرَأُ",
+      "يَقْرَأَ",
+      "يَقْرَأْ"
+     ],
+     "answer": 0,
+     "hint": "Başlanğıc feli جَعَلَ xəbəri olan muzarini mərfu (أَنْ-sız) saxlayır: يَقْرَأُ.",
+     "focus": [
+      "جَعَلَ",
+      "مُعَلِّمٌ",
+      "يَقْرَأُ"
+     ]
+    },
+    {
+     "id": "q79_23",
+     "kind": "listen",
+     "promptAr": "جِئْنَا إِلَى الْمَسْجِدِ كَيْ نَسْتَمِعَ لِلْقُرْآنِ.",
+     "options": [
+      "Quranı dinləmək üçün məscidə gəldik.",
+      "Məsciddən çıxıb Quranı oxuduq.",
+      "Quranı öyrətmək üçün məscidə getdik."
+     ],
+     "answer": 0,
+     "focus": [
+      "كَيْ",
+      "اِسْتَمَعَ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q79_24",
+     "kind": "listen",
+     "promptAr": "لَا تَسْتَكْبِرْ وَاسْتَغْفِرْ رَبَّكَ كَثِيرًا.",
+     "options": [
+      "Qorxma və Rəbbinə şükür et.",
+      "Təkəbbür etmə və Rəbbindən çox bağışlanma dilə.",
+      "Tələsmə və qonağını hörmətlə qarşıla."
+     ],
+     "answer": 1,
+     "focus": [
+      "اِسْتَكْبَرَ",
+      "اِسْتَغْفَرَ",
+      "كَثِيرٌ"
+     ]
+    },
+    {
+     "id": "q79_25",
+     "kind": "listen",
+     "promptAr": "جَعَلَ اللَّهُ اللَّيْلَ وَالنَّهَارَ آيَتَيْنِ.",
+     "options": [
+      "Allah gecəni gündüzdən uzun etdi.",
+      "Gecə və gündüz ard-arda gəlməyə başladı.",
+      "Allah gecəni və gündüzü iki ayə (əlamət) etdi."
+     ],
+     "answer": 2,
+     "focus": [
+      "جَعَلَ",
+      "لَيْلٌ",
+      "نَهَارٌ",
+      "آيَةٌ"
+     ]
+    },
+    {
+     "id": "q79_26",
+     "kind": "order",
+     "promptAz": "Tələbə uğur qazanmaq üçün çalışdı.",
+     "options": [
+      "اِجْتَهَدَ",
+      "الطَّالِبُ",
+      "كَيْ",
+      "يَنْجَحَ",
+      "يَنْجَحُ"
+     ],
+     "orderAnswer": "اِجْتَهَدَ الطَّالِبُ كَيْ يَنْجَحَ",
+     "hint": "كَيْ-dən sonra muzari fəthə ilə (يَنْجَحَ) gəlir.",
+     "focus": [
+      "طَالِبٌ",
+      "كَيْ",
+      "يَنْجَحُ"
+     ]
+    },
+    {
+     "id": "q79_27",
+     "kind": "order",
+     "promptAz": "Allah Quranı nur etdi.",
+     "options": [
+      "جَعَلَ",
+      "اللَّهُ",
+      "الْقُرْآنَ",
+      "نُورًا",
+      "نُورٌ"
+     ],
+     "orderAnswer": "جَعَلَ اللَّهُ الْقُرْآنَ نُورًا",
+     "hint": "«Etmək/çevirmək» mənasında جَعَلَ 2 mənsub məful alır: الْقُرْآنَ və نُورًا.",
+     "focus": [
+      "جَعَلَ",
+      "قُرْآنٌ",
+      "نُورٌ"
+     ]
+    },
+    {
+     "id": "q79_28",
+     "kind": "match",
+     "pairs": {
+      "اِسْتَقْبَلَ": "qarşıladı, üz tutdu",
+      "كَيْ": "üçün, ki (məqsəd)",
+      "إِذَنْ": "elə isə, onda",
+      "اِسْتِغْفَارٌ": "istiğfar, bağışlanma diləmə"
+     }
+    },
+    {
+     "id": "q79_29",
+     "kind": "pick",
+     "label": "Əcvəf X babın məsdərini tapın",
+     "promptAz": "«اِسْتَجَابَ» felinin məsdəri hansıdır?",
+     "options": [
+      "اِسْتِجْوَابٌ",
+      "اِسْتِجَابَةٌ",
+      "إِجَابَةٌ"
+     ],
+     "answer": 1,
+     "hint": "Əcvəf X bab fellərinin məsdəri sonuna ة artırılaraq düzəlir: اِسْتَجَابَ ← اِسْتِجَابَةٌ.",
+     "focus": [
+      "اِسْتَجَابَ"
+     ]
+    },
+    {
+     "id": "q79_30",
+     "kind": "pick",
+     "label": "جَعَلَ felinin «yaratmaq» mənasını tapın",
+     "promptAz": "Hansı cümlədə جَعَلَ «yaratmaq» (1 məful) mənasındadır?",
+     "options": [
+      "جَعَلَ الْوَلَدُ يَقْرَأُ.",
+      "جَعَلَ اللَّهُ الْعِلْمَ نُورًا.",
+      "جَعَلَ اللَّهُ الظُّلُمَاتِ وَالنُّورَ."
+     ],
+     "answer": 2,
+     "hint": "«Allah zülmətləri və nuru yaratdı» — tək məfullu (الظُّلُمَاتِ və ona bağlanan النُّورَ) خَلَقَ mənasıdır.",
+     "focus": [
+      "جَعَلَ",
+      "ظُلْمَةٌ",
+      "نُورٌ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q79_31",
+     "kind": "choice",
+     "label": "إِذَنْ-in şərti pozulduqda muzarinin halını seçin",
+     "promptAr": "أَنَا إِذَنْ ___ فِي عَمَلِكَ.",
+     "options": [
+      "أُسَاعِدُكَ",
+      "أُسَاعِدَكَ",
+      "أُسَاعِدْكَ"
+     ],
+     "answer": 0,
+     "hint": "إِذَنْ cavabın başında deyil (ondan əvvəl أَنَا gəlib); şərt pozulduğu üçün muzari mərfu qalır: أُسَاعِدُكَ.",
+     "focus": [
+      "إِذَنْ",
+      "أَنَا",
+      "ـُ"
+     ]
+    },
+    {
+     "id": "q79_32",
+     "kind": "choice",
+     "label": "إِذَنْ ilə fel arasında fasilə olduqda düzgün formanı seçin",
+     "promptAr": "إِذَنْ أَنْتَ ___ بِسُرْعَةٍ.",
+     "options": [
+      "تَنْجَحَ",
+      "تَنْجَحُ",
+      "تَنْجَحْ"
+     ],
+     "answer": 1,
+     "hint": "إِذَنْ ilə fel arasına أَنْتَ girdiyi üçün nasb əməli düşür və fel mərfu olur: تَنْجَحُ.",
+     "focus": [
+      "إِذَنْ",
+      "أَنْتَ",
+      "يَنْجَحُ"
+     ]
+    },
+    {
+     "id": "q79_33",
+     "kind": "choice",
+     "label": "İnkarlı لِكَيْلَا quruluşunu tamamlayın",
+     "promptAr": "تَعَاوَنُوا عَلَى الْخَيْرِ لِكَيْلَا ___.",
+     "options": [
+      "تَتَنَازَعُونَ",
+      "تَتَنَازَعُ",
+      "تَتَنَازَعُوا"
+     ],
+     "answer": 2,
+     "hint": "لِكَيْلَا (لِكَيْ + لَا) beş feldə ن-i salaraq nasb edir: تَتَنَازَعُوا.",
+     "focus": [
+      "كَيْ",
+      "تَعَاوَنَ",
+      "تَنَازَعَ"
+     ]
+    },
+    {
+     "id": "q79_34",
+     "kind": "choice",
+     "label": "Əcvəf X babın ismi-failini seçin",
+     "promptAr": "الْمُؤْمِنُ ___ بِاللَّهِ فِي كُلِّ حَالٍ.",
+     "options": [
+      "مُسْتَعِينٌ",
+      "مُسْتَعَانٌ",
+      "مُسْتَعِنٌ"
+     ],
+     "answer": 0,
+     "hint": "«Kömək istəyən» ismi-faili مُسْتَعِينٌ, «kömək istənilən» ismi-məfulu isə مُسْتَعَانٌ olur.",
+     "focus": [
+      "اِسْتَعَانَ",
+      "مُؤْمِنٌ",
+      "حَالٌ"
+     ]
+    },
+    {
+     "id": "q79_35",
+     "kind": "ending",
+     "promptAr": "وَاللَّهُ الْمُسْتَعَانُ، وَالْمُؤْمِنُ ___ بِهِ.",
+     "options": [
+      "مُسْتَعَانٌ",
+      "مُسْتَعِينٌ",
+      "اِسْتِعَانَةٌ"
+     ],
+     "answer": 1,
+     "hint": "الْمُسْتَعَانُ «kömək istənilən» (ismi-məful), مُسْتَعِينٌ isə «kömək istəyən» (ismi-fail) deməkdir.",
+     "focus": [
+      "اِسْتَعَانَ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q79_36",
+     "kind": "ending",
+     "promptAr": "سَنَجْتَهِدُ فِي الدَّرْسِ. — إِذَنْ ___ النَّجَاحَ!",
+     "options": [
+      "تَنَالُونَ",
+      "تَنَالُ",
+      "تَنَالُوا"
+     ],
+     "answer": 2,
+     "hint": "إِذَنْ 3 şərti ödədikdə beş feldə ن hərfini salaraq nasb edir: تَنَالُوا.",
+     "focus": [
+      "إِذَنْ",
+      "تَنَالُوا",
+      "دَرْسٌ"
+     ]
+    },
+    {
+     "id": "q79_37",
+     "kind": "ending",
+     "promptAr": "اِسْتَغْفِرُوا رَبَّكُمْ كَيْ ___.",
+     "options": [
+      "يَرْحَمَكُمْ",
+      "يَرْحَمُكُمْ",
+      "يَرْحَمْكُمْ"
+     ],
+     "answer": 0,
+     "hint": "كَيْ muzarini fəthə ilə mənsub edir: يَرْحَمَ (və əvəzliklə: يَرْحَمَكُمْ).",
+     "focus": [
+      "اِسْتَغْفَرَ",
+      "كَيْ",
+      "يَرْحَمُ"
+     ]
+    },
+    {
+     "id": "q79_38",
+     "kind": "listen",
+     "promptAr": "قَالَ الضَّيْفُ: سَأَزُورُكَ غَدًا. فَقُلْتُ: إِذَنْ أَسْتَقْبِلَكَ بِالْحَفَاوَةِ.",
+     "options": [
+      "Qonaq «Sabah səni ziyarət edəcəyəm» dedi. Mən də «Elə isə səni hörmətlə qarşılayaram» dedim.",
+      "Qonaq dünən gəldi və mən onu qarşıladım.",
+      "Qonaq «Sabah səfərə çıxacağam» dedi və getdi."
+     ],
+     "answer": 0,
+     "focus": [
+      "إِذَنْ",
+      "اِسْتَقْبَلَ",
+      "ضَيْفٌ",
+      "غَدًا"
+     ]
+    },
+    {
+     "id": "q79_39",
+     "kind": "listen",
+     "promptAr": "اِسْتَعَنْتُ بِاللَّهِ ثُمَّ جَعَلْتُ أَكْتُبُ الْكِتَابَ.",
+     "options": [
+      "Kitabı bitirdim və Allaha şükür etdim.",
+      "Allahdan kömək istədim, sonra kitabı yazmağa başladım.",
+      "Allahdan bağışlanma dilədim və kitabı oxudum."
+     ],
+     "answer": 1,
+     "focus": [
+      "اِسْتَعَانَ",
+      "جَعَلَ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q79_40",
+     "kind": "listen",
+     "promptAr": "نَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ لِكَيْ نَتَفَكَّرَ فِي الْقُرْآنِ.",
+     "options": [
+      "Ərəb dilini təkəbbür etmək üçün öyrənirik.",
+      "Ərəb dilini səfərə çıxmaq üçün öyrəndik.",
+      "Quran üzərində təfəkkür etmək üçün ərəb dilini öyrənirik."
+     ],
+     "answer": 2,
+     "focus": [
+      "تَعَلَّمَ",
+      "كَيْ",
+      "تَفَكَّرَ",
+      "قُرْآنٌ"
+     ]
+    },
+    {
+     "id": "q79_41",
+     "kind": "order",
+     "promptAz": "Mömin Rəbbindən bağışlanma diləməyə başladı.",
+     "options": [
+      "جَعَلَ",
+      "الْمُؤْمِنُ",
+      "يَسْتَغْفِرُ",
+      "رَبَّهُ",
+      "أَنْ"
+     ],
+     "orderAnswer": "جَعَلَ الْمُؤْمِنُ يَسْتَغْفِرُ رَبَّهُ",
+     "hint": "Başlanğıc feli جَعَلَ ilə أَنْ işlənmir! جَعَلَ + fail + mərfu muzari + məful.",
+     "focus": [
+      "جَعَلَ",
+      "مُؤْمِنٌ",
+      "اِسْتَغْفَرَ"
+     ]
+    },
+    {
+     "id": "q79_42",
+     "kind": "order",
+     "promptAz": "Kədərlənməyəsiniz deyə səbir edin.",
+     "options": [
+      "اِصْبِرُوا",
+      "كَيْ",
+      "لَا",
+      "تَحْزَنُوا",
+      "تَحْزَنُونَ"
+     ],
+     "orderAnswer": "اِصْبِرُوا كَيْ لَا تَحْزَنُوا",
+     "hint": "كَيْ لَا birləşməsi beş feldə ن-i salır: تَحْزَنُوا.",
+     "focus": [
+      "كَيْ",
+      "لَا",
+      "تَحْزَنُوا"
+     ]
+    },
+    {
+     "id": "q79_43",
+     "kind": "match",
+     "pairs": {
+      "اِسْتَغْفَرَ": "bağışlanma dilədi",
+      "اِسْتِغْفَارٌ": "istiğfar, bağışlanma diləmə",
+      "كَيْ": "üçün, ki (məqsəd)",
+      "جَعَلَ": "etdi, yaratdı, başladı"
+     }
+    },
+    {
+     "id": "q79_44",
+     "kind": "pick",
+     "label": "إِذَنْ-in nasb etdiyi düzgün cümləni seçin",
+     "promptAz": "«سَأَكْتُبُ الْوَاجِبَ.» cümləsinə إِذَنْ ilə nasb edən düzgün cavab hansıdır?",
+     "options": [
+      "أَنَا إِذَنْ أُكْرِمَكَ.",
+      "إِذَنْ أُكْرِمَكَ!",
+      "إِذَنْ أَنْتَ تَنْجَحَ!"
+     ],
+     "answer": 1,
+     "hint": "إِذَنْ yalnız cavabın başında, fasiləsiz və gələcək mənada olduqda nasb edir: إِذَنْ أُكْرِمَكَ.",
+     "focus": [
+      "إِذَنْ",
+      "أَكْرَمَ"
+     ]
+    },
+    {
+     "id": "q79_45",
+     "kind": "pick",
+     "label": "X babda «istəmək/tələb etmək» mənasını fərqləndirin",
+     "promptAz": "Hansı X bab feli «istəmək» yox, «özünü elə saymaq» (təkəbbür etmək) bildirir?",
+     "options": [
+      "اِسْتَغْفَرَ",
+      "اِسْتَعَانَ",
+      "اِسْتَكْبَرَ"
+     ],
+     "answer": 2,
+     "hint": "اِسْتَغْفَرَ (bağışlanma istədi) və اِسْتَعَانَ (kömək istədi) tələb bildirir; اِسْتَكْبَرَ isə «özünü böyük saydı» deməkdir.",
+     "focus": [
+      "اِسْتَكْبَرَ",
+      "اِسْتَغْفَرَ",
+      "اِسْتَعَانَ"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "n": 80,
+  "label": "Kitab 4 · Dərs 9",
+  "ar": "الْفِعْلُ الرُّبَاعِيُّ وَالنِّدَاءُ",
+  "az": "Dördköklü (rubai) fellər, ayırıcı əvəzlik və nida",
+  "objectives": [
+   "Dördköklü rubai mücərrəd (فَعْلَلَ), mənhut (بَسْمَلَ) və rubai məzid (تَفَعْلَلَ، اِفْعَلَلَّ) fellərini tanımaq",
+   "Ayırıcı əvəzlik (ضَمِيرُ الْفَصْلِ) və مَا məsdəriyyə-zərfiyyə (مَا دُمْتُ حَيًّا) quruluşlarını anlamaq",
+   "Nida ədatlarını (يَا، أَيَا، أَ) və münadanın 5 halının irabını (məbni və mənsub) dəqiq tətbiq etmək"
+  ],
+  "structure": "Rubai mücərrəd (4 köklü) qəlibi فَعْلَلَ – يُفَعْلِلُ – فَعْلَلَةٌ-dir: تَرْجَمَ (tərcümə etdi), زَلْزَلَ (sarsıtdı), وَسْوَسَ (vəsvəsə verdi), بَعْثَرَ (dağıtdı); mənhut fellər də buradadır: بَسْمَلَ («Bismillah» dedi), حَمْدَلَ («Əlhəmdülillah» dedi). Rubai məzid تَفَعْلَلَ (تَدَحْرَجَ) və اِفْعَلَلَّ (اِطْمَأَنَّ – يَطْمَئِنُّ – arxayınlaşdı) olur. ضَمِيرُ الْفَصْلِ xəbəri sifətdən ayırır və vurğu verir: أُولَئِكَ هُمُ الْمُفْلِحُونَ. مَا məsdəriyyə-zərfiyyə «müddətcə» bildirir: مَا دُمْتُ حَيًّا. Nida ədatları يَا، أَيَا، أَ-dir. Münada 2 halda məbni (tənvinsiz: tək ad يَا زَيْدُ, məqsudə يَا رَجُلُ), 3 halda mənsub olur (müzaf يَا عَبْدَ اللَّهِ, şəbih يَا حَافِظًا لِلْقُرْآنِ, qeyri-məqsudə يَا رَجُلًا).",
+  "keyWords": [
+   [
+    "فَعْلَلَ – يُفَعْلِلُ – فَعْلَلَةٌ",
+    "rubai mücərrəd qəlibi",
+    "تَرْجَمَ، زَلْزَلَ، وَسْوَسَ، بَعْثَرَ، بَسْمَلَ"
+   ],
+   [
+    "تَفَعْلَلَ / اِفْعَلَلَّ",
+    "rubai məzid qəlibləri",
+    "تَدَحْرَجَ (+1 hərf), اِطْمَأَنَّ – يَطْمَئِنُّ (+2 hərf)"
+   ],
+   [
+    "أُولَئِكَ هُمُ الْمُفْلِحُونَ",
+    "nicat tapanlar məhz onlardır",
+    "هُمُ — ضَمِيرُ الْفَصْلِ (irabda yeri yoxdur)"
+   ],
+   [
+    "مَا دُمْتُ حَيًّا",
+    "diri olduğum müddətcə",
+    "مَا məsdəriyyə-zərfiyyə + دَامَ + mənsub xəbər"
+   ],
+   [
+    "يَا زَيْدُ! / يَا طَالِبُ!",
+    "ey Zeyd! / ey (konkret) tələbə!",
+    "Məbni münada (damma üzərində, tənvinsiz)"
+   ],
+   [
+    "يَا عَبْدَ اللَّهِ! / يَا طَالِبًا!",
+    "ey Abdullah! / ey (hər hansı) tələbə!",
+    "Mənsub münada (müzaf, şəbih, qeyri-məqsudə)"
+   ]
+  ],
+  "examples": [
+   [
+    "تَرْجَمَ الْمُعَلِّمُ الْكِتَابَ إِلَى اللُّغَةِ الْعَرَبِيَّةِ.",
+    "Müəllim kitabı ərəb dilinə tərcümə etdi."
+   ],
+   [
+    "بَسْمَلَ الطَّالِبُ قَبْلَ أَنْ يَقْرَأَ الدَّرْسَ.",
+    "Tələbə dərsi oxumazdan əvvəl «Bismillah» dedi."
+   ],
+   [
+    "يَطْمَئِنُّ قَلْبُ الْمُؤْمِنِ بِذِكْرِ اللَّهِ.",
+    "Möminin qəlbi Allahı zikr etməklə arxayınlaşır."
+   ],
+   [
+    "تَدَحْرَجَ الْحَجَرُ مِنْ فَوْقِ الْجَبَلِ.",
+    "Daş dağın üstündən diyirləndi."
+   ],
+   [
+    "إِنَّ اللَّهَ هُوَ السَّمِيعُ الْعَلِيمُ.",
+    "Həqiqətən Allah — məhz O, Eşidəndir, Biləndir."
+   ],
+   [
+    "أَشْكُرُ رَبِّي مَا دُمْتُ حَيًّا.",
+    "Diri olduğum müddətcə Rəbbimə şükür edirəm."
+   ],
+   [
+    "يَا زَيْدُ، اِقْرَأِ الْكِتَابَ بِتَفَكُّرٍ!",
+    "Ey Zeyd, kitabı düşünərək oxu!"
+   ],
+   [
+    "يَا طَالِبُ، اِجْتَهِدْ فِي دَرْسِكَ!",
+    "Ey (konkret) tələbə, dərsində çalış!"
+   ],
+   [
+    "يَا عَبْدَ اللَّهِ، اِسْتَغْفِرْ رَبَّكَ كُلَّ يَوْمٍ!",
+    "Ey Abdullah, hər gün Rəbbindən bağışlanma dilə!"
+   ],
+   [
+    "يَا حَافِظًا لِلْقُرْآنِ، بَارَكَ اللَّهُ فِيكَ!",
+    "Ey Quranı əzbərləyən (hafiz), Allah səni bərəkətli etsin!"
+   ]
+  ],
+  "vocab": [
+   [
+    "تَرْجَمَ",
+    "tərcümə etdi"
+   ],
+   [
+    "زَلْزَلَ",
+    "sarsıtdı, lərzəyə saldı"
+   ],
+   [
+    "وَسْوَسَ",
+    "vəsvəsə verdi"
+   ],
+   [
+    "بَعْثَرَ",
+    "dağıtdı, alt-üst etdi"
+   ],
+   [
+    "اِطْمَأَنَّ",
+    "arxayınlaşdı, rahatlıq tapdı"
+   ],
+   [
+    "بَسْمَلَ",
+    "«Bismillah» dedi"
+   ],
+   [
+    "صَدْرٌ",
+    "sinə, köks"
+   ],
+   [
+    "قَبْرٌ",
+    "qəbir"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək",
+   "شَمْسٌ": "günəş",
+   "قَمَرٌ": "ay",
+   "مَاءٌ": "su",
+   "كَبِيرٌ": "böyük",
+   "صَغِيرٌ": "kiçik",
+   "جَدِيدٌ": "yeni",
+   "قَدِيمٌ": "köhnə",
+   "قَرِيبٌ": "yaxın",
+   "فِي": "içində, -da/-də",
+   "عَلَى": "üstündə, üzərində",
+   "مِنْ": "-dan/-dən",
+   "إِلَى": "-a/-ə, tərəf",
+   "أَيْنَ": "harada?",
+   "سَمَاءٌ": "səma, göy",
+   "أَرْضٌ": "yer, torpaq",
+   "سُوقٌ": "bazar",
+   "رَسُولٌ": "elçi, rəsul",
+   "رَبٌّ": "Rəbb, sahib",
+   "اسْمٌ": "ad",
+   "ابْنٌ": "oğul",
+   "مِفْتَاحٌ": "açar",
+   "دِينٌ": "din",
+   "نَصْرٌ": "yardım, zəfər",
+   "تَحْتَ": "altında",
+   "هَذِهِ": "bu (qadın)",
+   "بِنْتٌ": "qız",
+   "أُمٌّ": "ana",
+   "أُخْتٌ": "bacı",
+   "يَدٌ": "əl",
+   "عَيْنٌ": "göz, bulaq",
+   "جَنَّةٌ": "bağça, cənnət",
+   "نَارٌ": "od, alov",
+   "تِلْكَ": "o (qadın, uzaq)",
+   "نَاقَةٌ": "dişi dəvə",
+   "شَجَرَةٌ": "ağac",
+   "مَدِينَةٌ": "şəhər",
+   "قَرْيَةٌ": "kənd, məntəqə",
+   "سَفِينَةٌ": "gəmi",
+   "آيَةٌ": "ayə, əlamət",
+   "سَاعَةٌ": "saat, vaxt",
+   "أَمَامَ": "önündə, qarşısında",
+   "خَلْفَ": "arxasında",
+   "حَدِيثٌ": "söz, xəbər, hədis",
+   "بَلَدٌ": "ölkə, yurd",
+   "مَلِكٌ": "hökmdar, padşah",
+   "مَالٌ": "mal, sərvət",
+   "دُنْيَا": "dünya",
+   "هُدًى": "hidayət, doğru yol",
+   "الَّذِي": "hansı ki, o kəs ki",
+   "عِنْدَ": "yanında, ...-da var",
+   "كَرِيمٌ": "səxavətli, şərəfli",
+   "عَظِيمٌ": "əzəmətli, böyük",
+   "حَكِيمٌ": "hikmətli",
+   "عَالِمٌ": "alim, bilən",
+   "صَالِحٌ": "saleh, yaxşı",
+   "بَعِيدٌ": "uzaq",
+   "أَبٌ": "ata",
+   "أَخٌ": "qardaş",
+   "مَعَ": "ilə, birlikdə",
+   "قَوْمٌ": "qövm, xalq",
+   "قَلْبٌ": "qəlb, ürək",
+   "عِلْمٌ": "elm, bilik",
+   "لُغَةٌ": "dil",
+   "وَاحِدٌ": "bir, tək",
+   "فِيهِ": "onun içində, onda (kişi)",
+   "فِيهَا": "onun içində, onda (qadın)",
+   "مِنْهُ": "ondan",
+   "أُحِبُّ": "sevirəm",
+   "يُحِبُّ": "sevir",
+   "خَيْرٌ": "xeyir, yaxşılıq",
+   "حَقٌّ": "haqq, həqiqət",
+   "سَلَامٌ": "salam, əmin-amanlıq",
+   "أَنْتِ": "sən (qadın)",
+   "الَّتِي": "hansı ki (qadın)",
+   "كَيْفَ": "necə?",
+   "حَالٌ": "hal, vəziyyət",
+   "امْرَأَةٌ": "qadın",
+   "ذَهَبَ": "getdi",
+   "خَرَجَ": "çıxdı",
+   "دَخَلَ": "daxil oldu, girdi",
+   "هَؤُلَاءِ": "bunlar",
+   "أُولَئِكَ": "onlar (uzaq)",
+   "هُمْ": "onlar (kişi)",
+   "هُنَّ": "onlar (qadın)",
+   "مُسْلِمٌ": "müsəlman",
+   "مُؤْمِنٌ": "mömin",
+   "نَبِيٌّ": "peyğəmbər, nəbi",
+   "صَاحِبٌ": "dost, yoldaş",
+   "أَنْتُمْ": "siz (kişi cəm)",
+   "نَحْنُ": "biz",
+   "أَيُّ": "hansı?",
+   "نَاسٌ": "insanlar",
+   "عَبْدٌ": "qul, bəndə",
+   "شَهِيدٌ": "şahid, şəhid",
+   "غَنِيٌّ": "zəngin, varlı",
+   "فَقِيرٌ": "kasıb, fəqir",
+   "أَنْتُنَّ": "siz (qadın cəm)",
+   "قَبْلَ": "əvvəl",
+   "بَعْدَ": "sonra",
+   "صَلَاةٌ": "namaz, dua",
+   "فَجْرٌ": "sübh, fəcr",
+   "لَيْلٌ": "gecə",
+   "نَهَارٌ": "gündüz",
+   "يَوْمٌ": "gün",
+   "قَصْرٌ": "saray, qəsr",
+   "ثَمَرٌ": "meyvə, bəhrə",
+   "طَعَامٌ": "yemək, qida",
+   "لِبَاسٌ": "geyim, libas",
+   "سَبِيلٌ": "yol",
+   "صِرَاطٌ": "doğru yol, sirat",
+   "طَرِيقٌ": "cığır, yol",
+   "كَلِمَةٌ": "kəlmə, söz",
+   "قَيِّمٌ": "doğru, dəyərli",
+   "مَرْفُوعٌ": "uca, hündür",
+   "مُطَهَّرٌ": "pak, təmizlənmiş",
+   "وَاسِعٌ": "geniş",
+   "كَثِيرٌ": "çox",
+   "قَلِيلٌ": "az",
+   "جَمِيلٌ": "gözəl",
+   "سَرِيرٌ": "taxt, çarpayı",
+   "كَمْ": "neçə?",
+   "هَذَانِ": "bu ikisi (kişi)",
+   "هَاتَانِ": "bu ikisi (qadın)",
+   "اثْنَانِ": "iki",
+   "أُذُنٌ": "qulaq",
+   "رِجْلٌ": "ayaq",
+   "شَهْرٌ": "ay (təqvim)",
+   "سَنَةٌ": "il",
+   "ثَلَاثَةٌ": "üç",
+   "أَرْبَعَةٌ": "dörd",
+   "خَمْسَةٌ": "beş",
+   "سِتَّةٌ": "altı",
+   "سَبْعَةٌ": "yeddi",
+   "ثَمَانِيَةٌ": "səkkiz",
+   "تِسْعَةٌ": "doqquz",
+   "عَشَرَةٌ": "on",
+   "ثَلَاثٌ": "üç (qadın isimlə)",
+   "أَرْبَعٌ": "dörd (qadın isimlə)",
+   "خَمْسٌ": "beş (qadın isimlə)",
+   "سِتٌّ": "altı (qadın isimlə)",
+   "سَبْعٌ": "yeddi (qadın isimlə)",
+   "عَشْرٌ": "on (qadın isimlə)",
+   "غُرْفَةٌ": "otaq",
+   "دَرَجَةٌ": "dərəcə, pillə",
+   "كُلُّ": "hər, bütün",
+   "بَعْضُ": "bəzi, bir qismi",
+   "لَوْنٌ": "rəng",
+   "نُورٌ": "nur, işıq",
+   "ظُلْمَةٌ": "qaranlıq",
+   "رَحْمَةٌ": "rəhmət, mərhəmət",
+   "حِكْمَةٌ": "hikmət",
+   "نِعْمَةٌ": "nemət",
+   "أَبْيَضُ": "ağ",
+   "أَسْوَدُ": "qara",
+   "أَخْضَرُ": "yaşıl",
+   "أَحْمَرُ": "qırmızı",
+   "أَصْفَرُ": "sarı",
+   "أَكْبَرُ": "daha böyük, ən böyük",
+   "أَحْسَنُ": "daha gözəl, ən yaxşı",
+   "جَهَنَّمُ": "Cəhənnəm",
+   "إِبْرَاهِيمُ": "İbrahim",
+   "يُوسُفُ": "Yusuf",
+   "مَرْيَمُ": "Məryəm",
+   "مَكَّةُ": "Məkkə",
+   "مِصْرُ": "Misir",
+   "فِرْعَوْنُ": "Firon",
+   "سُلَيْمَانُ": "Süleyman",
+   "إِسْمَاعِيلُ": "İsmail",
+   "إِنَّ": "həqiqətən, şübhəsiz",
+   "لَعَلَّ": "bəlkə, ola bilsin",
+   "لَكِنَّ": "lakin, amma",
+   "كَأَنَّ": "sanki, elə bil",
+   "لَيْتَ": "kaş ki",
+   "غَفُورٌ": "bağışlayan",
+   "عُسْرٌ": "çətinlik",
+   "يُسْرٌ": "asanlıq",
+   "لَيْسَ": "deyil",
+   "لَسْتُ": "deyiləm",
+   "مَرِيضٌ": "xəstə",
+   "صَادِقٌ": "doğru danışan, sadiq",
+   "كَاذِبٌ": "yalançı",
+   "ظَالِمٌ": "zalım",
+   "غَافِلٌ": "qafil, xəbərsiz",
+   "جَاهِلٌ": "cahil, bilməyən",
+   "أَصْغَرُ": "daha kiçik",
+   "أَقْرَبُ": "daha yaxın",
+   "أَكْثَرُ": "daha çox",
+   "أَقَلُّ": "daha az",
+   "أَعْلَى": "daha uca, ən uca",
+   "أَعْلَمُ": "daha yaxşı bilən",
+   "أَعْظَمُ": "daha əzəmətli",
+   "أَحَبُّ": "daha sevimli",
+   "كَتَبَ": "yazdı",
+   "ظَلَمَ": "zülm etdi",
+   "فَتَحَ": "açdı",
+   "أَكَلَ": "yedi",
+   "شَرِبَ": "içdi",
+   "خَلَقَ": "yaratdı",
+   "سَمِعَ": "eşitdi",
+   "رَجَعَ": "qayıtdı",
+   "قَرَأَ": "oxudu",
+   "أَخَذَ": "götürdü, aldı",
+   "جَاءَ": "gəldi",
+   "سَأَلَ": "soruşdu",
+   "ضَرَبَ": "vurdu, misal çəkdi",
+   "نَزَلَ": "endi, nazil oldu",
+   "قُرْآنٌ": "Quran",
+   "رِزْقٌ": "ruzi, nemət",
+   "ظَنَّ": "zənn etdi",
+   "حَسِبَ": "zənn etdi, hesab etdi",
+   "وَجَدَ": "tapdı",
+   "زَعَمَ": "iddia etdi",
+   "جَعَلَ": "etdi, qıldı",
+   "مَسْحُورٌ": "sehrlənmiş",
+   "لُؤْلُؤٌ": "mirvari",
+   "ضَعِيفٌ": "zəif",
+   "كَانَ": "idi, oldu",
+   "كَانَتْ": "idi (qadın)",
+   "كُنْتُ": "idim",
+   "كُنَّا": "idik",
+   "خَبِيرٌ": "xəbərdar, hər şeydən xəbəri olan",
+   "خَائِفٌ": "qorxan",
+   "قَوِيٌّ": "güclü",
+   "فَاسِقٌ": "fasiq, itaətsiz",
+   "نَصَرَ": "kömək etdi, yardım etdi",
+   "صَدَقَ": "doğru dedi",
+   "رَزَقَ": "ruzi verdi",
+   "قَتَلَ": "öldürdü",
+   "شَكَرَ": "şükür etdi",
+   "عَبَدَ": "ibadət etdi, qulluq etdi",
+   "ذَكَرَ": "zikr etdi, xatırladı",
+   "عَمِلَ": "etdi, işlədi",
+   "رَحِمَ": "rəhm etdi",
+   "أَخْرَجَ": "çıxartdı",
+   "أَعْطَى": "verdi",
+   "عَلَّمَ": "öyrətdi",
+   "أَرْسَلَ": "göndərdi",
+   "نَجَّى": "xilas etdi, qurtardı",
+   "أَطْعَمَ": "yedizdirdi",
+   "عَنْ": "dan/dən, haqqında",
+   "يَكْتُبُ": "yazır",
+   "يَقْرَأُ": "oxuyur",
+   "يَسْمَعُ": "eşidir, dinləyir",
+   "يَحْمِلُ": "daşıyır",
+   "يَفْتَحُ": "açır",
+   "يَنْظُرُ": "baxır",
+   "يَأْكُلُ": "yeyir",
+   "يَشْرَبُ": "içir",
+   "سَوْفَ": "tezliklə, -acaq/-əcək (gələcək ədatı)",
+   "يَعْلَمُ": "bilir",
+   "يَرْجِعُ": "qayıdır",
+   "يَعْبُدُ": "ibadət edir",
+   "يَنْصُرُ": "yardım edir",
+   "يَحْكُمُ": "hökm verir, hökm edir",
+   "يَدْخُلُ": "daxil olur, girir",
+   "يَخْرُجُ": "çıxır",
+   "أَنَّ": "ki (bağlayıcı), həqiqətən",
+   "قَالَ": "dedi",
+   "يَشْهَدُ": "şahidlik edir",
+   "يَظُنُّ": "güman edir",
+   "يَخَافُ": "qorxur",
+   "يَعْرِفُ": "tanıyır",
+   "يَفْعَلُ": "edir, yerinə yetirir",
+   "يَذْكُرُ": "xatırlayır, zikr edir",
+   "يَخْلُقُ": "yaradır",
+   "يَرْزُقُ": "ruzi verir",
+   "يَسْجُدُ": "səcdə edir",
+   "يَشْكُرُ": "şükür edir",
+   "يَغْفِرُ": "bağışlayır",
+   "يَسْكُنُ": "yaşayır, sakitləşir",
+   "يَمْلِكُ": "sahibdir, malikdir",
+   "يَعْمَلُ": "iş görür, əməl edir",
+   "اِقْرَأْ": "oxu",
+   "اُكْتُبْ": "yaz",
+   "اِذْهَبْ": "get",
+   "اُنْظُرْ": "bax, diqqətlə nəzər sal",
+   "اُعْبُدْ": "ibadət et",
+   "اِصْبِرْ": "səbr et",
+   "اُسْجُدْ": "səcdə et",
+   "خُذْ": "götür, al",
+   "لَمْ": "-mədi (keçmiş inkarı)",
+   "لَنْ": "heç vaxt, -mayacaq",
+   "قَدْ": "artıq; bəlkə",
+   "تَنْهَرْ": "qovma, azarlama",
+   "تَحْزَنْ": "qüssələnmə, kədərlənmə",
+   "تُشْرِكْ": "şərik qoşma",
+   "تَقْرَبُوا": "yaxınlaşmayın",
+   "تَقْهَرْ": "xor görmə, əzmə",
+   "بَيْضَاءُ": "ağ (qadın cinsi)",
+   "صَفْرَاءُ": "sarı (qadın cinsi)",
+   "بِيضٌ": "ağlar (cəm)",
+   "حُمْرٌ": "qırmızılar (cəm)",
+   "سُودٌ": "qaralar (cəm)",
+   "خُضْرٌ": "yaşıllar (cəm)",
+   "زُرْقٌ": "göy-gözlər, mavilər (cəm)",
+   "عُمْيٌ": "korlar (cəm)",
+   "أَنْ": "ki; -mək (məsdər ədatı)",
+   "يُرِيدُ": "istəyir",
+   "يَسْتَطِيعُ": "bacarır, gücü çatır",
+   "يَنْبَغِي": "yaraşır, lazımdır",
+   "أَخَافُ": "qorxuram",
+   "يُخَفِّفُ": "yüngülləşdirir",
+   "يَتُوبُ": "tövbə edir, tövbəni qəbul edir",
+   "يَهْدِي": "doğru yola yönəldir",
+   "يَعْبُدُوا": "ibadət etsinlər",
+   "تَقُولُوا": "deyəsiniz, deməyin",
+   "تَخَافُوا": "qorxmayın",
+   "تَحْزَنُوا": "kədərlənməyin",
+   "تَشْكُرُوا": "şükür edəsiniz",
+   "يَظْلِمَ": "zülm etmək",
+   "تَتَّقُوا": "təqva sahibi olasınız",
+   "تَقْتُلُوا": "öldürməyin",
+   "تَصْبِرُوا": "səbr edəsiniz",
+   "أَبَدًا": "heç vaxt, əbədi",
+   "غَدًا": "sabah",
+   "تَنَالُوا": "əldə edəsiniz, çatasınız",
+   "نُؤْمِنَ": "iman gətirək",
+   "تَسْتَطِيعَ": "bacarasan",
+   "يَضُرُّوا": "ziyan verə bilsinlər",
+   "يَخْلُقُوا": "yarada bilsinlər",
+   "جَنَّتَانِ": "iki cənnət (bağ)",
+   "عَيْنَيْنِ": "iki göz",
+   "رَجُلَيْنِ": "iki kişi",
+   "وَالِدَيْنِ": "ata-ana, valideynlər",
+   "زَوْجَيْنِ": "iki cüt",
+   "شَهْرَيْنِ": "iki ay",
+   "أُخْتَيْنِ": "iki bacı",
+   "بَحْرَيْنِ": "iki dəniz",
+   "لَمَّا": "hələ … məyib",
+   "يَلِدْ": "doğur (لَمْ يَلِدْ — doğmayıb)",
+   "يَكُنْ": "olur (لَمْ يَكُنْ — olmadı)",
+   "يَجِدْ": "tapır (لَمْ يَجِدْ — tapmadı)",
+   "يَذُوقُوا": "dadırlar (لَمْ يَذُوقُوا — dadmadılar)",
+   "يَدْخُلْ": "daxil olur (لَمْ يَدْخُلْ — girmədi)",
+   "يَعْلَمْ": "bilir (لَمْ يَعْلَمْ — bilmədi)",
+   "يَرْحَمْ": "rəhm edir (لَمْ يَرْحَمْ — rəhm etmədi)",
+   "يَظْلِمُ": "zülm edir",
+   "يَصْبِرُ": "səbr edir",
+   "يَرْحَمُ": "rəhm edir",
+   "يَقْتُلُ": "öldürür",
+   "يَضْرِبُ": "vurur, misal çəkir",
+   "يَبْعَثُ": "dirildir, göndərir",
+   "يَحْزَنُ": "qəmlənir",
+   "يَخْلُدُ": "əbədi qalır",
+   "مُفْلِحٌ": "nicat tapan, uğur qazanan",
+   "صَابِرٌ": "səbirli, səbr edən",
+   "مُحْسِنٌ": "yaxşılıq edən",
+   "كَافِرٌ": "kafir, inkar edən",
+   "خَاسِرٌ": "ziyana uğrayan",
+   "شَاكِرٌ": "şükür edən",
+   "سَاجِدٌ": "səcdə edən",
+   "مُشْرِكٌ": "Allaha ortaq qoşan",
+   "أَحَدَ عَشَرَ": "on bir",
+   "اثْنَا عَشَرَ": "on iki",
+   "تِسْعَةَ عَشَرَ": "on doqquz",
+   "عِشْرُونَ": "iyirmi",
+   "ثَلَاثُونَ": "otuz",
+   "أَرْبَعُونَ": "qırx",
+   "مِائَةٌ": "yüz",
+   "أَلْفٌ": "min",
+   "يَكُونُ": "olur, olacaq",
+   "كُنْ": "ol",
+   "كُنْتُمْ": "idiniz",
+   "مَا زَالَ": "hələ də",
+   "أَصْبَحَ": "oldu, sabaha çıxdı",
+   "يَأْمُرُ": "əmr edir",
+   "تُرَابٌ": "torpaq, toz",
+   "سَعِيدٌ": "xoşbəxt",
+   "أَمَرَ": "əmr etdi",
+   "أَذِنَ": "icazə verdi",
+   "بَدَأَ": "başladı",
+   "وَعَدَ": "vəd etdi",
+   "وَصَلَ": "çatdı, bağladı",
+   "وَضَعَ": "qoydu",
+   "وَرِثَ": "miras aldı",
+   "وَهَبَ": "bağışladı",
+   "يَقُولُ": "deyir",
+   "قُلْتُ": "dedim",
+   "قَامَ": "qalxdı, ayağa durdu",
+   "خَافَ": "qorxdu",
+   "زَادَ": "artırdı, çoxaltdı",
+   "سَارَ": "yeridi, yol getdi",
+   "طَافَ": "dövrə vurdu, tavaf etdi",
+   "مَاتَ": "öldü",
+   "دَعَا": "çağırdı, dua etdi",
+   "رَمَى": "atdı",
+   "نَسِيَ": "unutdu",
+   "مَشَى": "yeridi",
+   "هَدَى": "doğru yola yönəltdi",
+   "بَنَى": "tikdi, qurdu",
+   "رَضِيَ": "razı oldu",
+   "نَجَا": "xilas oldu",
+   "حَجَّ": "həcc etdi",
+   "مَسَّ": "toxundu",
+   "رَدَّ": "qaytardı",
+   "ضَلَّ": "azdı, sapdı",
+   "مَدَّ": "uzatdı, yaydı",
+   "مَرَّ": "keçdi",
+   "صَدَّ": "mane oldu, çevirdi",
+   "حَلَّ": "endi, yerləşdi",
+   "هُمَا": "o ikisi",
+   "أَنْتُمَا": "siz ikiniz",
+   "قَالَا": "o ikisi dedi",
+   "قَالَتَا": "o ikisi (qadın) dedi",
+   "كَانَتَا": "o ikisi (qadın) idi",
+   "اِذْهَبَا": "ikiniz gedin",
+   "يَسْجُدَانِ": "o ikisi səcdə edir",
+   "تَجْرِيَانِ": "o ikisi axır (qadın)",
+   "مُبِينٌ": "açıq-aydın",
+   "أَلِيمٌ": "ağrılı, şiddətli",
+   "عَزِيزٌ": "qüdrətli, əziz",
+   "رَحِيمٌ": "rəhmli",
+   "سَمِيعٌ": "eşidən",
+   "بَصِيرٌ": "görən",
+   "قَدِيرٌ": "gücü hər şeyə çatan",
+   "عَلِيمٌ": "hər şeyi bilən",
+   "فَتًى": "gənc, igid",
+   "قَاضٍ": "qazi, hakim",
+   "دَاعٍ": "çağıran, dəvətçi",
+   "هَادٍ": "yol göstərən",
+   "عَصًا": "əsa",
+   "مُوسَى": "Musa (peyğəmbər)",
+   "عِيسَى": "İsa (peyğəmbər)",
+   "مُصْطَفًى": "seçilmiş",
+   "لَدَى": "yanında, qatında",
+   "هَيْهَاتَ": "nə uzaqdır! heç vaxt",
+   "آمِينَ": "qəbul et! (amin)",
+   "أُفٍّ": "uf! (bezginlik)",
+   "شَتَّانَ": "nə böyük fərq var!",
+   "فَاكِهَةٌ": "meyvə",
+   "قِنْدِيلٌ": "çıraq, fənər",
+   "أَحَدٌ": "bir kəs, kimsə",
+   "كُتِبَ": "yazıldı, fərz edildi",
+   "خُلِقَ": "yaradıldı",
+   "غُلِبَ": "məğlub edildi",
+   "سُئِلَ": "soruşuldu",
+   "إِمَّا": "ya, ya da",
+   "عَرَبِيٌّ": "ərəb, ərəbcə",
+   "تَمْرٌ": "xurma (cins)",
+   "دَرْسٌ": "dərs",
+   "خَالِقٌ": "yaradan",
+   "عَابِدٌ": "ibadət edən",
+   "حَافِظٌ": "qoruyan, mühafizə edən",
+   "نَاصِرٌ": "yardım edən",
+   "كَاتِبٌ": "yazan, katib",
+   "قَائِمٌ": "ayaq üstə duran",
+   "صَائِمٌ": "oruc tutan",
+   "بَشَرٌ": "bəşər, insan",
+   "مَكْتُوبٌ": "yazılmış",
+   "مَفْتُوحٌ": "açılmış, açıq",
+   "مَعْلُومٌ": "məlum, bilinən",
+   "مَحْمُودٌ": "təriflənmiş",
+   "مَنْصُورٌ": "yardım edilmiş, qalib",
+   "مَسْرُورٌ": "sevincli, şad",
+   "مَمْنُوعٌ": "qadağan edilmiş",
+   "مَحْرُومٌ": "məhrum edilmiş",
+   "مَطْلَعٌ": "doğma vaxtı/yeri",
+   "مَقَامٌ": "məqam, durulan yer",
+   "مَشْرِقٌ": "şərq, günçıxan",
+   "مَغْرِبٌ": "qərb, günbatan",
+   "مَجْلِسٌ": "məclis, oturulan yer",
+   "مَوْعِدٌ": "vəd vaxtı/yeri, görüş",
+   "مَدْخَلٌ": "giriş, daxil olma yeri",
+   "مَخْرَجٌ": "çıxış, qurtuluş yolu",
+   "مِيزَانٌ": "tərəzi, ölçü",
+   "مِصْبَاحٌ": "çıraq, lampa",
+   "مِكْيَالٌ": "ölçü qabı, çəki",
+   "مِرْصَادٌ": "gözətçi yeri, pusqu",
+   "مِنْشَارٌ": "mişar",
+   "مِسْطَرَةٌ": "xətkeş",
+   "مِكْنَسَةٌ": "süpürgə",
+   "مِرْآةٌ": "güzgü",
+   "الَّذِينَ": "o kəslər ki (kişi cəm)",
+   "اللَّاتِي": "o qadınlar ki (cəm)",
+   "اللَّذَانِ": "o iki kəs ki (kişi)",
+   "اللَّتَانِ": "o iki qadın ki",
+   "أَيُّهَا": "ey (kişi nida)",
+   "أَيَّتُهَا": "ey (qadın nida)",
+   "نَفْسٌ": "nəfs, can, öz",
+   "مُتَّقٍ": "müttəqi, Allahdan qorxan",
+   "كِلَا": "hər ikisi (kişi)",
+   "كِلْتَا": "hər ikisi (qadın)",
+   "أَتَى": "gəldi",
+   "يَأْتِي": "gəlir",
+   "اِئْتِ": "gəl! (əmr)",
+   "عَذَابٌ": "əzab",
+   "مُعَلِّمٌ": "müəllim",
+   "طَالِبٌ": "tələbə",
+   "شَرَعَ": "başladı (başlanğıc feli)",
+   "طَفِقَ": "başladı (dərhal)",
+   "جُمْلَةٌ": "cümlə",
+   "فِعْلٌ": "fel, iş",
+   "حَرْفٌ": "hərf, ədat",
+   "وَرَقٌ": "yarpaq, vərəq",
+   "خَلْقٌ": "yaradılış, məxluq",
+   "سِرَاجٌ": "çıraq, işıq",
+   "ضَيْفٌ": "qonaq",
+   "حَدِيقَةٌ": "bağça, park",
+   "حَقِيبَةٌ": "çanta",
+   "مُبْتَدَأٌ": "mübtəda",
+   "خَبَرٌ": "xəbər",
+   "نَخْلٌ": "xurma ağacı",
+   "أَمْرٌ": "iş, əmr",
+   "شَجَاعَةٌ": "igidlik, cəsarət",
+   "صَبَاحًا": "səhər vaxtı",
+   "مَسَاءً": "axşam vaxtı",
+   "أَمْسِ": "dünən",
+   "الْآنَ": "indi",
+   "حَيْثُ": "harada ki",
+   "فَوْقَ": "üstündə, yuxarısında",
+   "بَيْنَ": "arasında",
+   "لَوْ": "əgər (kaş, olsaydı)",
+   "فَلْيَعْمَلْ": "qoy əməl etsin",
+   "تَخَفْ": "qorxma (məczum)",
+   "يَنْجَحُ": "uğur qazanır",
+   "نَجَحَ": "uğur qazandı",
+   "اِجْتَهِدْ": "çalış! səy göstər!",
+   "رَأْسٌ": "baş",
+   "أَلَمٌ": "ağrı, acı",
+   "سَلَامَةٌ": "salamatlıq, təhlükəsizlik",
+   "إِذَا": "…anda, …dığı zaman",
+   "فَرَغَ": "bitirdi, boşaldı",
+   "مَرِضَ": "xəstələndi",
+   "شَفَى": "şəfa verdi",
+   "يَشْفِي": "şəfa verir",
+   "شِفَاءٌ": "şəfa, sağalma",
+   "صَبَاحٌ": "səhər",
+   "مَطَرٌ": "yağış",
+   "إِنْ": "əgər (şərt)",
+   "مَتَى": "nə vaxt, nə zaman",
+   "أَيْنَمَا": "harada olursa",
+   "حَتَّى": "-ə qədər, hətta",
+   "شَرٌّ": "şər, pislik",
+   "مِثْقَالٌ": "ağırlıq, çəki",
+   "ذَرَّةٌ": "zərrə",
+   "كُتَيِّبٌ": "kitabça (təsğir)",
+   "سَبَّحَ": "təsbih etdi, pak saydı",
+   "نَزَّلَ": "endirdi (hissə-hissə)",
+   "كَذَّبَ": "yalanladı",
+   "بَشَّرَ": "müjdələdi",
+   "كَلَّمَ": "danışdı (biri ilə)",
+   "تَعْلِيمٌ": "təlim, öyrətmə",
+   "تَسْبِيحٌ": "təsbih",
+   "حَمْدٌ": "həmd, tərif",
+   "أَنْزَلَ": "endirdi (nazil etdi)",
+   "أَسْلَمَ": "təslim oldu, müsəlman oldu",
+   "أَكْرَمَ": "hörmət etdi, ikram etdi",
+   "أَحْيَا": "diriltdi",
+   "أَمَاتَ": "öldürdü",
+   "أَوْشَكَ": "az qaldı ki",
+   "إِسْلَامٌ": "İslam, təslimiyyət",
+   "إِحْسَانٌ": "yaxşılıq, ehsan",
+   "لَقَدْ": "həqiqətən, and olsun ki",
+   "أَمْسَى": "axşamladı, oldu",
+   "إِيَّاكَ": "sən çəkin! / yalnız sənə",
+   "كَذِبٌ": "yalan",
+   "كَسَلٌ": "tənbəllik",
+   "صِدْقٌ": "doğruluq, sədaqət",
+   "جَلَسَ": "oturdu",
+   "إِنْسَانٌ": "insan",
+   "جَاهَدَ": "çalışdı, cihad etdi",
+   "قَاتَلَ": "vuruşdu, döyüşdü",
+   "سَافَرَ": "səfər etdi",
+   "نَادَى": "səslədi, nida etdi",
+   "بَارَكَ": "bərəkət verdi",
+   "سَابَقَ": "yarışdı",
+   "عَالَمُونَ": "aləmlər",
+   "أَهْلُونَ": "ailələr, əhillər",
+   "تَعَلَّمَ": "öyrəndi",
+   "تَكَلَّمَ": "danışdı",
+   "تَذَكَّرَ": "xatırladı, ibrət aldı",
+   "تَفَكَّرَ": "düşündü, təfəkkür etdi",
+   "تَوَكَّلَ": "təvəkkül etdi, güvəndi",
+   "تَقَبَّلَ": "qəbul etdi",
+   "تَنَزَّلَ": "endi, nazil oldu",
+   "وَكِيلٌ": "vəkil, etibarlı himayədar",
+   "تَعَاوَنَ": "bir-birinə yardım etdi",
+   "تَسَاءَلَ": "bir-birindən soruşdu",
+   "تَقَابَلَ": "görüşdü, üz-üzə gəldi",
+   "تَنَازَعَ": "mübahisə etdi, çəkişdi",
+   "رَيْبٌ": "şübhə, şəkk",
+   "إِلَهٌ": "ilah, məbud",
+   "نِصْفٌ": "yarı",
+   "تَعَاوُنٌ": "əməkdaşlıq, yardımlaşma",
+   "اِنْشَقَّ": "yarıldı, şaqqalandı",
+   "اِنْطَلَقَ": "yola düşdü, getdi",
+   "اِنْقَلَبَ": "döndü, çevrildi",
+   "اِنْكَسَرَ": "sındı, qırıldı",
+   "اِنْفَتَحَ": "açıldı (öz-özünə)",
+   "لَوْلَا": "olmasaydı",
+   "أَبَوَانِ": "valideynlər (ata-ana)",
+   "ظِلٌّ": "kölgə",
+   "اِقْتَرَبَ": "yaxınlaşdı",
+   "اِجْتَمَعَ": "toplaşdı, yığışdı",
+   "اِسْتَمَعَ": "diqqətlə dinlədi",
+   "اِهْتَدَى": "hidayət tapdı",
+   "اِتَّقَى": "təqvalı oldu, çəkindi",
+   "غَفَّارٌ": "çox bağışlayan",
+   "رَزَّاقٌ": "bol ruzi verən",
+   "شَكُورٌ": "çox şükr edən / qarşılıq verən",
+   "اِبْيَضَّ": "ağardı",
+   "اِسْوَدَّ": "qaraldı",
+   "اِحْمَرَّ": "qızardı",
+   "اِصْفَرَّ": "saraldı",
+   "اِخْضَرَّ": "yaşıllaşdı",
+   "عَسَى": "ola bilsin, bəlkə (ümid)",
+   "رَأَى": "gördü / bildi",
+   "وَجْهٌ": "üz, sifət",
+   "اِسْتَغْفَرَ": "bağışlanma dilədi",
+   "اِسْتَكْبَرَ": "təkəbbür etdi",
+   "اِسْتَعَانَ": "kömək istədi",
+   "اِسْتَجَابَ": "cavab verdi, qəbul etdi",
+   "اِسْتَقْبَلَ": "qarşıladı, üz tutdu",
+   "كَيْ": "üçün, ki (məqsəd)",
+   "إِذَنْ": "elə isə, onda",
+   "اِسْتِغْفَارٌ": "istiğfar, bağışlanma diləmə",
+   "تَرْجَمَ": "tərcümə etdi",
+   "زَلْزَلَ": "sarsıtdı, lərzəyə saldı",
+   "وَسْوَسَ": "vəsvəsə verdi",
+   "بَعْثَرَ": "dağıtdı, alt-üst etdi",
+   "اِطْمَأَنَّ": "arxayınlaşdı, rahatlıq tapdı",
+   "بَسْمَلَ": "«Bismillah» dedi",
+   "صَدْرٌ": "sinə, köks",
+   "قَبْرٌ": "qəbir"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q80_01",
+     "kind": "choice",
+     "label": "Rubai mücərrəd felin muzarisini seçin",
+     "promptAr": "الْمُعَلِّمُ ___ الْكِتَابَ الْجَدِيدَ.",
+     "options": [
+      "يُتَرْجِمُ",
+      "يَتَرْجَمُ",
+      "يَتْرَجِمُ"
+     ],
+     "answer": 0,
+     "hint": "فَعْلَلَ felinin muzarisi dammalı يُـ və kəsrəli sondan əvvəlki hərflə يُفَعْلِلُ olur: يُتَرْجِمُ.",
+     "focus": [
+      "تَرْجَمَ",
+      "مُعَلِّمٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q80_02",
+     "kind": "choice",
+     "label": "«arxayınlaşdı» rubai məzid felini seçin",
+     "promptAr": "___ قَلْبُ الْمُؤْمِنِ بِالْقُرْآنِ.",
+     "options": [
+      "تَرْجَمَ",
+      "اِطْمَأَنَّ",
+      "بَعْثَرَ"
+     ],
+     "answer": 1,
+     "hint": "«Arxayınlaşdı, rahatlıq tapdı» mənası اِفْعَلَلَّ qəlibindəki اِطْمَأَنَّ felidir.",
+     "focus": [
+      "اِطْمَأَنَّ",
+      "قَلْبٌ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q80_03",
+     "kind": "choice",
+     "label": "Ayırıcı əvəzliyi (ضَمِيرُ الْفَصْلِ) seçin",
+     "promptAr": "أُولَئِكَ ___ الْمُفْلِحُونَ.",
+     "options": [
+      "هُوَ",
+      "هِيَ",
+      "هُمُ"
+     ],
+     "answer": 2,
+     "hint": "أُولَئِكَ cəm olduğu üçün ayırıcı əvəzlik هُمُ (الْـ qarşısında dammalı) olur.",
+     "focus": [
+      "أُولَئِكَ",
+      "هُمْ",
+      "مُفْلِحٌ"
+     ]
+    },
+    {
+     "id": "q80_04",
+     "kind": "choice",
+     "label": "Tək xüsusi ad (عَلَمٌ مُفْرَدٌ) münadasını seçin",
+     "promptAr": "يَا ___، اِقْرَأِ الدَّرْسَ!",
+     "options": [
+      "زَيْدُ",
+      "زَيْدٌ",
+      "زَيْدًا"
+     ],
+     "answer": 0,
+     "hint": "Tək xüsusi ad olan münada tənvinsiz damma üzərində məbnidir: يَا زَيْدُ.",
+     "focus": [
+      "يَا",
+      "ـُ",
+      "دَرْسٌ"
+     ]
+    },
+    {
+     "id": "q80_05",
+     "kind": "ending",
+     "promptAr": "يَا ___ اللَّهِ، اِسْتَغْفِرْ رَبَّكَ!",
+     "options": [
+      "عَبْدُ",
+      "عَبْدَ",
+      "عَبْدِ"
+     ],
+     "answer": 1,
+     "hint": "Müzaf (izafətli) münada mənsub olur: يَا عَبْدَ اللَّهِ.",
+     "focus": [
+      "يَا",
+      "عَبْدٌ",
+      "ـَ"
+     ]
+    },
+    {
+     "id": "q80_06",
+     "kind": "ending",
+     "promptAr": "سَأَشْكُرُ اللَّهَ مَا دُمْتُ ___.",
+     "options": [
+      "حَيٌّ",
+      "حَيٍّ",
+      "حَيًّا"
+     ],
+     "answer": 2,
+     "hint": "مَا دَامَ كَانَ-nın bacısıdır; xəbəri mənsub olur: حَيًّا.",
+     "focus": [
+      "مَا",
+      "يَشْكُرُ",
+      "ـًا"
+     ]
+    },
+    {
+     "id": "q80_07",
+     "kind": "ending",
+     "promptAr": "يَا ___، اِجْلِسْ هُنَا!",
+     "options": [
+      "طَالِبُ",
+      "طَالِبٍ",
+      "طَالِبٌ"
+     ],
+     "answer": 0,
+     "hint": "Nəkirayi-məqsudə münada tənvinsiz damma üzərində məbnidir (tənvinli طَالِبٌ və məcrur طَالِبٍ yanlışdır): يَا طَالِبُ.",
+     "focus": [
+      "يَا",
+      "طَالِبٌ",
+      "ـُ"
+     ]
+    },
+    {
+     "id": "q80_08",
+     "kind": "listen",
+     "promptAr": "بَسْمَلَ الْوَلَدُ قَبْلَ الطَّعَامِ.",
+     "options": [
+      "Oğlan yeməkdən əvvəl «Bismillah» dedi.",
+      "Oğlan yeməkdən sonra şükür etdi.",
+      "Oğlan yeməyi masaya qoydu."
+     ],
+     "answer": 0,
+     "focus": [
+      "بَسْمَلَ",
+      "وَلَدٌ",
+      "طَعَامٌ"
+     ]
+    },
+    {
+     "id": "q80_09",
+     "kind": "listen",
+     "promptAr": "إِنَّ اللَّهَ هُوَ الْغَفُورُ الرَّحِيمُ.",
+     "options": [
+      "Allah bağışlayanları sevir.",
+      "Həqiqətən Allah — məhz O, Bağışlayandır, Rəhmlidir.",
+      "Allah rəhmətini insanlara endirdi."
+     ],
+     "answer": 1,
+     "focus": [
+      "إِنَّ",
+      "هُوَ",
+      "غَفُورٌ",
+      "رَحِيمٌ"
+     ]
+    },
+    {
+     "id": "q80_10",
+     "kind": "listen",
+     "promptAr": "بَعْثَرَ الْوَلَدُ الْأَوْرَاقَ فِي الْغُرْفَةِ.",
+     "options": [
+      "Oğlan otaqda vərəqləri yığdı.",
+      "Oğlan otaqda vərəqləri oxudu.",
+      "Oğlan otaqda vərəqləri dağıtdı."
+     ],
+     "answer": 2,
+     "focus": [
+      "بَعْثَرَ",
+      "وَرَقٌ",
+      "غُرْفَةٌ"
+     ]
+    },
+    {
+     "id": "q80_11",
+     "kind": "order",
+     "promptAz": "Nicat tapanlar məhz onlardır.",
+     "options": [
+      "أُولَئِكَ",
+      "هُمُ",
+      "الْمُفْلِحُونَ",
+      "هُوَ"
+     ],
+     "orderAnswer": "أُولَئِكَ هُمُ الْمُفْلِحُونَ",
+     "hint": "Mübtəda (أُولَئِكَ) + ayırıcı əvəzlik (هُمُ) + mərifə xəbər (الْمُفْلِحُونَ).",
+     "focus": [
+      "أُولَئِكَ",
+      "هُمْ",
+      "مُفْلِحٌ"
+     ]
+    },
+    {
+     "id": "q80_12",
+     "kind": "order",
+     "promptAz": "Ey elm tələbəsi, səbir et!",
+     "options": [
+      "يَا",
+      "طَالِبَ",
+      "الْعِلْمِ،",
+      "اِصْبِرْ!",
+      "طَالِبُ"
+     ],
+     "orderAnswer": "يَا طَالِبَ الْعِلْمِ، اِصْبِرْ!",
+     "hint": "Müzaf münada fəthə ilə mənsub olur: يَا طَالِبَ الْعِلْمِ.",
+     "focus": [
+      "يَا",
+      "طَالِبٌ",
+      "عِلْمٌ",
+      "اِصْبِرْ"
+     ]
+    },
+    {
+     "id": "q80_13",
+     "kind": "match",
+     "pairs": {
+      "تَرْجَمَ": "tərcümə etdi",
+      "زَلْزَلَ": "sarsıtdı, lərzəyə saldı",
+      "وَسْوَسَ": "vəsvəsə verdi",
+      "بَعْثَرَ": "dağıtdı, alt-üst etdi"
+     }
+    },
+    {
+     "id": "q80_14",
+     "kind": "pick",
+     "label": "Mənhut (qısaldılmış rubai) feli seçin",
+     "promptAz": "«بِسْمِ اللَّهِ» ifadəsindən yaranmış mənhut fel hansıdır?",
+     "options": [
+      "حَمْدَلَ",
+      "بَسْمَلَ",
+      "وَسْوَسَ"
+     ],
+     "answer": 1,
+     "hint": "بَسْمَلَ («بِسْمِ اللَّهِ» dedi) mənhut rubai feldir.",
+     "focus": [
+      "بَسْمَلَ"
+     ]
+    },
+    {
+     "id": "q80_15",
+     "kind": "pick",
+     "label": "Rubai mücərrəd felin məsdərini tapın",
+     "promptAz": "«تَرْجَمَ» felinin məsdəri (فَعْلَلَةٌ) hansıdır?",
+     "options": [
+      "تَرْجِيمٌ",
+      "مُتَرْجِمٌ",
+      "تَرْجَمَةٌ"
+     ],
+     "answer": 2,
+     "hint": "فَعْلَلَ babının əsas məsdəri فَعْلَلَةٌ qəlibindədir: تَرْجَمَ ← تَرْجَمَةٌ.",
+     "focus": [
+      "تَرْجَمَ"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "q80_16",
+     "kind": "choice",
+     "label": "اِطْمَأَنَّ felinin muzarisini seçin",
+     "promptAr": "بِذِكْرِ اللَّهِ ___ الْقُلُوبُ.",
+     "options": [
+      "تَطْمَئِنُّ",
+      "تَطْمَأَنُّ",
+      "تُطَمْئِنُ"
+     ],
+     "answer": 0,
+     "hint": "اِطْمَأَنَّ felinin muzarisi يَطْمَئِنُّ (qeyri-aqil cəm الْقُلُوبُ üçün: تَطْمَئِنُّ) olur.",
+     "focus": [
+      "اِطْمَأَنَّ",
+      "قَلْبٌ"
+     ]
+    },
+    {
+     "id": "q80_17",
+     "kind": "choice",
+     "label": "Rubai məzid (+1 hərf: تَفَعْلَلَ) felini seçin",
+     "promptAr": "___ الْحَجَرُ مِنَ الْجَبَلِ.",
+     "options": [
+      "دَحْرَجَ",
+      "تَدَحْرَجَ",
+      "اِتْدَحْرَجَ"
+     ],
+     "answer": 1,
+     "hint": "«Diyirləndi» (təsirsiz, qayıdış) mənası تَفَعْلَلَ qəlibində تَدَحْرَجَ olur.",
+     "focus": [
+      "حَجَرٌ",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q80_18",
+     "kind": "choice",
+     "label": "Nəkirayi-qeyri-məqsudə (hər hansı qafilə ümumi müraciət) münadasını seçin",
+     "promptAr": "يَا ___، تَذَكَّرْ رَبَّكَ!",
+     "options": [
+      "غَافِلُ",
+      "غَافِلٌ",
+      "غَافِلًا"
+     ],
+     "answer": 2,
+     "hint": "Ümumi, qeyri-müəyyən müraciət (نَكِرَةٌ غَيْرُ مَقْصُودَةٍ) tənvinli mənsubdur: يَا غَافِلًا.",
+     "focus": [
+      "يَا",
+      "غَافِلٌ",
+      "تَذَكَّرَ"
+     ]
+    },
+    {
+     "id": "q80_19",
+     "kind": "choice",
+     "label": "Şəbih bil-müzaf münadasını tamamlayın",
+     "promptAr": "يَا ___ لِلْقُرْآنِ، جَزَاكَ اللَّهُ خَيْرًا!",
+     "options": [
+      "حَافِظًا",
+      "حَافِظُ",
+      "حَافِظٍ"
+     ],
+     "answer": 0,
+     "hint": "Özündən sonra mənasını tamamlayan söz (لِلْقُرْآنِ) gələn tənvinli münada şəbih bil-müzafdır və mənsub olur: حَافِظًا.",
+     "focus": [
+      "يَا",
+      "حَافِظٌ",
+      "قُرْآنٌ"
+     ]
+    },
+    {
+     "id": "q80_20",
+     "kind": "ending",
+     "promptAr": "سَأَجْتَهِدُ مَا دُمْتُ ___.",
+     "options": [
+      "طَالِبٌ",
+      "طَالِبًا",
+      "طَالِبٍ"
+     ],
+     "answer": 1,
+     "hint": "مَا دُمْتُ xəbəri كَانَ kimi mənsub olur: طَالِبًا.",
+     "focus": [
+      "مَا",
+      "طَالِبٌ",
+      "ـًا"
+     ]
+    },
+    {
+     "id": "q80_21",
+     "kind": "ending",
+     "promptAr": "أَيَا ___ الْعَالَمِينَ، اِرْحَمْنَا!",
+     "options": [
+      "رَبُّ",
+      "رَبِّ",
+      "رَبَّ"
+     ],
+     "answer": 2,
+     "hint": "أَيَا nida ədatından sonra gələn müzaf münada fəthə ilə mənsub olur: رَبَّ.",
+     "focus": [
+      "رَبٌّ",
+      "عَالَمُونَ",
+      "ـَ"
+     ]
+    },
+    {
+     "id": "q80_22",
+     "kind": "ending",
+     "promptAr": "يَا ___، تَعَاوَنُوا عَلَى الْخَيْرِ!",
+     "options": [
+      "مُسْلِمُونَ",
+      "مُسْلِمُو",
+      "الْمُسْلِمُونَ"
+     ],
+     "answer": 0,
+     "hint": "Nəkirayi-məqsudə cəm müzəkkərdə و üzərində məbnidir (يَا birbaşa الْـ-li isimlə işlənmir, izafət olmadıqda isə ن düşmür): يَا مُسْلِمُونَ.",
+     "focus": [
+      "يَا",
+      "مُسْلِمٌ",
+      "تَعَاوَنَ"
+     ]
+    },
+    {
+     "id": "q80_23",
+     "kind": "listen",
+     "promptAr": "اِطْمَأَنَّتِ النَّفْسُ بَعْدَ سَمَاعِ الْخَبَرِ السَّعِيدِ.",
+     "options": [
+      "Xoş xəbəri eşitdikdən sonra nəfs (ürək) arxayınlaşdı.",
+      "Pis xəbəri eşitdikdən sonra ürək sarsıldı.",
+      "Xəbəri oxuduqdan sonra tələbə tərcümə etdi."
+     ],
+     "answer": 0,
+     "focus": [
+      "اِطْمَأَنَّ",
+      "نَفْسٌ",
+      "خَبَرٌ",
+      "سَعِيدٌ"
+     ]
+    },
+    {
+     "id": "q80_24",
+     "kind": "listen",
+     "promptAr": "الْعِلْمُ هُوَ النُّورُ الَّذِي يَهْدِي الْإِنْسَانَ.",
+     "options": [
+      "Elm insanı qaranlığa salır.",
+      "İnsana yol göstərən nur məhz elmdir.",
+      "İnsan nuru yalnız kitabdan öyrənir."
+     ],
+     "answer": 1,
+     "focus": [
+      "عِلْمٌ",
+      "هُوَ",
+      "نُورٌ",
+      "إِنْسَانٌ"
+     ]
+    },
+    {
+     "id": "q80_25",
+     "kind": "listen",
+     "promptAr": "يُوَسْوِسُ الشَّيْطَانُ فِي صُدُورِ النَّاسِ.",
+     "options": [
+      "İnsanlar bir-birinə nəsihət verir.",
+      "Qəlb zikr ilə arxayınlıq tapır.",
+      "Şeytan insanların sinələrinə vəsvəsə verir."
+     ],
+     "answer": 2,
+     "focus": [
+      "وَسْوَسَ",
+      "صَدْرٌ",
+      "نَاسٌ"
+     ]
+    },
+    {
+     "id": "q80_26",
+     "kind": "order",
+     "promptAz": "Diri olduğum müddətcə Rəbbimə şükür edirəm.",
+     "options": [
+      "أَشْكُرُ",
+      "رَبِّي",
+      "مَا",
+      "دُمْتُ",
+      "حَيًّا",
+      "حَيٌّ"
+     ],
+     "orderAnswer": "أَشْكُرُ رَبِّي مَا دُمْتُ حَيًّا",
+     "hint": "أَشْكُرُ رَبِّي + مَا دُمْتُ + mənsub xəbər (حَيًّا).",
+     "focus": [
+      "يَشْكُرُ",
+      "رَبٌّ",
+      "مَا"
+     ]
+    },
+    {
+     "id": "q80_27",
+     "kind": "order",
+     "promptAz": "Müəllim kitabı tərcümə etdi.",
+     "options": [
+      "تَرْجَمَ",
+      "الْمُعَلِّمُ",
+      "الْكِتَابَ",
+      "الْكِتَابُ"
+     ],
+     "orderAnswer": "تَرْجَمَ الْمُعَلِّمُ الْكِتَابَ",
+     "hint": "Rubai fel (تَرْجَمَ) + mərfu fail (الْمُعَلِّمُ) + mənsub məful (الْكِتَابَ).",
+     "focus": [
+      "تَرْجَمَ",
+      "مُعَلِّمٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q80_28",
+     "kind": "match",
+     "pairs": {
+      "اِطْمَأَنَّ": "arxayınlaşdı, rahatlıq tapdı",
+      "بَسْمَلَ": "«Bismillah» dedi",
+      "صَدْرٌ": "sinə, köks",
+      "قَبْرٌ": "qəbir"
+     }
+    },
+    {
+     "id": "q80_29",
+     "kind": "pick",
+     "label": "Rubai mücərrəd felin məchulunu seçin",
+     "promptAz": "«بَعْثَرَ» felinin məchul keçmiş zamanı (فُعْلِلَ) hansıdır?",
+     "options": [
+      "بَعْثِرَ",
+      "بُعْثِرَ",
+      "يُبَعْثَرُ"
+     ],
+     "answer": 1,
+     "hint": "Rubai mücərrəd məchul mazidə فُعْلِلَ olur: بَعْثَرَ ← بُعْثِرَ (Adiyat 100:9).",
+     "focus": [
+      "بَعْثَرَ",
+      "قَبْرٌ"
+     ]
+    },
+    {
+     "id": "q80_30",
+     "kind": "pick",
+     "label": "ضَمِيرُ الْفَصْلِ-nin funksiyasını seçin",
+     "promptAz": "«الطَّالِبُ الْمُجْتَهِدُ» birləşməsini tam cümləyə çevirən ifadə hansıdır?",
+     "options": [
+      "الطَّالِبُ الْمُجْتَهِدُ الْكَرِيمُ",
+      "يَا طَالِبُ الْمُجْتَهِدُ",
+      "الطَّالِبُ هُوَ الْمُجْتَهِدُ"
+     ],
+     "answer": 2,
+     "hint": "هُوَ ayırıcı əvəzliyi الْـ-li xəbəri sifətdən (نَعْتٌ) ayırır və tam cümlə yaradır.",
+     "focus": [
+      "طَالِبٌ",
+      "هُوَ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q80_31",
+     "kind": "choice",
+     "label": "اِطْمَأَنَّ felinin məsdərini seçin",
+     "promptAr": "فِي ذِكْرِ اللَّهِ ___ لِلْقَلْبِ.",
+     "options": [
+      "اِطْمِئْنَانٌ",
+      "تَطْمِينٌ",
+      "طَمْأَنَةٌ"
+     ],
+     "answer": 0,
+     "hint": "اِفْعَلَلَّ qəlibinin məsdəri اِفْعِلَّالٌ olur: اِطْمَأَنَّ ← اِطْمِئْنَانٌ.",
+     "focus": [
+      "اِطْمَأَنَّ",
+      "قَلْبٌ"
+     ]
+    },
+    {
+     "id": "q80_32",
+     "kind": "choice",
+     "label": "اِطْمَأَنَّ felinin ismi-failini seçin",
+     "promptAr": "الْمُؤْمِنُ ___ بِرَحْمَةِ رَبِّهِ.",
+     "options": [
+      "مُطَمْئِنٌ",
+      "مُطْمَئِنٌّ",
+      "طَامِئِنٌ"
+     ],
+     "answer": 1,
+     "hint": "يَطْمَئِنُّ muzarisindən ismi-fail ön şəkilçi يَـ əvəzinə مُـ qoyulmaqla düzəlir: مُطْمَئِنٌّ.",
+     "focus": [
+      "اِطْمَأَنَّ",
+      "مُؤْمِنٌ",
+      "رَحْمَةٌ"
+     ]
+    },
+    {
+     "id": "q80_33",
+     "kind": "choice",
+     "label": "Yaxın üçün nida ədatı أَ ilə düzgün münadanı seçin",
+     "promptAr": "___، اِقْرَأِ الْكِتَابَ مِنْ فَضْلِكَ!",
+     "options": [
+      "أَخَالِدًا",
+      "أَخَالِدٌ",
+      "أَخَالِدُ"
+     ],
+     "answer": 2,
+     "hint": "أَ yaxın üçün nida ədatıdır; tək xüsusi ad tənvinsiz damma ilə məbni olur: أَخَالِدُ.",
+     "focus": [
+      "أَ",
+      "كِتَابٌ",
+      "ـُ"
+     ]
+    },
+    {
+     "id": "q80_34",
+     "kind": "choice",
+     "label": "Rubai mücərrəd ismi-fail və ismi-məful fərqini seçin",
+     "promptAr": "هَذَا كِتَابٌ ___ مِنَ اللُّغَةِ الْعَرَبِيَّةِ.",
+     "options": [
+      "مُتَرْجَمٌ",
+      "مُتَرْجِمٌ",
+      "تَرْجَمَةٌ"
+     ],
+     "answer": 0,
+     "hint": "«Tərcümə olunmuş» (ismi-məful) sondan əvvəlki hərfi fəthəli مُفَعْلَلٌ qəlibindədir: مُتَرْجَمٌ.",
+     "focus": [
+      "تَرْجَمَ",
+      "كِتَابٌ",
+      "عَرَبِيٌّ"
+     ]
+    },
+    {
+     "id": "q80_35",
+     "kind": "ending",
+     "promptAr": "يَا ___ إِلَى النَّاسِ، أَنْتَ مَحْمُودٌ!",
+     "options": [
+      "مُحْسِنُ",
+      "مُحْسِنًا",
+      "مُحْسِنٍ"
+     ],
+     "answer": 1,
+     "hint": "«إِلَى النَّاسِ» tamamlayıcısı ilə gələn münada şəbih bil-müzafdır və tənvinli mənsubdur: مُحْسِنًا.",
+     "focus": [
+      "يَا",
+      "مُحْسِنٌ",
+      "نَاسٌ",
+      "مَحْمُودٌ"
+     ]
+    },
+    {
+     "id": "q80_36",
+     "kind": "ending",
+     "promptAr": "لَا تَحْزَنْ مَا دَامَ الْبَابُ ___.",
+     "options": [
+      "مَفْتُوحٌ",
+      "مَفْتُوحٍ",
+      "مَفْتُوحًا"
+     ],
+     "answer": 2,
+     "hint": "مَا دَامَ xəbəri olan ismi mənsub edir: مَفْتُوحًا.",
+     "focus": [
+      "مَا",
+      "بَابٌ",
+      "مَفْتُوحٌ"
+     ]
+    },
+    {
+     "id": "q80_37",
+     "kind": "ending",
+     "promptAr": "يَا ___ الْقُرْآنِ، اِتَّقُوا اللَّهَ!",
+     "options": [
+      "حَافِظِي",
+      "حَافِظُونَ",
+      "حَافِظُو"
+     ],
+     "answer": 0,
+     "hint": "Cəm müzəkkər müzaf münada ي ilə mənsub olur və izafətə görə ن düşür: حَافِظِي (حَافِظِينَ ← حَافِظِي).",
+     "focus": [
+      "يَا",
+      "حَافِظٌ",
+      "قُرْآنٌ",
+      "اِتَّقَى"
+     ]
+    },
+    {
+     "id": "q80_38",
+     "kind": "listen",
+     "promptAr": "حَمْدَلَ الْمُسْلِمُ بَعْدَ أَنْ أَكَلَ الطَّعَامَ.",
+     "options": [
+      "Müsəlman yemək yedikdən sonra «Əlhəmdülillah» dedi.",
+      "Müsəlman yeməkdən əvvəl «Bismillah» dedi.",
+      "Müsəlman yeməyi qonağa təqdim etdi."
+     ],
+     "answer": 0,
+     "focus": [
+      "مُسْلِمٌ",
+      "أَكَلَ",
+      "طَعَامٌ",
+      "حَمْدٌ"
+     ]
+    },
+    {
+     "id": "q80_39",
+     "kind": "listen",
+     "promptAr": "تَزَلْزَلَتِ الْأَرْضُ زَلْزَلَةً شَدِيدَةً.",
+     "options": [
+      "Yer yağışdan sonra yaşıllaşdı.",
+      "Yer şiddətli bir sarsıntı ilə sarsıldı.",
+      "Qəbirlərin içi alt-üst oldu."
+     ],
+     "answer": 1,
+     "focus": [
+      "زَلْزَلَ",
+      "أَرْضٌ"
+     ]
+    },
+    {
+     "id": "q80_40",
+     "kind": "listen",
+     "promptAr": "يَا رَجُلًا، اِتَّقِ اللَّهَ فِي كُلِّ مَكَانٍ!",
+     "options": [
+      "Ey konkret kişi, bu evə daxil ol!",
+      "Ey Abdullah, məsciddə namaz qıl!",
+      "Ey (hər hansı bir) kişi, hər yerdə Allahdan qorx!"
+     ],
+     "answer": 2,
+     "focus": [
+      "يَا",
+      "رَجُلٌ",
+      "اِتَّقَى"
+     ]
+    },
+    {
+     "id": "q80_41",
+     "kind": "order",
+     "promptAz": "Həqiqətən Allah — məhz O, Eşidəndir, Biləndir.",
+     "options": [
+      "إِنَّ",
+      "اللَّهَ",
+      "هُوَ",
+      "السَّمِيعُ",
+      "الْعَلِيمُ",
+      "اللَّهُ"
+     ],
+     "orderAnswer": "إِنَّ اللَّهَ هُوَ السَّمِيعُ الْعَلِيمُ",
+     "hint": "إِنَّ-dən sonra mənsub isim (اللَّهَ), sonra ayırıcı əvəzlik (هُوَ) və mərfu xəbərlər gəlir.",
+     "focus": [
+      "إِنَّ",
+      "هُوَ",
+      "سَمِيعٌ",
+      "عَلِيمٌ"
+     ]
+    },
+    {
+     "id": "q80_42",
+     "kind": "order",
+     "promptAz": "Qapı açıq olduğu müddətcə tələbə daxil olur.",
+     "options": [
+      "يَدْخُلُ",
+      "الطَّالِبُ",
+      "مَا",
+      "دَامَ",
+      "الْبَابُ",
+      "مَفْتُوحًا",
+      "مَفْتُوحٌ"
+     ],
+     "orderAnswer": "يَدْخُلُ الطَّالِبُ مَا دَامَ الْبَابُ مَفْتُوحًا",
+     "hint": "مَا دَامَ + mərfu isim (الْبَابُ) + mənsub xəbər (مَفْتُوحًا).",
+     "focus": [
+      "يَدْخُلُ",
+      "طَالِبٌ",
+      "مَا",
+      "بَابٌ",
+      "مَفْتُوحٌ"
+     ]
+    },
+    {
+     "id": "q80_43",
+     "kind": "match",
+     "pairs": {
+      "وَسْوَسَ": "vəsvəsə verdi",
+      "بَعْثَرَ": "dağıtdı, alt-üst etdi",
+      "اِطْمَأَنَّ": "arxayınlaşdı, rahatlıq tapdı",
+      "قَبْرٌ": "qəbir"
+     }
+    },
+    {
+     "id": "q80_44",
+     "kind": "pick",
+     "label": "Münadanın məbni və mənsub növlərini ayırın",
+     "promptAz": "Hansı nümunədə münada MƏBNİDİR (mənsub deyil)?",
+     "options": [
+      "يَا عَبْدَ اللَّهِ!",
+      "يَا رَجُلُ!",
+      "يَا رَجُلًا!"
+     ],
+     "answer": 1,
+     "hint": "يَا عَبْدَ اللَّهِ (müzaf) və يَا رَجُلًا (qeyri-məqsudə) mənsubdur; يَا رَجُلُ (məqsudə) isə damma üzərində məbnidir.",
+     "focus": [
+      "يَا",
+      "رَجُلٌ",
+      "عَبْدٌ"
+     ]
+    },
+    {
+     "id": "q80_45",
+     "kind": "pick",
+     "label": "Şəbih bil-müzaf münadasını tanıyın",
+     "promptAz": "Hansı cümlədə münada «şəbih bil-müzaf» (müzafa bənzər) növündədir?",
+     "options": [
+      "يَا طَالِبَ الْعِلْمِ، اِجْتَهِدْ!",
+      "يَا طَالِبُ، اِجْتَهِدْ!",
+      "يَا طَالِبًا لِلْعِلْمِ، اِجْتَهِدْ!"
+     ],
+     "answer": 2,
+     "hint": "Şəbih bil-müzaf tənvinli mənsub olur və ardınca mənasını tamamlayan söz gəlir: يَا طَالِبًا لِلْعِلْمِ.",
+     "focus": [
+      "يَا",
+      "طَالِبٌ",
+      "عِلْمٌ",
+      "اِجْتَهِدْ"
+     ]
+    }
+   ]
+  }
+ }
+]

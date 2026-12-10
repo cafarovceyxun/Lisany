@@ -1,0 +1,2959 @@
+{
+ "lessons": {
+  "19": {
+   "level4": [
+    {
+     "id": "q19_46",
+     "kind": "choice",
+     "label": "Kişi mə'dudla say",
+     "promptAr": "فِي الْمَسْجِدِ ___ رِجَالٍ.",
+     "options": [
+      "أَرْبَعُ",
+      "أَرْبَعَةُ"
+     ],
+     "answer": 1,
+     "hint": "رَجُلٌ kişi cinsindədir, ona görə say ة ilə gəlir: أَرْبَعَةُ رِجَالٍ.",
+     "focus": [
+      "أَرْبَعَةٌ",
+      "رَجُلٌ",
+      "مَسْجِدٌ"
+     ],
+     "tr": "Məsciddə dörd kişi var."
+    },
+    {
+     "id": "q19_47",
+     "kind": "ending",
+     "promptAr": "فِي الْمَدِينَةِ ثَمَانِيَةُ ___",
+     "options": [
+      "سُوقٍ",
+      "أَسْوَاقٍ",
+      "أَسْوَاقٌ"
+     ],
+     "answer": 1,
+     "hint": "3–10 sayından sonra sayılan isim cəm və məcrur olur: ثَمَانِيَةُ أَسْوَاقٍ.",
+     "focus": [
+      "ثَمَانِيَةٌ",
+      "سُوقٌ",
+      "ـٍ"
+     ],
+     "tr": "Şəhərdə səkkiz bazar var."
+    },
+    {
+     "id": "q19_48",
+     "kind": "listen",
+     "promptAr": "ذَهَبَ أَرْبَعَةُ أَوْلَادٍ إِلَى الْبَحْرِ.",
+     "options": [
+      "Beş oğlan dənizə getdi.",
+      "Dörd oğlan dənizdən çıxdı.",
+      "Dörd oğlan dənizə getdi."
+     ],
+     "answer": 2,
+     "hint": "أَرْبَعَةُ — dörd; إِلَى — «-a/-ə» (istiqamət), ذَهَبَ — getdi.",
+     "focus": [
+      "أَرْبَعَةٌ",
+      "ذَهَبَ",
+      "بَحْرٌ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q19_49",
+     "kind": "order",
+     "promptAz": "Dağda dörd dəvə var.",
+     "options": [
+      "جَمَلٍ",
+      "أَرْبَعَةُ",
+      "جِمَالٍ",
+      "فِي",
+      "الْجَبَلِ"
+     ],
+     "orderAnswer": "فِي الْجَبَلِ أَرْبَعَةُ جِمَالٍ",
+     "hint": "جَمَلٌ kişi cinsindədir → أَرْبَعَةُ + cəm məcrur جِمَالٍ.",
+     "focus": [
+      "أَرْبَعَةٌ",
+      "جَمَلٌ",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q19_50",
+     "kind": "choice",
+     "promptAr": "ذَهَبَ الْعَالِمُ إِلَى الْمَدِينَةِ بَعْدَ ___ أَيَّامٍ.",
+     "options": [
+      "سَبْعَةُ",
+      "سَبْعَةِ",
+      "سَبْعَةٌ"
+     ],
+     "answer": 1,
+     "hint": "بَعْدَ-dən sonra məcrur gəlir; say müzaf olduğu üçün tənvin almır: سَبْعَةِ أَيَّامٍ.",
+     "focus": [
+      "سَبْعَةٌ",
+      "بَعْدَ",
+      "يَوْمٌ"
+     ],
+     "tr": "Alim yeddi gündən sonra şəhərə getdi."
+    },
+    {
+     "id": "q19_51",
+     "kind": "ending",
+     "promptAr": "عَلَى الْجَبَلِ ثَلَاثَةُ ___",
+     "options": [
+      "حَجَرٍ",
+      "أَحْجَارٌ",
+      "أَحْجَارٍ"
+     ],
+     "answer": 2,
+     "hint": "ثَلَاثَةُ-dən sonra sayılan isim cəm və məcrur olur: أَحْجَارٍ.",
+     "focus": [
+      "ثَلَاثَةٌ",
+      "حَجَرٌ",
+      "عَلَى"
+     ],
+     "tr": "Dağın üstündə üç daş var."
+    },
+    {
+     "id": "q19_52",
+     "kind": "listen",
+     "promptAr": "عِنْدَ صَاحِبِي سِتَّةُ أَقْلَامٍ وَعِنْدَ أَبِي تِسْعَةُ كُتُبٍ.",
+     "options": [
+      "Dostumun altı qələmi, atamın isə doqquz kitabı var.",
+      "Dostumun doqquz qələmi, atamın isə altı kitabı var.",
+      "Atamın altı qələmi, dostumun isə doqquz kitabı var."
+     ],
+     "answer": 0,
+     "hint": "Kimdə nə qədər olduğuna diqqət et: dostda altı qələm, atada doqquz kitab.",
+     "focus": [
+      "سِتَّةٌ",
+      "تِسْعَةٌ",
+      "صَاحِبٌ",
+      "أَبٌ",
+      "عِنْدَ"
+     ]
+    },
+    {
+     "id": "q19_53",
+     "kind": "choice",
+     "promptAr": "عِنْدِي كِتَابٌ وَاحِدٌ وَعِنْدَ أَخِي ___ كُتُبٍ.",
+     "options": [
+      "عَشَرَةُ",
+      "عَشَرَةٌ"
+     ],
+     "answer": 0,
+     "hint": "Say müzaf olduğu üçün tənvin almır: عَشَرَةُ كُتُبٍ (عَشَرَةٌ yox).",
+     "focus": [
+      "عَشَرَةٌ",
+      "كِتَابٌ",
+      "وَاحِدٌ",
+      "أَخٌ"
+     ],
+     "tr": "Məndə bir kitab var, qardaşımda isə on kitab var."
+    },
+    {
+     "id": "q19_54",
+     "kind": "order",
+     "promptAz": "Oğlan beş gündən sonra çıxdı.",
+     "options": [
+      "الْوَلَدُ",
+      "خَرَجَ",
+      "بَعْدَ",
+      "أَيَّامٍ",
+      "خَمْسَةُ",
+      "خَمْسَةِ"
+     ],
+     "orderAnswer": "خَرَجَ الْوَلَدُ بَعْدَ خَمْسَةِ أَيَّامٍ",
+     "hint": "بَعْدَ-dən sonra say məcrur olur: خَمْسَةِ أَيَّامٍ.",
+     "focus": [
+      "خَمْسَةٌ",
+      "يَوْمٌ",
+      "بَعْدَ",
+      "خَرَجَ"
+     ]
+    },
+    {
+     "id": "q19_55",
+     "kind": "ending",
+     "promptAr": "خَرَجَ مِنَ الْبَيْتِ ثَمَانِيَةُ ___",
+     "options": [
+      "رِجَالٍ",
+      "رِجَالٌ",
+      "رَجُلٍ"
+     ],
+     "answer": 0,
+     "hint": "ثَمَانِيَةُ-dən sonra cəm və məcrur: رِجَالٍ.",
+     "focus": [
+      "ثَمَانِيَةٌ",
+      "رَجُلٌ",
+      "بَيْتٌ"
+     ],
+     "tr": "Evdən səkkiz kişi çıxdı."
+    },
+    {
+     "id": "q19_56",
+     "kind": "listen",
+     "promptAr": "فِي الْبَيْتِ ثَلَاثَةُ أَبْوَابٍ وَسَبْعَةُ كُتُبٍ.",
+     "options": [
+      "Evdə yeddi qapı və üç kitab var.",
+      "Evdə üç qapı və yeddi kitab var.",
+      "Evdə üç qapı və səkkiz kitab var."
+     ],
+     "answer": 1,
+     "hint": "ثَلَاثَةُ أَبْوَابٍ — üç qapı; سَبْعَةُ كُتُبٍ — yeddi kitab.",
+     "focus": [
+      "ثَلَاثَةٌ",
+      "سَبْعَةٌ",
+      "بَابٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q19_57",
+     "kind": "order",
+     "promptAz": "Atamın doqquz kitabı var.",
+     "options": [
+      "لِأَبِي",
+      "كُتُبٍ",
+      "تِسْعَةُ",
+      "كِتَابٍ"
+     ],
+     "orderAnswer": "لِأَبِي تِسْعَةُ كُتُبٍ",
+     "hint": "كِتَابٌ kişi cinsindədir → تِسْعَةُ + cəm məcrur كُتُبٍ.",
+     "focus": [
+      "تِسْعَةٌ",
+      "كِتَابٌ",
+      "أَبٌ"
+     ]
+    },
+    {
+     "id": "q19_58",
+     "kind": "choice",
+     "label": "Kəm + sayılan isim",
+     "promptAr": "كَمْ ___ فِي السَّنَةِ؟",
+     "options": [
+      "شَهْرًا",
+      "أَشْهُرٍ",
+      "شَهْرٌ"
+     ],
+     "answer": 0,
+     "hint": "كَمْ-dən sonra sayılan isim təkdə və mənsub (ـًا) olur: كَمْ شَهْرًا؟",
+     "focus": [
+      "كَمْ",
+      "شَهْرٌ",
+      "سَنَةٌ"
+     ],
+     "tr": "İldə neçə ay var?"
+    },
+    {
+     "id": "q19_59",
+     "kind": "match",
+     "pairs": {
+      "أَرْبَعَةٌ": "dörd",
+      "خَمْسَةٌ": "beş",
+      "سَنَةٌ": "il",
+      "بَابٌ": "qapı"
+     }
+    },
+    {
+     "id": "q19_60",
+     "kind": "pick",
+     "label": "Düzgün ifadəni seç",
+     "promptAz": "üç kitab",
+     "options": [
+      "ثَلَاثُ كُتُبٍ",
+      "ثَلَاثَةُ كِتَابٍ",
+      "ثَلَاثَةُ كُتُبٍ"
+     ],
+     "answer": 2,
+     "hint": "كِتَابٌ kişi cinsindədir: ثَلَاثَةُ (ة ilə) + cəm məcrur كُتُبٍ.",
+     "focus": [
+      "ثَلَاثَةٌ",
+      "كِتَابٌ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q19_61",
+     "kind": "choice",
+     "promptAr": "خَرَجَ ___ رِجَالٍ مِنَ الْبَيْتِ وَدَخَلَ ___ أَوْلَادٍ الْمَسْجِدَ.",
+     "options": [
+      "ثَلَاثَةُ ... أَرْبَعَةُ",
+      "ثَلَاثُ ... أَرْبَعُ",
+      "ثَلَاثَةُ ... أَرْبَعُ"
+     ],
+     "answer": 0,
+     "hint": "رَجُلٌ və وَلَدٌ kişi cinslidir, hər iki say ة ilə gəlir: ثَلَاثَةُ رِجَالٍ، أَرْبَعَةُ أَوْلَادٍ.",
+     "focus": [
+      "ثَلَاثَةٌ",
+      "أَرْبَعَةٌ",
+      "رَجُلٌ",
+      "وَلَدٌ"
+     ],
+     "tr": "Evdən üç kişi çıxdı və dörd oğlan məscidə girdi."
+    },
+    {
+     "id": "q19_62",
+     "kind": "ending",
+     "promptAr": "ذَهَبَ ثَمَانِيَةُ ___ إِلَى السُّوقِ.",
+     "options": [
+      "رِجَالٌ",
+      "رِجَالٍ",
+      "رَجُلٍ"
+     ],
+     "answer": 1,
+     "hint": "ثَمَانِيَةُ müzafdır, ondan sonra cəm və məcrur isim gəlir: رِجَالٍ.",
+     "focus": [
+      "ثَمَانِيَةٌ",
+      "رَجُلٌ",
+      "سُوقٌ"
+     ],
+     "tr": "Səkkiz kişi bazara getdi."
+    },
+    {
+     "id": "q19_63",
+     "kind": "listen",
+     "promptAr": "ذَهَبَ ثَلَاثَةُ رِجَالٍ وَخَمْسَةُ أَوْلَادٍ إِلَى الْمَسْجِدِ بَعْدَ صَلَاةِ الْفَجْرِ.",
+     "options": [
+      "Beş kişi və üç oğlan sübh namazından sonra məscidə getdi.",
+      "Üç kişi və beş oğlan sübh namazından əvvəl məscidə getdi.",
+      "Üç kişi və beş oğlan sübh namazından sonra məscidə getdi."
+     ],
+     "answer": 2,
+     "hint": "بَعْدَ — «sonra», قَبْلَ — «əvvəl»; ثَلَاثَةُ رِجَالٍ — üç kişi, خَمْسَةُ أَوْلَادٍ — beş oğlan.",
+     "focus": [
+      "ثَلَاثَةٌ",
+      "خَمْسَةٌ",
+      "بَعْدَ",
+      "فَجْرٌ"
+     ]
+    },
+    {
+     "id": "q19_64",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "عِنْدَ ___ ثَمَانِيَةُ ___.",
+     "options": [
+      "الْمَلِكِ ... أَبْنَاءٍ",
+      "الْمَلِكُ ... أَبْنَاءٍ",
+      "الْمَلِكِ ... ابْنٍ"
+     ],
+     "answer": 0,
+     "hint": "عِنْدَ-dən sonra isim məcrur olur (الْمَلِكِ); ثَمَانِيَةُ-dən sonra cəm məcrur (أَبْنَاءٍ).",
+     "focus": [
+      "عِنْدَ",
+      "ثَمَانِيَةٌ",
+      "مَلِكٌ",
+      "ابْنٌ"
+     ],
+     "tr": "Hökmdarın səkkiz oğlu var."
+    },
+    {
+     "id": "q19_65",
+     "kind": "order",
+     "promptAz": "Evdə üç kişi və doqquz oğlan var.",
+     "options": [
+      "وَتِسْعَةُ",
+      "رِجَالٍ",
+      "ثَلَاثُ",
+      "ثَلَاثَةُ",
+      "الْبَيْتِ",
+      "فِي",
+      "أَوْلَادٍ"
+     ],
+     "orderAnswer": "فِي الْبَيْتِ ثَلَاثَةُ رِجَالٍ وَتِسْعَةُ أَوْلَادٍ",
+     "hint": "Kişi cinsli isimlərlə say ة ilə gəlir, sayılan isim cəm məcrurdur.",
+     "focus": [
+      "ثَلَاثَةٌ",
+      "تِسْعَةٌ",
+      "رَجُلٌ",
+      "وَلَدٌ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q19_66",
+     "kind": "ending",
+     "promptAr": "فِي الْبَيْتِ ثَلَاثَةُ أَبْوَابٍ ___.",
+     "options": [
+      "كَبِيرٍ",
+      "كَبِيرَةٌ",
+      "كَبِيرَةٍ"
+     ],
+     "answer": 2,
+     "hint": "Qeyri-canlı cəm isimin sifəti qadın təkdə olur və sayılan isimlə uyğun məcrur gəlir: كَبِيرَةٍ.",
+     "focus": [
+      "ثَلَاثَةٌ",
+      "بَابٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Evdə üç böyük qapı var."
+    },
+    {
+     "id": "q19_67",
+     "kind": "listen",
+     "promptAr": "فِي الْقَرْيَةِ عَشَرَةُ بُيُوتٍ وَفِي الْمَدِينَةِ تِسْعَةُ أَسْوَاقٍ.",
+     "options": [
+      "Kənddə on ev, şəhərdə doqquz bazar var.",
+      "Kənddə doqquz ev, şəhərdə on bazar var.",
+      "Şəhərdə on ev, kənddə doqquz bazar var."
+     ],
+     "answer": 0,
+     "hint": "Kənd (قَرْيَةٌ) — on ev; şəhər (مَدِينَةٌ) — doqquz bazar.",
+     "focus": [
+      "عَشَرَةٌ",
+      "تِسْعَةٌ",
+      "قَرْيَةٌ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q19_68",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "عِنْدِي ___ كُتُبٍ وَعِنْدَ أُمِّي ___ أَقْلَامٍ.",
+     "options": [
+      "خَمْسَةُ ... سِتُّ",
+      "خَمْسَةُ ... سِتَّةُ",
+      "خَمْسُ ... سِتَّةُ"
+     ],
+     "answer": 1,
+     "hint": "كِتَابٌ və قَلَمٌ kişi cinslidir, hər iki say ة ilə gəlir: خَمْسَةُ، سِتَّةُ.",
+     "focus": [
+      "خَمْسَةٌ",
+      "سِتَّةٌ",
+      "كِتَابٌ",
+      "قَلَمٌ",
+      "أُمٌّ"
+     ],
+     "tr": "Məndə beş kitab, anamda isə altı qələm var."
+    },
+    {
+     "id": "q19_69",
+     "kind": "order",
+     "promptAz": "Qardaşım on gündən sonra məscidə girdi.",
+     "options": [
+      "عَشَرَةُ",
+      "أَخِي",
+      "عَشَرَةِ",
+      "أَيَّامٍ",
+      "الْمَسْجِدَ",
+      "بَعْدَ",
+      "دَخَلَ"
+     ],
+     "orderAnswer": "دَخَلَ أَخِي الْمَسْجِدَ بَعْدَ عَشَرَةِ أَيَّامٍ",
+     "hint": "بَعْدَ-dən sonra say məcrur gəlir: عَشَرَةِ أَيَّامٍ.",
+     "focus": [
+      "عَشَرَةٌ",
+      "يَوْمٌ",
+      "بَعْدَ",
+      "دَخَلَ"
+     ]
+    },
+    {
+     "id": "q19_70",
+     "kind": "choice",
+     "label": "Kəm + sayılan isim",
+     "promptAr": "كَمْ ___ فِي الْبَيْتِ؟ فِي الْبَيْتِ خَمْسَةُ أَبْوَابٍ.",
+     "options": [
+      "بَابًا",
+      "أَبْوَابٍ",
+      "بَابٌ"
+     ],
+     "answer": 0,
+     "hint": "كَمْ-dən sonra sayılan isim təkdə və mənsub olur: كَمْ بَابًا؟ Cavabda isə say + cəm məcrur: خَمْسَةُ أَبْوَابٍ.",
+     "focus": [
+      "كَمْ",
+      "بَابٌ",
+      "خَمْسَةٌ"
+     ],
+     "tr": "Evdə neçə qapı var? Evdə beş qapı var."
+    },
+    {
+     "id": "q19_71",
+     "kind": "ending",
+     "promptAr": "عِنْدَ ___ خَمْسَةُ أَوْلَادٍ.",
+     "options": [
+      "الْمُسْلِمُ",
+      "الْمُسْلِمِ",
+      "الْمُسْلِمَ"
+     ],
+     "answer": 1,
+     "hint": "عِنْدَ ön qoşma kimi dəyişməz adverbdir, ondan sonra isim məcrur olur: الْمُسْلِمِ.",
+     "focus": [
+      "عِنْدَ",
+      "مُسْلِمٌ",
+      "خَمْسَةٌ"
+     ],
+     "tr": "Müsəlmanın beş övladı var."
+    },
+    {
+     "id": "q19_72",
+     "kind": "listen",
+     "promptAr": "كَمْ كِتَابًا عِنْدَكَ؟ عِنْدِي سَبْعَةُ كُتُبٍ.",
+     "options": [
+      "Səndə neçə kitab var? Məndə səkkiz kitab var.",
+      "Məndə neçə kitab var? Səndə yeddi kitab var.",
+      "Səndə neçə kitab var? Məndə yeddi kitab var."
+     ],
+     "answer": 2,
+     "hint": "عِنْدَكَ — səndə; عِنْدِي — məndə; سَبْعَةُ — yeddi.",
+     "focus": [
+      "كَمْ",
+      "سَبْعَةٌ",
+      "كِتَابٌ",
+      "عِنْدَ"
+     ]
+    },
+    {
+     "id": "q19_73",
+     "kind": "order",
+     "promptAz": "Atamın səkkiz kitabı və altı qələmi var.",
+     "options": [
+      "أَقْلَامٍ",
+      "وَسِتَّةُ",
+      "كُتُبٍ",
+      "وَسِتُّ",
+      "ثَمَانِيَةُ",
+      "لِأَبِي"
+     ],
+     "orderAnswer": "لِأَبِي ثَمَانِيَةُ كُتُبٍ وَسِتَّةُ أَقْلَامٍ",
+     "hint": "كِتَابٌ və قَلَمٌ kişi cinslidir: ثَمَانِيَةُ كُتُبٍ، سِتَّةُ أَقْلَامٍ.",
+     "focus": [
+      "ثَمَانِيَةٌ",
+      "سِتَّةٌ",
+      "كِتَابٌ",
+      "قَلَمٌ",
+      "أَبٌ"
+     ]
+    },
+    {
+     "id": "q19_74",
+     "kind": "match",
+     "pairs": {
+      "سَبْعَةٌ": "yeddi",
+      "ثَمَانِيَةٌ": "səkkiz",
+      "قَبْلَ": "əvvəl",
+      "بَعْدَ": "sonra"
+     }
+    },
+    {
+     "id": "q19_75",
+     "kind": "pick",
+     "label": "Düzgün ifadəni seç",
+     "promptAz": "doqquz ay",
+     "options": [
+      "تِسْعُ أَشْهُرٍ",
+      "تِسْعَةُ شَهْرٍ",
+      "تِسْعَةُ أَشْهُرٍ"
+     ],
+     "answer": 2,
+     "hint": "شَهْرٌ kişi cinslidir: تِسْعَةُ (ة ilə) + cəm məcrur أَشْهُرٍ.",
+     "focus": [
+      "تِسْعَةٌ",
+      "شَهْرٌ"
+     ]
+    }
+   ]
+  },
+  "20": {
+   "level4": [
+    {
+     "id": "q20_46",
+     "kind": "choice",
+     "label": "Qadın mə'dudla say",
+     "promptAr": "فِي الْبَيْتِ ___ بَنَاتٍ.",
+     "options": [
+      "سَبْعَةُ",
+      "سَبْعُ"
+     ],
+     "answer": 1,
+     "hint": "بِنْتٌ qadın cinsindədir, ona görə say ة-siz gəlir: سَبْعُ بَنَاتٍ.",
+     "focus": [
+      "سَبْعٌ",
+      "بِنْتٌ",
+      "بَيْتٌ"
+     ],
+     "tr": "Evdə yeddi qız var."
+    },
+    {
+     "id": "q20_47",
+     "kind": "ending",
+     "promptAr": "فِي الْقَرْيَةِ تِسْعُ ___",
+     "options": [
+      "شَجَرَةٍ",
+      "شَجَرَاتٍ",
+      "شَجَرَاتٌ"
+     ],
+     "answer": 1,
+     "hint": "Say ilə sayılan isim cəm və məcrur olur: تِسْعُ شَجَرَاتٍ.",
+     "focus": [
+      "شَجَرَةٌ",
+      "قَرْيَةٌ",
+      "ـٍ"
+     ],
+     "tr": "Kənddə doqquz ağac var."
+    },
+    {
+     "id": "q20_48",
+     "kind": "listen",
+     "promptAr": "قَرَأَ الْوَلَدُ أَرْبَعَ آيَاتٍ فِي الْمَسْجِدِ.",
+     "options": [
+      "Oğlan məsciddə beş ayə oxudu.",
+      "Oğlan evdə dörd ayə oxudu.",
+      "Oğlan məsciddə dörd ayə oxudu."
+     ],
+     "answer": 2,
+     "hint": "أَرْبَعَ آيَاتٍ — dörd ayə; فِي الْمَسْجِدِ — məsciddə.",
+     "focus": [
+      "أَرْبَعٌ",
+      "آيَةٌ",
+      "مَسْجِدٌ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q20_49",
+     "kind": "order",
+     "promptAz": "Qadının beş qızı var.",
+     "options": [
+      "لِلْمَرْأَةِ",
+      "خَمْسُ",
+      "بَنَاتٍ",
+      "خَمْسَةُ"
+     ],
+     "orderAnswer": "لِلْمَرْأَةِ خَمْسُ بَنَاتٍ",
+     "hint": "بِنْتٌ qadın cinslidir → خَمْسُ (ة-siz) + cəm məcrur بَنَاتٍ.",
+     "focus": [
+      "خَمْسٌ",
+      "بِنْتٌ",
+      "امْرَأَةٌ"
+     ]
+    },
+    {
+     "id": "q20_50",
+     "kind": "choice",
+     "promptAr": "خَرَجَ الْمَلِكُ مِنَ الْمَدِينَةِ قَبْلَ ___ سَنَوَاتٍ.",
+     "options": [
+      "سِتَّةِ",
+      "سِتِّ",
+      "سِتُّ"
+     ],
+     "answer": 1,
+     "hint": "سَنَةٌ qadın cinslidir → ة-siz say; قَبْلَ-dən sonra məcrur: سِتِّ سَنَوَاتٍ.",
+     "focus": [
+      "سِتٌّ",
+      "سَنَةٌ",
+      "قَبْلَ",
+      "مَلِكٌ"
+     ],
+     "tr": "Hökmdar şəhərdən altı il əvvəl çıxdı."
+    },
+    {
+     "id": "q20_51",
+     "kind": "ending",
+     "promptAr": "عِنْدَ الرَّجُلِ أَرْبَعُ ___",
+     "options": [
+      "نَاقَةٍ",
+      "نُوقٌ",
+      "نُوقٍ"
+     ],
+     "answer": 2,
+     "hint": "أَرْبَعُ-dən sonra cəm və məcrur isim gəlir: نُوقٍ.",
+     "focus": [
+      "أَرْبَعٌ",
+      "نَاقَةٌ",
+      "عِنْدَ"
+     ],
+     "tr": "Kişinin dörd dişi dəvəsi var."
+    },
+    {
+     "id": "q20_52",
+     "kind": "listen",
+     "promptAr": "لِي ثَلَاثُ بَنَاتٍ وَأَرْبَعَةُ أَبْنَاءٍ.",
+     "options": [
+      "Mənim üç qızım və dörd oğlum var.",
+      "Mənim dörd qızım və üç oğlum var.",
+      "Mənim üç oğlum və dörd qızım var."
+     ],
+     "answer": 0,
+     "hint": "بَنَاتٌ qadındır → ثَلَاثُ; أَبْنَاءٌ kişidir → أَرْبَعَةُ.",
+     "focus": [
+      "ثَلَاثٌ",
+      "أَرْبَعَةٌ",
+      "بِنْتٌ",
+      "ابْنٌ"
+     ]
+    },
+    {
+     "id": "q20_53",
+     "kind": "order",
+     "promptAz": "Qardaşım üç saatdan sonra çıxdı.",
+     "options": [
+      "سَاعَاتٍ",
+      "ثَلَاثَةِ",
+      "خَرَجَ",
+      "أَخِي",
+      "بَعْدَ",
+      "ثَلَاثِ"
+     ],
+     "orderAnswer": "خَرَجَ أَخِي بَعْدَ ثَلَاثِ سَاعَاتٍ",
+     "hint": "سَاعَةٌ qadın cinslidir → ثَلَاثِ (ة-siz), بَعْدَ-dən sonra məcrur.",
+     "focus": [
+      "ثَلَاثٌ",
+      "سَاعَةٌ",
+      "بَعْدَ",
+      "أَخٌ"
+     ]
+    },
+    {
+     "id": "q20_54",
+     "kind": "choice",
+     "promptAr": "فِي بَيْتِنَا ثَلَاثُ غُرَفٍ وَ___ أَبْوَابٍ.",
+     "options": [
+      "أَرْبَعُ",
+      "أَرْبَعَةُ"
+     ],
+     "answer": 1,
+     "hint": "غُرْفَةٌ qadındır → ثَلَاثُ; بَابٌ kişidir → أَرْبَعَةُ.",
+     "focus": [
+      "ثَلَاثٌ",
+      "أَرْبَعَةٌ",
+      "غُرْفَةٌ",
+      "بَابٌ"
+     ],
+     "tr": "Evimizdə üç otaq və dörd qapı var."
+    },
+    {
+     "id": "q20_55",
+     "kind": "ending",
+     "promptAr": "ذَهَبَ الْعَالِمُ قَبْلَ سِتِّ ___",
+     "options": [
+      "سَاعَاتٍ",
+      "سَاعَةٍ",
+      "سَاعَاتٌ"
+     ],
+     "answer": 0,
+     "hint": "Say məcrurdur, sayılan isim cəm və məcrur: سِتِّ سَاعَاتٍ.",
+     "focus": [
+      "سِتٌّ",
+      "سَاعَةٌ",
+      "قَبْلَ",
+      "عَالِمٌ"
+     ],
+     "tr": "Alim altı saat əvvəl getdi."
+    },
+    {
+     "id": "q20_56",
+     "kind": "listen",
+     "promptAr": "فِي الْجَبَلِ ثَلَاثُ عُيُونٍ وَأَرْبَعَةُ أَنْهَارٍ.",
+     "options": [
+      "Dağda dörd bulaq və üç çay var.",
+      "Dağda üç bulaq və dörd çay var.",
+      "Dağda üç bulaq və dörd daş var."
+     ],
+     "answer": 1,
+     "hint": "عَيْنٌ qadındır → ثَلَاثُ عُيُونٍ; نَهَرٌ kişidir → أَرْبَعَةُ أَنْهَارٍ.",
+     "focus": [
+      "ثَلَاثٌ",
+      "أَرْبَعَةٌ",
+      "عَيْنٌ",
+      "نَهَرٌ"
+     ]
+    },
+    {
+     "id": "q20_57",
+     "kind": "order",
+     "promptAz": "Evdə üç qız və beş oğlan var.",
+     "options": [
+      "خَمْسُ",
+      "فِي",
+      "وَخَمْسَةُ",
+      "أَبْنَاءٍ",
+      "بَنَاتٍ",
+      "ثَلَاثُ",
+      "الْبَيْتِ"
+     ],
+     "orderAnswer": "فِي الْبَيْتِ ثَلَاثُ بَنَاتٍ وَخَمْسَةُ أَبْنَاءٍ",
+     "hint": "بَنَاتٌ qadın: ثَلَاثُ; أَبْنَاءٌ kişi: خَمْسَةُ.",
+     "focus": [
+      "ثَلَاثٌ",
+      "خَمْسَةٌ",
+      "بِنْتٌ",
+      "ابْنٌ"
+     ]
+    },
+    {
+     "id": "q20_58",
+     "kind": "choice",
+     "label": "Sifət uyğunluğu",
+     "promptAr": "فِي الْمَدِينَةِ أَرْبَعُ شَجَرَاتٍ ___.",
+     "options": [
+      "كَبِيرَةٍ",
+      "كَبِيرٍ",
+      "كَبِيرَةٌ"
+     ],
+     "answer": 0,
+     "hint": "Cəm isimin sifəti qadın təkdə və eyni hallı olur: شَجَرَاتٍ كَبِيرَةٍ.",
+     "focus": [
+      "أَرْبَعٌ",
+      "شَجَرَةٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Şəhərdə dörd böyük ağac var."
+    },
+    {
+     "id": "q20_59",
+     "kind": "match",
+     "pairs": {
+      "سِتٌّ": "altı (qadın isimlə)",
+      "عَشْرٌ": "on (qadın isimlə)",
+      "شَجَرَةٌ": "ağac",
+      "سَنَةٌ": "il"
+     }
+    },
+    {
+     "id": "q20_60",
+     "kind": "pick",
+     "label": "Düzgün ifadəni seç",
+     "promptAz": "yeddi ayə",
+     "options": [
+      "سَبْعَةُ آيَاتٍ",
+      "سَبْعُ آيَةٍ",
+      "سَبْعُ آيَاتٍ"
+     ],
+     "answer": 2,
+     "hint": "آيَةٌ qadın cinslidir: سَبْعُ (ة-siz) + cəm məcrur آيَاتٍ.",
+     "focus": [
+      "سَبْعٌ",
+      "آيَةٌ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q20_61",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "فِي الْمَسْجِدِ ___ رِجَالٍ وَ___ نِسَاءٍ.",
+     "options": [
+      "خَمْسَةُ ... سِتُّ",
+      "خَمْسُ ... سِتَّةُ",
+      "خَمْسَةُ ... سِتَّةُ"
+     ],
+     "answer": 0,
+     "hint": "رَجُلٌ kişidir → خَمْسَةُ (ة ilə); امْرَأَةٌ qadındır → سِتُّ (ة-siz).",
+     "focus": [
+      "خَمْسَةٌ",
+      "سِتٌّ",
+      "رَجُلٌ",
+      "امْرَأَةٌ"
+     ],
+     "tr": "Məsciddə beş kişi və altı qadın var."
+    },
+    {
+     "id": "q20_62",
+     "kind": "ending",
+     "promptAr": "دَخَلَ الْمَسْجِدَ ثَلَاثَةُ ___ وَسِتُّ نِسَاءٍ.",
+     "options": [
+      "وَلَدٍ",
+      "أَوْلَادٍ",
+      "أَوْلَادٌ"
+     ],
+     "answer": 1,
+     "hint": "ثَلَاثَةُ-dən sonra sayılan isim cəm və məcrur olur: أَوْلَادٍ.",
+     "focus": [
+      "ثَلَاثَةٌ",
+      "وَلَدٌ",
+      "سِتٌّ",
+      "امْرَأَةٌ"
+     ],
+     "tr": "Məscidə üç oğlan və altı qadın girdi."
+    },
+    {
+     "id": "q20_63",
+     "kind": "listen",
+     "promptAr": "قَرَأَ الْوَلَدُ ثَلَاثَ آيَاتٍ وَالرَّجُلُ سَبْعَ آيَاتٍ.",
+     "options": [
+      "Oğlan yeddi ayə, kişi isə üç ayə oxudu.",
+      "Oğlan üç ayə, kişi isə beş ayə oxudu.",
+      "Oğlan üç ayə, kişi isə yeddi ayə oxudu."
+     ],
+     "answer": 2,
+     "hint": "Kim neçə ayə oxudu: oğlan — üç, kişi — yeddi.",
+     "focus": [
+      "ثَلَاثٌ",
+      "سَبْعٌ",
+      "آيَةٌ",
+      "وَلَدٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q20_64",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "قَرَأَ الْمُسْلِمُ ___ آيَاتٍ فِي ___ سَاعَاتٍ.",
+     "options": [
+      "ثَلَاثَ ... خَمْسِ",
+      "ثَلَاثَةَ ... خَمْسَةِ",
+      "ثَلَاثَ ... خَمْسَةِ"
+     ],
+     "answer": 0,
+     "hint": "آيَةٌ və سَاعَةٌ qadın cinslidir, hər iki say ة-siz gəlir: ثَلَاثَ آيَاتٍ، خَمْسِ سَاعَاتٍ.",
+     "focus": [
+      "ثَلَاثٌ",
+      "خَمْسٌ",
+      "آيَةٌ",
+      "سَاعَةٌ"
+     ],
+     "tr": "Müsəlman beş saatda üç ayə oxudu."
+    },
+    {
+     "id": "q20_65",
+     "kind": "order",
+     "promptAz": "Hökmdarın doqquz gəmisi və yeddi dəvəsi var.",
+     "options": [
+      "جِمَالٍ",
+      "تِسْعُ",
+      "لِلْمَلِكِ",
+      "وَسَبْعَةُ",
+      "تِسْعَةُ",
+      "سُفُنٍ"
+     ],
+     "orderAnswer": "لِلْمَلِكِ تِسْعُ سُفُنٍ وَسَبْعَةُ جِمَالٍ",
+     "hint": "سَفِينَةٌ qadın: تِسْعُ سُفُنٍ; جَمَلٌ kişi: سَبْعَةُ جِمَالٍ.",
+     "focus": [
+      "سَفِينَةٌ",
+      "جَمَلٌ",
+      "مَلِكٌ"
+     ]
+    },
+    {
+     "id": "q20_66",
+     "kind": "ending",
+     "promptAr": "فِي الْقَرْيَةِ سِتُّ ___ كَبِيرَةٍ.",
+     "options": [
+      "شَجَرَةٍ",
+      "شَجَرَاتٌ",
+      "شَجَرَاتٍ"
+     ],
+     "answer": 2,
+     "hint": "سِتُّ-dən sonra cəm məcrur gəlir; sifət (كَبِيرَةٍ) ona uyğun gəlir.",
+     "focus": [
+      "سِتٌّ",
+      "شَجَرَةٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Kənddə altı böyük ağac var."
+    },
+    {
+     "id": "q20_67",
+     "kind": "listen",
+     "promptAr": "فِي بَيْتِ الْعَالِمِ أَرْبَعُ غُرَفٍ وَثَلَاثَةُ أَبْوَابٍ.",
+     "options": [
+      "Alimin evində dörd otaq və üç qapı var.",
+      "Alimin evində üç otaq və dörd qapı var.",
+      "Alimin evində dörd otaq və beş qapı var."
+     ],
+     "answer": 0,
+     "hint": "غُرْفَةٌ qadın → أَرْبَعُ غُرَفٍ; بَابٌ kişi → ثَلَاثَةُ أَبْوَابٍ.",
+     "focus": [
+      "أَرْبَعٌ",
+      "ثَلَاثَةٌ",
+      "غُرْفَةٌ",
+      "بَابٌ"
+     ]
+    },
+    {
+     "id": "q20_68",
+     "kind": "choice",
+     "label": "Kəm + sayılan isim",
+     "promptAr": "كَمْ ___ عِنْدَكَ؟ عِنْدِي ثَلَاثُ أَخَوَاتٍ.",
+     "options": [
+      "أَخَوَاتٍ",
+      "أُخْتًا",
+      "أُخْتٌ"
+     ],
+     "answer": 1,
+     "hint": "كَمْ-dən sonra sayılan isim təkdə və mənsub olur: كَمْ أُخْتًا؟ Cavabda isə say + cəm məcrur.",
+     "focus": [
+      "كَمْ",
+      "أُخْتٌ",
+      "ثَلَاثٌ"
+     ],
+     "tr": "Səndə neçə bacı var? Məndə üç bacı var."
+    },
+    {
+     "id": "q20_69",
+     "kind": "order",
+     "promptAz": "Kişi şəhərdə dörd il qaldı.",
+     "options": [
+      "الرَّجُلُ",
+      "أَرْبَعَةَ",
+      "فِي",
+      "الْمَدِينَةِ",
+      "سَنَوَاتٍ",
+      "أَرْبَعَ",
+      "مَكَثَ"
+     ],
+     "orderAnswer": "مَكَثَ الرَّجُلُ فِي الْمَدِينَةِ أَرْبَعَ سَنَوَاتٍ",
+     "hint": "سَنَةٌ qadın cinslidir → أَرْبَعَ (ة-siz) + cəm məcrur سَنَوَاتٍ.",
+     "focus": [
+      "أَرْبَعٌ",
+      "سَنَةٌ",
+      "مَدِينَةٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q20_70",
+     "kind": "choice",
+     "promptAr": "ذَهَبَ الْوَلَدُ بَعْدَ ___ سَنَوَاتٍ.",
+     "options": [
+      "عَشْرِ",
+      "عَشَرَةِ",
+      "عَشْرُ"
+     ],
+     "answer": 0,
+     "hint": "سَنَةٌ qadındır → عَشْرِ (ش sükunlu, ة-siz); بَعْدَ-dən sonra məcrur.",
+     "focus": [
+      "عَشْرٌ",
+      "سَنَةٌ",
+      "بَعْدَ"
+     ],
+     "tr": "Oğlan on ildən sonra getdi."
+    },
+    {
+     "id": "q20_71",
+     "kind": "ending",
+     "promptAr": "فِي الْقَصْرِ عَشْرُ ___",
+     "options": [
+      "غُرْفَةٍ",
+      "غُرَفٍ",
+      "غُرَفٌ"
+     ],
+     "answer": 1,
+     "hint": "عَشْرُ-dən sonra cəm və məcrur isim gəlir: غُرَفٍ.",
+     "focus": [
+      "عَشْرٌ",
+      "غُرْفَةٌ",
+      "قَصْرٌ"
+     ],
+     "tr": "Sarayda on otaq var."
+    },
+    {
+     "id": "q20_72",
+     "kind": "listen",
+     "promptAr": "كَمْ سَنَةً مَكَثَ الرَّجُلُ فِي الْقَرْيَةِ؟ سَبْعَ سَنَوَاتٍ.",
+     "options": [
+      "Kişi kənddə neçə ay qaldı? Yeddi ay.",
+      "Kişi kənddə neçə il qaldı? Doqquz il.",
+      "Kişi kənddə neçə il qaldı? Yeddi il."
+     ],
+     "answer": 2,
+     "hint": "سَنَةٌ — il; سَبْعَ سَنَوَاتٍ — yeddi il.",
+     "focus": [
+      "كَمْ",
+      "سَنَةٌ",
+      "سَبْعٌ",
+      "قَرْيَةٌ"
+     ]
+    },
+    {
+     "id": "q20_73",
+     "kind": "order",
+     "promptAz": "Oğlan beş saatdan sonra məscidə girdi.",
+     "options": [
+      "سَاعَاتٍ",
+      "الْمَسْجِدَ",
+      "خَمْسِ",
+      "خَمْسَةِ",
+      "دَخَلَ",
+      "الْوَلَدُ",
+      "بَعْدَ"
+     ],
+     "orderAnswer": "دَخَلَ الْوَلَدُ الْمَسْجِدَ بَعْدَ خَمْسِ سَاعَاتٍ",
+     "hint": "سَاعَةٌ qadın cinslidir → خَمْسِ (ة-siz), بَعْدَ-dən sonra məcrur.",
+     "focus": [
+      "خَمْسٌ",
+      "سَاعَةٌ",
+      "بَعْدَ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q20_74",
+     "kind": "match",
+     "pairs": {
+      "أَرْبَعٌ": "dörd (qadın isimlə)",
+      "سَبْعٌ": "yeddi (qadın isimlə)",
+      "غُرْفَةٌ": "otaq",
+      "سَاعَةٌ": "saat, vaxt"
+     }
+    },
+    {
+     "id": "q20_75",
+     "kind": "pick",
+     "label": "Düzgün ifadəni seç",
+     "promptAz": "on qız",
+     "options": [
+      "عَشَرَةُ بَنَاتٍ",
+      "عَشْرُ بِنْتٍ",
+      "عَشْرُ بَنَاتٍ"
+     ],
+     "answer": 2,
+     "hint": "بِنْتٌ qadın cinslidir → عَشْرُ (ش sükunlu, ة-siz) + cəm məcrur بَنَاتٍ.",
+     "focus": [
+      "عَشْرٌ",
+      "بِنْتٌ"
+     ]
+    }
+   ]
+  },
+  "21": {
+   "level4": [
+    {
+     "id": "q21_46",
+     "kind": "choice",
+     "label": "كُلّ + tək isim",
+     "promptAr": "فِي كُلِّ ___ كِتَابٌ جَدِيدٌ.",
+     "options": [
+      "بَيْتٍ",
+      "بُيُوتٍ",
+      "الْبَيْتِ"
+     ],
+     "answer": 0,
+     "hint": "«Hər» mənasında كُلّ-dən sonra tək, qeyri-müəyyən və məcrur isim gəlir: كُلِّ بَيْتٍ.",
+     "focus": [
+      "كُلُّ",
+      "بَيْتٌ",
+      "كِتَابٌ",
+      "جَدِيدٌ"
+     ],
+     "tr": "Hər evdə yeni kitab var."
+    },
+    {
+     "id": "q21_47",
+     "kind": "ending",
+     "promptAr": "الْعِلْمُ نُورُ ___",
+     "options": [
+      "الْقَلْبُ",
+      "الْقَلْبِ",
+      "الْقَلْبَ"
+     ],
+     "answer": 1,
+     "hint": "Müzafun ileyhi (ikinci isim) həmişə məcrur olur: نُورُ الْقَلْبِ.",
+     "focus": [
+      "عِلْمٌ",
+      "نُورٌ",
+      "قَلْبٌ"
+     ],
+     "tr": "Elm qəlbin nurudur."
+    },
+    {
+     "id": "q21_48",
+     "kind": "listen",
+     "promptAr": "فِي كُلِّ كِتَابٍ حِكْمَةٌ وَنُورٌ.",
+     "options": [
+      "Bəzi kitablarda hikmət və nur var.",
+      "Bütün kitablar hikmət və nurdur.",
+      "Hər kitabda hikmət və nur var."
+     ],
+     "answer": 2,
+     "hint": "فِي كُلِّ كِتَابٍ — «hər kitabda» (كُلّ + tək isim).",
+     "focus": [
+      "كُلُّ",
+      "كِتَابٌ",
+      "حِكْمَةٌ",
+      "نُورٌ"
+     ]
+    },
+    {
+     "id": "q21_49",
+     "kind": "order",
+     "promptAz": "Hər kitabda hikmət var.",
+     "options": [
+      "فِي",
+      "حِكْمَةٌ",
+      "الْكِتَابِ",
+      "كِتَابٍ",
+      "كُلِّ"
+     ],
+     "orderAnswer": "فِي كُلِّ كِتَابٍ حِكْمَةٌ",
+     "hint": "كُلّ «hər» mənasında tək, qeyri-müəyyən məcrur isimlə işlənir: كُلِّ كِتَابٍ.",
+     "focus": [
+      "كُلُّ",
+      "كِتَابٌ",
+      "حِكْمَةٌ"
+     ]
+    },
+    {
+     "id": "q21_50",
+     "kind": "choice",
+     "label": "بَعْضُ + məcrur",
+     "promptAr": "ذَهَبَ بَعْضُ ___ إِلَى الْمَسْجِدِ.",
+     "options": [
+      "النَّاسُ",
+      "النَّاسِ",
+      "النَّاسَ"
+     ],
+     "answer": 1,
+     "hint": "بَعْضُ müzafdır; ondan sonrakı isim məcrur olur: بَعْضُ النَّاسِ.",
+     "focus": [
+      "بَعْضُ",
+      "نَاسٌ",
+      "مَسْجِدٌ",
+      "ذَهَبَ"
+     ],
+     "tr": "İnsanların bir qismi məscidə getdi."
+    },
+    {
+     "id": "q21_51",
+     "kind": "ending",
+     "promptAr": "فِي بَعْضِ ___ ثَلَاثُ غُرَفٍ.",
+     "options": [
+      "الْبُيُوتُ",
+      "الْبُيُوتَ",
+      "الْبُيُوتِ"
+     ],
+     "answer": 2,
+     "hint": "فِي və بَعْضِ-dən sonra isim məcrur olur: فِي بَعْضِ الْبُيُوتِ.",
+     "focus": [
+      "بَعْضُ",
+      "بَيْتٌ",
+      "ثَلَاثٌ",
+      "غُرْفَةٌ"
+     ],
+     "tr": "Bəzi evlərdə üç otaq var."
+    },
+    {
+     "id": "q21_52",
+     "kind": "listen",
+     "promptAr": "كُلُّ النَّاسِ يُحِبُّونَ الْعِلْمَ وَبَعْضُهُمْ يُحِبُّ الْمَالَ.",
+     "options": [
+      "Bütün insanlar elmi sevir, bəziləri isə malı sevir.",
+      "Bəzi insanlar elmi sevir, hamısı isə malı sevir.",
+      "Bütün insanlar malı sevir, bəziləri isə elmi sevir."
+     ],
+     "answer": 0,
+     "hint": "كُلُّ النَّاسِ — bütün insanlar; بَعْضُهُمْ — onların bəzisi.",
+     "focus": [
+      "كُلُّ",
+      "بَعْضُ",
+      "نَاسٌ",
+      "عِلْمٌ",
+      "مَالٌ",
+      "يُحِبُّ"
+     ]
+    },
+    {
+     "id": "q21_53",
+     "kind": "order",
+     "promptAz": "Bəzi kitablar yenidir.",
+     "options": [
+      "جَدِيدٌ",
+      "الْكُتُبِ",
+      "جَدِيدَةٌ",
+      "بَعْضُ"
+     ],
+     "orderAnswer": "بَعْضُ الْكُتُبِ جَدِيدَةٌ",
+     "hint": "بَعْضُ + məcrur isim; xəbər isə cəm qeyri-canlıya uyğun qadın tək olur: جَدِيدَةٌ.",
+     "focus": [
+      "بَعْضُ",
+      "كِتَابٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q21_54",
+     "kind": "choice",
+     "label": "كُلّ + tək isim",
+     "promptAr": "فِي كُلِّ ___ ثَلَاثَةُ بُيُوتٍ.",
+     "options": [
+      "قَرْيَةٌ",
+      "قَرْيَةً",
+      "قَرْيَةٍ"
+     ],
+     "answer": 2,
+     "hint": "كُلّ-dən sonra tək isim məcrur olur: كُلِّ قَرْيَةٍ.",
+     "focus": [
+      "كُلُّ",
+      "قَرْيَةٌ",
+      "ثَلَاثَةٌ",
+      "بَيْتٌ"
+     ],
+     "tr": "Hər kənddə üç ev var."
+    },
+    {
+     "id": "q21_55",
+     "kind": "ending",
+     "promptAr": "رَحْمَةُ ___ وَاسِعَةٌ.",
+     "options": [
+      "اللَّهِ",
+      "اللَّهُ",
+      "اللَّهَ"
+     ],
+     "answer": 0,
+     "hint": "رَحْمَةُ müzafdır, ona görə ikinci söz məcrur olur: رَحْمَةُ اللَّهِ.",
+     "focus": [
+      "رَحْمَةٌ",
+      "وَاسِعٌ"
+     ],
+     "tr": "Allahın rəhməti genişdir."
+    },
+    {
+     "id": "q21_56",
+     "kind": "listen",
+     "promptAr": "فِي بَعْضِ الْبُيُوتِ نُورٌ وَفِي بَعْضِهَا ظُلْمَةٌ.",
+     "options": [
+      "Hər evdə nur var.",
+      "Bəzi evlərdə nur, bəzilərində isə qaranlıq var.",
+      "Bəzi evlərdə qaranlıq, bəzilərində isə nur var."
+     ],
+     "answer": 1,
+     "hint": "نُورٌ — nur, ظُلْمَةٌ — qaranlıq; بَعْضُهَا — onların bəzisi (qeyri-canlı cəm).",
+     "focus": [
+      "بَعْضُ",
+      "بَيْتٌ",
+      "نُورٌ",
+      "ظُلْمَةٌ"
+     ]
+    },
+    {
+     "id": "q21_57",
+     "kind": "order",
+     "promptAz": "Hər şəhərdə bazar var.",
+     "options": [
+      "مَدِينَةٌ",
+      "مَدِينَةٍ",
+      "سُوقٌ",
+      "كُلِّ",
+      "فِي"
+     ],
+     "orderAnswer": "فِي كُلِّ مَدِينَةٍ سُوقٌ",
+     "hint": "كُلِّ-dən sonra tək, qeyri-müəyyən isim məcrur olur: كُلِّ مَدِينَةٍ.",
+     "focus": [
+      "كُلُّ",
+      "مَدِينَةٌ",
+      "سُوقٌ"
+     ]
+    },
+    {
+     "id": "q21_58",
+     "kind": "choice",
+     "label": "بَعْضُ + məcrur",
+     "promptAr": "بَعْضُ ___ فِي الْمَسْجِدِ.",
+     "options": [
+      "الرِّجَالِ",
+      "الرِّجَالُ",
+      "الرِّجَالَ"
+     ],
+     "answer": 0,
+     "hint": "بَعْضُ müzafdır, ikinci isim məcrur olur: بَعْضُ الرِّجَالِ.",
+     "focus": [
+      "بَعْضُ",
+      "رَجُلٌ",
+      "مَسْجِدٌ"
+     ],
+     "tr": "Kişilərin bir qismi məsciddədir."
+    },
+    {
+     "id": "q21_59",
+     "kind": "match",
+     "pairs": {
+      "نُورٌ": "nur, işıq",
+      "ظُلْمَةٌ": "qaranlıq",
+      "كُلُّ": "hər, bütün",
+      "لَوْنٌ": "rəng"
+     }
+    },
+    {
+     "id": "q21_60",
+     "kind": "pick",
+     "label": "Düzgün ifadəni seç",
+     "promptAz": "hər gün",
+     "options": [
+      "كُلُّ الْأَيَّامِ",
+      "بَعْضُ الْأَيَّامِ",
+      "كُلَّ يَوْمٍ"
+     ],
+     "answer": 2,
+     "hint": "«Hər gün» = كُلَّ يَوْمٍ: كُلّ + tək qeyri-müəyyən isim.",
+     "focus": [
+      "كُلُّ",
+      "يَوْمٌ",
+      "بَعْضُ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q21_61",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "فِي كُلِّ ___ ثَلَاثُ ___.",
+     "options": [
+      "قَرْيَةٍ ... شَجَرَاتٍ",
+      "قَرْيَةٌ ... شَجَرَاتٍ",
+      "قَرْيَةٍ ... شَجَرَةٍ"
+     ],
+     "answer": 0,
+     "hint": "كُلّ-dən sonra tək məcrur isim (قَرْيَةٍ); ثَلَاثُ-dən sonra cəm məcrur (شَجَرَاتٍ).",
+     "focus": [
+      "كُلُّ",
+      "قَرْيَةٌ",
+      "ثَلَاثٌ",
+      "شَجَرَةٌ"
+     ],
+     "tr": "Hər kənddə üç ağac var."
+    },
+    {
+     "id": "q21_62",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "بَعْضُ ___ قَدِيمَةٌ وَبَعْضُ ___ جَدِيدَةٌ.",
+     "options": [
+      "الْبُيُوتُ ... الْكُتُبُ",
+      "الْبُيُوتِ ... الْكُتُبِ",
+      "الْبُيُوتِ ... الْكُتُبُ"
+     ],
+     "answer": 1,
+     "hint": "بَعْضُ müzafdır, hər iki isim məcrur olur: بَعْضُ الْبُيُوتِ، بَعْضُ الْكُتُبِ.",
+     "focus": [
+      "بَعْضُ",
+      "بَيْتٌ",
+      "كِتَابٌ",
+      "قَدِيمٌ",
+      "جَدِيدٌ"
+     ],
+     "tr": "Bəzi evlər köhnə, bəzi kitablar isə yenidir."
+    },
+    {
+     "id": "q21_63",
+     "kind": "listen",
+     "promptAr": "فِي كُلِّ بَيْتٍ ثَلَاثُ غُرَفٍ وَفِي بَعْضِ الْبُيُوتِ أَرْبَعُ غُرَفٍ.",
+     "options": [
+      "Hər evdə dörd otaq, bəzi evlərdə isə üç otaq var.",
+      "Bəzi evlərdə üç otaq, hər evdə isə dörd otaq var.",
+      "Hər evdə üç otaq, bəzi evlərdə isə dörd otaq var."
+     ],
+     "answer": 2,
+     "hint": "فِي كُلِّ بَيْتٍ — hər evdə (üç otaq); فِي بَعْضِ الْبُيُوتِ — bəzi evlərdə (dörd otaq).",
+     "focus": [
+      "كُلُّ",
+      "بَعْضُ",
+      "ثَلَاثٌ",
+      "أَرْبَعٌ",
+      "غُرْفَةٌ"
+     ]
+    },
+    {
+     "id": "q21_64",
+     "kind": "order",
+     "promptAz": "Hər evdə dörd otaq və üç qapı var.",
+     "options": [
+      "أَرْبَعَةُ",
+      "فِي",
+      "أَبْوَابٍ",
+      "أَرْبَعُ",
+      "غُرَفٍ",
+      "بَيْتٍ",
+      "وَثَلَاثَةُ",
+      "كُلِّ"
+     ],
+     "orderAnswer": "فِي كُلِّ بَيْتٍ أَرْبَعُ غُرَفٍ وَثَلَاثَةُ أَبْوَابٍ",
+     "hint": "فِي كُلِّ بَيْتٍ — tək məcrur isim; غُرْفَةٌ qadın → أَرْبَعُ غُرَفٍ, بَابٌ kişi → ثَلَاثَةُ أَبْوَابٍ.",
+     "focus": [
+      "كُلُّ",
+      "أَرْبَعٌ",
+      "ثَلَاثَةٌ",
+      "غُرْفَةٌ",
+      "بَابٌ"
+     ]
+    },
+    {
+     "id": "q21_65",
+     "kind": "choice",
+     "promptAr": "بَعْضُ الْأَوْلَادِ فِي الْمَسْجِدِ وَ___ فِي الْبَيْتِ.",
+     "options": [
+      "بَعْضُهَا",
+      "بَعْضُهُمْ",
+      "بَعْضُهُ"
+     ],
+     "answer": 1,
+     "hint": "Oğlanlar (şəxslər) haqqında «onların bəzisi» = بَعْضُهُمْ.",
+     "focus": [
+      "بَعْضُ",
+      "وَلَدٌ",
+      "هُمْ"
+     ],
+     "tr": "Bəzi oğlanlar məsciddə, bəziləri isə evdədir."
+    },
+    {
+     "id": "q21_66",
+     "kind": "ending",
+     "promptAr": "خَرَجَ بَعْضُ ___ مِنَ الْمَسْجِدِ بَعْدَ الصَّلَاةِ.",
+     "options": [
+      "الرِّجَالُ",
+      "الرِّجَالَ",
+      "الرِّجَالِ"
+     ],
+     "answer": 2,
+     "hint": "بَعْضُ müzaf olduğuna görə ikinci isim məcrur olur: بَعْضُ الرِّجَالِ.",
+     "focus": [
+      "بَعْضُ",
+      "رَجُلٌ",
+      "صَلَاةٌ",
+      "بَعْدَ"
+     ],
+     "tr": "Bəzi kişilər namazdan sonra məsciddən çıxdı."
+    },
+    {
+     "id": "q21_67",
+     "kind": "ending",
+     "promptAr": "فِي كُلِّ ___ كَبِيرٍ ثَلَاثَةُ أَبْوَابٍ.",
+     "options": [
+      "بَيْتٍ",
+      "بَيْتٌ",
+      "بُيُوتٍ"
+     ],
+     "answer": 0,
+     "hint": "كُلّ-dən sonra tək, məcrur isim gəlir; sifət (كَبِيرٍ) də təkdir: كُلِّ بَيْتٍ كَبِيرٍ.",
+     "focus": [
+      "كُلُّ",
+      "بَيْتٌ",
+      "كَبِيرٌ",
+      "ثَلَاثَةٌ",
+      "بَابٌ"
+     ],
+     "tr": "Hər böyük evdə üç qapı var."
+    },
+    {
+     "id": "q21_68",
+     "kind": "listen",
+     "promptAr": "كُلُّ النَّاسِ عِبَادُ اللَّهِ وَبَعْضُهُمْ مُؤْمِنُونَ.",
+     "options": [
+      "Bəzi insanlar Allahın qullarıdır, hamısı isə möminlərdir.",
+      "Bütün insanlar Allahın qullarıdır, bəziləri isə möminlərdir.",
+      "Bütün insanlar möminlərdir, bəziləri isə Allahın qullarıdır."
+     ],
+     "answer": 1,
+     "hint": "كُلُّ النَّاسِ — hamı; بَعْضُهُمْ — onların bir qismi.",
+     "focus": [
+      "كُلُّ",
+      "بَعْضُ",
+      "نَاسٌ",
+      "عَبْدٌ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q21_69",
+     "kind": "order",
+     "promptAz": "Bəzi evlərin altı qapısı var.",
+     "options": [
+      "لِبَعْضِ",
+      "الْبُيُوتِ",
+      "سِتُّ",
+      "أَبْوَابٍ",
+      "سِتَّةُ"
+     ],
+     "orderAnswer": "لِبَعْضِ الْبُيُوتِ سِتَّةُ أَبْوَابٍ",
+     "hint": "بَابٌ kişi cinslidir → سِتَّةُ أَبْوَابٍ; لِ-dən sonra بَعْضِ məcrur.",
+     "focus": [
+      "بَعْضُ",
+      "بَيْتٌ",
+      "سِتَّةٌ",
+      "بَابٌ"
+     ]
+    },
+    {
+     "id": "q21_70",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "ذَهَبَ الرَّجُلُ إِلَى كُلِّ ___ ___.",
+     "options": [
+      "قَرْيَةٍ ... كَبِيرَةٍ",
+      "قَرْيَةٌ ... كَبِيرَةٌ",
+      "قَرْيَةٍ ... كَبِيرٍ"
+     ],
+     "answer": 0,
+     "hint": "كُلّ-dən sonra isim məcrur; sifət isimlə uyğun gəlir: قَرْيَةٍ كَبِيرَةٍ.",
+     "focus": [
+      "كُلُّ",
+      "قَرْيَةٌ",
+      "كَبِيرٌ",
+      "ذَهَبَ"
+     ],
+     "tr": "Kişi hər böyük kəndə getdi."
+    },
+    {
+     "id": "q21_71",
+     "kind": "ending",
+     "promptAr": "كُلُّ ___ فِي الْمَسْجِدِ مُؤْمِنُونَ.",
+     "options": [
+      "الرِّجَالُ",
+      "الرِّجَالِ",
+      "الرِّجَالَ"
+     ],
+     "answer": 1,
+     "hint": "«Bütün» mənasında كُلّ-dən sonra cəm, müəyyən və məcrur isim gəlir: كُلُّ الرِّجَالِ.",
+     "focus": [
+      "كُلُّ",
+      "رَجُلٌ",
+      "مَسْجِدٌ",
+      "مُؤْمِنٌ"
+     ],
+     "tr": "Məsciddəki bütün kişilər mömindir."
+    },
+    {
+     "id": "q21_72",
+     "kind": "listen",
+     "promptAr": "فِي كُلِّ يَوْمٍ خَمْسُ صَلَوَاتٍ وَفِي كُلِّ صَلَاةٍ نُورٌ.",
+     "options": [
+      "Bəzi günlərdə beş namaz var, hər namazda nur var.",
+      "Hər gün beş namaz var, bəzi namazlarda nur var.",
+      "Hər gün beş namaz var, hər namazda isə nur var."
+     ],
+     "answer": 2,
+     "hint": "فِي كُلِّ يَوْمٍ — hər gün; فِي كُلِّ صَلَاةٍ — hər namazda.",
+     "focus": [
+      "كُلُّ",
+      "يَوْمٌ",
+      "خَمْسٌ",
+      "صَلَاةٌ",
+      "نُورٌ"
+     ]
+    },
+    {
+     "id": "q21_73",
+     "kind": "order",
+     "promptAz": "Bütün insanlar elmi və hikməti sevirlər.",
+     "options": [
+      "يُحِبُّونَ",
+      "الْعِلْمَ",
+      "النَّاسِ",
+      "كُلُّ",
+      "كُلِّ",
+      "وَالْحِكْمَةَ"
+     ],
+     "orderAnswer": "كُلُّ النَّاسِ يُحِبُّونَ الْعِلْمَ وَالْحِكْمَةَ",
+     "hint": "كُلُّ mübtəda kimi mərfudur (ـُ), ikinci isim isə məcrur: النَّاسِ.",
+     "focus": [
+      "كُلُّ",
+      "نَاسٌ",
+      "عِلْمٌ",
+      "حِكْمَةٌ",
+      "يُحِبُّ"
+     ]
+    },
+    {
+     "id": "q21_74",
+     "kind": "match",
+     "pairs": {
+      "حِكْمَةٌ": "hikmət",
+      "ظُلْمَةٌ": "qaranlıq",
+      "لَوْنٌ": "rəng",
+      "بَعْضُ": "bəzi, bir qismi"
+     }
+    },
+    {
+     "id": "q21_75",
+     "kind": "pick",
+     "label": "Düzgün ifadəni seç",
+     "promptAz": "bəzi kitablar",
+     "options": [
+      "بَعْضُ الْكُتُبُ",
+      "كُلُّ الْكُتُبِ",
+      "بَعْضُ الْكُتُبِ"
+     ],
+     "answer": 2,
+     "hint": "بَعْضُ + məcrur isim: بَعْضُ الْكُتُبِ. كُلُّ isə «bütün» deməkdir.",
+     "focus": [
+      "بَعْضُ",
+      "كِتَابٌ",
+      "كُلُّ"
+     ]
+    }
+   ]
+  },
+  "22": {
+   "level4": [
+    {
+     "id": "q22_46",
+     "kind": "choice",
+     "label": "Qeyri-münsərif",
+     "promptAr": "لَوْنُ الشَّجَرَةِ ___.",
+     "options": [
+      "أَخْضَرٌ",
+      "أَخْضَرُ"
+     ],
+     "answer": 1,
+     "hint": "أَخْضَرُ أَفْعَلُ qəlibindədir, qeyri-münsərifdir: tənvin almır, yalnız ـُ.",
+     "focus": [
+      "أَخْضَرُ",
+      "لَوْنٌ",
+      "شَجَرَةٌ"
+     ],
+     "tr": "Ağacın rəngi yaşıldır."
+    },
+    {
+     "id": "q22_47",
+     "kind": "ending",
+     "promptAr": "فِي كُلِّ مَدِينَةٍ ___ وَأَسْوَاقٌ.",
+     "options": [
+      "مَسَاجِدٌ",
+      "مَسَاجِدُ",
+      "مَسْجِدٌ"
+     ],
+     "answer": 1,
+     "hint": "مَسَاجِدُ مَفَاعِلُ qəlibindədir — tənvin almır; أَسْوَاقٌ isə adi cəmdir, tənvin alır.",
+     "focus": [
+      "مَسْجِدٌ",
+      "كُلُّ",
+      "مَدِينَةٌ"
+     ],
+     "tr": "Hər şəhərdə məscidlər və bazarlar var."
+    },
+    {
+     "id": "q22_48",
+     "kind": "listen",
+     "promptAr": "لَوْنُ الْقَلَمِ أَحْمَرُ وَلَوْنُ الْكِتَابِ أَخْضَرُ.",
+     "options": [
+      "Qələmin rəngi yaşıl, kitabın rəngi qırmızıdır.",
+      "Qələmin rəngi qırmızı, kitabın rəngi sarıdır.",
+      "Qələmin rəngi qırmızı, kitabın rəngi yaşıldır."
+     ],
+     "answer": 2,
+     "hint": "أَحْمَرُ — qırmızı, أَخْضَرُ — yaşıl; hansının hansı olduğuna diqqət et.",
+     "focus": [
+      "أَحْمَرُ",
+      "أَخْضَرُ",
+      "لَوْنٌ",
+      "قَلَمٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q22_49",
+     "kind": "order",
+     "promptAz": "Bu geyim ağdır, o isə qaradır.",
+     "options": [
+      "أَسْوَدُ",
+      "اللِّبَاسُ",
+      "وَذَلِكَ",
+      "أَبْيَضُ",
+      "هَذَا",
+      "أَسْوَدٌ"
+     ],
+     "orderAnswer": "هَذَا اللِّبَاسُ أَبْيَضُ وَذَلِكَ أَسْوَدُ",
+     "hint": "Rəng sifətləri (أَفْعَلُ) tənvin almır: أَبْيَضُ، أَسْوَدُ.",
+     "focus": [
+      "أَبْيَضُ",
+      "أَسْوَدُ",
+      "لِبَاسٌ"
+     ]
+    },
+    {
+     "id": "q22_50",
+     "kind": "choice",
+     "promptAr": "هَذِهِ الْمَدِينَةُ ___ مِنْ تِلْكَ الْقَرْيَةِ.",
+     "options": [
+      "أَكْبَرٌ",
+      "أَكْبَرُ",
+      "أَكْبَرَ"
+     ],
+     "answer": 1,
+     "hint": "أَكْبَرُ (daha böyük) qeyri-münsərifdir: tənvin almır, müqayisədə مِنْ işlənir.",
+     "focus": [
+      "أَكْبَرُ",
+      "مَدِينَةٌ",
+      "قَرْيَةٌ",
+      "مِنْ"
+     ],
+     "tr": "Bu şəhər o kənddən daha böyükdür."
+    },
+    {
+     "id": "q22_51",
+     "kind": "ending",
+     "promptAr": "هَذَا حِمَارٌ ___.",
+     "options": [
+      "أَسْوَدٌ",
+      "أَسْوَدِ",
+      "أَسْوَدُ"
+     ],
+     "answer": 2,
+     "hint": "أَسْوَدُ qeyri-münsərifdir, tənvin almır — mərfu halda ـُ.",
+     "focus": [
+      "أَسْوَدُ",
+      "حِمَارٌ"
+     ],
+     "tr": "Bu qara eşşəkdir."
+    },
+    {
+     "id": "q22_52",
+     "kind": "listen",
+     "promptAr": "هَذَا الْمَسْجِدُ أَكْبَرُ مِنْ ذَلِكَ الْقَصْرِ.",
+     "options": [
+      "Bu məscid o saraydan daha böyükdür.",
+      "O məscid bu saraydan daha böyükdür.",
+      "Bu saray o məsciddən daha böyükdür."
+     ],
+     "answer": 0,
+     "hint": "هَذَا — bu (yaxın), ذَلِكَ — o (uzaq); أَكْبَرُ مِنْ — «-dan daha böyük».",
+     "focus": [
+      "أَكْبَرُ",
+      "مَسْجِدٌ",
+      "قَصْرٌ",
+      "هَذَا",
+      "ذَلِكَ"
+     ]
+    },
+    {
+     "id": "q22_53",
+     "kind": "order",
+     "promptAz": "Dəniz dağdan daha böyükdür.",
+     "options": [
+      "أَكْبَرُ",
+      "مِنَ",
+      "أَكْبَرٌ",
+      "الْبَحْرُ",
+      "الْجَبَلِ"
+     ],
+     "orderAnswer": "الْبَحْرُ أَكْبَرُ مِنَ الْجَبَلِ",
+     "hint": "أَكْبَرُ tənvin almır; مِنَ + الْجَبَلِ — «dağdan».",
+     "focus": [
+      "أَكْبَرُ",
+      "بَحْرٌ",
+      "جَبَلٌ",
+      "مِنْ"
+     ]
+    },
+    {
+     "id": "q22_54",
+     "kind": "choice",
+     "label": "Qeyri-münsərif",
+     "promptAr": "هَذَا قَلَمٌ ___ وَذَلِكَ قَلَمٌ أَسْوَدُ.",
+     "options": [
+      "أَبْيَضٌ",
+      "أَبْيَضُ"
+     ],
+     "answer": 1,
+     "hint": "Qeyri-münsərif sifət (أَبْيَضُ) ismin ardınca gəlsə də tənvin almır.",
+     "focus": [
+      "أَبْيَضُ",
+      "أَسْوَدُ",
+      "قَلَمٌ"
+     ],
+     "tr": "Bu ağ qələmdir, o isə qara qələmdir."
+    },
+    {
+     "id": "q22_55",
+     "kind": "ending",
+     "promptAr": "فِي الْمَدِينَةِ حُكَمَاءُ وَ___.",
+     "options": [
+      "عُلَمَاءُ",
+      "عُلَمَاءٌ",
+      "عُلَمَاءِ"
+     ],
+     "answer": 0,
+     "hint": "عُلَمَاءُ فُعَلَاءُ qəlibindədir, qeyri-münsərifdir: tənvinsiz ـُ.",
+     "focus": [
+      "عَالِمٌ",
+      "حَكِيمٌ",
+      "مَدِينَةٌ"
+     ],
+     "tr": "Şəhərdə hikmət sahibləri və alimlər var."
+    },
+    {
+     "id": "q22_56",
+     "kind": "listen",
+     "promptAr": "فِي الْبَلَدِ مَسَاجِدُ جَمِيلَةٌ وَعُلَمَاءُ كَثِيرُونَ.",
+     "options": [
+      "Ölkədə gözəl məscidlər və az alim var.",
+      "Ölkədə gözəl məscidlər və çoxlu alimlər var.",
+      "Ölkədə çoxlu məscid və gözəl evlər var."
+     ],
+     "answer": 1,
+     "hint": "مَسَاجِدُ جَمِيلَةٌ — gözəl məscidlər; عُلَمَاءُ كَثِيرُونَ — çoxlu alimlər.",
+     "focus": [
+      "مَسْجِدٌ",
+      "عَالِمٌ",
+      "جَمِيلٌ",
+      "كَثِيرٌ",
+      "بَلَدٌ"
+     ]
+    },
+    {
+     "id": "q22_57",
+     "kind": "order",
+     "promptAz": "Kənddə kasıblar və hikmət sahibləri var.",
+     "options": [
+      "الْقَرْيَةِ",
+      "وَحُكَمَاءُ",
+      "فُقَرَاءُ",
+      "فُقَرَاءٌ",
+      "فِي"
+     ],
+     "orderAnswer": "فِي الْقَرْيَةِ فُقَرَاءُ وَحُكَمَاءُ",
+     "hint": "فُقَرَاءُ və حُكَمَاءُ فُعَلَاءُ qəlibindədir — tənvin almır.",
+     "focus": [
+      "فَقِيرٌ",
+      "حَكِيمٌ",
+      "قَرْيَةٌ"
+     ]
+    },
+    {
+     "id": "q22_58",
+     "kind": "choice",
+     "label": "Qeyri-münsərif",
+     "promptAr": "الْأَرْضُ ___ مِنَ الْقَمَرِ.",
+     "options": [
+      "أَكْبَرٌ",
+      "أَكْبَرُ"
+     ],
+     "answer": 1,
+     "hint": "أَكْبَرُ tənvin almır; müqayisə üçün مِنَ işlənir: الْأَرْضُ أَكْبَرُ مِنَ الْقَمَرِ.",
+     "focus": [
+      "أَكْبَرُ",
+      "أَرْضٌ",
+      "قَمَرٌ"
+     ],
+     "tr": "Yer aydan daha böyükdür."
+    },
+    {
+     "id": "q22_59",
+     "kind": "match",
+     "pairs": {
+      "أَخْضَرُ": "yaşıl",
+      "أَصْفَرُ": "sarı",
+      "لَوْنٌ": "rəng",
+      "جَهَنَّمُ": "Cəhənnəm"
+     }
+    },
+    {
+     "id": "q22_60",
+     "kind": "pick",
+     "label": "Tənvinsiz sözü seç",
+     "promptAz": "Hansı söz mərfu halda tənvin almır?",
+     "options": [
+      "كِتَابٌ",
+      "مَسَاجِدُ",
+      "قَلَمٌ",
+      "بَيْتٌ"
+     ],
+     "answer": 1,
+     "hint": "مَسَاجِدُ مَفَاعِلُ qəlibindədir — qeyri-münsərifdir; digərləri adi isimdir, tənvin alır.",
+     "focus": [
+      "مَسْجِدٌ",
+      "ـٌ",
+      "ـُ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q22_61",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "هَذَا قَلَمٌ ___ وَذَلِكَ كِتَابٌ ___.",
+     "options": [
+      "أَبْيَضُ ... أَسْوَدُ",
+      "أَبْيَضٌ ... أَسْوَدُ",
+      "أَبْيَضُ ... أَسْوَدٌ"
+     ],
+     "answer": 0,
+     "hint": "Hər iki rəng sifəti qeyri-münsərifdir, tənvin almır: أَبْيَضُ، أَسْوَدُ.",
+     "focus": [
+      "أَبْيَضُ",
+      "أَسْوَدُ",
+      "قَلَمٌ",
+      "كِتَابٌ"
+     ],
+     "tr": "Bu ağ qələmdir, o isə qara kitabdır."
+    },
+    {
+     "id": "q22_62",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "قَلَمِي ___ مِنْ قَلَمِكَ وَكِتَابِي ___ مِنْ كِتَابِكَ.",
+     "options": [
+      "أَحْسَنٌ ... أَحْسَنُ",
+      "أَحْسَنُ ... أَحْسَنُ",
+      "أَحْسَنُ ... أَحْسَنٌ"
+     ],
+     "answer": 1,
+     "hint": "أَحْسَنُ (daha yaxşı) hər iki cümlədə qeyri-münsərifdir — tənvin yoxdur.",
+     "focus": [
+      "أَحْسَنُ",
+      "قَلَمٌ",
+      "كِتَابٌ",
+      "مِنْ"
+     ],
+     "tr": "Mənim qələmim sənin qələmindən, kitabım sənin kitabından daha yaxşıdır."
+    },
+    {
+     "id": "q22_63",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "فِي الْقَرْيَةِ ___ كَبِيرَةٌ وَ___ صَغِيرَةٌ.",
+     "options": [
+      "مَسَاجِدٌ ... بُيُوتٌ",
+      "مَسَاجِدُ ... بُيُوتُ",
+      "مَسَاجِدُ ... بُيُوتٌ"
+     ],
+     "answer": 2,
+     "hint": "مَسَاجِدُ qeyri-münsərifdir (tənvinsiz), بُيُوتٌ isə adi cəmdir (tənvinli).",
+     "focus": [
+      "مَسْجِدٌ",
+      "بَيْتٌ",
+      "كَبِيرٌ",
+      "صَغِيرٌ"
+     ],
+     "tr": "Kənddə böyük məscidlər və kiçik evlər var."
+    },
+    {
+     "id": "q22_64",
+     "kind": "choice",
+     "promptAr": "قَلَمِي أَبْيَضُ وَقَلَمُ أَخِي ___.",
+     "options": [
+      "أَحْمَرُ",
+      "أَحْمَرٌ",
+      "أَحْمَرَ"
+     ],
+     "answer": 0,
+     "hint": "أَحْمَرُ rəng sifətidir, qeyri-münsərifdir: mərfu halda tənvinsiz ـُ.",
+     "focus": [
+      "أَحْمَرُ",
+      "أَبْيَضُ",
+      "قَلَمٌ",
+      "أَخٌ"
+     ],
+     "tr": "Mənim qələmim ağ, qardaşımın qələmi qırmızıdır."
+    },
+    {
+     "id": "q22_65",
+     "kind": "ending",
+     "promptAr": "لِلْمَدِينَةِ سَبْعَةُ أَبْوَابٍ وَفِيهَا ___ كَثِيرَةٌ.",
+     "options": [
+      "مَسَاجِدٌ",
+      "مَسَاجِدُ",
+      "مَسَاجِدَ"
+     ],
+     "answer": 1,
+     "hint": "مَسَاجِدُ mübtədadır və qeyri-münsərifdir: tənvinsiz ـُ.",
+     "focus": [
+      "مَسْجِدٌ",
+      "سَبْعَةٌ",
+      "بَابٌ",
+      "فِيهَا"
+     ],
+     "tr": "Şəhərin yeddi qapısı var və orada çoxlu məscidlər var."
+    },
+    {
+     "id": "q22_66",
+     "kind": "ending",
+     "promptAr": "هَذَا الْقَلَمُ أَحْسَنُ مِنْ قَلَمِ ___.",
+     "options": [
+      "الْعَالِمُ",
+      "الْعَالِمَ",
+      "الْعَالِمِ"
+     ],
+     "answer": 2,
+     "hint": "قَلَمِ müzafdır; ikinci isim (الْعَالِمِ) məcrur olur. أَحْسَنُ isə tənvinsizdir.",
+     "focus": [
+      "أَحْسَنُ",
+      "قَلَمٌ",
+      "عَالِمٌ",
+      "مِنْ"
+     ],
+     "tr": "Bu qələm alimin qələmindən daha yaxşıdır."
+    },
+    {
+     "id": "q22_67",
+     "kind": "ending",
+     "promptAr": "فِي الْبَيْتِ كِتَابٌ أَخْضَرُ وَقَلَمٌ ___.",
+     "options": [
+      "أَحْمَرُ",
+      "أَحْمَرٌ",
+      "أَحْمَرَ"
+     ],
+     "answer": 0,
+     "hint": "أَحْمَرُ qeyri-münsərifdir — tənvin almır.",
+     "focus": [
+      "أَحْمَرُ",
+      "أَخْضَرُ",
+      "كِتَابٌ",
+      "قَلَمٌ"
+     ],
+     "tr": "Evdə yaşıl kitab və qırmızı qələm var."
+    },
+    {
+     "id": "q22_68",
+     "kind": "listen",
+     "promptAr": "فِي الْمَدِينَةِ مَسَاجِدُ كَبِيرَةٌ وَأَسْوَاقٌ كَثِيرَةٌ وَعُلَمَاءُ حُكَمَاءُ.",
+     "options": [
+      "Şəhərdə kiçik məscidlər, çoxlu bazarlar və hikmətli alimlər var.",
+      "Şəhərdə böyük məscidlər, çoxlu bazarlar və hikmətli alimlər var.",
+      "Kənddə böyük məscidlər, çoxlu bazarlar və hikmətli alimlər var."
+     ],
+     "answer": 1,
+     "hint": "مَدِينَةٌ — şəhər; مَسَاجِدُ كَبِيرَةٌ — böyük məscidlər; كَثِيرَةٌ — çoxlu.",
+     "focus": [
+      "مَدِينَةٌ",
+      "مَسْجِدٌ",
+      "كَبِيرٌ",
+      "سُوقٌ",
+      "كَثِيرٌ",
+      "عَالِمٌ",
+      "حَكِيمٌ"
+     ]
+    },
+    {
+     "id": "q22_69",
+     "kind": "listen",
+     "promptAr": "هَذَا الْجَمَلُ أَصْفَرُ وَذَلِكَ الْجَمَلُ أَسْوَدُ وَهَذَا الْحِمَارُ أَبْيَضُ.",
+     "options": [
+      "Bu dəvə qara, o dəvə sarı, bu eşşək isə ağdır.",
+      "Bu dəvə sarı, o dəvə qara, bu eşşək isə qaradır.",
+      "Bu dəvə sarı, o dəvə qara, bu eşşək isə ağdır."
+     ],
+     "answer": 2,
+     "hint": "Hər heyvanın rənginə diqqət et: أَصْفَرُ — sarı, أَسْوَدُ — qara, أَبْيَضُ — ağ.",
+     "focus": [
+      "أَصْفَرُ",
+      "أَسْوَدُ",
+      "أَبْيَضُ",
+      "جَمَلٌ",
+      "حِمَارٌ"
+     ]
+    },
+    {
+     "id": "q22_70",
+     "kind": "listen",
+     "promptAr": "الْعِلْمُ أَحْسَنُ مِنَ الْمَالِ وَالنُّورُ أَحْسَنُ مِنَ الظُّلْمَةِ.",
+     "options": [
+      "Elm maldan, nur isə qaranlıqdan daha yaxşıdır.",
+      "Mal elmdən, nur isə qaranlıqdan daha yaxşıdır.",
+      "Elm maldan, qaranlıq isə nurdan daha yaxşıdır."
+     ],
+     "answer": 0,
+     "hint": "أَحْسَنُ مِنَ — «-dan daha yaxşı»; kimin kimdən yaxşı olduğuna diqqət et.",
+     "focus": [
+      "أَحْسَنُ",
+      "عِلْمٌ",
+      "مَالٌ",
+      "نُورٌ",
+      "ظُلْمَةٌ"
+     ]
+    },
+    {
+     "id": "q22_71",
+     "kind": "order",
+     "promptAz": "Bu şəhər o şəhərdən daha böyükdür.",
+     "options": [
+      "أَكْبَرٌ",
+      "مِنْ",
+      "هَذِهِ",
+      "الْمَدِينَةُ",
+      "تِلْكَ",
+      "الْمَدِينَةِ",
+      "أَكْبَرُ"
+     ],
+     "orderAnswer": "هَذِهِ الْمَدِينَةُ أَكْبَرُ مِنْ تِلْكَ الْمَدِينَةِ",
+     "hint": "أَكْبَرُ tənvin almır; مِنْ-dən sonra isim məcrur olur: تِلْكَ الْمَدِينَةِ.",
+     "focus": [
+      "أَكْبَرُ",
+      "مَدِينَةٌ",
+      "هَذِهِ",
+      "تِلْكَ"
+     ]
+    },
+    {
+     "id": "q22_72",
+     "kind": "order",
+     "promptAz": "Qələmin rəngi qara, kitabın rəngi isə ağdır.",
+     "options": [
+      "الْكِتَابِ",
+      "أَسْوَدُ",
+      "وَلَوْنُ",
+      "أَبْيَضُ",
+      "أَبْيَضٌ",
+      "الْقَلَمِ",
+      "لَوْنُ"
+     ],
+     "orderAnswer": "لَوْنُ الْقَلَمِ أَسْوَدُ وَلَوْنُ الْكِتَابِ أَبْيَضُ",
+     "hint": "Rəng sifətləri qeyri-münsərifdir: أَسْوَدُ، أَبْيَضُ — tənvinsiz.",
+     "focus": [
+      "أَسْوَدُ",
+      "أَبْيَضُ",
+      "لَوْنٌ",
+      "قَلَمٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q22_73",
+     "kind": "order",
+     "promptAz": "Şəhərdə məscidlər, bazarlar və alimlər var.",
+     "options": [
+      "الْمَدِينَةِ",
+      "وَعُلَمَاءُ",
+      "فِي",
+      "مَسَاجِدُ",
+      "وَأَسْوَاقٌ",
+      "مَسَاجِدٌ"
+     ],
+     "orderAnswer": "فِي الْمَدِينَةِ مَسَاجِدُ وَأَسْوَاقٌ وَعُلَمَاءُ",
+     "hint": "مَسَاجِدُ və عُلَمَاءُ tənvin almır, أَسْوَاقٌ isə adi cəmdir və tənvin alır.",
+     "focus": [
+      "مَسْجِدٌ",
+      "سُوقٌ",
+      "عَالِمٌ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q22_74",
+     "kind": "match",
+     "pairs": {
+      "أَحْمَرُ": "qırmızı",
+      "أَبْيَضُ": "ağ",
+      "أَحْسَنُ": "daha gözəl, ən yaxşı",
+      "لَوْنٌ": "rəng"
+     }
+    },
+    {
+     "id": "q22_75",
+     "kind": "pick",
+     "label": "Tənvinsiz sözü seç",
+     "promptAz": "Hansı cəm söz mərfu halda tənvin almır?",
+     "options": [
+      "أَسْوَاقٌ",
+      "عُلَمَاءُ",
+      "أَبْنَاءٌ",
+      "كُتُبٌ"
+     ],
+     "answer": 1,
+     "hint": "عُلَمَاءُ فُعَلَاءُ qəlibindədir, qeyri-münsərifdir; digər cəmlər adi (münsərif) cəmdir.",
+     "focus": [
+      "عَالِمٌ",
+      "ـٌ",
+      "ـُ"
+     ]
+    }
+   ]
+  },
+  "23": {
+   "level4": [
+    {
+     "id": "q23_46",
+     "kind": "ending",
+     "promptAr": "عِنْدِي صَاحِبٌ فِي ___",
+     "options": [
+      "مِصْرَ",
+      "مِصْرِ",
+      "مِصْرٍ"
+     ],
+     "answer": 0,
+     "hint": "مِصْرُ qeyri-münsərifdir — فِي-dən sonra tənvin və kəsrə yox, fəthə: فِي مِصْرَ.",
+     "focus": [
+      "صَاحِبٌ",
+      "فِي",
+      "مِصْرُ",
+      "ـَ"
+     ],
+     "tr": "Mənim Misirdə dostum var."
+    },
+    {
+     "id": "q23_47",
+     "kind": "choice",
+     "promptAr": "هَذَا بَابُ ___ وَذَلِكَ بَابُ الْمَسْجِدِ.",
+     "options": [
+      "سُلَيْمَانَ",
+      "سُلَيْمَانِ"
+     ],
+     "answer": 0,
+     "hint": "سُلَيْمَانُ müzaf ileyh olsa da qeyri-münsərifdir: بَابُ سُلَيْمَانَ (fəthə). الْمَسْجِدِ isə الـ aldığı üçün kəsrəlidir.",
+     "focus": [
+      "بَابٌ",
+      "سُلَيْمَانُ",
+      "مَسْجِدٌ",
+      "ـَ"
+     ],
+     "tr": "Bu Süleymanın qapısıdır, o isə məscidin qapısıdır."
+    },
+    {
+     "id": "q23_48",
+     "kind": "listen",
+     "promptAr": "ذَهَبَ يُوسُفُ إِلَى مِصْرَ بَعْدَ خَمْسَةِ أَيَّامٍ.",
+     "options": [
+      "Yusuf beş gün əvvəl Misirə getdi.",
+      "Yusuf beş gündən sonra Misirdən çıxdı.",
+      "Yusuf beş gündən sonra Misirə getdi."
+     ],
+     "answer": 2,
+     "hint": "بَعْدَ — «sonra» (قَبْلَ «əvvəl» deyil), إِلَى مِصْرَ — «Misirə».",
+     "focus": [
+      "يُوسُفُ",
+      "مِصْرُ",
+      "خَمْسَةٌ",
+      "بَعْدَ",
+      "ذَهَبَ"
+     ]
+    },
+    {
+     "id": "q23_49",
+     "kind": "order",
+     "promptAz": "Bu İsmailin dişi dəvəsidir.",
+     "options": [
+      "هَذِهِ",
+      "نَاقَةُ",
+      "إِسْمَاعِيلَ",
+      "إِسْمَاعِيلِ"
+     ],
+     "orderAnswer": "هَذِهِ نَاقَةُ إِسْمَاعِيلَ",
+     "hint": "إِسْمَاعِيلُ qeyri-münsərifdir: müzaf ileyh olanda ـَ alır — نَاقَةُ إِسْمَاعِيلَ.",
+     "focus": [
+      "نَاقَةٌ",
+      "إِسْمَاعِيلُ",
+      "هَذِهِ"
+     ]
+    },
+    {
+     "id": "q23_50",
+     "kind": "choice",
+     "label": "Kəsrə yoxsa fəthə?",
+     "promptAr": "ذَهَبَ الْمُسْلِمُ إِلَى ___ كَثِيرَةٍ.",
+     "options": [
+      "مَسَاجِدٍ",
+      "مَسَاجِدَ"
+     ],
+     "answer": 1,
+     "hint": "مَسَاجِدُ qeyri-münsərifdir (الـ və izafət yoxdur): tənvin almır, məcrurda ـَ olur — إِلَى مَسَاجِدَ.",
+     "focus": [
+      "مَسْجِدٌ",
+      "كَثِيرٌ",
+      "إِلَى",
+      "ـَ"
+     ],
+     "tr": "Müsəlman çoxlu məscidə getdi."
+    },
+    {
+     "id": "q23_51",
+     "kind": "ending",
+     "promptAr": "أَيْنَ صَاحِبُ ___؟",
+     "options": [
+      "إِسْمَاعِيلِ",
+      "إِسْمَاعِيلٍ",
+      "إِسْمَاعِيلَ"
+     ],
+     "answer": 2,
+     "hint": "صَاحِبُ-un müzaf ileyhi olan إِسْمَاعِيلُ qeyri-münsərifdir: إِسْمَاعِيلَ (fəthə).",
+     "focus": [
+      "صَاحِبٌ",
+      "إِسْمَاعِيلُ",
+      "أَيْنَ",
+      "ـَ"
+     ],
+     "tr": "İsmailin dostu haradadır?"
+    },
+    {
+     "id": "q23_52",
+     "kind": "listen",
+     "promptAr": "أَيْنَ مَرْيَمُ؟ هِيَ فِي مَكَّةَ.",
+     "options": [
+      "Məryəm haradadır? O, Məkkədədir.",
+      "Məryəm haradadır? O, Misirdədir.",
+      "İbrahim haradadır? O, Məkkədədir."
+     ],
+     "answer": 0,
+     "hint": "مَرْيَمُ qadın adıdır (هِيَ), فِي مَكَّةَ — «Məkkədə».",
+     "focus": [
+      "أَيْنَ",
+      "مَرْيَمُ",
+      "هِيَ",
+      "مَكَّةُ"
+     ]
+    },
+    {
+     "id": "q23_53",
+     "kind": "order",
+     "promptAz": "Bu Süleymanın sarayıdır, o isə Fironun evidir.",
+     "options": [
+      "فِرْعَوْنِ",
+      "فِرْعَوْنَ",
+      "سُلَيْمَانَ",
+      "بَيْتُ",
+      "هَذَا",
+      "وَذَلِكَ",
+      "قَصْرُ"
+     ],
+     "orderAnswer": "هَذَا قَصْرُ سُلَيْمَانَ وَذَلِكَ بَيْتُ فِرْعَوْنَ",
+     "hint": "İki müzaf ileyh də qeyri-münsərifdir: قَصْرُ سُلَيْمَانَ، بَيْتُ فِرْعَوْنَ (fəthə).",
+     "focus": [
+      "قَصْرٌ",
+      "بَيْتٌ",
+      "سُلَيْمَانُ",
+      "فِرْعَوْنُ",
+      "هَذَا",
+      "ذَلِكَ"
+     ]
+    },
+    {
+     "id": "q23_54",
+     "kind": "choice",
+     "label": "الـ gələndə",
+     "promptAr": "خَرَجَ الْعَالِمُ مِنَ ___ بَعْدَ الصَّلَاةِ.",
+     "options": [
+      "الْمَسَاجِدَ",
+      "الْمَسَاجِدِ"
+     ],
+     "answer": 1,
+     "hint": "الـ alan qeyri-münsərif adi kəsrəyə qayıdır: مِنَ الْمَسَاجِدِ.",
+     "focus": [
+      "الـ",
+      "مَسْجِدٌ",
+      "عَالِمٌ",
+      "صَلَاةٌ",
+      "ـِ"
+     ],
+     "tr": "Alim namazdan sonra məscidlərdən çıxdı."
+    },
+    {
+     "id": "q23_55",
+     "kind": "pick",
+     "label": "Düzgün ifadəni seç",
+     "promptAz": "Yusufun qapısı",
+     "options": [
+      "بَابُ يُوسُفَ",
+      "بَابُ يُوسُفِ",
+      "بَابُ يُوسُفٍ"
+     ],
+     "answer": 0,
+     "hint": "يُوسُفُ qeyri-münsərifdir: müzaf ileyh olanda fəthə alır, tənvin almır.",
+     "focus": [
+      "بَابٌ",
+      "يُوسُفُ",
+      "ـَ"
+     ]
+    },
+    {
+     "id": "q23_56",
+     "kind": "ending",
+     "promptAr": "فِي مَدِينَةِ ___ ثَمَانِيَةُ أَسْوَاقٍ.",
+     "options": [
+      "مَكَّةِ",
+      "مَكَّةَ",
+      "مَكَّةٍ"
+     ],
+     "answer": 1,
+     "hint": "مَكَّةُ qeyri-münsərifdir: مَدِينَةِ-nin müzaf ileyhi kimi məcrur olur, amma fəthə ilə: مَدِينَةِ مَكَّةَ.",
+     "focus": [
+      "مَدِينَةٌ",
+      "مَكَّةُ",
+      "ثَمَانِيَةٌ",
+      "سُوقٌ",
+      "ـَ"
+     ],
+     "tr": "Məkkə şəhərində səkkiz bazar var."
+    },
+    {
+     "id": "q23_57",
+     "kind": "match",
+     "pairs": {
+      "سُلَيْمَانُ": "Süleyman",
+      "مِصْرُ": "Misir",
+      "أَحْمَرُ": "qırmızı",
+      "أَصْفَرُ": "sarı"
+     }
+    },
+    {
+     "id": "q23_58",
+     "kind": "order",
+     "promptAz": "Bu Məryəmin yeni kitabıdır, o isə Yusufun köhnə qələmidir.",
+     "options": [
+      "الْقَدِيمُ",
+      "يُوسُفَ",
+      "وَذَلِكَ",
+      "كِتَابُ",
+      "مَرْيَمَ",
+      "قَلَمُ",
+      "هَذَا",
+      "مَرْيَمِ",
+      "الْجَدِيدُ"
+     ],
+     "orderAnswer": "هَذَا كِتَابُ مَرْيَمَ الْجَدِيدُ وَذَلِكَ قَلَمُ يُوسُفَ الْقَدِيمُ",
+     "hint": "İki müzaf ileyh də qeyri-münsərifdir: كِتَابُ مَرْيَمَ، قَلَمُ يُوسُفَ (fəthə); sifətlər müzafa (كِتَابُ، قَلَمُ) uyğun mərfudur.",
+     "focus": [
+      "كِتَابٌ",
+      "قَلَمٌ",
+      "مَرْيَمُ",
+      "يُوسُفُ",
+      "جَدِيدٌ",
+      "قَدِيمٌ",
+      "هَذَا",
+      "ذَلِكَ"
+     ]
+    },
+    {
+     "id": "q23_59",
+     "kind": "listen",
+     "promptAr": "قَصْرُ سُلَيْمَانَ كَبِيرٌ وَبَيْتُ يُوسُفَ صَغِيرٌ.",
+     "options": [
+      "Süleymanın evi böyük, Yusufun sarayı kiçikdir.",
+      "Süleymanın sarayı böyük, Yusufun evi kiçikdir.",
+      "Süleymanın sarayı kiçik, Yusufun evi böyükdür."
+     ],
+     "answer": 1,
+     "hint": "قَصْرُ — saray, بَيْتُ — ev; كَبِيرٌ — böyük, صَغِيرٌ — kiçik.",
+     "focus": [
+      "قَصْرٌ",
+      "بَيْتٌ",
+      "كَبِيرٌ",
+      "صَغِيرٌ",
+      "سُلَيْمَانُ",
+      "يُوسُفُ"
+     ]
+    },
+    {
+     "id": "q23_60",
+     "kind": "pick",
+     "label": "Düzgün ifadəni seç",
+     "promptAz": "Məryəmə salam olsun",
+     "options": [
+      "سَلَامٌ عَلَى مَرْيَمِ",
+      "سَلَامٌ عَلَى مَرْيَمُ",
+      "سَلَامٌ عَلَى مَرْيَمَ"
+     ],
+     "answer": 2,
+     "hint": "عَلَى-dan sonra məcrur gəlir; مَرْيَمُ qeyri-münsərif olduğu üçün fəthə: مَرْيَمَ.",
+     "focus": [
+      "سَلَامٌ",
+      "عَلَى",
+      "مَرْيَمُ",
+      "ـَ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q23_61",
+     "kind": "choice",
+     "label": "İki boşluq",
+     "promptAr": "صَاحِبِي مِنْ ___ وَأَخِي مِنْ ___.",
+     "options": [
+      "مِصْرَ ... مَكَّةَ",
+      "مِصْرِ ... مَكَّةَ",
+      "مِصْرَ ... مَكَّةِ"
+     ],
+     "answer": 0,
+     "hint": "İki ad da qeyri-münsərifdir — مِنْ-dən sonra ikisi də fəthə alır: مِنْ مِصْرَ، مِنْ مَكَّةَ.",
+     "focus": [
+      "صَاحِبٌ",
+      "أَخٌ",
+      "مِصْرُ",
+      "مَكَّةُ",
+      "مِنْ",
+      "ـَ"
+     ],
+     "tr": "Dostum Misirdəndir, qardaşım isə Məkkədəndir."
+    },
+    {
+     "id": "q23_62",
+     "kind": "ending",
+     "promptAr": "ذَهَبَ الرَّجُلُ إِلَى بَيْتٍ ___",
+     "options": [
+      "أَخْضَرُ",
+      "أَخْضَرٍ",
+      "أَخْضَرَ",
+      "أَخْضَرِ"
+     ],
+     "answer": 2,
+     "hint": "Sifət mənsub olduğu بَيْتٍ kimi məcrurdur; qeyri-münsərif sifət olduğu üçün tənvin almır, fəthə ilə: أَخْضَرَ.",
+     "focus": [
+      "أَخْضَرُ",
+      "بَيْتٌ",
+      "إِلَى",
+      "ـَ"
+     ],
+     "tr": "Kişi yaşıl bir evə getdi."
+    },
+    {
+     "id": "q23_63",
+     "kind": "listen",
+     "promptAr": "صَاحِبُ سُلَيْمَانَ ذَهَبَ مِنْ مِصْرَ إِلَى مَكَّةَ بَعْدَ ثَمَانِيَةِ أَيَّامٍ.",
+     "options": [
+      "Süleymanın dostu doqquz gündən sonra Misirdən Məkkəyə getdi.",
+      "Süleymanın dostu səkkiz gündən sonra Məkkədən Misirə getdi.",
+      "Süleymanın dostu səkkiz gündən sonra Misirdən Məkkəyə getdi."
+     ],
+     "answer": 2,
+     "hint": "مِنْ مِصْرَ — Misirdən, إِلَى مَكَّةَ — Məkkəyə; ثَمَانِيَةِ — səkkiz.",
+     "focus": [
+      "صَاحِبٌ",
+      "سُلَيْمَانُ",
+      "مِصْرُ",
+      "مَكَّةُ",
+      "ثَمَانِيَةٌ",
+      "بَعْدَ"
+     ]
+    },
+    {
+     "id": "q23_64",
+     "kind": "order",
+     "promptAz": "Süleymanın sarayı Yusufun evindən daha böyükdür.",
+     "options": [
+      "سُلَيْمَانَ",
+      "يُوسُفَ",
+      "بَيْتِ",
+      "مِنْ",
+      "قَصْرُ",
+      "أَكْبَرُ",
+      "يُوسُفِ"
+     ],
+     "orderAnswer": "قَصْرُ سُلَيْمَانَ أَكْبَرُ مِنْ بَيْتِ يُوسُفَ",
+     "hint": "أَكْبَرُ مِنْ — «-dan daha böyük»; يُوسُفُ müzaf ileyh olanda fəthə alır: بَيْتِ يُوسُفَ.",
+     "focus": [
+      "قَصْرٌ",
+      "سُلَيْمَانُ",
+      "أَكْبَرُ",
+      "بَيْتٌ",
+      "يُوسُفُ",
+      "مِنْ"
+     ]
+    },
+    {
+     "id": "q23_65",
+     "kind": "choice",
+     "label": "Kəsrə yoxsa fəthə?",
+     "promptAr": "الْمَسْجِدُ الْكَبِيرُ فِي ___ وَالْقَصْرُ الصَّغِيرُ فِي ___.",
+     "options": [
+      "مَكَّةِ ... مِصْرِ",
+      "مَكَّةَ ... مِصْرَ",
+      "مَكَّةَ ... مِصْرِ"
+     ],
+     "answer": 1,
+     "hint": "İki şəhər adı da qeyri-münsərifdir — فِي-dən sonra hər ikisi fəthə alır.",
+     "focus": [
+      "مَسْجِدٌ",
+      "كَبِيرٌ",
+      "قَصْرٌ",
+      "صَغِيرٌ",
+      "مَكَّةُ",
+      "مِصْرُ",
+      "فِي"
+     ],
+     "tr": "Böyük məscid Məkkədə, kiçik saray isə Misirdədir."
+    },
+    {
+     "id": "q23_66",
+     "kind": "ending",
+     "promptAr": "أَيْنَ بَيْتُ ___ الْجَدِيدُ؟",
+     "options": [
+      "يُوسُفِ",
+      "يُوسُفُ",
+      "يُوسُفَ",
+      "يُوسُفٍ"
+     ],
+     "answer": 2,
+     "hint": "بَيْتُ-un müzaf ileyhi يُوسُفُ qeyri-münsərifdir — fəthə: يُوسُفَ. الْجَدِيدُ isə بَيْتُ-a aiddir (mərfu).",
+     "focus": [
+      "بَيْتٌ",
+      "يُوسُفُ",
+      "جَدِيدٌ",
+      "أَيْنَ",
+      "ـَ"
+     ],
+     "tr": "Yusufun yeni evi haradadır?"
+    },
+    {
+     "id": "q23_67",
+     "kind": "listen",
+     "promptAr": "فِي مَكَّةَ بَيْتٌ أَبْيَضُ وَفِي مِصْرَ بَيْتٌ أَسْوَدُ.",
+     "options": [
+      "Məkkədə ağ ev, Misirdə qara ev var.",
+      "Məkkədə qara ev, Misirdə ağ ev var.",
+      "Misirdə ağ ev, Məkkədə qara ev var."
+     ],
+     "answer": 0,
+     "hint": "فِي مَكَّةَ — Məkkədə: ağ ev (أَبْيَضُ); فِي مِصْرَ — Misirdə: qara ev (أَسْوَدُ).",
+     "focus": [
+      "مَكَّةُ",
+      "مِصْرُ",
+      "بَيْتٌ",
+      "أَبْيَضُ",
+      "أَسْوَدُ"
+     ]
+    },
+    {
+     "id": "q23_68",
+     "kind": "order",
+     "promptAz": "Məryəmin geyimi yaşıl, Yusufun geyimi isə ağdır.",
+     "options": [
+      "مَرْيَمَ",
+      "أَبْيَضُ",
+      "يُوسُفِ",
+      "أَخْضَرُ",
+      "لِبَاسُ",
+      "وَلِبَاسُ",
+      "يُوسُفَ"
+     ],
+     "orderAnswer": "لِبَاسُ مَرْيَمَ أَخْضَرُ وَلِبَاسُ يُوسُفَ أَبْيَضُ",
+     "hint": "İki müzaf ileyh də qeyri-münsərifdir: لِبَاسُ مَرْيَمَ، لِبَاسُ يُوسُفَ; rəng sifətləri tənvin almır.",
+     "focus": [
+      "لِبَاسٌ",
+      "مَرْيَمُ",
+      "يُوسُفُ",
+      "أَخْضَرُ",
+      "أَبْيَضُ"
+     ]
+    },
+    {
+     "id": "q23_69",
+     "kind": "choice",
+     "promptAr": "قَصْرُ ___ أَكْبَرُ مِنْ بَيْتِ أَخِي.",
+     "options": [
+      "فِرْعَوْنِ",
+      "فِرْعَوْنَ"
+     ],
+     "answer": 1,
+     "hint": "فِرْعَوْنُ qeyri-münsərifdir, müzaf ileyh olanda fəthə alır: قَصْرُ فِرْعَوْنَ.",
+     "focus": [
+      "قَصْرٌ",
+      "فِرْعَوْنُ",
+      "أَكْبَرُ",
+      "بَيْتٌ",
+      "أَخٌ",
+      "ـَ"
+     ],
+     "tr": "Fironun sarayı qardaşımın evindən daha böyükdür."
+    },
+    {
+     "id": "q23_70",
+     "kind": "ending",
+     "promptAr": "هَذِهِ الْمَدِينَةُ أَكْبَرُ مِنْ ___",
+     "options": [
+      "مِصْرِ",
+      "مِصْرُ",
+      "مِصْرَ",
+      "مِصْرٍ"
+     ],
+     "answer": 2,
+     "hint": "مِنْ-dən sonra məcrur olan مِصْرُ qeyri-münsərif olduğu üçün fəthə alır: مِنْ مِصْرَ.",
+     "focus": [
+      "مَدِينَةٌ",
+      "أَكْبَرُ",
+      "مِنْ",
+      "مِصْرُ",
+      "ـَ"
+     ],
+     "tr": "Bu şəhər Misirdən daha böyükdür."
+    },
+    {
+     "id": "q23_71",
+     "kind": "listen",
+     "promptAr": "لِلرَّجُلِ فِي مِصْرَ خَمْسَةُ أَبْنَاءٍ وَأَرْبَعُ بَنَاتٍ.",
+     "options": [
+      "Kişinin Misirdə dörd oğlu və beş qızı var.",
+      "Kişinin Misirdə beş oğlu və dörd qızı var.",
+      "Kişinin Məkkədə beş oğlu və dörd qızı var."
+     ],
+     "answer": 1,
+     "hint": "ابْنٌ kişi cinsli: خَمْسَةُ أَبْنَاءٍ (beş oğul); بِنْتٌ qadın cinsli: أَرْبَعُ بَنَاتٍ (dörd qız).",
+     "focus": [
+      "رَجُلٌ",
+      "مِصْرُ",
+      "خَمْسَةٌ",
+      "ابْنٌ",
+      "أَرْبَعٌ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q23_72",
+     "kind": "order",
+     "promptAz": "Bu qələm Yusufun qələmindən daha yaxşıdır.",
+     "options": [
+      "هَذَا",
+      "أَحْسَنُ",
+      "مِنْ",
+      "الْقَلَمُ",
+      "قَلَمِ",
+      "يُوسُفَ",
+      "يُوسُفِ"
+     ],
+     "orderAnswer": "هَذَا الْقَلَمُ أَحْسَنُ مِنْ قَلَمِ يُوسُفَ",
+     "hint": "أَحْسَنُ مِنْ — «-dan daha yaxşı»; يُوسُفُ qeyri-münsərif: قَلَمِ يُوسُفَ (fəthə).",
+     "focus": [
+      "قَلَمٌ",
+      "أَحْسَنُ",
+      "مِنْ",
+      "يُوسُفُ",
+      "هَذَا"
+     ]
+    },
+    {
+     "id": "q23_73",
+     "kind": "order",
+     "promptAz": "Müsəlman Məkkəyə və Misirə getdi.",
+     "options": [
+      "الْمُسْلِمُ",
+      "ذَهَبَ",
+      "مَكَّةَ",
+      "مِصْرِ",
+      "إِلَى",
+      "وَمِصْرَ"
+     ],
+     "orderAnswer": "ذَهَبَ الْمُسْلِمُ إِلَى مَكَّةَ وَمِصْرَ",
+     "hint": "وَ ilə bağlanan ad da məcrurdur; qeyri-münsərif olduğu üçün fəthə: وَمِصْرَ.",
+     "focus": [
+      "مُسْلِمٌ",
+      "مَكَّةُ",
+      "مِصْرُ",
+      "إِلَى",
+      "ذَهَبَ"
+     ]
+    },
+    {
+     "id": "q23_74",
+     "kind": "match",
+     "pairs": {
+      "أَبْيَضُ": "ağ",
+      "أَصْفَرُ": "sarı",
+      "فِرْعَوْنُ": "Firon",
+      "إِسْمَاعِيلُ": "İsmail"
+     }
+    },
+    {
+     "id": "q23_75",
+     "kind": "pick",
+     "label": "Düzgün ifadəni seç",
+     "promptAz": "Məkkəyə",
+     "options": [
+      "إِلَى مَكَّةِ",
+      "إِلَى مَكَّةٍ",
+      "إِلَى مَكَّةَ"
+     ],
+     "answer": 2,
+     "hint": "مَكَّةُ qeyri-münsərif: إِلَى-dan sonra fəthə alır.",
+     "focus": [
+      "مَكَّةُ",
+      "إِلَى",
+      "ـَ"
+     ]
+    }
+   ]
+  }
+ },
+ "tr": {
+  "q19_01": "Məndə üç kitab var.",
+  "q19_02": "Şəhərin yeddi qapısı var.",
+  "q19_04": "Evdə beş kişi var.",
+  "q19_07": "Məscidə on oğlan girdi.",
+  "q19_09": "Altı gün əvvəl.",
+  "q19_11": "Oğlanda doqquz qələm var.",
+  "q19_13": "Bunlar dörd aydır.",
+  "q19_16": "Hökmdarın altı oğlu var.",
+  "q19_17": "Kənddə üç çay var.",
+  "q19_21": "Kişi on gün əvvəl çıxdı.",
+  "q19_22": "Qardaşımda səkkiz kitab var.",
+  "q19_26": "Üç kişi məscidə getdi.",
+  "q19_27": "Kişinin yanında dörd oğlan var.",
+  "q19_31": "Kişinin beş oğlu və iki qızı var.",
+  "q19_32": "Dostumun yeddi dəvəsi var.",
+  "q19_35": "Doqquz ay əvvəl.",
+  "q19_36": "Bunlar yeddi kişidir.",
+  "q19_39": "Oğlan yeddi gündən sonra çıxdı.",
+  "q19_40": "Alimin üç oğlu var.",
+  "q19_43": "Müsəlmanın doqquz dostu var.",
+  "q19_44": "Məscidin üç qapısı, evin isə bir qapısı var.",
+  "q20_01": "Gündə beş namaz var.",
+  "q20_02": "Mənim üç qardaşım və dörd bacım var.",
+  "q20_04": "Allah yeddi səma yaratdı.",
+  "q20_07": "Oğlan on ayə oxudu.",
+  "q20_09": "Məndə üç kitab və üç saat var.",
+  "q20_11": "Şəhərdə altı ildir.",
+  "q20_13": "Oğlanda üç dərəcə var.",
+  "q20_16": "Kişinin üç qızı var.",
+  "q20_17": "Hökmdarın yeddi gəmisi var.",
+  "q20_21": "Dağda üç bulaq var.",
+  "q20_22": "Hökmdarın üç oğlu və beş qızı var.",
+  "q20_26": "Beş kişi məscidə, beş qadın isə evə getdi.",
+  "q20_27": "Qadının dörd qızı var.",
+  "q20_31": "Oğlanın üç saatı və dörd kitabı var.",
+  "q20_32": "Müsəlman yeddi ayə oxudu.",
+  "q20_35": "Hökmdarın doqquz gəmisi var.",
+  "q20_36": "Oğlan on ayə oxudu.",
+  "q20_39": "Atam beş saatdan sonra çıxdı.",
+  "q20_40": "Mənim beş bacım və üç qardaşım var.",
+  "q20_43": "Kişinin yanında üç qadın var.",
+  "q20_44": "Qardaşım dörd il əvvəl getdi.",
+  "q21_01": "Biz hər halda xeyri sevirik.",
+  "q21_02": "Bəzi evlər yaxındır.",
+  "q21_04": "Bütün insanlar Allaha möhtacdır.",
+  "q21_07": "Bəzi evlər yaxın, bəziləri uzaqdır.",
+  "q21_09": "Allahın qulları üzərindəki nemətləri çoxdur.",
+  "q21_11": "Hər gün məscidə gedirəm.",
+  "q21_13": "Hər ağacda bir əlamət var.",
+  "q21_16": "Oğlan hər gün məscidə getdi.",
+  "q21_17": "Hər evdə nur var.",
+  "q21_21": "Günəşin nuru əzəmətlidir.",
+  "q21_22": "Bütün kişilər mömindir.",
+  "q21_26": "Hər gün beş namaz var.",
+  "q21_27": "Bu Allahdan gələn rəhmətdir.",
+  "q21_30": "Bəzi kitabları sevirəm.",
+  "q21_31": "Hər evdə üç otaq var.",
+  "q21_32": "Bəzi kitablar köhnə, bəziləri yenidir.",
+  "q21_35": "Kişi hər şəhərə getdi.",
+  "q21_36": "Bəzi çaylar böyük, bəziləri kiçikdir.",
+  "q21_39": "Hər evdə üç qapı var.",
+  "q21_40": "Hər mömin xeyri sevir.",
+  "q21_43": "Kişi hər namazdan sonra çıxdı.",
+  "q21_44": "Hər gün neçə namaz var?",
+  "q22_01": "Bu qələm ağdır.",
+  "q22_02": "Şəhərdə çoxlu məscid var.",
+  "q22_04": "Bu ev o evdən daha böyükdür.",
+  "q22_07": "Bu yaşıl geyimdir.",
+  "q22_09": "Bunlar alimlərdir.",
+  "q22_11": "Mənim qələmim sənin qələmindən daha yaxşıdır.",
+  "q22_13": "Bu Cəhənnəmdir.",
+  "q22_16": "Bu dəvə qaradır.",
+  "q22_17": "Bağçanın rəngi yaşıldır.",
+  "q22_18": "Bunlar hikmət sahibləridir.",
+  "q22_19": "Dağ daşdan daha böyükdür.",
+  "q22_23": "Dəniz çaydan daha böyükdür.",
+  "q22_27": "Bu Cəhənnəmdir, o isə Cənnətdir.",
+  "q22_28": "Odun rəngi qırmızıdır.",
+  "q22_31": "Bunlar zəngindirlər, onlar isə kasıbdırlar.",
+  "q22_32": "Bu kişilər zəngindirlər, bu məscidlər isə çoxdur.",
+  "q22_35": "O dəvə sarıdır.",
+  "q22_36": "Cənnət dünyadan daha gözəldir.",
+  "q22_39": "Günəşin rəngi sarı, ağacın rəngi yaşıldır.",
+  "q22_40": "Bu qara dəvədir.",
+  "q22_43": "Bunlar hər şəhərdən olan alimlərdir.",
+  "q22_44": "Şəhərdəki məscidlər çoxdur.",
+  "q23_01": "Kəbə Məkkədədir.",
+  "q23_02": "İbrahimə salam olsun.",
+  "q23_04": "Musa Fironun yanına getdi.",
+  "q23_07": "Bu Yusufun evidir.",
+  "q23_09": "Kişi Misirdən çıxdı.",
+  "q23_10": "İnsanlar cümə günü məscidlərdədirlər.",
+  "q23_11": "Bu Məryəmin oğludur.",
+  "q23_13": "O, Süleymanın qövmüdür.",
+  "q23_16": "Bu İsmailin kitabıdır.",
+  "q23_17": "Kişi Məkkədən çıxdı.",
+  "q23_18": "Qardaşım Məkkəyə getdi.",
+  "q23_22": "Kişi şəhərin məscidlərində namaz qıldı.",
+  "q23_23": "Alim məscidlərdə namaz qıldı.",
+  "q23_26": "Məryəmin qissəsi Quranda əzəmətlidir.",
+  "q23_29": "Bu Fironun sarayıdır.",
+  "q23_31": "Oğlan Məkkədən Misirə getdi.",
+  "q23_32": "Kişi üç gündən sonra Məkkəyə getdi.",
+  "q23_35": "Məryəmə və İbrahimə salam olsun.",
+  "q23_36": "Məscid Məkkədədir, ev isə şəhərdədir.",
+  "q23_39": "Kişi üç böyük məsciddə namaz qıldı.",
+  "q23_40": "Biz üç gündən sonra Misirdən çıxdıq.",
+  "q23_43": "Yusufun evində üç otaq var.",
+  "q23_44": "Kişi Misirdə altı il qaldı."
+ }
+}

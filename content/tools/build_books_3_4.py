@@ -2,7 +2,7 @@
 """content/books_3_4.json → app-ın Dart dərs faylları (Kitab 3 və 4).
 
   app/lib/data/lessons/b{3,4}_unitN.dart   — Lesson + 1-ci səviyyə təmrinləri
-  app/lib/data/levels/levels_b{3,4}_unitN.dart — 2-ci və 3-cü səviyyə
+  app/lib/data/levels/levels_b{3,4}_unitN.dart — 2–5-ci səviyyə
 
 Fayllar yaradılandır — əl ilə dəyişmə, JSON-u düzəlt və skripti yenidən işlət:
 
@@ -47,6 +47,8 @@ def ex(e: dict) -> str:
         out.append(f"    promptAr: {q(e['prompt_ar'])},")
     if "prompt_az" in e:
         out.append(f"    promptAz: {q(e['prompt_az'])},")
+    if "tr" in e:
+        out.append(f"    tr: {q(e['tr'])},")
     if kind == "match":
         pairs = ", ".join(f"{q(k)}: {q(v)}" for k, v in e["pairs"].items())
         out.append(f"    pairs: {{{pairs}}},")
@@ -98,6 +100,10 @@ def lesson(l: dict, lex: dict) -> str:
     vocab_s = "\n    ".join(vocab)
     objectives = "\n    ".join(f"{q(o)}," for o in l["objectives"])
     note = f"\n  quranNote: {q(qr['note_az'])}," if qr.get("note_az") else ""
+    ex_sec = sec["exercises"]
+    extra_levels = "".join(
+        f"\n  level{k}: lesson{n}Level{k}," for k in (4, 5) if ex_sec.get(f"level{k}")
+    )
     return f"""// {'─' * 26} Kitab {l['book']} · Dərs {l['lesson']} {'─' * 26}
 
 const lesson{n} = Lesson(
@@ -124,7 +130,7 @@ const lesson{n} = Lesson(
   ],
   exercises: lesson{n}Exercises,
   level2: lesson{n}Level2,
-  level3: lesson{n}Level3,
+  level3: lesson{n}Level3,{extra_levels}
 );
 
 """
@@ -156,7 +162,7 @@ def main():
                 f"Kitab {b}.\n\n",
             ]
             lv = [HEADER, "import '../exercises.dart';\n\n",
-                  f"// Kitab {b} · Bölmə {u} — 2-ci (məşq) və 3-cü (çətin) səviyyə.\n\n"]
+                  f"// Kitab {b} · Bölmə {u} — 2–5-ci səviyyə (məşq, çətin, möhkəmləndirmə, ustalıq).\n\n"]
             for l in ls:
                 ex_sec = next(s for s in l["sections"] if s["type"] == "exercises")
                 src.append(lesson(l, lex))
@@ -167,6 +173,10 @@ def main():
                 lv.append("\n")
                 lv.append(ex_list(f"lesson{l['n']}Level3", ex_sec["level3"]))
                 lv.append("\n")
+                for k in (4, 5):
+                    if ex_sec.get(f"level{k}"):
+                        lv.append(ex_list(f"lesson{l['n']}Level{k}", ex_sec[f"level{k}"]))
+                        lv.append("\n")
             (LESSONS / f"{name}.dart").write_text("".join(src), encoding="utf-8")
             (LEVELS / f"levels_{name}.dart").write_text("".join(lv), encoding="utf-8")
             written.append(name)

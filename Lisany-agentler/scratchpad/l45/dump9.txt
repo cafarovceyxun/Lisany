@@ -1,0 +1,162 @@
+===== 50 None
+Əcvəf ("boş") felin ikinci kök hərfi و və ya ي-dir: قَوَلَ → قَالَ، نَوِمَ → نَامَ، بَيَعَ → بَاعَ. Fəthədən sonra gələn xəstə hərf əlifə çevrilir, ona görə felin ortası "boş" görünür. 3-cü şəxsdə forma dəyişmir: قَالَ، قَالَتْ، قَالُوا. Amma şəxs sonluğu sukunla bitəndə (ـتُ، ـتَ، ـتِ، ـنَا، ـتُمْ، ـنَ) iki sakin yanaşı gəlməsin deyə əlif düşür: قُلْتُ، قُلْنَا، قُلْتُمْ. Birinci kök hərfin hərəkəsi muzaridən asılıdır: muzaridə damma varsa damma (يَقُولُ → قُلْتُ، يَقُومُ → قُمْتُ), qalan hallarda kəsrə (يَنَامُ → نِمْتُ، يَبِيعُ → بِعْتُ، يَخَافُ → خِفْتُ).
+[['قُلْتُ', 'dedim', 'قَالَ، يَقُولُ'], ['نِمْتُ', 'yatdım', 'نَامَ، يَنَامُ'], ['بِعْتُ', 'satdım', 'بَاعَ، يَبِيعُ'], ['قُلْنَا / قُلْتُمْ', 'dedik / dediniz', 'sukunlu sonluq'], ['قَالَتْ / قَالُوا', 'dedi (qadın) / dedilər', 'əlif qalır']]
+[['قُلْتُ لِلرَّجُلِ: هَذَا بَيْتٌ كَبِيرٌ.', 'Kişiyə dedim: bu böyük bir evdir.'], ['يَقُولُ الرَّجُلُ: أَنَا مُسْلِمٌ.', 'Kişi deyir: Mən müsəlmanam.'], ['قَالَتِ الْبِنْتُ: أَنَا فِي الْمَسْجِدِ.', 'Qız dedi: Mən məsciddəyəm.'], ['نِمْتُ فِي الْغُرْفَةِ.', 'Otaqda yatdım.'], ['بِعْتُ الْبَيْتَ الْقَدِيمَ.', 'Köhnə evi satdım.'], ['بَاعَ الرَّجُلُ الْجَمَلَ.', 'Kişi dəvəni satdı.'], ['يَنَامُ الْوَلَدُ فِي الْغُرْفَةِ.', 'Oğlan otaqda yatır.'], ['خِفْتُ مِنَ الظُّلْمَةِ.', 'Qaranlıqdan qorxdum.'], ['قُمْتُ فِي اللَّيْلِ.', 'Gecə qalxdım.'], ['يَبِيعُ أَبِي الطَّعَامَ فِي السُّوقِ.', 'Atam bazarda yemək satır.']]
+[['يَقُولُ', 'deyir'], ['قُلْتُ', 'dedim'], ['قَامَ', 'qalxdı, ayağa durdu'], ['خَافَ', 'qorxdu'], ['زَادَ', 'artırdı, çoxaltdı'], ['سَارَ', 'yeridi, yol getdi'], ['طَافَ', 'dövrə vurdu, tavaf etdi'], ['مَاتَ', 'öldü']]
+KNOWN 400
+--lv 1
+{"id": "q50_01", "kind": "choice", "label": "Mən dedim", "promptAr": "___: هَذَا بَيْتٌ كَبِيرٌ.", "options": ["قُلْتُ", "قَالَ"], "answer": 0, "focus": ["قُلْتُ", "بَيْتٌ", "كَبِيرٌ"]}
+{"id": "q50_02", "kind": "ending", "label": "Mən yatdım", "promptAr": "أَنَا نِمْ___", "options": ["تُ", "تَ", "تِ"], "answer": 0, "focus": ["أَنَا", "قُلْتُ"]}
+{"id": "q50_03", "kind": "listen", "promptAr": "قُلْتُ لِلرَّجُلِ: هَذَا بَيْتٌ كَبِيرٌ.", "options": ["Kişiyə dedim: bu böyük bir evdir.", "Kişi dedi: bu böyük bir evdir.", "Kişiyə dedim: bu kiçik bir evdir."], "answer": 0, "focus": ["قُلْتُ", "رَجُلٌ", "بَيْتٌ"]}
+{"id": "q50_04", "kind": "order", "promptAz": "Kişiyə nə dedin?", "options": ["مَاذَا", "قُلْتَ", "لِلرَّجُلِ", "قُلْتُ"], "orderAnswer": "مَاذَا قُلْتَ لِلرَّجُلِ", "focus": ["قُلْتُ", "رَجُلٌ"]}
+{"id": "q50_05", "kind": "order", "promptAz": "Qardaşım, harada yatdın?", "options": ["أَيْنَ", "نِمْتَ", "يَا", "أَخِي", "نِمْتُ"], "orderAnswer": "أَيْنَ نِمْتَ يَا أَخِي", "focus": ["أَيْنَ", "أَخٌ"]}
+{"id": "q50_06", "kind": "ending", "label": "Biz dedik", "promptAr": "نَحْنُ قُلْ___", "options": ["نَا", "تُ", "تُمْ"], "answer": 0, "focus": ["نَحْنُ", "قُلْتُ"]}
+{"id": "q50_07", "kind": "listen", "promptAr": "نِمْتُ فِي الْغُرْفَةِ.", "options": ["Otaqda yatdım.", "Otaqda yatdı.", "Otaqdan çıxdım."], "answer": 0, "focus": ["غُرْفَةٌ", "قُلْتُ"]}
+{"id": "q50_08", "kind": "match", "pairs": {"قُلْتُ": "dedim", "يَقُولُ": "deyir", "قَامَ": "qalxdı", "خَافَ": "qorxdu"}}
+{"id": "q50_09", "kind": "choice", "label": "Muzari: \"deyir\"", "promptAr": "الرَّجُلُ ___: أَنَا مُسْلِمٌ.", "options": ["يَقُولُ", "قُلْتُ"], "answer": 0, "focus": ["يَقُولُ", "رَجُلٌ", "مُسْلِمٌ"]}
+{"id": "q50_10", "kind": "ending", "label": "Qadın dedi", "promptAr": "الْبِنْتُ قَالَ___", "options": ["تْ", "تُ", "تَ"], "answer": 0, "focus": ["بِنْتٌ", "يَقُولُ"]}
+{"id": "q50_11", "kind": "listen", "promptAr": "يَبِيعُ أَبِي الطَّعَامَ فِي السُّوقِ.", "options": ["Atam bazarda yemək satır.", "Atam bazarda yemək alır.", "Atam evdə yemək yeyir."], "answer": 0, "focus": ["أَبٌ", "طَعَامٌ", "سُوقٌ"]}
+{"id": "q50_12", "kind": "listen", "promptAr": "بَاعَ الرَّجُلُ الْجَمَلَ.", "options": ["Kişi dəvəni satdı.", "Kişi dəvəni aldı.", "Kişi dəvədən qorxdu."], "answer": 0, "focus": ["رَجُلٌ", "جَمَلٌ"]}
+{"id": "q50_13", "kind": "choice", "label": "Mən satdım", "promptAr": "___ الْبَيْتَ الْقَدِيمَ.", "options": ["بِعْتُ", "بَاعَ"], "answer": 0, "focus": ["بَيْتٌ", "قَدِيمٌ"]}
+{"id": "q50_14", "kind": "pick", "label": "Ərəbcəsini seç", "promptAz": "qalxdım", "options": ["قُمْتُ", "قَامَ", "قُلْتُ"], "answer": 0, "focus": ["قَامَ"]}
+{"id": "q50_15", "kind": "choice", "label": "Biz dedik", "promptAr": "نَحْنُ ___: لَا.", "options": ["قُلْنَا", "قَالُوا"], "answer": 0, "focus": ["قُلْتُ", "نَحْنُ"]}
+--lv 2
+{"id": "q50_16", "kind": "choice", "label": "Sən (kişi) dedin", "promptAr": "أَنْتَ ___ لِأَخِي: هَذَا بَيْتٌ.", "options": ["قُلْتَ", "قُلْتُ"], "answer": 0, "focus": ["قُلْتُ", "أَخٌ"]}
+{"id": "q50_17", "kind": "ending", "label": "Siz dediniz", "promptAr": "أَنْتُمْ قُلْ___", "options": ["تُمْ", "نَا", "تُ"], "answer": 0, "focus": ["قُلْتُ"]}
+{"id": "q50_18", "kind": "listen", "promptAr": "بِعْتُ الْبَيْتَ الْقَدِيمَ.", "options": ["Köhnə evi satdım.", "Köhnə evi satdı.", "Köhnə evi aldım."], "answer": 0, "focus": ["بَيْتٌ", "قَدِيمٌ"]}
+{"id": "q50_19", "kind": "order", "promptAz": "Otaqda yatdınmı?", "options": ["هَلْ", "نِمْتَ", "فِي", "الْغُرْفَةِ", "نَامَ"], "orderAnswer": "هَلْ نِمْتَ فِي الْغُرْفَةِ", "focus": ["غُرْفَةٌ", "قُلْتُ"]}
+{"id": "q50_20", "kind": "order", "promptAz": "Qaranlıqdan qorxmuram.", "options": ["لَا", "أَخَافُ", "مِنَ", "الظُّلْمَةِ", "خِفْتُ"], "orderAnswer": "لَا أَخَافُ مِنَ الظُّلْمَةِ", "focus": ["ظُلْمَةٌ", "خَافَ"]}
+{"id": "q50_21", "kind": "match", "pairs": {"يَقُولُ": "deyir", "زَادَ": "artırdı", "سَارَ": "yeridi", "طَافَ": "tavaf etdi"}}
+{"id": "q50_22", "kind": "choice", "label": "Qız dedi", "promptAr": "___ الْبِنْتُ: أَنَا فِي الْبَيْتِ.", "options": ["قَالَتِ", "قُلْتُ"], "answer": 0, "focus": ["بِنْتٌ", "بَيْتٌ", "قُلْتُ"]}
+{"id": "q50_23", "kind": "listen", "promptAr": "خِفْتُ مِنَ الظُّلْمَةِ.", "options": ["Qaranlıqdan qorxdum.", "Qaranlıqdan qorxdu.", "Qaranlıqda yatdım."], "answer": 0, "focus": ["خَافَ", "ظُلْمَةٌ"]}
+{"id": "q50_24", "kind": "pick", "label": "Ərəbcəsini seç", "promptAz": "mən satdım", "options": ["بِعْتُ", "بَاعَ", "يَبِيعُ"], "answer": 0, "focus": ["قُلْتُ"]}
+{"id": "q50_25", "kind": "choice", "label": "Muzari: \"yatır\"", "promptAr": "الْوَلَدُ ___ فِي الْغُرْفَةِ.", "options": ["يَنَامُ", "نِمْتُ"], "answer": 0, "focus": ["وَلَدٌ", "غُرْفَةٌ", "قُلْتُ"]}
+{"id": "q50_26", "kind": "ending", "label": "Biz yatdıq", "promptAr": "نَحْنُ نِمْ___", "options": ["نَا", "تُ", "تَ"], "answer": 0, "focus": ["نَحْنُ", "قُلْتُ"]}
+{"id": "q50_27", "kind": "listen", "promptAr": "قُمْتُ فِي اللَّيْلِ.", "options": ["Gecə qalxdım.", "Gecə qalxdı.", "Gecə yatdım."], "answer": 0, "focus": ["قَامَ", "لَيْلٌ"]}
+{"id": "q50_28", "kind": "choice", "label": "Onlar dedilər", "promptAr": "الرِّجَالُ ___: نَحْنُ مُسْلِمُونَ.", "options": ["قَالُوا", "قُلْتُمْ"], "answer": 0, "focus": ["يَقُولُ", "مُسْلِمٌ"]}
+{"id": "q50_29", "kind": "ending", "label": "Sən (qadın) qalxdın", "promptAr": "أَنْتِ قُمْ___", "options": ["تِ", "تَ", "تُ"], "answer": 0, "focus": ["أَنْتِ", "قَامَ"]}
+{"id": "q50_30", "kind": "choice", "label": "Muzari: \"qalxır\"", "promptAr": "الْوَلَدُ ___ فِي اللَّيْلِ.", "options": ["يَقُومُ", "قُمْتُ"], "answer": 0, "focus": ["قَامَ", "وَلَدٌ", "لَيْلٌ"]}
+--lv 3
+{"id": "q50_31", "kind": "choice", "label": "Sən (qadın) dedin", "promptAr": "أَنْتِ ___ لِأُمِّي: هَذَا الْكِتَابُ جَدِيدٌ.", "options": ["قُلْتِ", "قُلْتَ", "قُلْتُ", "قَالَتْ"], "answer": 0, "focus": ["قُلْتُ", "أُمٌّ", "كِتَابٌ", "جَدِيدٌ"]}
+{"id": "q50_32", "kind": "ending", "label": "O (qadın) dedi", "promptAr": "هِيَ قَالَ___", "options": ["تْ", "تُ", "تَ", "نَ"], "answer": 0, "focus": ["هِيَ", "يَقُولُ"]}
+{"id": "q50_33", "kind": "listen", "promptAr": "قَالَتِ الْبِنْتُ: أَنَا فِي الْمَسْجِدِ.", "options": ["Qız dedi: Mən məsciddəyəm.", "Qız dedi: Mən evdəyəm.", "Qadın dedi: Mən məsciddə deyiləm."], "answer": 0, "focus": ["بِنْتٌ", "مَسْجِدٌ"]}
+{"id": "q50_34", "kind": "order", "promptAz": "Mən yalnız haqqı deyirəm.", "options": ["لَسْتُ", "أَقُولُ", "إِلَّا", "الْحَقَّ", "قُلْتُ"], "orderAnswer": "لَسْتُ أَقُولُ إِلَّا الْحَقَّ", "focus": ["لَسْتُ", "يَقُولُ", "حَقٌّ"]}
+{"id": "q50_35", "kind": "order", "promptAz": "Atam bazarda dəvə satmır.", "options": ["لَا", "يَبِيعُ", "أَبِي", "الْجَمَلَ", "فِي", "السُّوقِ", "بَاعَ"], "orderAnswer": "لَا يَبِيعُ أَبِي الْجَمَلَ فِي السُّوقِ", "focus": ["أَبٌ", "جَمَلٌ", "سُوقٌ"]}
+{"id": "q50_36", "kind": "choice", "label": "Sən (kişi) satdın", "promptAr": "أَنْتَ ___ الْجَمَلَ.", "options": ["بِعْتَ", "بِعْتُ", "بِعْتِ", "بِعْنَا"], "answer": 0, "focus": ["جَمَلٌ", "أَنْتَ"]}
+{"id": "q50_37", "kind": "match", "pairs": {"خَافَ": "qorxdu", "زَادَ": "artdı", "سَارَ": "yeridi", "مَاتَ": "öldü"}}
+{"id": "q50_38", "kind": "listen", "promptAr": "يَقُولُ الرَّجُلُ: أَنَا مُسْلِمٌ.", "options": ["Kişi deyir: Mən müsəlmanam.", "Kişi dedi: Mən müsəlmanam.", "Mən deyirəm: Kişi müsəlmandır."], "answer": 0, "focus": ["يَقُولُ", "رَجُلٌ", "مُسْلِمٌ"]}
+{"id": "q50_39", "kind": "choice", "label": "Biz dedik", "promptAr": "نَحْنُ ___: إِنَّ اللَّهَ غَفُورٌ.", "options": ["قُلْنَا", "قُلْتُمْ", "قَالُوا", "قُلْتُ"], "answer": 0, "focus": ["قُلْتُ", "غَفُورٌ"]}
+{"id": "q50_40", "kind": "ending", "label": "Siz yatdınız", "promptAr": "أَنْتُمْ نِمْ___", "options": ["تُمْ", "تُنَّ", "نَا", "تُ"], "answer": 0, "focus": ["أَنْتُمْ", "قُلْتُ"]}
+{"id": "q50_41", "kind": "pick", "label": "Ərəbcəsini seç", "promptAz": "Biz yatdıq", "options": ["نِمْنَا", "نِمْتُ", "نَامَتْ", "نَامُوا"], "answer": 0, "focus": ["نَحْنُ"]}
+{"id": "q50_42", "kind": "listen", "promptAr": "قُلْنَا: إِنَّ الْبَيْتَ كَبِيرٌ.", "options": ["Dedik: Həqiqətən, ev böyükdür.", "Dedim: Həqiqətən, ev böyükdür.", "Dedilər: Həqiqətən, ev böyükdür."], "answer": 0, "focus": ["قُلْتُ", "إِنَّ", "بَيْتٌ"]}
+{"id": "q50_43", "kind": "choice", "label": "Qadın dedi", "promptAr": "الْمَرْأَةُ ___: أَنَا مُؤْمِنَةٌ.", "options": ["قَالَتْ", "قَالَ", "قُلْتِ", "قَالُوا"], "answer": 0, "focus": ["امْرَأَةٌ", "مُؤْمِنٌ"]}
+{"id": "q50_44", "kind": "order", "promptAz": "Kişi dəvəni nə vaxt satdı?", "options": ["مَتَى", "بَاعَ", "الرَّجُلُ", "الْجَمَلَ", "بِعْتُ"], "orderAnswer": "مَتَى بَاعَ الرَّجُلُ الْجَمَلَ", "focus": ["رَجُلٌ", "جَمَلٌ"]}
+{"id": "q50_45", "kind": "choice", "label": "Biz satdıq", "promptAr": "نَحْنُ ___ الْكِتَابَ.", "options": ["بِعْنَا", "بَاعُوا", "بِعْتُ", "بِعْتِ"], "answer": 0, "focus": ["نَحْنُ", "كِتَابٌ"]}
+===== 51 None
+Naqis ("əskik") felin üçüncü kök hərfi و və ya ي-dir: دَعَوَ → دَعَا، رَمَيَ → رَمَى. Fəthədən sonra xəstə hərf əlifə (ا) və ya əlif maqsuraya (ى) çevrilir. Şəxs sonluğu gələndə isə əsl hərf geri qayıdır: دَعَوْتُ، دَعَوْنَا، رَمَيْتُ، رَمَيْنَا، نَسِيتُ. 3-cü şəxs qadında son əlif düşür: دَعَتْ، رَمَتْ؛ kişi cəmində: دَعَوْا، رَمَوْا، نَسُوا. Muzaridə son hərf damma ilə و (يَدْعُو), kəsrə ilə ي (يَرْمِي) və ya əlif maqsura şəklində (يَنْسَى) qalır: أَدْعُو، أَرْمِي، أَنْسَى. Bu hərflər damma/kəsrədən sonra ağır olduğu üçün sonda sakin qalır.
+[['دَعَا / يَدْعُو', 'çağırdı, dua etdi', 'sonu و'], ['رَمَى / يَرْمِي', 'atdı', 'sonu ي'], ['نَسِيَ / يَنْسَى', 'unutdu', 'sonu ي, kəsrədən sonra'], ['دَعَوْتُ / رَمَيْتُ / نَسِيتُ', 'mən …dım', 'əsl hərf qayıdır'], ['دَعَتْ / رَمَتْ', 'o (qadın) …dı', 'son hərf düşür']]
+[['دَعَوْتُ اللَّهَ فِي اللَّيْلِ.', 'Gecə Allaha dua etdim.'], ['يَدْعُو الرَّجُلُ رَبَّهُ.', 'Kişi Rəbbinə dua edir.'], ['رَمَى الْوَلَدُ الْحَجَرَ.', 'Oğlan daşı atdı.'], ['رَمَيْتُ الْحَجَرَ فِي الْبَحْرِ.', 'Daşı dənizə atdım.'], ['أَنَا أَرْمِي الْحَجَرَ.', 'Mən daşı atıram.'], ['نَسِيَ الرَّجُلُ الْكِتَابَ.', 'Kişi kitabı unutdu.'], ['نَسِيتُ الْقَلَمَ فِي الْبَيْتِ.', 'Qələmi evdə unutdum.'], ['لَا أَنْسَى هَذَا الْيَوْمَ.', 'Bu günü unutmuram.'], ['دَعَتِ الْبِنْتُ أُمَّهَا.', 'Qız anasını çağırdı.'], ['هُمْ يَدْعُونَ اللَّهَ.', 'Onlar Allaha dua edirlər.']]
+[['دَعَا', 'çağırdı, dua etdi'], ['رَمَى', 'atdı'], ['نَسِيَ', 'unutdu'], ['مَشَى', 'yeridi'], ['هَدَى', 'doğru yola yönəltdi'], ['بَنَى', 'tikdi, qurdu'], ['رَضِيَ', 'razı oldu'], ['نَجَا', 'xilas oldu']]
+KNOWN 408
+--lv 1
+{"id": "q51_01", "kind": "choice", "label": "Mən dua etdim", "promptAr": "___ اللَّهَ فِي اللَّيْلِ.", "options": ["دَعَوْتُ", "دَعَا"], "answer": 0, "focus": ["دَعَا", "لَيْلٌ"]}
+{"id": "q51_02", "kind": "ending", "label": "Mən atdım", "promptAr": "أَنَا رَمَيْ___", "options": ["تُ", "تَ", "تِ"], "answer": 0, "focus": ["أَنَا", "رَمَى"]}
+{"id": "q51_03", "kind": "listen", "promptAr": "دَعَوْتُ اللَّهَ فِي اللَّيْلِ.", "options": ["Gecə Allaha dua etdim.", "Gecə Allaha dua etdi.", "Gecə Allahdan qorxdum."], "answer": 0, "focus": ["دَعَا", "لَيْلٌ"]}
+{"id": "q51_04", "kind": "order", "promptAz": "Dənizə nə atdın?", "options": ["مَاذَا", "رَمَيْتَ", "فِي", "الْبَحْرِ", "رَمَيْتُ"], "orderAnswer": "مَاذَا رَمَيْتَ فِي الْبَحْرِ", "focus": ["رَمَى", "بَحْرٌ"]}
+{"id": "q51_05", "kind": "match", "pairs": {"دَعَا": "dua etdi", "رَمَى": "atdı", "نَسِيَ": "unutdu", "مَشَى": "yeridi"}}
+{"id": "q51_06", "kind": "choice", "label": "Muzari: \"dua edir\"", "promptAr": "الرَّجُلُ ___ رَبَّهُ.", "options": ["يَدْعُو", "دَعَوْتُ"], "answer": 0, "focus": ["دَعَا", "رَجُلٌ", "رَبٌّ"]}
+{"id": "q51_07", "kind": "ending", "label": "Onlar dua edirlər", "promptAr": "هُمْ يَدْعُ___", "options": ["ونَ", "انِ", "ينَ"], "answer": 0, "focus": ["هُمْ", "دَعَا"]}
+{"id": "q51_08", "kind": "listen", "promptAr": "نَسِيَ الرَّجُلُ الْكِتَابَ.", "options": ["Kişi kitabı unutdu.", "Kişi kitabı oxudu.", "Kişi kitabı satdı."], "answer": 0, "focus": ["نَسِيَ", "رَجُلٌ", "كِتَابٌ"]}
+{"id": "q51_09", "kind": "choice", "label": "Muzari: \"atır\"", "promptAr": "الْوَلَدُ ___ الْحَجَرَ.", "options": ["يَرْمِي", "رَمَيْتُ"], "answer": 0, "focus": ["رَمَى", "وَلَدٌ", "حَجَرٌ"]}
+{"id": "q51_10", "kind": "pick", "label": "Ərəbcəsini seç", "promptAz": "unutdum", "options": ["نَسِيتُ", "نَسِيَ", "نَسِيَتْ"], "answer": 0, "focus": ["نَسِيَ"]}
+{"id": "q51_11", "kind": "listen", "promptAr": "رَمَى الْوَلَدُ الْحَجَرَ.", "options": ["Oğlan daşı atdı.", "Oğlan daşı gətirdi.", "Oğlan daşdan qorxdu."], "answer": 0, "focus": ["رَمَى", "وَلَدٌ", "حَجَرٌ"]}
+{"id": "q51_12", "kind": "order", "promptAz": "Bu günü unutmuram.", "options": ["لَا", "أَنْسَى", "هَذَا", "الْيَوْمَ", "نَسِيتُ"], "orderAnswer": "لَا أَنْسَى هَذَا الْيَوْمَ", "focus": ["نَسِيَ", "يَوْمٌ", "هَذَا"]}
+{"id": "q51_13", "kind": "choice", "label": "Qız dua etdi", "promptAr": "الْبِنْتُ ___ أُمَّهَا.", "options": ["دَعَتْ", "دَعَا"], "answer": 0, "focus": ["دَعَا", "بِنْتٌ", "أُمٌّ"]}
+{"id": "q51_14", "kind": "listen", "promptAr": "نَسِيتُ الْقَلَمَ فِي الْبَيْتِ.", "options": ["Qələmi evdə unutdum.", "Qələmi evdə unutdu.", "Qələmi evdə satdım."], "answer": 0, "focus": ["نَسِيَ", "قَلَمٌ", "بَيْتٌ"]}
+{"id": "q51_15", "kind": "ending", "label": "Biz dua etdik", "promptAr": "نَحْنُ دَعَوْ___", "options": ["نَا", "تُ", "تُمْ"], "answer": 0, "focus": ["نَحْنُ", "دَعَا"]}
+--lv 2
+{"id": "q51_16", "kind": "choice", "label": "Sən (kişi) dua etdin", "promptAr": "أَنْتَ ___ رَبَّكَ.", "options": ["دَعَوْتَ", "دَعَوْتُ"], "answer": 0, "focus": ["دَعَا", "رَبٌّ", "أَنْتَ"]}
+{"id": "q51_17", "kind": "ending", "label": "Siz atdınız", "promptAr": "أَنْتُمْ رَمَيْ___", "options": ["تُمْ", "تُ", "نَا"], "answer": 0, "focus": ["رَمَى"]}
+{"id": "q51_18", "kind": "listen", "promptAr": "رَمَيْتُ الْحَجَرَ فِي الْبَحْرِ.", "options": ["Daşı dənizə atdım.", "Daşı dənizdə tapdım.", "Daşı dənizə atdı."], "answer": 0, "focus": ["رَمَى", "حَجَرٌ", "بَحْرٌ"]}
+{"id": "q51_19", "kind": "order", "promptAz": "Kitabı unutdunmu?", "options": ["هَلْ", "نَسِيتَ", "الْكِتَابَ", "نَسِيَ"], "orderAnswer": "هَلْ نَسِيتَ الْكِتَابَ", "focus": ["نَسِيَ", "كِتَابٌ"]}
+{"id": "q51_20", "kind": "match", "pairs": {"هَدَى": "doğru yola yönəltdi", "بَنَى": "tikdi", "رَضِيَ": "razı oldu", "نَجَا": "xilas oldu"}}
+{"id": "q51_21", "kind": "choice", "label": "Kişi unutdu", "promptAr": "الرَّجُلُ ___ الْكِتَابَ.", "options": ["نَسِيَ", "نَسِيتُ"], "answer": 0, "focus": ["نَسِيَ", "رَجُلٌ", "كِتَابٌ"]}
+{"id": "q51_22", "kind": "ending", "label": "Onlar unutdular", "promptAr": "الرِّجَالُ نَسُ___", "options": ["وا", "يَا", "تُ"], "answer": 0, "focus": ["نَسِيَ"]}
+{"id": "q51_23", "kind": "listen", "promptAr": "يَدْعُو الرَّجُلُ رَبَّهُ.", "options": ["Kişi Rəbbinə dua edir.", "Kişi Rəbbinə dua etdi.", "Kişi Rəbbindən qorxur."], "answer": 0, "focus": ["دَعَا", "رَجُلٌ", "رَبٌّ"]}
+{"id": "q51_24", "kind": "pick", "label": "Muzarisini seç", "promptAr": "رَمَى", "options": ["يَرْمِي", "يَرْمُو", "يَرْمَى"], "answer": 0, "focus": ["رَمَى"]}
+{"id": "q51_25", "kind": "choice", "label": "Mən atıram", "promptAr": "أَنَا ___ الْحَجَرَ.", "options": ["أَرْمِي", "يَرْمِي"], "answer": 0, "focus": ["رَمَى", "أَنَا", "حَجَرٌ"]}
+{"id": "q51_26", "kind": "order", "promptAz": "Allahdan başqasına dua etmirəm.", "options": ["لَا", "أَدْعُو", "إِلَّا", "اللَّهَ", "دَعَوْتُ"], "orderAnswer": "لَا أَدْعُو إِلَّا اللَّهَ", "focus": ["دَعَا"]}
+{"id": "q51_27", "kind": "listen", "promptAr": "دَعَتِ الْبِنْتُ أُمَّهَا.", "options": ["Qız anasını çağırdı.", "Qız atasını çağırdı.", "Qız anasını unutdu."], "answer": 0, "focus": ["دَعَا", "بِنْتٌ", "أُمٌّ"]}
+{"id": "q51_28", "kind": "choice", "label": "Mən unutdum", "promptAr": "أَنَا ___ الْقَلَمَ.", "options": ["نَسِيتُ", "نَسِيَ"], "answer": 0, "focus": ["نَسِيَ", "قَلَمٌ", "أَنَا"]}
+{"id": "q51_29", "kind": "ending", "label": "O (qadın) unutdu", "promptAr": "هِيَ نَسِيَ___", "options": ["تْ", "تُ", "تَ"], "answer": 0, "focus": ["هِيَ", "نَسِيَ"]}
+{"id": "q51_30", "kind": "choice", "label": "Muzari: \"unudur\"", "promptAr": "الْوَلَدُ ___ كِتَابَهُ.", "options": ["يَنْسَى", "نَسِيتُ"], "answer": 0, "focus": ["نَسِيَ", "وَلَدٌ", "كِتَابٌ"]}
+--lv 3
+{"id": "q51_31", "kind": "choice", "label": "Biz dua etdik", "promptAr": "نَحْنُ ___ اللَّهَ فِي الْمَسْجِدِ.", "options": ["دَعَوْنَا", "دَعَوْتُ", "دَعَوْتُمْ", "دَعَا"], "answer": 0, "focus": ["دَعَا", "مَسْجِدٌ", "نَحْنُ"]}
+{"id": "q51_32", "kind": "ending", "label": "Onlar (qadın) atdılar", "promptAr": "هُنَّ رَمَيْ___", "options": ["نَ", "تُمْ", "وا"], "answer": 0, "focus": ["هُنَّ", "رَمَى"]}
+{"id": "q51_33", "kind": "listen", "promptAr": "هُمْ يَدْعُونَ اللَّهَ.", "options": ["Onlar Allaha dua edirlər.", "Onlar Allaha dua etdilər.", "Biz Allaha dua edirik."], "answer": 0, "focus": ["هُمْ", "دَعَا"]}
+{"id": "q51_34", "kind": "order", "promptAz": "Həqiqətən, kişi kitabı unutdu.", "options": ["إِنَّ", "الرَّجُلَ", "نَسِيَ", "الْكِتَابَ", "الرَّجُلُ"], "orderAnswer": "إِنَّ الرَّجُلَ نَسِيَ الْكِتَابَ", "focus": ["إِنَّ", "نَسِيَ", "رَجُلٌ"]}
+{"id": "q51_35", "kind": "order", "promptAz": "Yalnız Rəbbimə dua edirəm.", "options": ["مَا", "أَدْعُو", "إِلَّا", "رَبِّي", "دَعَوْتُ"], "orderAnswer": "مَا أَدْعُو إِلَّا رَبِّي", "focus": ["مَا", "دَعَا", "رَبٌّ"]}
+{"id": "q51_36", "kind": "choice", "label": "Qız atdı", "promptAr": "الْبِنْتُ ___ الْحَجَرَ.", "options": ["رَمَتْ", "رَمَى", "رَمَيْتُ", "رَمَوْا"], "answer": 0, "focus": ["رَمَى", "بِنْتٌ", "حَجَرٌ"]}
+{"id": "q51_37", "kind": "match", "pairs": {"دَعَا": "dua etdi", "نَجَا": "xilas oldu", "هَدَى": "doğru yola yönəltdi", "مَشَى": "yeridi"}}
+{"id": "q51_38", "kind": "listen", "promptAr": "الْوَلَدُ يَمْشِي فِي السُّوقِ.", "options": ["Oğlan bazarda yeriyir.", "Oğlan bazara getdi.", "Oğlan bazarda oturur."], "answer": 0, "focus": ["مَشَى", "وَلَدٌ", "سُوقٌ"]}
+{"id": "q51_39", "kind": "choice", "label": "O (qadın) dua edir", "promptAr": "الْمَرْأَةُ ___ رَبَّهَا.", "options": ["تَدْعُو", "يَدْعُو", "أَدْعُو", "نَدْعُو"], "answer": 0, "focus": ["دَعَا", "امْرَأَةٌ", "رَبٌّ"]}
+{"id": "q51_40", "kind": "ending", "label": "Siz dua etdiniz", "promptAr": "أَنْتُمْ دَعَوْ___", "options": ["تُمْ", "تُ", "نَا", "تِ"], "answer": 0, "focus": ["أَنْتُمْ", "دَعَا"]}
+{"id": "q51_41", "kind": "pick", "label": "Ərəbcəsini seç", "promptAz": "Onlar unutdular", "options": ["نَسُوا", "نَسِيَ", "نَسِيَتْ", "نَسِينَا"], "answer": 0, "focus": ["نَسِيَ"]}
+{"id": "q51_42", "kind": "listen", "promptAr": "نَسِيَتِ الْبِنْتُ الْكِتَابَ.", "options": ["Qız kitabı unutdu.", "Qız kitabı qaytardı.", "Qız kitabı oxudu."], "answer": 0, "focus": ["نَسِيَ", "بِنْتٌ", "كِتَابٌ"]}
+{"id": "q51_43", "kind": "choice", "label": "Mən getdim", "promptAr": "أَنَا ___ إِلَى الْمَسْجِدِ.", "options": ["مَشَيْتُ", "مَشَى", "مَشَتْ", "مَشَوْا"], "answer": 0, "focus": ["مَشَى", "مَسْجِدٌ", "أَنَا"]}
+{"id": "q51_44", "kind": "order", "promptAz": "Gecə Rəbbinə dua etdinmi?", "options": ["هَلْ", "دَعَوْتَ", "رَبَّكَ", "فِي", "اللَّيْلِ", "دَعَوْتُ"], "orderAnswer": "هَلْ دَعَوْتَ رَبَّكَ فِي اللَّيْلِ", "focus": ["دَعَا", "رَبٌّ", "لَيْلٌ"]}
+{"id": "q51_45", "kind": "choice", "label": "Mən unutmuram", "promptAr": "أَنَا لَا ___ هَذَا الْيَوْمَ.", "options": ["أَنْسَى", "يَنْسَى", "نَسِيتُ", "تَنْسَى"], "answer": 0, "focus": ["نَسِيَ", "أَنَا", "يَوْمٌ"]}
+===== 52 None
+Muzaaf felin ikinci və üçüncü kök hərfləri eynidir: رَدَدَ، حَجَجَ، مَسِسَ. Eyni hərflər hərəkəli və yanaşı olanda idğam edilir, yəni biri-birinə qovuşur və şəddə ilə yazılır: رَدَدَ → رَدَّ. 3-cü şəxsin hərəkəli sonluqlarında (ـَتْ، ـُوا، ـَا) idğam qalır: رَدَّتْ، رَدُّوا. Amma sonluq sukunludursa (ـتُ، ـتَ، ـتِ، ـتُمْ، ـنَا، ـنَ), ikinci hərf sakinləşir və idğam mümkün olmur — hərflər ayrılır: رَدَدْتُ، رَدَدْنَا، رَدَدْتَ. Muzaridə idğam daimidir: يَرُدُّ، أَرُدُّ، نَرُدُّ، يَمَسُّ، يَحُجُّ.
+[['رَدَّ / رَدَّتْ', 'qaytardı', 'hərəkəli sonluq: idğam'], ['رَدُّوا', 'qaytardılar', 'idğam qalır'], ['رَدَدْتُ / رَدَدْنَا', 'qaytardım / qaytardıq', 'sukunlu sonluq: ayrılır'], ['يَرُدُّ / أَرُدُّ', 'qaytarır / qaytarıram', 'muzari: idğam'], ['مَسَّ / مَسِسْتُ', 'toxundu / toxundum', 'فَعِلَ babı']]
+[['حَجَّ أَبِي إِلَى مَكَّةَ.', 'Atam Məkkəyə həcc etdi.'], ['حَجَجْتُ فِي هَذِهِ السَّنَةِ.', 'Bu il həcc etdim.'], ['رَدَّ الرَّجُلُ السَّلَامَ.', 'Kişi salamı cavablandırdı.'], ['رَدَدْتُ الْكِتَابَ إِلَى أَخِي.', 'Kitabı qardaşıma qaytardım.'], ['يَرُدُّ الْوَلَدُ الْقَلَمَ.', 'Oğlan qələmi qaytarır.'], ['رَدَّتِ الْبِنْتُ الْكِتَابَ.', 'Qız kitabı qaytardı.'], ['مَسَّ الْوَلَدُ الْمَاءَ.', 'Oğlan suya toxundu.'], ['مَسِسْتُ الْحَجَرَ.', 'Daşa toxundum.'], ['لَا يَمَسُّ الْوَلَدُ النَّارَ.', 'Oğlan oda toxunmur.'], ['رَدَدْنَا الْجَمَلَ إِلَى السُّوقِ.', 'Dəvəni bazara qaytardıq.']]
+[['حَجَّ', 'həcc etdi'], ['مَسَّ', 'toxundu'], ['رَدَّ', 'qaytardı'], ['ضَلَّ', 'azdı, sapdı'], ['مَدَّ', 'uzatdı, yaydı'], ['مَرَّ', 'keçdi'], ['صَدَّ', 'mane oldu, çevirdi'], ['حَلَّ', 'endi, yerləşdi']]
+KNOWN 416
+--lv 1
+{"id": "q52_01", "kind": "choice", "label": "Qaytardı", "promptAr": "الرَّجُلُ ___ السَّلَامَ.", "options": ["رَدَّ", "رَدَدَ"], "answer": 0, "focus": ["رَدَّ", "رَجُلٌ", "سَلَامٌ"]}
+{"id": "q52_02", "kind": "ending", "label": "Mən qaytardım", "promptAr": "أَنَا رَدَدْ___", "options": ["تُ", "تَ", "تِ"], "answer": 0, "focus": ["أَنَا", "رَدَّ"]}
+{"id": "q52_03", "kind": "listen", "promptAr": "رَدَّ الرَّجُلُ السَّلَامَ.", "options": ["Kişi salamı cavablandırdı.", "Kişi salamı unutdu.", "Kişi salam verdi."], "answer": 0, "focus": ["رَدَّ", "رَجُلٌ", "سَلَامٌ"]}
+{"id": "q52_04", "kind": "order", "promptAz": "Qardaşına nə qaytardın?", "options": ["مَاذَا", "رَدَدْتَ", "إِلَى", "أَخِيكَ", "رَدَدْتُ"], "orderAnswer": "مَاذَا رَدَدْتَ إِلَى أَخِيكَ", "focus": ["رَدَّ", "أَخٌ"]}
+{"id": "q52_05", "kind": "match", "pairs": {"حَجَّ": "həcc etdi", "مَسَّ": "toxundu", "رَدَّ": "qaytardı", "ضَلَّ": "azdı"}}
+{"id": "q52_06", "kind": "choice", "label": "Muzari: \"qaytarır\"", "promptAr": "الْوَلَدُ ___ الْقَلَمَ.", "options": ["يَرُدُّ", "رَدَدْتُ"], "answer": 0, "focus": ["رَدَّ", "وَلَدٌ", "قَلَمٌ"]}
+{"id": "q52_07", "kind": "ending", "label": "Qız qaytardı", "promptAr": "الْبِنْتُ رَدَّ___", "options": ["تْ", "تُ", "تَ"], "answer": 0, "focus": ["بِنْتٌ", "رَدَّ"]}
+{"id": "q52_08", "kind": "listen", "promptAr": "رَدَدْتُ الْكِتَابَ إِلَى أَخِي.", "options": ["Kitabı qardaşıma qaytardım.", "Kitabı qardaşımdan aldım.", "Kitabı qardaşıma qaytardı."], "answer": 0, "focus": ["رَدَّ", "كِتَابٌ", "أَخٌ"]}
+{"id": "q52_09", "kind": "choice", "label": "Mən toxundum", "promptAr": "أَنَا ___ الْحَجَرَ.", "options": ["مَسِسْتُ", "مَسَّ"], "answer": 0, "focus": ["مَسَّ", "أَنَا", "حَجَرٌ"]}
+{"id": "q52_10", "kind": "pick", "label": "Ərəbcəsini seç", "promptAz": "həcc etdi", "options": ["حَجَّ", "حَجَجْتُ", "يَحُجُّ"], "answer": 0, "focus": ["حَجَّ"]}
+{"id": "q52_11", "kind": "listen", "promptAr": "حَجَّ أَبِي إِلَى مَكَّةَ.", "options": ["Atam Məkkəyə həcc etdi.", "Atam Məkkədən qayıtdı.", "Atam Məkkədə yaşayır."], "answer": 0, "focus": ["حَجَّ", "أَبٌ", "مَكَّةُ"]}
+{"id": "q52_12", "kind": "listen", "promptAr": "مَسَّ الْوَلَدُ الْمَاءَ.", "options": ["Oğlan suya toxundu.", "Oğlan suyu içdi.", "Oğlan sudan qorxdu."], "answer": 0, "focus": ["مَسَّ", "وَلَدٌ", "مَاءٌ"]}
+{"id": "q52_13", "kind": "choice", "label": "Biz qaytardıq", "promptAr": "نَحْنُ ___ الْجَمَلَ إِلَى السُّوقِ.", "options": ["رَدَدْنَا", "رَدَّ"], "answer": 0, "focus": ["رَدَّ", "جَمَلٌ", "سُوقٌ"]}
+{"id": "q52_14", "kind": "ending", "label": "Onlar qaytardılar", "promptAr": "هُمْ رَدُّ___", "options": ["وا", "نَا", "تَ"], "answer": 0, "focus": ["هُمْ", "رَدَّ"]}
+{"id": "q52_15", "kind": "order", "promptAz": "Mən oda toxunmuram.", "options": ["أَنَا", "لَا", "أَمَسُّ", "النَّارَ", "مَسِسْتُ"], "orderAnswer": "أَنَا لَا أَمَسُّ النَّارَ", "focus": ["مَسَّ", "أَنَا", "نَارٌ"]}
+--lv 2
+{"id": "q52_16", "kind": "choice", "label": "Sən (kişi) qaytardın", "promptAr": "أَنْتَ ___ الْكِتَابَ.", "options": ["رَدَدْتَ", "رَدَدْتُ"], "answer": 0, "focus": ["رَدَّ", "كِتَابٌ", "أَنْتَ"]}
+{"id": "q52_17", "kind": "ending", "label": "Siz qaytardınız", "promptAr": "أَنْتُمْ رَدَدْ___", "options": ["تُمْ", "نَا", "تُ"], "answer": 0, "focus": ["أَنْتُمْ", "رَدَّ"]}
+{"id": "q52_18", "kind": "listen", "promptAr": "يَرُدُّ الْوَلَدُ الْقَلَمَ.", "options": ["Oğlan qələmi qaytarır.", "Oğlan qələmi qaytardı.", "Oğlan qələmi satır."], "answer": 0, "focus": ["رَدَّ", "وَلَدٌ", "قَلَمٌ"]}
+{"id": "q52_19", "kind": "order", "promptAz": "Suya toxundunmu?", "options": ["هَلْ", "مَسِسْتَ", "الْمَاءَ", "مَسِسْتُ"], "orderAnswer": "هَلْ مَسِسْتَ الْمَاءَ", "focus": ["مَسَّ", "مَاءٌ"]}
+{"id": "q52_20", "kind": "match", "pairs": {"مَدَّ": "uzatdı", "مَرَّ": "keçdi", "صَدَّ": "mane oldu", "حَلَّ": "endi, yerləşdi"}}
+{"id": "q52_21", "kind": "choice", "label": "Mən qaytarıram", "promptAr": "أَنَا ___ الْكِتَابَ إِلَى أَخِي.", "options": ["أَرُدُّ", "يَرُدُّ", "تَرُدُّ"], "answer": 0, "focus": ["رَدَّ", "أَنَا", "كِتَابٌ"]}
+{"id": "q52_22", "kind": "ending", "label": "Muzari: \"toxunur\"", "promptAr": "الْوَلَدُ يَمَ___", "options": ["سُّ", "سَّ", "سِّ"], "answer": 0, "focus": ["مَسَّ", "وَلَدٌ"]}
+{"id": "q52_23", "kind": "listen", "promptAr": "رَدَّتِ الْبِنْتُ الْكِتَابَ.", "options": ["Qız kitabı qaytardı.", "Qız kitabı oxudu.", "Qız kitabı yazdı."], "answer": 0, "focus": ["رَدَّ", "بِنْتٌ", "كِتَابٌ"]}
+{"id": "q52_24", "kind": "pick", "label": "Muzarisini seç", "promptAr": "رَدَّ", "options": ["يَرُدُّ", "يَرْدُدُ", "يَرَدُّ"], "answer": 0, "focus": ["رَدَّ"]}
+{"id": "q52_25", "kind": "choice", "label": "Biz toxunduq", "promptAr": "نَحْنُ ___ الْحَجَرَ.", "options": ["مَسِسْنَا", "مَسَّ", "مَسِسْتُ"], "answer": 0, "focus": ["مَسَّ", "نَحْنُ", "حَجَرٌ"]}
+{"id": "q52_26", "kind": "order", "promptAz": "Dəvəni bazara qaytarmadım.", "options": ["مَا", "رَدَدْتُ", "الْجَمَلَ", "إِلَى", "السُّوقِ", "رَدَدْنَا"], "orderAnswer": "مَا رَدَدْتُ الْجَمَلَ إِلَى السُّوقِ", "focus": ["رَدَّ", "جَمَلٌ", "سُوقٌ"]}
+{"id": "q52_27", "kind": "listen", "promptAr": "رَدَدْنَا الْجَمَلَ إِلَى السُّوقِ.", "options": ["Dəvəni bazara qaytardıq.", "Dəvəni bazara qaytardım.", "Dəvəni bazarda satdıq."], "answer": 0, "focus": ["رَدَّ", "جَمَلٌ", "سُوقٌ"]}
+{"id": "q52_28", "kind": "choice", "label": "Həcc", "promptAr": "أَبِي ___ إِلَى مَكَّةَ.", "options": ["حَجَّ", "حَجَجْتُ", "حَجَجْنَا"], "answer": 0, "focus": ["حَجَّ", "أَبٌ", "مَكَّةُ"]}
+{"id": "q52_29", "kind": "ending", "label": "Biz həcc etdik", "promptAr": "نَحْنُ حَجَجْ___", "options": ["نَا", "تُ", "تُمْ"], "answer": 0, "focus": ["نَحْنُ", "حَجَّ"]}
+{"id": "q52_30", "kind": "choice", "label": "Qız toxundu", "promptAr": "الْبِنْتُ ___ الْمَاءَ.", "options": ["مَسَّتْ", "مَسَّ", "مَسِسْتُ"], "answer": 0, "focus": ["مَسَّ", "بِنْتٌ", "مَاءٌ"]}
+--lv 3
+{"id": "q52_31", "kind": "choice", "label": "Sən (qadın) qaytardın", "promptAr": "أَنْتِ ___ السَّلَامَ.", "options": ["رَدَدْتِ", "رَدَدْتَ", "رَدَدْتُ", "رَدَّتْ"], "answer": 0, "focus": ["رَدَّ", "سَلَامٌ", "أَنْتِ"]}
+{"id": "q52_32", "kind": "ending", "label": "Onlar (qadın) qaytardılar", "promptAr": "هُنَّ رَدَدْ___", "options": ["نَ", "تُنَّ", "وا"], "answer": 0, "focus": ["هُنَّ", "رَدَّ"]}
+{"id": "q52_33", "kind": "listen", "promptAr": "لَا يَمَسُّ الْوَلَدُ النَّارَ.", "options": ["Oğlan oda toxunmur.", "Oğlan oda toxundu.", "Oğlan odu yandırır."], "answer": 0, "focus": ["مَسَّ", "وَلَدٌ", "نَارٌ"]}
+{"id": "q52_34", "kind": "order", "promptAz": "Həqiqətən, kişi Məkkəyə həcc etdi.", "options": ["إِنَّ", "الرَّجُلَ", "حَجَّ", "إِلَى", "مَكَّةَ", "الرَّجُلُ"], "orderAnswer": "إِنَّ الرَّجُلَ حَجَّ إِلَى مَكَّةَ", "focus": ["إِنَّ", "حَجَّ", "مَكَّةُ"]}
+{"id": "q52_35", "kind": "order", "promptAz": "Kitabı kişiyə qaytarmıram.", "options": ["لَا", "أَرُدُّ", "الْكِتَابَ", "إِلَى", "الرَّجُلِ", "رَدَدْتُ"], "orderAnswer": "لَا أَرُدُّ الْكِتَابَ إِلَى الرَّجُلِ", "focus": ["رَدَّ", "كِتَابٌ", "رَجُلٌ"]}
+{"id": "q52_36", "kind": "choice", "label": "Onlar qaytardılar", "promptAr": "هُمْ ___ الْكِتَابَ إِلَى أَخِي.", "options": ["رَدُّوا", "رَدَّ", "رَدَدْتُمْ", "رَدَدْنَ"], "answer": 0, "focus": ["رَدَّ", "هُمْ", "أَخٌ"]}
+{"id": "q52_37", "kind": "match", "pairs": {"حَجَّ": "həcc etdi", "ضَلَّ": "azdı", "مَدَّ": "uzatdı", "مَسَّ": "toxundu"}}
+{"id": "q52_38", "kind": "listen", "promptAr": "ضَلَّ الرَّجُلُ الطَّرِيقَ.", "options": ["Kişi yolu azdı.", "Kişi yolu tapdı.", "Kişi yola çıxdı."], "answer": 0, "focus": ["ضَلَّ", "رَجُلٌ", "طَرِيقٌ"]}
+{"id": "q52_39", "kind": "choice", "label": "O (qadın) qaytarır", "promptAr": "الْمَرْأَةُ ___ الْكِتَابَ.", "options": ["تَرُدُّ", "يَرُدُّ", "أَرُدُّ", "نَرُدُّ"], "answer": 0, "focus": ["رَدَّ", "امْرَأَةٌ", "كِتَابٌ"]}
+{"id": "q52_40", "kind": "ending", "label": "Sən (kişi) toxundun", "promptAr": "أَنْتَ مَسِسْ___", "options": ["تَ", "تُ", "تِ", "تُمْ"], "answer": 0, "focus": ["أَنْتَ", "مَسَّ"]}
+{"id": "q52_41", "kind": "pick", "label": "Ərəbcəsini seç", "promptAz": "Biz həcc etdik", "options": ["حَجَجْنَا", "حَجَّ", "حَجَجْتُ", "حَجُّوا"], "answer": 0, "focus": ["حَجَّ"]}
+{"id": "q52_42", "kind": "listen", "promptAr": "مَرَّ الرَّجُلُ بِالسُّوقِ.", "options": ["Kişi bazardan keçdi.", "Kişi bazarda dayandı.", "Kişi bazara getdi."], "answer": 0, "focus": ["مَرَّ", "رَجُلٌ", "سُوقٌ"]}
+{"id": "q52_43", "kind": "choice", "label": "Biz qaytarırıq", "promptAr": "نَحْنُ ___ الْجَمَلَ.", "options": ["نَرُدُّ", "أَرُدُّ", "يَرُدُّ", "تَرُدُّ"], "answer": 0, "focus": ["رَدَّ", "جَمَلٌ", "نَحْنُ"]}
+{"id": "q52_44", "kind": "order", "promptAz": "Qələmi kim qaytardı?", "options": ["مَنْ", "رَدَّ", "الْقَلَمَ", "رَدَدْتُ"], "orderAnswer": "مَنْ رَدَّ الْقَلَمَ", "focus": ["مَنْ", "رَدَّ", "قَلَمٌ"]}
+{"id": "q52_45", "kind": "choice", "label": "Biz toxunmuruq", "promptAr": "نَحْنُ لَا ___ النَّارَ.", "options": ["نَمَسُّ", "أَمَسُّ", "يَمَسُّ", "تَمَسُّ"], "answer": 0, "focus": ["مَسَّ", "نَحْنُ", "نَارٌ"]}

@@ -88,8 +88,9 @@ class Lesson {
   /// 1-ci səviyyə (tanışlıq) — bitəndə növbəti dərs açılır.
   final List<Ex> exercises;
 
-  /// 2-ci (məşq) və 3-cü (çətin) səviyyə — istəyə bağlı möhkəmləndirmə.
-  final List<Ex> level2, level3;
+  /// 2-ci (məşq), 3-cü (çətin), 4-cü (möhkəmləndirmə) və 5-ci (ustalıq)
+  /// səviyyə — istəyə bağlı möhkəmləndirmə.
+  final List<Ex> level2, level3, level4, level5;
 
   const Lesson({
     required this.n,
@@ -109,23 +110,36 @@ class Lesson {
     required this.exercises,
     required this.level2,
     required this.level3,
+    this.level4 = const [],
+    this.level5 = const [],
   });
 
-  /// Səviyyə sayı (Duolingo kimi: 1 → növbəti dərs açılır, 2–3 möhkəmləndirmə).
-  static const levelCount = 3;
+  /// Səviyyə sayı (Duolingo kimi: 1 → növbəti dərs açılır, 2–5 möhkəmləndirmə).
+  static const levelCount = 5;
 
-  /// [level] (1..3) səviyyəsinin təmrinləri.
+  /// [level] (1..5) səviyyəsinin təmrinləri.
   List<Ex> levelExercises(int level) => switch (level) {
     2 => level2,
     3 => level3,
+    4 => level4,
+    5 => level5,
     _ => exercises,
   };
+
+  /// Səviyyənin məzmunu hazırdır? (4–5-ci səviyyə dərs-dərs doldurulur.)
+  bool hasLevel(int level) => levelExercises(level).isNotEmpty;
 
   /// Ekrandakı ad: "Dərs 5" və ya "Kitab 2 · Dərs 1" (bax: [lessonLabel]).
   String get label => lessonLabel(n);
 
   /// Bütün səviyyələrin təmrinləri (təkrar bankı, səhvlər, səs siyahısı üçün).
-  List<Ex> get allExercises => [...exercises, ...level2, ...level3];
+  List<Ex> get allExercises => [
+    ...exercises,
+    ...level2,
+    ...level3,
+    ...level4,
+    ...level5,
+  ];
 }
 
 /// Hazır dərslər ardıcıllıqla: Kitab 1 — 23 dərs, Kitab 2 — n 24–54,
@@ -333,6 +347,8 @@ const lesson1 = Lesson(
   exercises: lesson1Exercises,
   level2: lesson1Level2,
   level3: lesson1Level3,
+  level4: lesson1Level4,
+  level5: lesson1Level5,
 );
 
 // ───────────────────────────── Dərs 2 ─────────────────────────────
@@ -396,4 +412,6 @@ const lesson2 = Lesson(
   exercises: lesson2Exercises,
   level2: lesson2Level2,
   level3: lesson2Level3,
+  level4: lesson2Level4,
+  level5: lesson2Level5,
 );

@@ -1,0 +1,1757 @@
+{
+ "lessons": {
+  "24": {
+   "level4": [
+    {
+     "id": "q24_46",
+     "kind": "choice",
+     "label": "إِنَّ-dən sonra isim",
+     "promptAr": "إِنَّ ___ الصَّغِيرَ تَحْتَ الشَّجَرَةِ.",
+     "options": [
+      "الْوَلَدَ",
+      "الْوَلَدُ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ-dən sonra isim mənsub olur: الْوَلَدَ; sifəti də mənsubdur: الصَّغِيرَ.",
+     "focus": [
+      "إِنَّ",
+      "وَلَدٌ",
+      "صَغِيرٌ",
+      "تَحْتَ",
+      "ـَ"
+     ],
+     "tr": "Həqiqətən, kiçik oğlan ağacın altındadır."
+    },
+    {
+     "id": "q24_47",
+     "kind": "choice",
+     "promptAr": "لَعَلَّ ___ عِنْدَ أَبِي.",
+     "options": [
+      "الرَّجُلَ",
+      "الرَّجُلُ"
+     ],
+     "answer": 0,
+     "hint": "لَعَلَّ də إِنَّ-in bacısıdır: ismi mənsub olur — الرَّجُلَ.",
+     "focus": [
+      "لَعَلَّ",
+      "رَجُلٌ",
+      "عِنْدَ",
+      "ـَ"
+     ],
+     "tr": "Bəlkə kişi atamın yanındadır."
+    },
+    {
+     "id": "q24_48",
+     "kind": "choice",
+     "label": "\"Kaş ki\" mənasında ədat",
+     "promptAr": "___ الْقَصْرَ قَرِيبٌ مِنَ الْمَدِينَةِ.",
+     "options": [
+      "لَيْتَ",
+      "كَأَنَّ"
+     ],
+     "answer": 0,
+     "hint": "لَيْتَ arzu bildirir (kaş ki); كَأَنَّ isə «sanki» deməkdir. İsim hər ikisindən sonra mənsubdur.",
+     "focus": [
+      "لَيْتَ",
+      "قَصْرٌ",
+      "قَرِيبٌ",
+      "مَدِينَةٌ"
+     ],
+     "tr": "Kaş saray şəhərə yaxın olaydı."
+    },
+    {
+     "id": "q24_49",
+     "kind": "ending",
+     "promptAr": "إِنَّ الْمَلِكَ الْكَرِيمَ ___",
+     "options": [
+      "صَالِحٌ",
+      "صَالِحًا",
+      "صَالِحٍ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ-in xəbəri mərfu qalır (ـٌ): صَالِحٌ.",
+     "focus": [
+      "إِنَّ",
+      "مَلِكٌ",
+      "كَرِيمٌ",
+      "صَالِحٌ",
+      "ـٌ"
+     ],
+     "tr": "Həqiqətən, səxavətli hökmdar salehdir."
+    },
+    {
+     "id": "q24_50",
+     "kind": "ending",
+     "promptAr": "كَأَنَّ الْمَاءَ ___",
+     "options": [
+      "نُورٌ",
+      "نُورًا",
+      "نُورٍ"
+     ],
+     "answer": 0,
+     "hint": "كَأَنَّ-dan sonra da xəbər mərfudur: نُورٌ.",
+     "focus": [
+      "كَأَنَّ",
+      "مَاءٌ",
+      "نُورٌ",
+      "ـٌ"
+     ],
+     "tr": "Sanki su nurdur."
+    },
+    {
+     "id": "q24_51",
+     "kind": "ending",
+     "promptAr": "إِنَّ ___ نُورٌ.",
+     "options": [
+      "الْعِلْمَ",
+      "الْعِلْمُ",
+      "الْعِلْمِ"
+     ],
+     "answer": 0,
+     "hint": "İsim إِنَّ-dən sonra mənsub olur: الْعِلْمَ.",
+     "focus": [
+      "إِنَّ",
+      "عِلْمٌ",
+      "نُورٌ",
+      "ـَ"
+     ],
+     "tr": "Həqiqətən, elm nurdur."
+    },
+    {
+     "id": "q24_52",
+     "kind": "listen",
+     "promptAr": "إِنَّ الرَّحْمَةَ وَاسِعَةٌ.",
+     "options": [
+      "Həqiqətən, rəhmət genişdir.",
+      "Həqiqətən, rəhmət azdır.",
+      "Bəlkə rəhmət genişdir."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "إِنَّ",
+      "رَحْمَةٌ",
+      "وَاسِعٌ"
+     ]
+    },
+    {
+     "id": "q24_53",
+     "kind": "listen",
+     "promptAr": "لَعَلَّ أُخْتِي وَأُمِّي فِي الْقَرْيَةِ.",
+     "options": [
+      "Bəlkə bacım və anam kənddədir.",
+      "Həqiqətən, bacım və anam kənddədir.",
+      "Bəlkə bacım və anam şəhərdədir."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَعَلَّ",
+      "أُخْتٌ",
+      "أُمٌّ",
+      "قَرْيَةٌ"
+     ]
+    },
+    {
+     "id": "q24_54",
+     "kind": "listen",
+     "promptAr": "كَأَنَّهَا شَمْسٌ فِي السَّمَاءِ.",
+     "options": [
+      "Sanki o, səmada günəşdir.",
+      "Həqiqətən, o, səmada günəşdir.",
+      "Sanki o, yerdə günəşdir."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "كَأَنَّ",
+      "شَمْسٌ",
+      "سَمَاءٌ"
+     ]
+    },
+    {
+     "id": "q24_55",
+     "kind": "order",
+     "promptAz": "Həqiqətən, saleh mömin səxavətlidir.",
+     "options": [
+      "إِنَّ",
+      "الْمُؤْمِنَ",
+      "الصَّالِحَ",
+      "كَرِيمٌ",
+      "الْمُؤْمِنُ"
+     ],
+     "orderAnswer": "إِنَّ الْمُؤْمِنَ الصَّالِحَ كَرِيمٌ",
+     "hint": "إِنَّ-dən sonra isim və sifəti mənsubdur, xəbər isə mərfudur.",
+     "focus": [
+      "إِنَّ",
+      "مُؤْمِنٌ",
+      "صَالِحٌ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q24_56",
+     "kind": "order",
+     "promptAz": "Kaş ki, böyük məscid yaxın olaydı.",
+     "options": [
+      "لَيْتَ",
+      "الْمَسْجِدَ",
+      "الْكَبِيرَ",
+      "قَرِيبٌ",
+      "الْمَسْجِدُ"
+     ],
+     "orderAnswer": "لَيْتَ الْمَسْجِدَ الْكَبِيرَ قَرِيبٌ",
+     "hint": "لَيْتَ-dən sonra isim və sifəti mənsub olur, xəbər mərfudur.",
+     "focus": [
+      "لَيْتَ",
+      "مَسْجِدٌ",
+      "كَبِيرٌ",
+      "قَرِيبٌ"
+     ]
+    },
+    {
+     "id": "q24_57",
+     "kind": "order",
+     "promptAz": "Həqiqətən, mən səxavətli kişiyəm.",
+     "options": [
+      "إِنِّي",
+      "رَجُلٌ",
+      "كَرِيمٌ",
+      "رَجُلًا"
+     ],
+     "orderAnswer": "إِنِّي رَجُلٌ كَرِيمٌ",
+     "hint": "إِنِّي — «həqiqətən, mən». Xəbər (رَجُلٌ كَرِيمٌ) mərfu qalır.",
+     "focus": [
+      "إِنَّ",
+      "ـِي",
+      "رَجُلٌ",
+      "كَرِيمٌ"
+     ]
+    },
+    {
+     "id": "q24_58",
+     "kind": "pick",
+     "label": "Əvəzlikli forma seç",
+     "promptAz": "həqiqətən, o (qadın)",
+     "options": [
+      "إِنَّهَا",
+      "إِنَّهُ",
+      "إِنَّا"
+     ],
+     "answer": 0,
+     "hint": "ـهَا — «o» (qadın); ـهُ kişi, ـنَا isə «biz» deməkdir.",
+     "focus": [
+      "إِنَّ",
+      "ـهَا"
+     ]
+    },
+    {
+     "id": "q24_59",
+     "kind": "pick",
+     "label": "«Lakin» mənasında",
+     "promptAz": "Ev kiçikdir, ___ gözəldir.",
+     "options": [
+      "لَكِنَّهُ",
+      "كَأَنَّهُ",
+      "لَيْتَهُ"
+     ],
+     "answer": 0,
+     "hint": "لَكِنَّ — «lakin»; cümlənin ortasında gəlir. كَأَنَّ «sanki», لَيْتَ «kaş ki» deməkdir.",
+     "focus": [
+      "لَكِنَّ",
+      "ـهُ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q24_60",
+     "kind": "match",
+     "pairs": {
+      "رَحْمَةٌ": "rəhmət",
+      "نُورٌ": "nur",
+      "ظُلْمَةٌ": "qaranlıq",
+      "وَاسِعٌ": "geniş"
+     }
+    }
+   ],
+   "level5": [
+    {
+     "id": "q24_61",
+     "kind": "choice",
+     "promptAr": "___ الْقَصْرَ كَبِيرٌ، ___ قَدِيمٌ.",
+     "options": [
+      "إِنَّ ... لَكِنَّهُ",
+      "إِنَّ ... لَكِنَّهَا",
+      "لَيْتَ ... لَكِنَّهُ"
+     ],
+     "answer": 0,
+     "hint": "İlk boşluqda «həqiqətən» — إِنَّ; saray kişi cinsindədir, ona görə لَكِنَّهُ.",
+     "focus": [
+      "إِنَّ",
+      "لَكِنَّ",
+      "قَصْرٌ",
+      "كَبِيرٌ",
+      "قَدِيمٌ"
+     ],
+     "tr": "Həqiqətən, saray böyükdür, lakin köhnədir."
+    },
+    {
+     "id": "q24_62",
+     "kind": "choice",
+     "label": "Əvəzlikli forma",
+     "promptAr": "أَيْنَ الْوَلَدُ؟ ___ فِي الْمَسْجِدِ.",
+     "options": [
+      "لَعَلَّهُ",
+      "لَعَلَّهَا",
+      "لَعَلَّكَ"
+     ],
+     "answer": 0,
+     "hint": "Oğlan haqqında danışılır — «o» (kişi): ـهُ.",
+     "focus": [
+      "لَعَلَّ",
+      "ـهُ",
+      "أَيْنَ",
+      "وَلَدٌ",
+      "مَسْجِدٌ"
+     ],
+     "tr": "Oğlan haradadır? Bəlkə o, məsciddədir."
+    },
+    {
+     "id": "q24_63",
+     "kind": "choice",
+     "label": "Həqiqətən su azdır, lakin xeyir çoxdur",
+     "promptAr": "___ الْمَاءَ قَلِيلٌ، ___ الْخَيْرَ كَثِيرٌ.",
+     "options": [
+      "إِنَّ ... لَكِنَّ",
+      "لَيْتَ ... لَكِنَّ",
+      "إِنَّ ... لَيْتَ"
+     ],
+     "answer": 0,
+     "hint": "«Həqiqətən» — إِنَّ, «lakin» — لَكِنَّ; hər ikisindən sonra isim mənsubdur.",
+     "focus": [
+      "إِنَّ",
+      "لَكِنَّ",
+      "مَاءٌ",
+      "خَيْرٌ",
+      "قَلِيلٌ",
+      "كَثِيرٌ"
+     ],
+     "tr": "Həqiqətən, su azdır, lakin xeyir çoxdur."
+    },
+    {
+     "id": "q24_64",
+     "kind": "choice",
+     "promptAr": "إِنَّ الرَّجُلَ الَّذِي فِي الْمَسْجِدِ ___.",
+     "options": [
+      "صَالِحٌ",
+      "صَالِحًا"
+     ],
+     "answer": 0,
+     "hint": "Xəbər əsas cümlənin sonunda gəlir və mərfu qalır: صَالِحٌ.",
+     "focus": [
+      "إِنَّ",
+      "الَّذِي",
+      "رَجُلٌ",
+      "مَسْجِدٌ",
+      "صَالِحٌ"
+     ],
+     "tr": "Həqiqətən, məsciddə olan kişi salehdir."
+    },
+    {
+     "id": "q24_65",
+     "kind": "ending",
+     "promptAr": "لَعَلَّ الْمِفْتَاحَ تَحْتَ ___",
+     "options": [
+      "الْبَابِ",
+      "الْبَابُ",
+      "الْبَابَ"
+     ],
+     "answer": 0,
+     "hint": "تَحْتَ-dən sonra isim məcrur olur: الْبَابِ.",
+     "focus": [
+      "لَعَلَّ",
+      "مِفْتَاحٌ",
+      "تَحْتَ",
+      "بَابٌ",
+      "ـِ"
+     ],
+     "tr": "Bəlkə açar qapının altındadır."
+    },
+    {
+     "id": "q24_66",
+     "kind": "ending",
+     "promptAr": "إِنَّ فِي الدُّنْيَا ___",
+     "options": [
+      "خَيْرًا",
+      "خَيْرٌ",
+      "خَيْرٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər (فِي الدُّنْيَا) önə keçəndə إِنَّ-in ismi mənsub olur: خَيْرًا.",
+     "focus": [
+      "إِنَّ",
+      "دُنْيَا",
+      "خَيْرٌ",
+      "ـًا"
+     ],
+     "tr": "Həqiqətən, dünyada xeyir var."
+    },
+    {
+     "id": "q24_67",
+     "kind": "ending",
+     "promptAr": "كَأَنَّ الْمَدِينَةَ الْكَبِيرَةَ ___",
+     "options": [
+      "بَحْرٌ",
+      "بَحْرًا",
+      "بَحْرٍ"
+     ],
+     "answer": 0,
+     "hint": "كَأَنَّ-in xəbəri mərfudur: بَحْرٌ.",
+     "focus": [
+      "كَأَنَّ",
+      "مَدِينَةٌ",
+      "كَبِيرٌ",
+      "بَحْرٌ",
+      "ـٌ"
+     ],
+     "tr": "Sanki böyük şəhər dənizdir."
+    },
+    {
+     "id": "q24_68",
+     "kind": "listen",
+     "promptAr": "إِنَّ الرَّجُلَ الَّذِي عِنْدَ الْبَابِ أَخِي.",
+     "options": [
+      "Həqiqətən, qapının yanındakı kişi mənim qardaşımdır.",
+      "Həqiqətən, qapının arxasındakı kişi mənim qardaşımdır.",
+      "Qapının yanındakı kişi mənim atamdır."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "إِنَّ",
+      "الَّذِي",
+      "رَجُلٌ",
+      "عِنْدَ",
+      "أَخٌ"
+     ]
+    },
+    {
+     "id": "q24_69",
+     "kind": "listen",
+     "promptAr": "لَيْتَ لِي بَيْتًا كَبِيرًا فِي مَكَّةَ.",
+     "options": [
+      "Kaş ki, Məkkədə mənim böyük bir evim olaydı.",
+      "Həqiqətən, Məkkədə mənim böyük evim var.",
+      "Kaş ki, Misirdə mənim böyük evim olaydı."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَيْتَ",
+      "لِـ",
+      "بَيْتٌ",
+      "كَبِيرٌ",
+      "مَكَّةُ"
+     ]
+    },
+    {
+     "id": "q24_70",
+     "kind": "listen",
+     "promptAr": "الْقَصْرُ جَمِيلٌ، لَكِنَّهُ بَعِيدٌ مِنَ الْمَدِينَةِ.",
+     "options": [
+      "Saray gözəldir, lakin şəhərdən uzaqdır.",
+      "Saray gözəldir, həm də şəhərə yaxındır.",
+      "Saray köhnədir, lakin şəhərdən uzaqdır."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَكِنَّ",
+      "قَصْرٌ",
+      "جَمِيلٌ",
+      "بَعِيدٌ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q24_71",
+     "kind": "order",
+     "promptAz": "Həqiqətən, Allahın rəhməti genişdir.",
+     "options": [
+      "إِنَّ",
+      "رَحْمَةَ",
+      "اللَّهِ",
+      "وَاسِعَةٌ",
+      "رَحْمَةُ",
+      "وَاسِعٌ"
+     ],
+     "orderAnswer": "إِنَّ رَحْمَةَ اللَّهِ وَاسِعَةٌ",
+     "hint": "İsim (رَحْمَةَ) إِنَّ-dən sonra mənsub olur, ardınca izafə: اللَّهِ; xəbər mərfudur.",
+     "focus": [
+      "إِنَّ",
+      "رَحْمَةٌ",
+      "وَاسِعٌ"
+     ]
+    },
+    {
+     "id": "q24_72",
+     "kind": "order",
+     "promptAz": "Həqiqətən, böyük şəhər gözəldir.",
+     "options": [
+      "إِنَّ",
+      "الْمَدِينَةَ",
+      "الْكَبِيرَةَ",
+      "جَمِيلَةٌ",
+      "الْمَدِينَةُ"
+     ],
+     "orderAnswer": "إِنَّ الْمَدِينَةَ الْكَبِيرَةَ جَمِيلَةٌ",
+     "hint": "إِنَّ-dən sonra isim və sifəti mənsubdur; xəbər mərfudur.",
+     "focus": [
+      "إِنَّ",
+      "مَدِينَةٌ",
+      "كَبِيرٌ",
+      "جَمِيلٌ"
+     ]
+    },
+    {
+     "id": "q24_73",
+     "kind": "order",
+     "promptAz": "Sanki o, əzəmətli bir oddur.",
+     "options": [
+      "كَأَنَّهَا",
+      "نَارٌ",
+      "عَظِيمَةٌ",
+      "نَارًا"
+     ],
+     "orderAnswer": "كَأَنَّهَا نَارٌ عَظِيمَةٌ",
+     "hint": "كَأَنَّهَا — «sanki o» (qadın); xəbər mərfu qalır: نَارٌ عَظِيمَةٌ.",
+     "focus": [
+      "كَأَنَّ",
+      "ـهَا",
+      "نَارٌ",
+      "عَظِيمٌ"
+     ]
+    },
+    {
+     "id": "q24_74",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "promptAz": "Həqiqətən, qapı yenidir.",
+     "options": [
+      "إِنَّ الْبَابَ جَدِيدٌ",
+      "إِنَّ الْبَابُ جَدِيدٌ",
+      "إِنَّ الْبَابَ جَدِيدًا"
+     ],
+     "answer": 0,
+     "hint": "İsim mənsub (الْبَابَ), xəbər isə mərfu (جَدِيدٌ) olmalıdır.",
+     "focus": [
+      "إِنَّ",
+      "بَابٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q24_75",
+     "kind": "match",
+     "pairs": {
+      "عُسْرٌ": "çətinlik",
+      "يُسْرٌ": "asanlıq",
+      "غَفُورٌ": "bağışlayan",
+      "نِعْمَةٌ": "nemət"
+     }
+    }
+   ]
+  },
+  "25": {
+   "level4": [
+    {
+     "id": "q25_46",
+     "kind": "choice",
+     "label": "لَيْسَ-in xəbəri",
+     "promptAr": "لَيْسَ الْوَلَدُ الصَّغِيرُ ___.",
+     "options": [
+      "غَافِلًا",
+      "غَافِلٌ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ-in ismi mərfu qalır, xəbəri isə mənsub olur: غَافِلًا.",
+     "focus": [
+      "لَيْسَ",
+      "وَلَدٌ",
+      "صَغِيرٌ",
+      "غَافِلٌ",
+      "ـًا"
+     ],
+     "tr": "Kiçik oğlan qafil deyil."
+    },
+    {
+     "id": "q25_47",
+     "kind": "choice",
+     "label": "Şəxsə uyğun forma",
+     "promptAr": "أَنْتَ ___ مِنْ مَكَّةَ.",
+     "options": [
+      "لَسْتَ",
+      "لَسْتِ",
+      "لَسْتُ"
+     ],
+     "answer": 0,
+     "hint": "أَنْتَ (kişi) üçün لَسْتَ; لَسْتِ qadın, لَسْتُ isə «mən» üçündür.",
+     "focus": [
+      "لَيْسَ",
+      "أَنْتَ",
+      "مِنْ",
+      "مَكَّةُ"
+     ],
+     "tr": "Sən Məkkədən deyilsən."
+    },
+    {
+     "id": "q25_48",
+     "kind": "choice",
+     "label": "Şəxsə uyğun forma",
+     "promptAr": "هُمْ ___ فِي الْقَرْيَةِ.",
+     "options": [
+      "لَيْسُوا",
+      "لَيْسَتْ",
+      "لَسْنَا"
+     ],
+     "answer": 0,
+     "hint": "هُمْ (onlar, kişi) üçün لَيْسُوا; لَسْنَا «biz» deməkdir.",
+     "focus": [
+      "لَيْسَ",
+      "هُمْ",
+      "قَرْيَةٌ"
+     ],
+     "tr": "Onlar kənddə deyillər."
+    },
+    {
+     "id": "q25_49",
+     "kind": "ending",
+     "promptAr": "لَيْسَ الْمُؤْمِنُ ___",
+     "options": [
+      "كَاذِبًا",
+      "كَاذِبٌ",
+      "كَاذِبٍ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ-in xəbəri mənsub olur: كَاذِبًا.",
+     "focus": [
+      "لَيْسَ",
+      "مُؤْمِنٌ",
+      "كَاذِبٌ",
+      "ـًا"
+     ],
+     "tr": "Mömin yalançı deyil."
+    },
+    {
+     "id": "q25_50",
+     "kind": "ending",
+     "promptAr": "لَيْسَتِ الْمَرْأَةُ ___",
+     "options": [
+      "غَافِلَةً",
+      "غَافِلَةٌ",
+      "غَافِلٍ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَتِ-dən sonra xəbər mənsubdur: غَافِلَةً.",
+     "focus": [
+      "لَيْسَ",
+      "امْرَأَةٌ",
+      "غَافِلٌ",
+      "ـًا"
+     ],
+     "tr": "Qadın qafil deyil."
+    },
+    {
+     "id": "q25_51",
+     "kind": "ending",
+     "promptAr": "لَيْسَ لِأَخِي ___",
+     "options": [
+      "بَيْتٌ",
+      "بَيْتًا",
+      "بَيْتٍ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ لِـ… quruluşunda sahib olunan şey mərfu qalır: بَيْتٌ.",
+     "focus": [
+      "لَيْسَ",
+      "لِـ",
+      "أَخٌ",
+      "بَيْتٌ",
+      "ـٌ"
+     ],
+     "tr": "Qardaşımın evi yoxdur."
+    },
+    {
+     "id": "q25_52",
+     "kind": "listen",
+     "promptAr": "لَسْتَ مَرِيضًا، لَكِنَّكَ غَافِلٌ.",
+     "options": [
+      "Sən xəstə deyilsən, lakin qafilsən.",
+      "Sən xəstəsən, lakin qafil deyilsən.",
+      "Mən xəstə deyiləm, lakin qafiləm."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَسْتُ",
+      "لَكِنَّ",
+      "مَرِيضٌ",
+      "غَافِلٌ"
+     ]
+    },
+    {
+     "id": "q25_53",
+     "kind": "listen",
+     "promptAr": "لَيْسَتِ الْمَرْأَةُ فِي الْمَدِينَةِ.",
+     "options": [
+      "Qadın şəhərdə deyil.",
+      "Qadın şəhərdədir.",
+      "Qız şəhərdə deyil."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَيْسَ",
+      "امْرَأَةٌ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q25_54",
+     "kind": "listen",
+     "promptAr": "لَيْسَ لِلرَّجُلِ بَيْتٌ فِي مِصْرَ.",
+     "options": [
+      "Kişinin Misirdə evi yoxdur.",
+      "Kişinin Misirdə evi var.",
+      "Kişi Misirdəki evdə deyil."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَيْسَ",
+      "لِـ",
+      "رَجُلٌ",
+      "بَيْتٌ",
+      "مِصْرُ"
+     ]
+    },
+    {
+     "id": "q25_55",
+     "kind": "order",
+     "promptAz": "Mən məscidin qarşısında deyiləm.",
+     "options": [
+      "لَسْتُ",
+      "أَمَامَ",
+      "الْمَسْجِدِ",
+      "لَسْتَ"
+     ],
+     "orderAnswer": "لَسْتُ أَمَامَ الْمَسْجِدِ",
+     "hint": "«Mən deyiləm» — لَسْتُ; أَمَامَ-dən sonra isim məcrur olur.",
+     "focus": [
+      "لَسْتُ",
+      "أَمَامَ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q25_56",
+     "kind": "order",
+     "promptAz": "Sən (qadın) xəstə deyilsən.",
+     "options": [
+      "لَسْتِ",
+      "مَرِيضَةً",
+      "لَسْتَ",
+      "مَرِيضًا"
+     ],
+     "orderAnswer": "لَسْتِ مَرِيضَةً",
+     "hint": "أَنْتِ (qadın) üçün لَسْتِ, xəbər mənsub və qadın cinsində: مَرِيضَةً.",
+     "focus": [
+      "لَسْتُ",
+      "أَنْتِ",
+      "مَرِيضٌ"
+     ]
+    },
+    {
+     "id": "q25_57",
+     "kind": "order",
+     "promptAz": "Mənim böyük evim yoxdur.",
+     "options": [
+      "لَيْسَ",
+      "لِي",
+      "بَيْتٌ",
+      "كَبِيرٌ",
+      "بَيْتًا"
+     ],
+     "orderAnswer": "لَيْسَ لِي بَيْتٌ كَبِيرٌ",
+     "hint": "لَيْسَ لِي… — «mənim … yoxdur»; isim və sifəti mərfu qalır.",
+     "focus": [
+      "لَيْسَ",
+      "لِـ",
+      "بَيْتٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q25_58",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "promptAz": "deyilsən (qadın)",
+     "options": [
+      "لَسْتِ",
+      "لَسْتَ",
+      "لَسْتُ"
+     ],
+     "answer": 0,
+     "hint": "أَنْتِ (qadın) üçün لَسْتِ — kəsrə ilə bitir.",
+     "focus": [
+      "لَيْسَ",
+      "أَنْتِ"
+     ]
+    },
+    {
+     "id": "q25_59",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "promptAz": "Ata kasıb deyil.",
+     "options": [
+      "لَيْسَ الْأَبُ فَقِيرًا",
+      "لَيْسَ الْأَبُ فَقِيرٌ",
+      "لَيْسَ الْأَبَ فَقِيرًا"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ-in ismi mərfu (الْأَبُ), xəbəri mənsub (فَقِيرًا) olur.",
+     "focus": [
+      "لَيْسَ",
+      "أَبٌ",
+      "فَقِيرٌ"
+     ]
+    },
+    {
+     "id": "q25_60",
+     "kind": "match",
+     "pairs": {
+      "غَافِلٌ": "qafil, xəbərsiz",
+      "فَقِيرٌ": "kasıb",
+      "غَنِيٌّ": "zəngin, varlı",
+      "كَاذِبٌ": "yalançı"
+     }
+    }
+   ],
+   "level5": [
+    {
+     "id": "q25_61",
+     "kind": "choice",
+     "promptAr": "___ الْمُؤْمِنُ كَاذِبًا، ___ الْمُؤْمِنَ صَادِقٌ.",
+     "options": [
+      "لَيْسَ ... إِنَّ",
+      "إِنَّ ... لَيْسَ",
+      "لَيْسَ ... لَيْسَ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ-dən sonra isim mərfu (الْمُؤْمِنُ), إِنَّ-dən sonra isə mənsub (الْمُؤْمِنَ) olur.",
+     "focus": [
+      "لَيْسَ",
+      "إِنَّ",
+      "مُؤْمِنٌ",
+      "كَاذِبٌ",
+      "صَادِقٌ"
+     ],
+     "tr": "Mömin yalançı deyil; həqiqətən, mömin doğru danışandır."
+    },
+    {
+     "id": "q25_62",
+     "kind": "choice",
+     "promptAr": "لَيْسَ ___ مَرِيضًا، لَكِنَّ ___ غَافِلٌ.",
+     "options": [
+      "الرَّجُلُ ... الرَّجُلَ",
+      "الرَّجُلَ ... الرَّجُلُ",
+      "الرَّجُلُ ... الرَّجُلُ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ-in ismi mərfu, لَكِنَّ-in ismi isə mənsub olur.",
+     "focus": [
+      "لَيْسَ",
+      "لَكِنَّ",
+      "رَجُلٌ",
+      "مَرِيضٌ",
+      "غَافِلٌ"
+     ],
+     "tr": "Kişi xəstə deyil, lakin kişi qafildir."
+    },
+    {
+     "id": "q25_63",
+     "kind": "choice",
+     "label": "Şəxsə uyğun forma",
+     "promptAr": "أَنْتِ ___ ظَالِمَةً، يَا بِنْتُ.",
+     "options": [
+      "لَسْتِ",
+      "لَسْتَ",
+      "لَيْسَتْ"
+     ],
+     "answer": 0,
+     "hint": "أَنْتِ (qadın) üçün لَسْتِ; لَسْتَ kişi üçündür.",
+     "focus": [
+      "لَيْسَ",
+      "أَنْتِ",
+      "ظَالِمٌ",
+      "بِنْتٌ"
+     ],
+     "tr": "Sən zalım deyilsən, ey qız."
+    },
+    {
+     "id": "q25_64",
+     "kind": "choice",
+     "label": "بِـ ilə xəbər",
+     "promptAr": "لَيْسَ أَخِي ___.",
+     "options": [
+      "بِمَرِيضٍ",
+      "بِمَرِيضٌ",
+      "بِمَرِيضًا"
+     ],
+     "answer": 0,
+     "hint": "بِـ-dan sonra xəbər məcrur olur: بِمَرِيضٍ.",
+     "focus": [
+      "لَيْسَ",
+      "بِـ",
+      "أَخٌ",
+      "مَرِيضٌ",
+      "ـٍ"
+     ],
+     "tr": "Qardaşım xəstə deyil."
+    },
+    {
+     "id": "q25_65",
+     "kind": "ending",
+     "promptAr": "لَيْسَ فِي الْقَرْيَةِ ___",
+     "options": [
+      "مَسْجِدٌ",
+      "مَسْجِدًا",
+      "مَسْجِدٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər önə keçsə də لَيْسَ-in ismi mərfu qalır: مَسْجِدٌ.",
+     "focus": [
+      "لَيْسَ",
+      "قَرْيَةٌ",
+      "مَسْجِدٌ",
+      "ـٌ"
+     ],
+     "tr": "Kənddə məscid yoxdur."
+    },
+    {
+     "id": "q25_66",
+     "kind": "ending",
+     "promptAr": "إِنَّ الْمَلِكَ الْكَرِيمَ لَيْسَ ___",
+     "options": [
+      "ظَالِمًا",
+      "ظَالِمٌ",
+      "ظَالِمٍ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ-in xəbəri mənsub olur: ظَالِمًا.",
+     "focus": [
+      "إِنَّ",
+      "لَيْسَ",
+      "مَلِكٌ",
+      "كَرِيمٌ",
+      "ظَالِمٌ"
+     ],
+     "tr": "Həqiqətən, səxavətli hökmdar zalım deyil."
+    },
+    {
+     "id": "q25_67",
+     "kind": "ending",
+     "promptAr": "لَيْتَ الْوَلَدَ لَيْسَ ___",
+     "options": [
+      "مَرِيضًا",
+      "مَرِيضٌ",
+      "مَرِيضٍ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ-in xəbəri mənsub olur: مَرِيضًا.",
+     "focus": [
+      "لَيْتَ",
+      "لَيْسَ",
+      "وَلَدٌ",
+      "مَرِيضٌ",
+      "ـًا"
+     ],
+     "tr": "Kaş oğlan xəstə olmayaydı."
+    },
+    {
+     "id": "q25_68",
+     "kind": "listen",
+     "promptAr": "إِنَّ أَخِي لَيْسَ بِغَافِلٍ، لَكِنَّهُ مَرِيضٌ.",
+     "options": [
+      "Həqiqətən, qardaşım qafil deyil, lakin xəstədir.",
+      "Həqiqətən, qardaşım qafildir, lakin xəstə deyil.",
+      "Həqiqətən, atam qafil deyil, lakin xəstədir."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "إِنَّ",
+      "لَيْسَ",
+      "بِـ",
+      "أَخٌ",
+      "غَافِلٌ",
+      "مَرِيضٌ"
+     ]
+    },
+    {
+     "id": "q25_69",
+     "kind": "listen",
+     "promptAr": "لَسْتُ ظَالِمًا وَلَسْتُ كَاذِبًا.",
+     "options": [
+      "Mən zalım deyiləm və yalançı da deyiləm.",
+      "Mən zalımam və yalançıyam.",
+      "Sən zalım deyilsən və yalançı da deyilsən."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَسْتُ",
+      "ظَالِمٌ",
+      "كَاذِبٌ"
+     ]
+    },
+    {
+     "id": "q25_70",
+     "kind": "listen",
+     "promptAr": "لَيْسَتِ الْغُرْفَةُ كَبِيرَةً، لَكِنَّهَا جَمِيلَةٌ.",
+     "options": [
+      "Otaq böyük deyil, lakin gözəldir.",
+      "Otaq böyükdür, lakin gözəl deyil.",
+      "Ev böyük deyil, lakin gözəldir."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَيْسَ",
+      "لَكِنَّ",
+      "غُرْفَةٌ",
+      "كَبِيرٌ",
+      "جَمِيلٌ"
+     ]
+    },
+    {
+     "id": "q25_71",
+     "kind": "order",
+     "promptAz": "Mən kasıb deyiləm, lakin o kasıbdır.",
+     "options": [
+      "لَسْتُ",
+      "فَقِيرًا",
+      "لَكِنَّهُ",
+      "فَقِيرٌ",
+      "لَسْتَ"
+     ],
+     "orderAnswer": "لَسْتُ فَقِيرًا لَكِنَّهُ فَقِيرٌ",
+     "hint": "لَسْتُ-in xəbəri mənsub (فَقِيرًا), لَكِنَّهُ-nin xəbəri isə mərfu (فَقِيرٌ) olur.",
+     "focus": [
+      "لَسْتُ",
+      "لَكِنَّ",
+      "ـهُ",
+      "فَقِيرٌ"
+     ]
+    },
+    {
+     "id": "q25_72",
+     "kind": "order",
+     "promptAz": "Həqiqətən, mən qafil deyiləm.",
+     "options": [
+      "إِنِّي",
+      "لَسْتُ",
+      "غَافِلًا",
+      "غَافِلٌ"
+     ],
+     "orderAnswer": "إِنِّي لَسْتُ غَافِلًا",
+     "hint": "إِنِّي — «həqiqətən, mən»; لَسْتُ-in xəbəri mənsubdur: غَافِلًا.",
+     "focus": [
+      "إِنَّ",
+      "ـِي",
+      "لَسْتُ",
+      "غَافِلٌ"
+     ]
+    },
+    {
+     "id": "q25_73",
+     "kind": "order",
+     "promptAz": "Sən zalım deyilsən, lakin qafilsən.",
+     "options": [
+      "لَسْتَ",
+      "ظَالِمًا",
+      "لَكِنَّكَ",
+      "غَافِلٌ",
+      "لَسْتِ"
+     ],
+     "orderAnswer": "لَسْتَ ظَالِمًا لَكِنَّكَ غَافِلٌ",
+     "hint": "لَسْتَ (kişi) — xəbər mənsub; لَكِنَّكَ-dan sonra xəbər mərfu: غَافِلٌ.",
+     "focus": [
+      "لَسْتُ",
+      "لَكِنَّ",
+      "ـكَ",
+      "ظَالِمٌ",
+      "غَافِلٌ"
+     ]
+    },
+    {
+     "id": "q25_74",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "promptAz": "Mənim bacım yoxdur.",
+     "options": [
+      "لَيْسَ لِي أُخْتٌ",
+      "لَيْسَ لِي أُخْتًا",
+      "لَسْتُ لِي أُخْتٌ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ لِي… quruluşunda isim mərfu qalır: أُخْتٌ.",
+     "focus": [
+      "لَيْسَ",
+      "لِـ",
+      "أُخْتٌ"
+     ]
+    },
+    {
+     "id": "q25_75",
+     "kind": "match",
+     "pairs": {
+      "لَيْسَ": "deyil",
+      "صَادِقٌ": "doğru danışan, sadiq",
+      "جَاهِلٌ": "cahil, bilməyən",
+      "مَرِيضٌ": "xəstə"
+     }
+    }
+   ]
+  },
+  "26": {
+   "level4": [
+    {
+     "id": "q26_46",
+     "kind": "choice",
+     "label": "Müqayisə forması",
+     "promptAr": "الْأَبُ ___ مِنَ الْوَلَدِ.",
+     "options": [
+      "أَكْبَرُ",
+      "كَبِيرٌ"
+     ],
+     "answer": 0,
+     "hint": "Müqayisə üçün أَفْعَلُ qəlibi lazımdır: أَكْبَرُ + مِنْ.",
+     "focus": [
+      "أَكْبَرُ",
+      "أَبٌ",
+      "وَلَدٌ",
+      "مِنْ"
+     ],
+     "tr": "Ata oğlandan böyükdür."
+    },
+    {
+     "id": "q26_47",
+     "kind": "choice",
+     "label": "مِنْ / مِنَ",
+     "promptAr": "الْبَحْرُ أَكْبَرُ ___ النَّهَرِ.",
+     "options": [
+      "مِنَ",
+      "مِنْ"
+     ],
+     "answer": 0,
+     "hint": "الـ-dan əvvəl مِنْ → مِنَ olur: مِنَ النَّهَرِ.",
+     "focus": [
+      "أَكْبَرُ",
+      "بَحْرٌ",
+      "نَهَرٌ",
+      "مِنْ",
+      "الـ"
+     ],
+     "tr": "Dəniz çaydan böyükdür."
+    },
+    {
+     "id": "q26_48",
+     "kind": "choice",
+     "label": "Mənaya uyğun forma",
+     "promptAr": "الْجَمَلُ أَكْبَرُ مِنَ الْحِمَارِ، وَالْحِمَارُ ___ مِنَ الْجَمَلِ.",
+     "options": [
+      "أَصْغَرُ",
+      "أَكْبَرُ"
+     ],
+     "answer": 0,
+     "hint": "Eşşək dəvədən kiçikdir — أَصْغَرُ.",
+     "focus": [
+      "أَصْغَرُ",
+      "أَكْبَرُ",
+      "جَمَلٌ",
+      "حِمَارٌ"
+     ],
+     "tr": "Dəvə eşşəkdən böyükdür, eşşək isə dəvədən kiçikdir."
+    },
+    {
+     "id": "q26_49",
+     "kind": "ending",
+     "promptAr": "الْحِمَارُ أَصْغَرُ مِنَ ___",
+     "options": [
+      "الْجَمَلِ",
+      "الْجَمَلُ",
+      "الْجَمَلَ"
+     ],
+     "answer": 0,
+     "hint": "مِنْ-dən sonra isim məcrur olur: الْجَمَلِ.",
+     "focus": [
+      "أَصْغَرُ",
+      "حِمَارٌ",
+      "جَمَلٌ",
+      "ـِ"
+     ],
+     "tr": "Eşşək dəvədən kiçikdir."
+    },
+    {
+     "id": "q26_50",
+     "kind": "ending",
+     "promptAr": "الْقَصْرُ أَكْبَرُ مِنَ ___",
+     "options": [
+      "الْبَيْتِ",
+      "الْبَيْتُ",
+      "الْبَيْتَ"
+     ],
+     "answer": 0,
+     "hint": "مِنَ-dən sonra isim məcrur olur: الْبَيْتِ.",
+     "focus": [
+      "أَكْبَرُ",
+      "قَصْرٌ",
+      "بَيْتٌ",
+      "ـِ"
+     ],
+     "tr": "Saray evdən böyükdür."
+    },
+    {
+     "id": "q26_51",
+     "kind": "ending",
+     "promptAr": "هَذَا أَصْغَرُ ___",
+     "options": [
+      "وَلَدٍ",
+      "وَلَدٌ",
+      "وَلَدًا"
+     ],
+     "answer": 0,
+     "hint": "Üstünlük izafə ilə qurulur: أَصْغَرُ + məcrur isim (وَلَدٍ).",
+     "focus": [
+      "أَصْغَرُ",
+      "وَلَدٌ",
+      "ـٍ"
+     ],
+     "tr": "Bu, ən kiçik oğlandır."
+    },
+    {
+     "id": "q26_52",
+     "kind": "listen",
+     "promptAr": "الْأُمُّ أَكْبَرُ مِنَ الْبِنْتِ.",
+     "options": [
+      "Ana qızdan böyükdür.",
+      "Qız anadan böyükdür.",
+      "Ana qızdan kiçikdir."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "أَكْبَرُ",
+      "أُمٌّ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q26_53",
+     "kind": "listen",
+     "promptAr": "مَالِي أَقَلُّ مِنْ مَالِهِ.",
+     "options": [
+      "Mənim malım onun malından azdır.",
+      "Onun malı mənim malımdan azdır.",
+      "Mənim malım onun malından çoxdur."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "أَقَلُّ",
+      "مَالٌ",
+      "ـِي",
+      "ـهُ"
+     ]
+    },
+    {
+     "id": "q26_54",
+     "kind": "listen",
+     "promptAr": "هَذَا أَعْظَمُ قَصْرٍ فِي مِصْرَ.",
+     "options": [
+      "Bu, Misirdəki ən əzəmətli saraydır.",
+      "Bu saray Misirdən əzəmətlidir.",
+      "Bu, Misirdəki ən kiçik saraydır."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "أَعْظَمُ",
+      "قَصْرٌ",
+      "مِصْرُ"
+     ]
+    },
+    {
+     "id": "q26_55",
+     "kind": "order",
+     "promptAz": "Qardaşım atamdan kiçikdir.",
+     "options": [
+      "أَخِي",
+      "أَصْغَرُ",
+      "مِنْ",
+      "أَبِي",
+      "صَغِيرٌ"
+     ],
+     "orderAnswer": "أَخِي أَصْغَرُ مِنْ أَبِي",
+     "hint": "Müqayisə: أَصْغَرُ + مِنْ + isim.",
+     "focus": [
+      "أَصْغَرُ",
+      "أَخٌ",
+      "أَبٌ",
+      "مِنْ"
+     ]
+    },
+    {
+     "id": "q26_56",
+     "kind": "order",
+     "promptAz": "Bu, kənddəki ən kiçik evdir.",
+     "options": [
+      "هَذَا",
+      "أَصْغَرُ",
+      "بَيْتٍ",
+      "فِي",
+      "الْقَرْيَةِ",
+      "بَيْتٌ"
+     ],
+     "orderAnswer": "هَذَا أَصْغَرُ بَيْتٍ فِي الْقَرْيَةِ",
+     "hint": "Üstünlük izafə ilə: أَصْغَرُ بَيْتٍ — ikinci söz məcrurdur.",
+     "focus": [
+      "أَصْغَرُ",
+      "بَيْتٌ",
+      "قَرْيَةٌ",
+      "فِي"
+     ]
+    },
+    {
+     "id": "q26_57",
+     "kind": "order",
+     "promptAz": "Dağ evdən ucadır.",
+     "options": [
+      "الْجَبَلُ",
+      "أَعْلَى",
+      "مِنَ",
+      "الْبَيْتِ",
+      "الْبَيْتُ"
+     ],
+     "orderAnswer": "الْجَبَلُ أَعْلَى مِنَ الْبَيْتِ",
+     "hint": "أَعْلَى cinsə görə dəyişmir; الـ-dan əvvəl مِنَ gəlir.",
+     "focus": [
+      "أَعْلَى",
+      "جَبَلٌ",
+      "بَيْتٌ",
+      "مِنْ"
+     ]
+    },
+    {
+     "id": "q26_58",
+     "kind": "pick",
+     "label": "Müqayisə formasını seç",
+     "promptAz": "كَثِيرٌ",
+     "options": [
+      "أَكْثَرُ",
+      "أَقَلُّ",
+      "أَكْبَرُ"
+     ],
+     "answer": 0,
+     "hint": "كَثِيرٌ (çox) → أَكْثَرُ (daha çox).",
+     "focus": [
+      "أَكْثَرُ",
+      "كَثِيرٌ"
+     ]
+    },
+    {
+     "id": "q26_59",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "promptAz": "daha sevimli",
+     "options": [
+      "أَحَبُّ",
+      "أَحْسَنُ",
+      "أَعْلَى"
+     ],
+     "answer": 0,
+     "hint": "أَحَبُّ — «daha sevimli»; ikinci və üçüncü kök eyni olduğuna görə birləşir.",
+     "focus": [
+      "أَحَبُّ"
+     ]
+    },
+    {
+     "id": "q26_60",
+     "kind": "match",
+     "pairs": {
+      "أَعْلَى": "daha uca",
+      "أَقْرَبُ": "daha yaxın",
+      "أَعْظَمُ": "daha əzəmətli",
+      "أَصْغَرُ": "daha kiçik"
+     }
+    }
+   ],
+   "level5": [
+    {
+     "id": "q26_61",
+     "kind": "choice",
+     "promptAr": "___ الْقَصْرَ أَكْبَرُ ___ الْبَيْتِ.",
+     "options": [
+      "إِنَّ ... مِنَ",
+      "إِنَّ ... مِنْ",
+      "إِنَّ ... عَلَى"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ-dən sonra isim mənsubdur (الْقَصْرَ); الـ-dan əvvəl مِنْ → مِنَ.",
+     "focus": [
+      "إِنَّ",
+      "أَكْبَرُ",
+      "قَصْرٌ",
+      "بَيْتٌ",
+      "مِنْ"
+     ],
+     "tr": "Həqiqətən, saray evdən böyükdür."
+    },
+    {
+     "id": "q26_62",
+     "kind": "choice",
+     "promptAr": "لَيْسَ ___ أَقْرَبَ مِنَ ___.",
+     "options": [
+      "الْمَسْجِدُ ... السُّوقِ",
+      "الْمَسْجِدَ ... السُّوقِ",
+      "الْمَسْجِدُ ... السُّوقُ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ-in ismi mərfu (الْمَسْجِدُ), مِنَ-dən sonrakı isim məcrur (السُّوقِ) olur.",
+     "focus": [
+      "لَيْسَ",
+      "أَقْرَبُ",
+      "مَسْجِدٌ",
+      "سُوقٌ",
+      "مِنْ"
+     ],
+     "tr": "Məscid bazardan daha yaxın deyil."
+    },
+    {
+     "id": "q26_63",
+     "kind": "choice",
+     "label": "إِنَّ və müqayisə",
+     "promptAr": "إِنَّ الْعِلْمَ ___ مِنَ الْمَالِ.",
+     "options": [
+      "أَعْظَمُ",
+      "أَعْظَمَ",
+      "عَظِيمٌ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mərfudur, müqayisə üçün isə أَفْعَلُ qəlibi lazımdır: أَعْظَمُ.",
+     "focus": [
+      "إِنَّ",
+      "أَعْظَمُ",
+      "عِلْمٌ",
+      "مَالٌ",
+      "عَظِيمٌ"
+     ],
+     "tr": "Həqiqətən, elm maldan daha əzəmətlidir."
+    },
+    {
+     "id": "q26_64",
+     "kind": "choice",
+     "label": "Müqayisə forması",
+     "promptAr": "هِيَ ___ مِنْ أُخْتِهَا.",
+     "options": [
+      "أَكْبَرُ",
+      "كَبِيرَةٌ",
+      "أَكْبَرَةٌ"
+     ],
+     "answer": 0,
+     "hint": "أَفْعَلُ qadın cinsində də dəyişmir: أَكْبَرُ.",
+     "focus": [
+      "أَكْبَرُ",
+      "هِيَ",
+      "أُخْتٌ",
+      "ـهَا"
+     ],
+     "tr": "O, bacısından böyükdür."
+    },
+    {
+     "id": "q26_65",
+     "kind": "ending",
+     "promptAr": "إِنَّ فِي الْمَدِينَةِ أَكْبَرَ ___",
+     "options": [
+      "مَسْجِدٍ",
+      "مَسْجِدٌ",
+      "مَسْجِدًا"
+     ],
+     "answer": 0,
+     "hint": "Xəbər önə keçəndə إِنَّ-in ismi (أَكْبَرَ) mənsubdur; ardınca izafə: مَسْجِدٍ.",
+     "focus": [
+      "إِنَّ",
+      "أَكْبَرُ",
+      "مَدِينَةٌ",
+      "مَسْجِدٌ",
+      "ـٍ"
+     ],
+     "tr": "Həqiqətən, şəhərdə ən böyük məscid var."
+    },
+    {
+     "id": "q26_66",
+     "kind": "ending",
+     "promptAr": "لَيْسَ الْقَمَرُ ___ مِنَ الشَّمْسِ.",
+     "options": [
+      "أَكْبَرَ",
+      "أَكْبَرُ",
+      "أَكْبَرِ"
+     ],
+     "answer": 0,
+     "hint": "لَيْسَ-in xəbəri mənsub olur: أَكْبَرَ (fətḥə ilə).",
+     "focus": [
+      "لَيْسَ",
+      "أَكْبَرُ",
+      "قَمَرٌ",
+      "شَمْسٌ",
+      "ـَ"
+     ],
+     "tr": "Ay günəşdən böyük deyil."
+    },
+    {
+     "id": "q26_67",
+     "kind": "ending",
+     "promptAr": "لَعَلَّ الْمَدِينَةَ أَقْرَبُ مِنَ ___",
+     "options": [
+      "الْقَرْيَةِ",
+      "الْقَرْيَةُ",
+      "الْقَرْيَةَ"
+     ],
+     "answer": 0,
+     "hint": "مِنَ-dən sonra isim məcrur olur: الْقَرْيَةِ.",
+     "focus": [
+      "لَعَلَّ",
+      "أَقْرَبُ",
+      "مَدِينَةٌ",
+      "قَرْيَةٌ",
+      "ـِ"
+     ],
+     "tr": "Bəlkə şəhər kənddən daha yaxındır."
+    },
+    {
+     "id": "q26_68",
+     "kind": "listen",
+     "promptAr": "لَيْسَ الْحِمَارُ أَكْبَرَ مِنَ الْجَمَلِ.",
+     "options": [
+      "Eşşək dəvədən böyük deyil.",
+      "Eşşək dəvədən böyükdür.",
+      "Dəvə eşşəkdən böyük deyil."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَيْسَ",
+      "أَكْبَرُ",
+      "حِمَارٌ",
+      "جَمَلٌ"
+     ]
+    },
+    {
+     "id": "q26_69",
+     "kind": "listen",
+     "promptAr": "إِنَّ الْقَلْبَ الصَّالِحَ أَعْظَمُ مِنَ الْمَالِ.",
+     "options": [
+      "Həqiqətən, saleh qəlb maldan daha əzəmətlidir.",
+      "Həqiqətən, saleh qəlb maldan daha azdır.",
+      "Həqiqətən, mal saleh qəlbdən daha əzəmətlidir."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "إِنَّ",
+      "أَعْظَمُ",
+      "قَلْبٌ",
+      "صَالِحٌ",
+      "مَالٌ"
+     ]
+    },
+    {
+     "id": "q26_70",
+     "kind": "listen",
+     "promptAr": "لَعَلَّ أُخْتِي أَكْبَرُ مِنْ أَخِي، لَكِنَّهَا لَيْسَتْ أَكْبَرَ مِنْ أُمِّي.",
+     "options": [
+      "Bəlkə bacım qardaşımdan böyükdür, lakin anamdan böyük deyil.",
+      "Bəlkə bacım qardaşımdan kiçikdir, lakin anamdan böyükdür.",
+      "Həqiqətən, bacım qardaşımdan böyükdür, lakin anamdan böyük deyil."
+     ],
+     "answer": 0,
+     "hint": "Cümlənin zamanına, şəxsinə və inkar/təsdiq mənasına diqqət et.",
+     "focus": [
+      "لَعَلَّ",
+      "لَكِنَّ",
+      "لَيْسَ",
+      "أَكْبَرُ",
+      "أُخْتٌ",
+      "أَخٌ",
+      "أُمٌّ"
+     ]
+    },
+    {
+     "id": "q26_71",
+     "kind": "order",
+     "promptAz": "Həqiqətən, dağ evdən ucadır.",
+     "options": [
+      "إِنَّ",
+      "الْجَبَلَ",
+      "أَعْلَى",
+      "مِنَ",
+      "الْبَيْتِ",
+      "الْجَبَلُ"
+     ],
+     "orderAnswer": "إِنَّ الْجَبَلَ أَعْلَى مِنَ الْبَيْتِ",
+     "hint": "إِنَّ-dən sonra isim mənsubdur (الْجَبَلَ); xəbər أَعْلَى + مِنَ + məcrur isim.",
+     "focus": [
+      "إِنَّ",
+      "أَعْلَى",
+      "جَبَلٌ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q26_72",
+     "kind": "order",
+     "promptAz": "Mən atamdan böyük deyiləm.",
+     "options": [
+      "لَسْتُ",
+      "أَكْبَرَ",
+      "مِنْ",
+      "أَبِي",
+      "أَكْبَرُ",
+      "لَسْتَ"
+     ],
+     "orderAnswer": "لَسْتُ أَكْبَرَ مِنْ أَبِي",
+     "hint": "لَسْتُ-in xəbəri mənsub olur: أَكْبَرَ.",
+     "focus": [
+      "لَسْتُ",
+      "أَكْبَرُ",
+      "أَبٌ",
+      "مِنْ"
+     ]
+    },
+    {
+     "id": "q26_73",
+     "kind": "order",
+     "promptAz": "Kaş ki, məscid evdən yaxın olaydı.",
+     "options": [
+      "لَيْتَ",
+      "الْمَسْجِدَ",
+      "أَقْرَبُ",
+      "مِنَ",
+      "الْبَيْتِ",
+      "الْمَسْجِدُ"
+     ],
+     "orderAnswer": "لَيْتَ الْمَسْجِدَ أَقْرَبُ مِنَ الْبَيْتِ",
+     "hint": "لَيْتَ-dən sonra isim mənsub (الْمَسْجِدَ), xəbər mərfudur.",
+     "focus": [
+      "لَيْتَ",
+      "أَقْرَبُ",
+      "مَسْجِدٌ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q26_74",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "promptAz": "Mən qardaşımdan kiçik deyiləm.",
+     "options": [
+      "لَسْتُ أَصْغَرَ مِنْ أَخِي",
+      "لَسْتُ أَصْغَرُ مِنْ أَخِي",
+      "لَسْتُ أَصْغَرَ مِنَ أَخِي"
+     ],
+     "answer": 0,
+     "hint": "لَسْتُ-dən sonra xəbər mənsubdur (أَصْغَرَ); الـ olmadığı üçün مِنْ yazılır.",
+     "focus": [
+      "لَسْتُ",
+      "أَصْغَرُ",
+      "أَخٌ",
+      "مِنْ"
+     ]
+    },
+    {
+     "id": "q26_75",
+     "kind": "match",
+     "pairs": {
+      "أَكْبَرُ": "daha böyük",
+      "أَقْرَبُ": "daha yaxın",
+      "أَعْظَمُ": "daha əzəmətli",
+      "أَقَلُّ": "daha az"
+     }
+    }
+   ]
+  }
+ },
+ "tr": {
+  "q24_01": "Həqiqətən, ev böyükdür.",
+  "q24_02": "Həqiqətən, məscid yaxındır.",
+  "q24_06": "Bəlkə qardaşım məsciddədir.",
+  "q24_07": "Kaş şəhər yaxın olaydı.",
+  "q24_09": "Həqiqətən, o, saleh kişidir.",
+  "q24_11": "Həqiqətən, din asanlıqdır.",
+  "q24_13": "Həqiqətən, çətinlikdən sonra asanlıq var.",
+  "q24_16": "Həqiqətən, şəhər gözəldir.",
+  "q24_17": "Həqiqətən, ay gözəldir.",
+  "q24_21": "Həqiqətən, o, saleh qadındır.",
+  "q24_22": "Bəlkə yemək çoxdur.",
+  "q24_26": "Ev kiçikdir, lakin gözəldir.",
+  "q24_27": "Həqiqətən, evdə bir kişi var.",
+  "q24_31": "Həqiqətən, saleh kişi məsciddədir.",
+  "q24_32": "Həqiqətən, anam salehdir.",
+  "q24_35": "Sanki gəmi dağdır.",
+  "q24_36": "Kaş mənim malım olaydı.",
+  "q24_39": "Həqiqətən, o, müsəlmandır.",
+  "q24_40": "Həqiqətən, sən alimsən.",
+  "q24_43": "Bəlkə qız evdədir.",
+  "q25_01": "Ev böyük deyil.",
+  "q25_02": "Məscid uzaq deyil.",
+  "q25_06": "Mən qafil deyiləm.",
+  "q25_07": "Saat yeni deyil.",
+  "q25_09": "Kişi yalançı deyil.",
+  "q25_11": "O, həqiqətən doğru danışandır, yalançı deyil.",
+  "q25_13": "Biz bazarda deyilik.",
+  "q25_16": "Yemək az deyil.",
+  "q25_17": "Hökmdar zalım deyil.",
+  "q25_21": "Ey qız, sən balaca deyilsən.",
+  "q25_22": "Şəhər uzaq deyil.",
+  "q25_26": "Kitab köhnə deyil.",
+  "q25_27": "Anam xəstə deyil.",
+  "q25_31": "Alim cahil deyil.",
+  "q25_32": "Həqiqətən, qardaşım doğru danışandır, yalançı deyil.",
+  "q25_35": "O (qadın) evdə deyil.",
+  "q25_36": "Sən zalım deyilsən.",
+  "q25_39": "Evdə kişi yoxdur.",
+  "q25_40": "Oğlan cahil deyil.",
+  "q25_43": "Həqiqətən, kişi salehdir, zalım deyil.",
+  "q26_01": "Dağ evdən böyükdür.",
+  "q26_02": "Ay günəşdən kiçikdir.",
+  "q26_06": "Şəhər kənddən böyükdür.",
+  "q26_07": "Günəş aydan böyükdür.",
+  "q26_09": "Bu, kənddəki ən böyük evdir.",
+  "q26_11": "Dağ ağacdan ucadır.",
+  "q26_13": "Mənim malım sənin malından azdır.",
+  "q26_16": "Dəniz çaydan böyükdür.",
+  "q26_17": "Bazar məsciddən daha yaxındır.",
+  "q26_21": "Atam evdəki kişilərin ən böyüyüdür.",
+  "q26_22": "Bu, ən böyük evdir.",
+  "q26_26": "Səma dağdan ucadır.",
+  "q26_27": "Quran kitabların ən əzəmətlisidir.",
+  "q26_31": "Günəş yerdən böyükdür.",
+  "q26_32": "Qardaşım bacımdan kiçikdir.",
+  "q26_35": "Bu ağac o birindən ucadır.",
+  "q26_36": "Dəniz çaydan böyükdür.",
+  "q26_39": "O, evdəki ən kiçik qızdır.",
+  "q26_40": "Quran möminin ən sevimli kitabıdır.",
+  "q26_43": "Alim cahildən daha biliklidir."
+ }
+}

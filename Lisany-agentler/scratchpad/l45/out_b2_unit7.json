@@ -1,0 +1,1619 @@
+{
+ "lessons": {
+  "44": {
+   "level4": [
+    {
+     "id": "q44_46",
+     "kind": "choice",
+     "label": "لَمْ + qadın feli",
+     "promptAr": "لَمْ ___ الْبِنْتُ مِنَ الْغُرْفَةِ.",
+     "options": [
+      "تَخْرُجَ",
+      "تَخْرُجِ",
+      "تَخْرُجُ"
+     ],
+     "answer": 1,
+     "hint": "لَمْ muzarini cəzm edir: تَخْرُجْ. Ardınca الْ gəldiyi üçün sükun kəsrəyə keçir: تَخْرُجِ الْبِنْتُ.",
+     "focus": [
+      "لَمْ",
+      "يَخْرُجُ"
+     ],
+     "tr": "Qız otaqdan çıxmadı."
+    },
+    {
+     "id": "q44_47",
+     "kind": "choice",
+     "promptAr": "لَمْ ___ الْوَلَدُ الْكِتَابَ فِي الْبَيْتِ.",
+     "options": [
+      "يَجِدِ",
+      "يَجِدُ",
+      "يَجِدَ"
+     ],
+     "answer": 0,
+     "hint": "لَمْ-dən sonra cəzm: يَجِدْ; ardınca الْ gəldiyi üçün kəsrə alır: يَجِدِ الْوَلَدُ.",
+     "focus": [
+      "لَمْ",
+      "يَجِدْ"
+     ],
+     "tr": "Oğlan kitabı evdə tapmadı."
+    },
+    {
+     "id": "q44_48",
+     "kind": "choice",
+     "label": "\"Hələ … məyib\" mənasında",
+     "promptAr": "___ يَأْكُلِ الْوَلَدُ الطَّعَامَ.",
+     "options": [
+      "لَنْ",
+      "لَمَّا",
+      "لَيْسَ"
+     ],
+     "answer": 1,
+     "hint": "\"Hələ … məyib\" mənası لَمَّا + cəzmli muzari ilə verilir. لَنْ nasb istəyir, لَيْسَ isə fellə işlənmir.",
+     "focus": [
+      "لَمَّا",
+      "يَأْكُلُ"
+     ],
+     "tr": "Oğlan yeməyi hələ yeməyib."
+    },
+    {
+     "id": "q44_49",
+     "kind": "ending",
+     "promptAr": "الْمَرْأَةُ لَمْ ___ شَيْئًا.",
+     "options": [
+      "تَسْمَعْ",
+      "تَسْمَعَ",
+      "تَسْمَعُ"
+     ],
+     "answer": 0,
+     "hint": "لَمْ-dən sonra muzari cəzm olunur — sonu sükunludur: تَسْمَعْ.",
+     "focus": [
+      "لَمْ",
+      "يَسْمَعُ"
+     ],
+     "tr": "Qadın heç nə eşitmədi."
+    },
+    {
+     "id": "q44_50",
+     "kind": "ending",
+     "promptAr": "أَنْتُمْ لَمْ ___ الطَّعَامَ.",
+     "options": [
+      "تَأْكُلُونَ",
+      "تَأْكُلُوا",
+      "تَأْكُلْ",
+      "تَأْكُلَ"
+     ],
+     "answer": 1,
+     "hint": "Cəm formada cəzmin əlaməti ن-in düşməsidir: تَأْكُلُونَ → لَمْ تَأْكُلُوا.",
+     "focus": [
+      "لَمْ",
+      "يَأْكُلُ"
+     ],
+     "tr": "Siz yeməyi yemədiniz."
+    },
+    {
+     "id": "q44_51",
+     "kind": "ending",
+     "promptAr": "أَنَا لَمْ ___ إِلَى السُّوقِ.",
+     "options": [
+      "أَذْهَبَ",
+      "أَذْهَبْ",
+      "أَذْهَبُ"
+     ],
+     "answer": 1,
+     "hint": "لَمْ-dən sonra muzari sükunla bitir: أَذْهَبْ.",
+     "focus": [
+      "لَمْ",
+      "ذَهَبَ"
+     ],
+     "tr": "Mən bazara getmədim."
+    },
+    {
+     "id": "q44_52",
+     "kind": "listen",
+     "promptAr": "لَمْ تَشْرَبِ الْبِنْتُ الْمَاءَ.",
+     "options": [
+      "Qız suyu içir.",
+      "Qız suyu içmədi.",
+      "Qız suyu içdi."
+     ],
+     "answer": 1,
+     "hint": "لَمْ + cəzmli muzari = keçmişdə inkar: \"içmədi\".",
+     "focus": [
+      "لَمْ",
+      "يَشْرَبُ"
+     ]
+    },
+    {
+     "id": "q44_53",
+     "kind": "listen",
+     "promptAr": "لَمَّا يَسْمَعِ الْوَلَدُ شَيْئًا.",
+     "options": [
+      "Oğlan heç nə eşitmədi.",
+      "Oğlan hələ heç nə eşitməyib.",
+      "Oğlan heç nə eşidir."
+     ],
+     "answer": 1,
+     "hint": "لَمَّا — \"hələ … məyib\": inkar indiyə qədərdir.",
+     "focus": [
+      "لَمَّا",
+      "يَسْمَعُ"
+     ]
+    },
+    {
+     "id": "q44_54",
+     "kind": "listen",
+     "promptAr": "لَمْ تَقْرَئِي الْكِتَابَ.",
+     "options": [
+      "Sən (qadın) kitabı oxuyursan.",
+      "Sən (qadın) kitabı oxumadın.",
+      "Sən (kişi) kitabı oxumadın."
+     ],
+     "answer": 1,
+     "hint": "تَقْرَئِي — 2-ci şəxs qadın: ن düşüb, sonda ـِي qalıb; لَمْ ilə keçmiş inkarı.",
+     "focus": [
+      "لَمْ",
+      "يَقْرَأُ"
+     ]
+    },
+    {
+     "id": "q44_55",
+     "kind": "order",
+     "promptAz": "Kişi bazara getmədi.",
+     "options": [
+      "يَذْهَبُ",
+      "يَذْهَبِ",
+      "الرَّجُلُ",
+      "السُّوقِ",
+      "لَمْ",
+      "إِلَى"
+     ],
+     "orderAnswer": "لَمْ يَذْهَبِ الرَّجُلُ إِلَى السُّوقِ",
+     "hint": "لَمْ-dən sonra cəzm: يَذْهَبِ (ardınca الْ gəldiyi üçün kəsrə).",
+     "focus": [
+      "لَمْ",
+      "ذَهَبَ"
+     ]
+    },
+    {
+     "id": "q44_56",
+     "kind": "order",
+     "promptAz": "Biz kitabı oxumadıq.",
+     "options": [
+      "لَمْ",
+      "الْكِتَابَ",
+      "نَقْرَأِ",
+      "نَقْرَأُ"
+     ],
+     "orderAnswer": "لَمْ نَقْرَأِ الْكِتَابَ",
+     "hint": "لَمْ + نَقْرَأْ (cəzm); ardınca الْ olduğu üçün نَقْرَأِ.",
+     "focus": [
+      "لَمْ",
+      "يَقْرَأُ"
+     ]
+    },
+    {
+     "id": "q44_57",
+     "kind": "order",
+     "promptAz": "Onlar hələ evdən çıxmayıblar.",
+     "options": [
+      "الْبَيْتِ",
+      "مِنَ",
+      "يَخْرُجُوا",
+      "يَخْرُجُونَ",
+      "لَمَّا"
+     ],
+     "orderAnswer": "لَمَّا يَخْرُجُوا مِنَ الْبَيْتِ",
+     "hint": "لَمَّا da cəzm edir: cəmdə ن düşür — يَخْرُجُوا.",
+     "focus": [
+      "لَمَّا",
+      "يَخْرُجُ"
+     ]
+    },
+    {
+     "id": "q44_58",
+     "kind": "match",
+     "pairs": {
+      "يَرْحَمْ": "rəhm edir",
+      "يَعْلَمْ": "bilir",
+      "يَلِدْ": "doğur",
+      "يَذُوقُوا": "dadırlar"
+     }
+    },
+    {
+     "id": "q44_59",
+     "kind": "pick",
+     "label": "Keçmişdə inkar",
+     "promptAz": "Sən (qadın) getmədin.",
+     "options": [
+      "لَمْ تَذْهَبْ",
+      "لَمْ تَذْهَبِي",
+      "لَمْ تَذْهَبِينَ"
+     ],
+     "answer": 1,
+     "hint": "2-ci şəxs qadında لَمْ-dən sonra ن düşür: تَذْهَبِينَ → تَذْهَبِي.",
+     "focus": [
+      "لَمْ",
+      "ذَهَبَ"
+     ]
+    },
+    {
+     "id": "q44_60",
+     "kind": "pick",
+     "label": "Hələ … məyib",
+     "promptAz": "Oğlan hələ yeməyib.",
+     "options": [
+      "لَمَّا يَأْكُلْ",
+      "لَمْ يَأْكُلْ",
+      "لَمَّا يَأْكُلُ"
+     ],
+     "answer": 0,
+     "hint": "\"Hələ … məyib\" = لَمَّا + cəzmli muzari (sonu sükun).",
+     "focus": [
+      "لَمَّا",
+      "يَأْكُلُ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q44_61",
+     "kind": "choice",
+     "promptAr": "الْمُسْلِمُونَ لَمْ ___ إِلَى السُّوقِ وَلَمْ ___ الْبَيْتَ.",
+     "options": [
+      "يَذْهَبُوا ... يَدْخُلُونَ",
+      "يَذْهَبُوا ... يَدْخُلُوا",
+      "يَذْهَبُونَ ... يَدْخُلُونَ",
+      "يَذْهَبُونَ ... يَدْخُلُوا"
+     ],
+     "answer": 1,
+     "hint": "Hər iki لَمْ-dən sonra cəm fel cəzm olunur, ن düşür: يَذْهَبُوا، يَدْخُلُوا.",
+     "focus": [
+      "لَمْ",
+      "مُسْلِمٌ"
+     ],
+     "tr": "Müsəlmanlar bazara getmədilər və evə girmədilər."
+    },
+    {
+     "id": "q44_62",
+     "kind": "choice",
+     "promptAr": "لَمْ ___ الرَّجُلُ الْمَاءَ إِلَى الْبَيْتِ.",
+     "options": [
+      "يَحْمِلُ",
+      "يَحْمِلْ",
+      "يَحْمِلَ",
+      "يَحْمِلِ"
+     ],
+     "answer": 3,
+     "hint": "Cəzm: يَحْمِلْ. Ardınca الْ (الرَّجُلُ) gəldiyi üçün sükun kəsrəyə keçir: يَحْمِلِ الرَّجُلُ.",
+     "focus": [
+      "لَمْ",
+      "يَحْمِلُ"
+     ],
+     "tr": "Kişi suyu evə daşımadı."
+    },
+    {
+     "id": "q44_63",
+     "kind": "choice",
+     "label": "Sadəcə keçmiş inkarı",
+     "promptAr": "___ يَكُنِ الْوَلَدُ فِي الْبَيْتِ.",
+     "options": [
+      "لَمْ",
+      "لَيْسَ",
+      "لَنْ"
+     ],
+     "answer": 0,
+     "hint": "Keçmişdə sadə inkar üçün لَمْ + cəzmli fel: لَمْ يَكُنْ. لَنْ nasb istəyir, لَيْسَ fellə işlənmir.",
+     "focus": [
+      "لَمْ",
+      "يَكُنْ"
+     ],
+     "tr": "Oğlan evdə olmadı."
+    },
+    {
+     "id": "q44_64",
+     "kind": "choice",
+     "promptAr": "إِنَّ ___ لَمْ يَذْهَبُوا إِلَى الْمَسْجِدِ.",
+     "options": [
+      "الرِّجَالِ",
+      "الرِّجَالَ",
+      "الرِّجَالُ"
+     ],
+     "answer": 1,
+     "hint": "إِنَّ-dən sonra isim mənsub olur: الرِّجَالَ. Ardınca لَمْ يَذْهَبُوا xəbərdir.",
+     "focus": [
+      "إِنَّ",
+      "لَمْ",
+      "رَجُلٌ"
+     ],
+     "tr": "Həqiqətən, kişilər məscidə getmədilər."
+    },
+    {
+     "id": "q44_65",
+     "kind": "ending",
+     "promptAr": "أَنْتِ لَمْ ___ الْمَسْجِدَ.",
+     "options": [
+      "تَدْخُلُ",
+      "تَدْخُلْ",
+      "تَدْخُلِينَ",
+      "تَدْخُلِي"
+     ],
+     "answer": 3,
+     "hint": "2-ci şəxs qadında cəzmin əlaməti ن-in düşməsidir: تَدْخُلِينَ → لَمْ تَدْخُلِي.",
+     "focus": [
+      "لَمْ",
+      "يَدْخُلُ"
+     ],
+     "tr": "Sən (qadın) məscidə girmədin."
+    },
+    {
+     "id": "q44_66",
+     "kind": "ending",
+     "promptAr": "الرِّجَالُ لَمْ ___ الْبَابَ.",
+     "options": [
+      "يَفْتَحُوا",
+      "يَفْتَحَ",
+      "يَفْتَحُونَ",
+      "يَفْتَحِ"
+     ],
+     "answer": 0,
+     "hint": "Fail fe'ldən əvvəl gəldiyi üçün fel cəmdir; cəzmdə ن düşür: يَفْتَحُوا.",
+     "focus": [
+      "لَمْ",
+      "يَفْتَحُ"
+     ],
+     "tr": "Kişilər qapını açmadılar."
+    },
+    {
+     "id": "q44_67",
+     "kind": "ending",
+     "promptAr": "أَنَا لَمْ ___ هَذَا الْكِتَابَ.",
+     "options": [
+      "أَقْرَأُ",
+      "أَقْرَأْ",
+      "أَقْرَأَ"
+     ],
+     "answer": 1,
+     "hint": "لَمْ-dən sonra muzari sükunla bitir: أَقْرَأْ.",
+     "focus": [
+      "لَمْ",
+      "يَقْرَأُ"
+     ],
+     "tr": "Mən bu kitabı oxumadım."
+    },
+    {
+     "id": "q44_68",
+     "kind": "listen",
+     "promptAr": "لَمَّا يَشْرَبِ الرِّجَالُ الْمَاءَ.",
+     "options": [
+      "Kişilər suyu hələ içməyiblər.",
+      "Kişilər suyu içirlər.",
+      "Kişilər suyu içmədilər."
+     ],
+     "answer": 0,
+     "hint": "لَمَّا — \"hələ … məyib\"; gözlənti qalır.",
+     "focus": [
+      "لَمَّا",
+      "يَشْرَبُ"
+     ]
+    },
+    {
+     "id": "q44_69",
+     "kind": "listen",
+     "promptAr": "ذَهَبَ الْوَلَدُ إِلَى الْمَسْجِدِ وَلَمْ يَرْجِعْ.",
+     "options": [
+      "Oğlan məscidə gedir və qayıdır.",
+      "Oğlan məscidə getmədi və qayıtdı.",
+      "Oğlan məscidə getdi və qayıtmadı."
+     ],
+     "answer": 2,
+     "hint": "ذَهَبَ — getdi; وَلَمْ يَرْجِعْ — qayıtmadı.",
+     "focus": [
+      "لَمْ",
+      "يَرْجِعُ"
+     ]
+    },
+    {
+     "id": "q44_70",
+     "kind": "listen",
+     "promptAr": "أَنْتُمْ لَمْ تَعْلَمُوا ذَلِكَ.",
+     "options": [
+      "Siz onu bilmədiniz.",
+      "Siz onu bilirsiniz.",
+      "Sən onu bilmədin."
+     ],
+     "answer": 0,
+     "hint": "تَعْلَمُوا — \"siz\" cəm, ن düşüb: لَمْ ilə inkar.",
+     "focus": [
+      "لَمْ",
+      "يَعْلَمُ"
+     ]
+    },
+    {
+     "id": "q44_71",
+     "kind": "order",
+     "promptAz": "Müsəlmanlar evə girmədilər.",
+     "options": [
+      "يَدْخُلُوا",
+      "الْبَيْتَ",
+      "الْمُسْلِمُونَ",
+      "لَمْ",
+      "يَدْخُلُونَ"
+     ],
+     "orderAnswer": "الْمُسْلِمُونَ لَمْ يَدْخُلُوا الْبَيْتَ",
+     "hint": "Cəm fail əvvəldədir, fel də cəmdir; لَمْ-dən sonra ن düşür: يَدْخُلُوا.",
+     "focus": [
+      "لَمْ",
+      "مُسْلِمٌ"
+     ]
+    },
+    {
+     "id": "q44_72",
+     "kind": "order",
+     "promptAz": "Qadın hələ evə qayıtmayıb.",
+     "options": [
+      "الْمَرْأَةُ",
+      "إِلَى",
+      "تَرْجِعِ",
+      "الْبَيْتِ",
+      "تَرْجِعُ",
+      "لَمَّا"
+     ],
+     "orderAnswer": "لَمَّا تَرْجِعِ الْمَرْأَةُ إِلَى الْبَيْتِ",
+     "hint": "لَمَّا + cəzmli fel; ardınca الْ gəldiyi üçün تَرْجِعِ.",
+     "focus": [
+      "لَمَّا",
+      "يَرْجِعُ"
+     ]
+    },
+    {
+     "id": "q44_73",
+     "kind": "order",
+     "promptAz": "Sən (qadın) qapını açmadın.",
+     "options": [
+      "تَفْتَحِينَ",
+      "تَفْتَحِي",
+      "أَنْتِ",
+      "الْبَابَ",
+      "لَمْ"
+     ],
+     "orderAnswer": "أَنْتِ لَمْ تَفْتَحِي الْبَابَ",
+     "hint": "2-ci şəxs qadında ن düşür: تَفْتَحِينَ → لَمْ تَفْتَحِي.",
+     "focus": [
+      "لَمْ",
+      "يَفْتَحُ"
+     ]
+    },
+    {
+     "id": "q44_74",
+     "kind": "match",
+     "pairs": {
+      "لَمْ": "yox, -madı/-mədi",
+      "لَمَّا": "hələ … məyib",
+      "يَجِدْ": "tapır",
+      "يَرْحَمْ": "rəhm edir"
+     }
+    },
+    {
+     "id": "q44_75",
+     "kind": "pick",
+     "label": "Hələ … məyib",
+     "promptAz": "Onlar hələ evə girməyiblər.",
+     "options": [
+      "لَمْ يَدْخُلُوا الْبَيْتَ",
+      "لَمَّا يَدْخُلُوا الْبَيْتَ",
+      "لَمَّا يَدْخُلُونَ الْبَيْتَ"
+     ],
+     "answer": 1,
+     "hint": "\"Hələ … məyib\" üçün لَمَّا; cəm fel cəzmdə ن-ni itirir.",
+     "focus": [
+      "لَمَّا",
+      "يَدْخُلُ"
+     ]
+    }
+   ]
+  },
+  "45": {
+   "level4": [
+    {
+     "id": "q45_46",
+     "kind": "choice",
+     "promptAr": "أُرِيدُ أَنْ ___ الْقُرْآنَ.",
+     "options": [
+      "أَقْرَأُ",
+      "أَقْرَأَ",
+      "أَقْرَأْ"
+     ],
+     "answer": 1,
+     "hint": "أَنْ-dən sonra muzari NASB olur: أَقْرَأَ (fəthə).",
+     "focus": [
+      "أَنْ",
+      "يَقْرَأُ"
+     ],
+     "tr": "Quran oxumaq istəyirəm."
+    },
+    {
+     "id": "q45_47",
+     "kind": "choice",
+     "promptAr": "الْمُؤْمِنُ ___ اللَّهَ.",
+     "options": [
+      "يَعْبُدَ",
+      "يَعْبُدْ",
+      "يَعْبُدُ"
+     ],
+     "answer": 2,
+     "hint": "Ədat yoxdur, ona görə muzari RAF halındadır: يَعْبُدُ (damma).",
+     "focus": [
+      "يَعْبُدُ",
+      "مُؤْمِنٌ"
+     ],
+     "tr": "Mömin Allaha ibadət edir."
+    },
+    {
+     "id": "q45_48",
+     "kind": "choice",
+     "promptAr": "لَنْ ___ الرِّجَالُ مِنَ الْبَيْتِ.",
+     "options": [
+      "يَخْرُجَ",
+      "يَخْرُجُ",
+      "يَخْرُجْ"
+     ],
+     "answer": 0,
+     "hint": "لَنْ muzarini nasb edir: يَخْرُجَ (fəthə). Qırıq cəm fail olduğu üçün fel təkdə qalır.",
+     "focus": [
+      "لَنْ",
+      "يَخْرُجُ"
+     ],
+     "tr": "Kişilər evdən çıxmayacaq."
+    },
+    {
+     "id": "q45_49",
+     "kind": "ending",
+     "promptAr": "تُرِيدُ الْمَرْأَةُ أَنْ ___ الطَّعَامَ.",
+     "options": [
+      "تَأْكُلُ",
+      "تَأْكُلْ",
+      "تَأْكُلَ"
+     ],
+     "answer": 2,
+     "hint": "أَنْ-dən sonra nasb: تَأْكُلَ.",
+     "focus": [
+      "أَنْ",
+      "يَأْكُلُ"
+     ],
+     "tr": "Qadın yeməyi yemək istəyir."
+    },
+    {
+     "id": "q45_50",
+     "kind": "ending",
+     "promptAr": "أَنْتُمْ لَنْ ___ إِلَى السُّوقِ.",
+     "options": [
+      "تَذْهَبْ",
+      "تَذْهَبُوا",
+      "تَذْهَبَ",
+      "تَذْهَبُونَ"
+     ],
+     "answer": 1,
+     "hint": "Cəm formada nasb əlaməti ن-in düşməsidir: تَذْهَبُونَ → لَنْ تَذْهَبُوا.",
+     "focus": [
+      "لَنْ",
+      "ذَهَبَ"
+     ],
+     "tr": "Siz bazara getməyəcəksiniz."
+    },
+    {
+     "id": "q45_51",
+     "kind": "ending",
+     "promptAr": "أَنْتِ لَمْ ___ الْكِتَابَ.",
+     "options": [
+      "تَكْتُبُ",
+      "تَكْتُبْ",
+      "تَكْتُبِينَ",
+      "تَكْتُبِي"
+     ],
+     "answer": 3,
+     "hint": "2-ci şəxs qadında cəzmdə ن düşür: تَكْتُبِينَ → لَمْ تَكْتُبِي.",
+     "focus": [
+      "لَمْ",
+      "يَكْتُبُ"
+     ],
+     "tr": "Sən (qadın) kitabı yazmadın."
+    },
+    {
+     "id": "q45_52",
+     "kind": "listen",
+     "promptAr": "لَنْ تَشْرَبَ الْبِنْتُ الْمَاءَ.",
+     "options": [
+      "Qız suyu içir.",
+      "Qız suyu içmədi.",
+      "Qız suyu içməyəcək."
+     ],
+     "answer": 2,
+     "hint": "لَنْ + nasb (تَشْرَبَ) = gələcəkdə inkar.",
+     "focus": [
+      "لَنْ",
+      "يَشْرَبُ"
+     ]
+    },
+    {
+     "id": "q45_53",
+     "kind": "listen",
+     "promptAr": "يُرِيدُ الرَّجُلُ أَنْ يَفْتَحَ الْبَابَ.",
+     "options": [
+      "Kişi qapını açmayacaq.",
+      "Kişi qapını açmadı.",
+      "Kişi qapını açmaq istəyir."
+     ],
+     "answer": 2,
+     "hint": "يُرِيدُ — istəyir; أَنْ يَفْتَحَ — açmaq (nasb).",
+     "focus": [
+      "أَنْ",
+      "يَفْتَحُ"
+     ]
+    },
+    {
+     "id": "q45_54",
+     "kind": "listen",
+     "promptAr": "الْمُسْلِمُونَ لَمْ يَأْكُلُوا الطَّعَامَ.",
+     "options": [
+      "Müsəlmanlar yeməyi yeyirlər.",
+      "Müsəlmanlar yeməyi yeməyəcəklər.",
+      "Müsəlmanlar yeməyi yemədilər."
+     ],
+     "answer": 2,
+     "hint": "لَمْ يَأْكُلُوا — keçmiş inkar, ن düşüb.",
+     "focus": [
+      "لَمْ",
+      "يَأْكُلُ"
+     ]
+    },
+    {
+     "id": "q45_55",
+     "kind": "order",
+     "promptAz": "Mən suyu içmək istəyirəm.",
+     "options": [
+      "أَنْ",
+      "أُرِيدُ",
+      "أَشْرَبَ",
+      "الْمَاءَ",
+      "أَشْرَبُ"
+     ],
+     "orderAnswer": "أُرِيدُ أَنْ أَشْرَبَ الْمَاءَ",
+     "hint": "أَنْ-dən sonra muzari nasb olunur: أَشْرَبَ.",
+     "focus": [
+      "أَنْ",
+      "يَشْرَبُ"
+     ]
+    },
+    {
+     "id": "q45_56",
+     "kind": "order",
+     "promptAz": "Qız kitabı oxumayacaq.",
+     "options": [
+      "لَنْ",
+      "تَقْرَأَ",
+      "تَقْرَأُ",
+      "الْكِتَابَ",
+      "الْبِنْتُ"
+     ],
+     "orderAnswer": "لَنْ تَقْرَأَ الْبِنْتُ الْكِتَابَ",
+     "hint": "لَنْ-dən sonra nasb: تَقْرَأَ (fəthə).",
+     "focus": [
+      "لَنْ",
+      "يَقْرَأُ"
+     ]
+    },
+    {
+     "id": "q45_57",
+     "kind": "order",
+     "promptAz": "Qardaşım evə qayıtmadı.",
+     "options": [
+      "الْبَيْتِ",
+      "أَخِي",
+      "لَمْ",
+      "يَرْجِعُ",
+      "إِلَى",
+      "يَرْجِعْ"
+     ],
+     "orderAnswer": "لَمْ يَرْجِعْ أَخِي إِلَى الْبَيْتِ",
+     "hint": "لَمْ-dən sonra cəzm: يَرْجِعْ (sükun).",
+     "focus": [
+      "لَمْ",
+      "يَرْجِعُ"
+     ]
+    },
+    {
+     "id": "q45_58",
+     "kind": "match",
+     "pairs": {
+      "يَقْرَأُ": "oxuyur",
+      "يَأْكُلُ": "yeyir",
+      "يَشْرَبُ": "içir",
+      "يَحْمِلُ": "daşıyır"
+     }
+    },
+    {
+     "id": "q45_59",
+     "kind": "pick",
+     "label": "Gələcəkdə inkar",
+     "promptAz": "Qardaşım yeməyəcək.",
+     "options": [
+      "أَخِي يَأْكُلُ",
+      "لَمْ يَأْكُلْ أَخِي",
+      "لَنْ يَأْكُلَ أَخِي"
+     ],
+     "answer": 2,
+     "hint": "لَنْ — gələcək inkarı, muzari nasb olur: يَأْكُلَ.",
+     "focus": [
+      "لَنْ",
+      "يَأْكُلُ"
+     ]
+    },
+    {
+     "id": "q45_60",
+     "kind": "pick",
+     "label": "Keçmişdə inkar",
+     "promptAz": "Onlar yazmadılar.",
+     "options": [
+      "لَنْ يَكْتُبُوا",
+      "لَمْ يَكْتُبُونَ",
+      "لَمْ يَكْتُبُوا"
+     ],
+     "answer": 2,
+     "hint": "لَمْ keçmiş inkarıdır; cəmdə ن düşür: يَكْتُبُوا.",
+     "focus": [
+      "لَمْ",
+      "يَكْتُبُ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q45_61",
+     "kind": "choice",
+     "promptAr": "الرِّجَالُ ___ إِلَى الْمَسْجِدِ وَلَنْ ___ إِلَى السُّوقِ.",
+     "options": [
+      "يَذْهَبُوا ... يَذْهَبُوا",
+      "يَذْهَبُونَ ... يَذْهَبُونَ",
+      "يَذْهَبُوا ... يَذْهَبُونَ",
+      "يَذْهَبُونَ ... يَذْهَبُوا"
+     ],
+     "answer": 3,
+     "hint": "Ədat yoxdursa raf: ن qalır (يَذْهَبُونَ); لَنْ-dən sonra nasb: ن düşür (يَذْهَبُوا).",
+     "focus": [
+      "لَنْ",
+      "رَجُلٌ"
+     ],
+     "tr": "Kişilər məscidə gedirlər və bazara getməyəcəklər."
+    },
+    {
+     "id": "q45_62",
+     "kind": "choice",
+     "promptAr": "لَنْ ___ الرَّجُلُ الْمَاءَ وَلَمْ ___ الطَّعَامَ.",
+     "options": [
+      "يَشْرَبْ ... يَأْكُلْ",
+      "يَشْرَبَ ... يَأْكُلِ",
+      "يَشْرَبَ ... يَأْكُلَ",
+      "يَشْرَبُ ... يَأْكُلُ"
+     ],
+     "answer": 1,
+     "hint": "لَنْ nasb edir (يَشْرَبَ), لَمْ cəzm edir (يَأْكُلْ); ardınca الْ gəldiyi üçün sükun kəsrə olur: يَأْكُلِ.",
+     "focus": [
+      "لَنْ",
+      "لَمْ"
+     ],
+     "tr": "Kişi suyu içməyəcək və yeməyi yemədi."
+    },
+    {
+     "id": "q45_63",
+     "kind": "choice",
+     "promptAr": "أَنْتُمْ تُرِيدُونَ أَنْ ___ لِلَّهِ.",
+     "options": [
+      "تَسْجُدَ",
+      "تَسْجُدْ",
+      "تَسْجُدُونَ",
+      "تَسْجُدُوا"
+     ],
+     "answer": 3,
+     "hint": "أَنْ-dən sonra nasb; cəmdə ن düşür: تَسْجُدُونَ → تَسْجُدُوا.",
+     "focus": [
+      "أَنْ",
+      "يَسْجُدُ"
+     ],
+     "tr": "Siz Allaha səcdə etmək istəyirsiniz."
+    },
+    {
+     "id": "q45_64",
+     "kind": "choice",
+     "promptAr": "ذَهَبَتِ الْمَرْأَةُ إِلَى السُّوقِ وَلَمْ ___ إِلَى الْبَيْتِ.",
+     "options": [
+      "تَرْجِعُ",
+      "تَرْجِعْ",
+      "تَرْجِعِي",
+      "تَرْجِعَ"
+     ],
+     "answer": 1,
+     "hint": "لَمْ cəzm edir: تَرْجِعْ. Fail təkdir (الْمَرْأَةُ), ona görə ـِي yoxdur.",
+     "focus": [
+      "لَمْ",
+      "يَرْجِعُ"
+     ],
+     "tr": "Qadın bazara getdi və evə qayıtmadı."
+    },
+    {
+     "id": "q45_65",
+     "kind": "ending",
+     "promptAr": "الْمَلِكُ لَنْ ___ النَّاسَ.",
+     "options": [
+      "يَظْلِمْ",
+      "يَظْلِمَ",
+      "يَظْلِمُ"
+     ],
+     "answer": 1,
+     "hint": "لَنْ-dən sonra nasb: يَظْلِمَ.",
+     "focus": [
+      "لَنْ",
+      "يَظْلِمُ"
+     ],
+     "tr": "Hökmdar insanlara zülm etməyəcək."
+    },
+    {
+     "id": "q45_66",
+     "kind": "ending",
+     "promptAr": "الْمُؤْمِنُونَ يُرِيدُونَ أَنْ ___ الْمَسْجِدَ.",
+     "options": [
+      "يَدْخُلُونَ",
+      "يَدْخُلْ",
+      "يَدْخُلَ",
+      "يَدْخُلُوا"
+     ],
+     "answer": 3,
+     "hint": "أَنْ-dən sonra nasb; cəm formada ن düşür: يَدْخُلُوا.",
+     "focus": [
+      "أَنْ",
+      "يَدْخُلُ"
+     ],
+     "tr": "Möminlər məscidə girmək istəyirlər."
+    },
+    {
+     "id": "q45_67",
+     "kind": "ending",
+     "promptAr": "أَنْتِ لَمْ ___ إِلَى الْبَيْتِ.",
+     "options": [
+      "تَرْجِعِينَ",
+      "تَرْجِعِي",
+      "تَرْجِعْ",
+      "تَرْجِعَ"
+     ],
+     "answer": 1,
+     "hint": "2-ci şəxs qadında cəzmdə ن düşür: تَرْجِعِينَ → لَمْ تَرْجِعِي.",
+     "focus": [
+      "لَمْ",
+      "يَرْجِعُ"
+     ],
+     "tr": "Sən (qadın) evə qayıtmadın."
+    },
+    {
+     "id": "q45_68",
+     "kind": "listen",
+     "promptAr": "الرِّجَالُ لَنْ يَسْمَعُوا شَيْئًا.",
+     "options": [
+      "Kişilər heç nə eşitməyəcəklər.",
+      "Kişilər heç nə eşidirlər.",
+      "Kişilər heç nə eşitmədilər."
+     ],
+     "answer": 0,
+     "hint": "لَنْ يَسْمَعُوا — gələcək inkar (nasb, ن düşüb).",
+     "focus": [
+      "لَنْ",
+      "يَسْمَعُ"
+     ]
+    },
+    {
+     "id": "q45_69",
+     "kind": "listen",
+     "promptAr": "أَنْتُمْ تُرِيدُونَ أَنْ تَذْكُرُوا اللَّهَ.",
+     "options": [
+      "Siz Allahı zikr etmədiniz.",
+      "Siz Allahı zikr etməyəcəksiniz.",
+      "Siz Allahı zikr etmək istəyirsiniz."
+     ],
+     "answer": 2,
+     "hint": "تُرِيدُونَ — istəyirsiniz; أَنْ تَذْكُرُوا — zikr etmək.",
+     "focus": [
+      "أَنْ",
+      "يَذْكُرُ"
+     ]
+    },
+    {
+     "id": "q45_70",
+     "kind": "listen",
+     "promptAr": "ذَهَبَتِ الْبِنْتُ إِلَى الْمَدِينَةِ وَلَنْ تَرْجِعَ.",
+     "options": [
+      "Qız şəhərə gedir və qayıdır.",
+      "Qız şəhərə getdi və qayıtmadı.",
+      "Qız şəhərə getdi və qayıtmayacaq."
+     ],
+     "answer": 2,
+     "hint": "وَلَنْ تَرْجِعَ — gələcəkdə qayıtmayacaq.",
+     "focus": [
+      "لَنْ",
+      "يَرْجِعُ"
+     ]
+    },
+    {
+     "id": "q45_71",
+     "kind": "order",
+     "promptAz": "Qadın şəhərə qayıtmayacaq.",
+     "options": [
+      "تَرْجِعُ",
+      "لَنْ",
+      "إِلَى",
+      "الْمَرْأَةُ",
+      "تَرْجِعَ",
+      "الْمَدِينَةِ"
+     ],
+     "orderAnswer": "لَنْ تَرْجِعَ الْمَرْأَةُ إِلَى الْمَدِينَةِ",
+     "hint": "لَنْ-dən sonra nasb: تَرْجِعَ.",
+     "focus": [
+      "لَنْ",
+      "يَرْجِعُ"
+     ]
+    },
+    {
+     "id": "q45_72",
+     "kind": "order",
+     "promptAz": "Mən Allaha səcdə etmək istəyirəm.",
+     "options": [
+      "أَسْجُدَ",
+      "أُرِيدُ",
+      "لِلَّهِ",
+      "أَسْجُدُ",
+      "أَنْ"
+     ],
+     "orderAnswer": "أُرِيدُ أَنْ أَسْجُدَ لِلَّهِ",
+     "hint": "أَنْ-dən sonra nasb: أَسْجُدَ.",
+     "focus": [
+      "أَنْ",
+      "يَسْجُدُ"
+     ]
+    },
+    {
+     "id": "q45_73",
+     "kind": "order",
+     "promptAz": "Oğlan məscidə girdi və çıxmadı.",
+     "options": [
+      "الْوَلَدُ",
+      "دَخَلَ",
+      "وَلَمْ",
+      "يَخْرُجُ",
+      "يَخْرُجْ",
+      "الْمَسْجِدَ"
+     ],
+     "orderAnswer": "دَخَلَ الْوَلَدُ الْمَسْجِدَ وَلَمْ يَخْرُجْ",
+     "hint": "وَلَمْ-dən sonra cəzm: يَخْرُجْ.",
+     "focus": [
+      "لَمْ",
+      "يَخْرُجُ"
+     ]
+    },
+    {
+     "id": "q45_74",
+     "kind": "match",
+     "pairs": {
+      "لَنْ": "heç vaxt, -mayacaq",
+      "لَمْ": "yox, -madı/-mədi",
+      "أَنْ": "ki, -maq/-mək",
+      "يَسْكُنُ": "yaşayır"
+     }
+    },
+    {
+     "id": "q45_75",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "promptAz": "Sən (qadın) evə qayıtmayacaqsan.",
+     "options": [
+      "لَنْ تَرْجِعِينَ إِلَى الْبَيْتِ",
+      "لَنْ تَرْجِعِي إِلَى الْبَيْتِ",
+      "لَمْ تَرْجِعِي إِلَى الْبَيْتِ"
+     ],
+     "answer": 1,
+     "hint": "Gələcək inkar: لَنْ + nasb; 2-ci şəxs qadında ن düşür: تَرْجِعِي.",
+     "focus": [
+      "لَنْ",
+      "يَرْجِعُ"
+     ]
+    }
+   ]
+  },
+  "46": {
+   "level4": [
+    {
+     "id": "q46_46",
+     "kind": "choice",
+     "promptAr": "ذَهَبَ الرَّجُلُ مَعَ ___ إِلَى السُّوقِ.",
+     "options": [
+      "الصَّابِرِينَ",
+      "الصَّابِرُونَ"
+     ],
+     "answer": 0,
+     "hint": "مَعَ ön qoşmadır; ondan sonra isim məcrur olur — cəmdə ـِينَ: الصَّابِرِينَ.",
+     "focus": [
+      "مَعَ",
+      "صَابِرٌ",
+      "ـِي"
+     ],
+     "tr": "Kişi səbr edənlərlə bazara getdi."
+    },
+    {
+     "id": "q46_47",
+     "kind": "choice",
+     "promptAr": "جَاءَ ___ إِلَى الْمَدِينَةِ.",
+     "options": [
+      "الْمُسْلِمُونَ",
+      "الْمُسْلِمِينَ"
+     ],
+     "answer": 0,
+     "hint": "Fail mərfu olur — düzgün kişi cəmində ـُونَ: الْمُسْلِمُونَ.",
+     "focus": [
+      "مُسْلِمٌ",
+      "ـُونَ"
+     ],
+     "tr": "Müsəlmanlar şəhərə gəldilər."
+    },
+    {
+     "id": "q46_48",
+     "kind": "choice",
+     "promptAr": "إِنَّ اللَّهَ مَعَ ___.",
+     "options": [
+      "الصَّابِرِينَ",
+      "الصَّابِرُونَ"
+     ],
+     "answer": 0,
+     "hint": "مَعَ-dən sonra məcrur hal: ـِينَ — الصَّابِرِينَ.",
+     "focus": [
+      "مَعَ",
+      "صَابِرٌ",
+      "ـِي"
+     ],
+     "tr": "Həqiqətən, Allah səbr edənlərlədir."
+    },
+    {
+     "id": "q46_49",
+     "kind": "ending",
+     "promptAr": "رَأَيْتُ ___ فِي الْمَسْجِدِ.",
+     "options": [
+      "السَّاجِدِينَ",
+      "السَّاجِدَانِ",
+      "السَّاجِدُونَ"
+     ],
+     "answer": 0,
+     "hint": "رَأَيْتُ-nin məfulu mənsubdur — cəmdə ـِينَ: السَّاجِدِينَ.",
+     "focus": [
+      "سَاجِدٌ",
+      "ـِي"
+     ],
+     "tr": "Mən səcdə edənləri məsciddə gördüm."
+    },
+    {
+     "id": "q46_50",
+     "kind": "ending",
+     "promptAr": "لَيْسَ الشَّاكِرُونَ ___.",
+     "options": [
+      "كَافِرُونَ",
+      "كَافِرِينَ",
+      "كَافِرٌ"
+     ],
+     "answer": 1,
+     "hint": "لَيْسَ-in xəbəri mənsubdur: كَافِرِينَ (ـِينَ).",
+     "focus": [
+      "لَيْسَ",
+      "كَافِرٌ",
+      "ـِي"
+     ],
+     "tr": "Şükür edənlər kafir deyillər."
+    },
+    {
+     "id": "q46_51",
+     "kind": "ending",
+     "promptAr": "ذَهَبْتُ إِلَى ___.",
+     "options": [
+      "الْمُسْلِمِينَ",
+      "الْمُسْلِمُو",
+      "الْمُسْلِمُونَ"
+     ],
+     "answer": 0,
+     "hint": "إِلَى ön qoşmadır — ondan sonra məcrur: الْمُسْلِمِينَ.",
+     "focus": [
+      "إِلَى",
+      "مُسْلِمٌ",
+      "ـِي"
+     ],
+     "tr": "Mən müsəlmanların yanına getdim."
+    },
+    {
+     "id": "q46_52",
+     "kind": "listen",
+     "promptAr": "رَأَيْتُ الصَّابِرِينَ فِي الْمَدِينَةِ.",
+     "options": [
+      "Mən səbr edən kişini şəhərdə gördüm.",
+      "Mən səbr edənləri şəhərdə gördüm.",
+      "Səbr edənlər şəhərdədirlər."
+     ],
+     "answer": 1,
+     "hint": "رَأَيْتُ — gördüm; الصَّابِرِينَ — səbr edənləri (mənsub, cəm).",
+     "focus": [
+      "صَابِرٌ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q46_53",
+     "kind": "listen",
+     "promptAr": "جَاءَ مُؤْمِنُو الْقَرْيَةِ إِلَى السُّوقِ.",
+     "options": [
+      "Kəndin möminlərini bazarda gördüm.",
+      "Kəndin möminləri bazara gəldi.",
+      "Möminlər kənddə deyil."
+     ],
+     "answer": 1,
+     "hint": "مُؤْمِنُو — izafədə ن düşüb: \"kəndin möminləri\".",
+     "focus": [
+      "مُؤْمِنٌ",
+      "ـُونَ"
+     ]
+    },
+    {
+     "id": "q46_54",
+     "kind": "listen",
+     "promptAr": "لَيْسَ الظَّالِمُونَ مُفْلِحِينَ.",
+     "options": [
+      "Möminlər nicat tapanlar deyillər.",
+      "Zalımlar nicat tapanlar deyillər.",
+      "Zalımlar nicat tapanlardır."
+     ],
+     "answer": 1,
+     "hint": "لَيْسَ — deyil; الظَّالِمُونَ — zalımlar.",
+     "focus": [
+      "لَيْسَ",
+      "ظَالِمٌ",
+      "ـُونَ"
+     ]
+    },
+    {
+     "id": "q46_55",
+     "kind": "order",
+     "promptAz": "Həqiqətən, səbr edənlər şükür edənlərdir.",
+     "options": [
+      "إِنَّ",
+      "شَاكِرِينَ",
+      "الصَّابِرِينَ",
+      "شَاكِرُونَ",
+      "الصَّابِرُونَ"
+     ],
+     "orderAnswer": "إِنَّ الصَّابِرِينَ شَاكِرُونَ",
+     "hint": "إِنَّ-nin ismi mənsub (ـِينَ), xəbəri mərfu (ـُونَ) olur.",
+     "focus": [
+      "إِنَّ",
+      "صَابِرٌ",
+      "شَاكِرٌ"
+     ]
+    },
+    {
+     "id": "q46_56",
+     "kind": "order",
+     "promptAz": "Mən şükür edənləri və səbr edənləri gördüm.",
+     "options": [
+      "وَالصَّابِرِينَ",
+      "الشَّاكِرِينَ",
+      "رَأَيْتُ",
+      "الشَّاكِرُونَ"
+     ],
+     "orderAnswer": "رَأَيْتُ الشَّاكِرِينَ وَالصَّابِرِينَ",
+     "hint": "Məful mənsubdur — cəmdə ـِينَ.",
+     "focus": [
+      "شَاكِرٌ",
+      "صَابِرٌ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q46_57",
+     "kind": "order",
+     "promptAz": "Məktəbin müəllimləri məscidə getdilər.",
+     "options": [
+      "الْمَسْجِدِ",
+      "إِلَى",
+      "مُعَلِّمُونَ",
+      "ذَهَبَ",
+      "مُعَلِّمُو",
+      "الْمَدْرَسَةِ"
+     ],
+     "orderAnswer": "ذَهَبَ مُعَلِّمُو الْمَدْرَسَةِ إِلَى الْمَسْجِدِ",
+     "hint": "İzafədə ن düşür: مُعَلِّمُو الْمَدْرَسَةِ.",
+     "focus": [
+      "ـُونَ",
+      "إِلَى"
+     ]
+    },
+    {
+     "id": "q46_58",
+     "kind": "match",
+     "pairs": {
+      "شَاكِرٌ": "şükür edən",
+      "صَادِقٌ": "doğru danışan",
+      "كَاذِبٌ": "yalançı",
+      "ظَالِمٌ": "zalım"
+     }
+    },
+    {
+     "id": "q46_59",
+     "kind": "pick",
+     "label": "Mənsub/məcrur cəmi seç",
+     "promptAr": "سَاجِدٌ",
+     "options": [
+      "سَاجِدَاتٌ",
+      "سَاجِدُونَ",
+      "سَاجِدِينَ"
+     ],
+     "answer": 2,
+     "hint": "Mənsub və məcrur halda düzgün kişi cəmi ـِينَ ilə bitir.",
+     "focus": [
+      "سَاجِدٌ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q46_60",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "promptAz": "Möminlər məsciddə səcdə edirlər.",
+     "options": [
+      "الْمُؤْمِنُونَ يَسْجُدُونَ فِي الْمَسْجِدِ",
+      "الْمُؤْمِنِينَ يَسْجُدُونَ فِي الْمَسْجِدِ",
+      "الْمُؤْمِنُونَ يَسْجُدُوا فِي الْمَسْجِدِ"
+     ],
+     "answer": 0,
+     "hint": "Mübtəda mərfudur (ـُونَ); ədat olmadığı üçün fel rafdadır, ن qalır: يَسْجُدُونَ.",
+     "focus": [
+      "مُؤْمِنٌ",
+      "ـُونَ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q46_61",
+     "kind": "choice",
+     "promptAr": "لَيْسَ ___ مُفْلِحِينَ وَإِنَّ ___ صَادِقُونَ.",
+     "options": [
+      "الْكَاذِبُونَ ... الْمُؤْمِنُونَ",
+      "الْكَاذِبِينَ ... الْمُؤْمِنِينَ",
+      "الْكَاذِبُونَ ... الْمُؤْمِنِينَ",
+      "الْكَاذِبِينَ ... الْمُؤْمِنُونَ"
+     ],
+     "answer": 2,
+     "hint": "لَيْسَ-dən sonra ism mərfu (ـُونَ), إِنَّ-dən sonra isə mənsub (ـِينَ) olur.",
+     "focus": [
+      "لَيْسَ",
+      "إِنَّ",
+      "كَاذِبٌ"
+     ],
+     "tr": "Yalançılar nicat tapanlar deyillər və möminlər doğru danışandırlar."
+    },
+    {
+     "id": "q46_62",
+     "kind": "choice",
+     "promptAr": "جَاءَ ___ الْمَدْرَسَةِ وَرَأَيْتُ ___ الْمَدْرَسَةِ.",
+     "options": [
+      "مُعَلِّمُو ... مُعَلِّمِي",
+      "مُعَلِّمِي ... مُعَلِّمُو",
+      "مُعَلِّمُو ... مُعَلِّمُو",
+      "مُعَلِّمُونَ ... مُعَلِّمِينَ"
+     ],
+     "answer": 0,
+     "hint": "İzafədə ن düşür: fail mərfu — مُعَلِّمُو، məful mənsub — مُعَلِّمِي.",
+     "focus": [
+      "ـُونَ",
+      "ـِي"
+     ],
+     "tr": "Məktəbin müəllimləri gəldi və mən məktəbin müəllimlərini gördüm."
+    },
+    {
+     "id": "q46_63",
+     "kind": "choice",
+     "promptAr": "لَنْ يَذْهَبَ ___ الْمَدْرَسَةِ إِلَى السُّوقِ.",
+     "options": [
+      "مُعَلِّمُونَ",
+      "مُعَلِّمُو",
+      "مُعَلِّمِينَ",
+      "مُعَلِّمِي"
+     ],
+     "answer": 1,
+     "hint": "Fail mərfudur və ardınca izafə var — ن düşür: مُعَلِّمُو الْمَدْرَسَةِ. Fel təkdə qalır: يَذْهَبَ.",
+     "focus": [
+      "لَنْ",
+      "ـُونَ"
+     ],
+     "tr": "Məktəbin müəllimləri bazara getməyəcək."
+    },
+    {
+     "id": "q46_64",
+     "kind": "choice",
+     "promptAr": "إِنَّ ___ لَنْ يَرْجِعُوا إِلَى الْبَيْتِ.",
+     "options": [
+      "الْمُؤْمِنِي",
+      "الْمُؤْمِنِينَ",
+      "الْمُؤْمِنُو",
+      "الْمُؤْمِنُونَ"
+     ],
+     "answer": 1,
+     "hint": "إِنَّ-nin ismi mənsubdur: الْمُؤْمِنِينَ; xəbər لَنْ يَرْجِعُوا (ن düşür).",
+     "focus": [
+      "إِنَّ",
+      "لَنْ",
+      "ـِي"
+     ],
+     "tr": "Həqiqətən, möminlər evə qayıtmayacaqlar."
+    },
+    {
+     "id": "q46_65",
+     "kind": "ending",
+     "promptAr": "إِنَّ الظَّالِمِينَ لَنْ ___ فِي الدُّنْيَا.",
+     "options": [
+      "يَخْلُدُونَ",
+      "يَخْلُدُوا",
+      "يَخْلُدْ",
+      "يَخْلُدَ"
+     ],
+     "answer": 1,
+     "hint": "لَنْ-dən sonra nasb; cəmdə ن düşür: يَخْلُدُوا.",
+     "focus": [
+      "لَنْ",
+      "يَخْلُدُ",
+      "ظَالِمٌ"
+     ],
+     "tr": "Həqiqətən, zalımlar dünyada əbədi qalmayacaqlar."
+    },
+    {
+     "id": "q46_66",
+     "kind": "ending",
+     "promptAr": "ذَهَبَ الْوَلَدُ إِلَى الْمَسْجِدِ مَعَ ___.",
+     "options": [
+      "الْمُؤْمِنُو",
+      "الْمُؤْمِنِينَ",
+      "الْمُؤْمِنُونَ",
+      "الْمُؤْمِنِي"
+     ],
+     "answer": 1,
+     "hint": "مَعَ-dən sonra məcrur: ـِينَ. Ardınca izafə olmadığı üçün ن qalır.",
+     "focus": [
+      "مَعَ",
+      "مُؤْمِنٌ",
+      "ـِي"
+     ],
+     "tr": "Oğlan möminlərlə birlikdə məscidə getdi."
+    },
+    {
+     "id": "q46_67",
+     "kind": "ending",
+     "promptAr": "أُولَئِكَ مُسْلِمُو ___.",
+     "options": [
+      "الْقَرْيَةَ",
+      "الْقَرْيَةِ",
+      "الْقَرْيَةُ"
+     ],
+     "answer": 1,
+     "hint": "İzafədə ikinci söz məcrur olur: مُسْلِمُو الْقَرْيَةِ.",
+     "focus": [
+      "مُسْلِمٌ",
+      "قَرْيَةٌ"
+     ],
+     "tr": "Onlar kəndin müsəlmanlarıdır."
+    },
+    {
+     "id": "q46_68",
+     "kind": "listen",
+     "promptAr": "لَمْ يَذْهَبِ الْمُؤْمِنُونَ إِلَى السُّوقِ.",
+     "options": [
+      "Möminlər bazara getdilər.",
+      "Möminlər bazara getməyəcəklər.",
+      "Möminlər bazara getmədilər."
+     ],
+     "answer": 2,
+     "hint": "لَمْ يَذْهَبِ — keçmiş inkarı; الْمُؤْمِنُونَ fail.",
+     "focus": [
+      "لَمْ",
+      "مُؤْمِنٌ"
+     ]
+    },
+    {
+     "id": "q46_69",
+     "kind": "listen",
+     "promptAr": "هَؤُلَاءِ الْمُسْلِمُونَ لَنْ يَرْجِعُوا إِلَى الْمَدِينَةِ.",
+     "options": [
+      "Bu müsəlmanlar şəhərə qayıtmadılar.",
+      "Bu müsəlmanlar şəhərə qayıtmayacaqlar.",
+      "Bu müsəlmanları şəhərdə gördüm."
+     ],
+     "answer": 1,
+     "hint": "لَنْ يَرْجِعُوا — gələcək inkar.",
+     "focus": [
+      "لَنْ",
+      "مُسْلِمٌ"
+     ]
+    },
+    {
+     "id": "q46_70",
+     "kind": "listen",
+     "promptAr": "رَأَيْتُ مُعَلِّمِي الْمَدْرَسَةِ وَالْمُسْلِمِينَ فِي السُّوقِ.",
+     "options": [
+      "Məktəbin müəllimlərini və müsəlmanları bazarda gördüm.",
+      "Məktəbin müəllimləri və müsəlmanlar bazardadırlar.",
+      "Məktəbin müəllimləri və müsəlmanlar bazara getdilər."
+     ],
+     "answer": 0,
+     "hint": "رَأَيْتُ — gördüm; hər iki söz mənsubdur (مُعَلِّمِي، الْمُسْلِمِينَ).",
+     "focus": [
+      "ـِي",
+      "مُسْلِمٌ"
+     ]
+    },
+    {
+     "id": "q46_71",
+     "kind": "order",
+     "promptAz": "Həqiqətən, müsəlmanlar bazara getmədilər.",
+     "options": [
+      "الْمُسْلِمِينَ",
+      "يَذْهَبُونَ",
+      "السُّوقِ",
+      "إِنَّ",
+      "الْمُسْلِمُونَ",
+      "لَمْ",
+      "يَذْهَبُوا",
+      "إِلَى"
+     ],
+     "orderAnswer": "إِنَّ الْمُسْلِمِينَ لَمْ يَذْهَبُوا إِلَى السُّوقِ",
+     "hint": "إِنَّ-dən sonra ـِينَ; لَمْ-dən sonra cəm felində ن düşür.",
+     "focus": [
+      "إِنَّ",
+      "لَمْ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q46_72",
+     "kind": "order",
+     "promptAz": "Qardaşım müsəlmanlarla getmədi.",
+     "options": [
+      "مَعَ",
+      "الْمُسْلِمِينَ",
+      "أَخِي",
+      "يَذْهَبْ",
+      "لَمْ",
+      "الْمُسْلِمُونَ",
+      "يَذْهَبُ"
+     ],
+     "orderAnswer": "لَمْ يَذْهَبْ أَخِي مَعَ الْمُسْلِمِينَ",
+     "hint": "مَعَ-dən sonra məcrur ـِينَ; لَمْ-dən sonra cəzm.",
+     "focus": [
+      "لَمْ",
+      "مَعَ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q46_73",
+     "kind": "order",
+     "promptAz": "Bunlar məktəbin müəllimləridir.",
+     "options": [
+      "مُعَلِّمُو",
+      "هَؤُلَاءِ",
+      "مُعَلِّمُونَ",
+      "الْمَدْرَسَةِ"
+     ],
+     "orderAnswer": "هَؤُلَاءِ مُعَلِّمُو الْمَدْرَسَةِ",
+     "hint": "İzafədə ن düşür: مُعَلِّمُو الْمَدْرَسَةِ.",
+     "focus": [
+      "هَؤُلَاءِ",
+      "ـُونَ"
+     ]
+    },
+    {
+     "id": "q46_74",
+     "kind": "match",
+     "pairs": {
+      "سَاجِدٌ": "səcdə edən",
+      "مُشْرِكٌ": "Allaha ortaq qoşan",
+      "مُفْلِحٌ": "nicat tapan, uğur qazanan",
+      "خَاسِرٌ": "ziyana uğrayan"
+     }
+    },
+    {
+     "id": "q46_75",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "promptAz": "Həqiqətən, möminlər şükür edənlərdir.",
+     "options": [
+      "إِنَّ الْمُؤْمِنِينَ شَاكِرُونَ",
+      "إِنَّ الْمُؤْمِنِينَ شَاكِرِينَ",
+      "إِنَّ الْمُؤْمِنُونَ شَاكِرُونَ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ-nin ismi mənsub (ـِينَ), xəbəri mərfu (ـُونَ) olur.",
+     "focus": [
+      "إِنَّ",
+      "مُؤْمِنٌ",
+      "شَاكِرٌ"
+     ]
+    }
+   ]
+  }
+ },
+ "tr": {
+  "q44_01": "Qardaşım getmədi.",
+  "q44_02": "Oğlan girmədi.",
+  "q44_06": "Atam hələ çıxmayıb.",
+  "q44_07": "Kişi bilmədi.",
+  "q44_09": "Qız otağa girmədi.",
+  "q44_11": "Onlar getmədilər.",
+  "q44_14": "Onlar bazara getmədilər.",
+  "q44_16": "Oğlan qapını açmadı.",
+  "q44_17": "Oğlan çıxmadı.",
+  "q44_21": "Atan getdimi? Hələ yox.",
+  "q44_22": "Sən (qadın) getmədin.",
+  "q44_25": "Doğmadı.",
+  "q44_26": "Onlar evə girmədilər.",
+  "q44_30": "Kişi girmədi.",
+  "q44_31": "Müsəlmanlar bazara getmədilər.",
+  "q44_32": "Həqiqətən, oğlan çıxmadı.",
+  "q44_36": "Ev böyük deyil.",
+  "q44_38": "Siz girmədiniz.",
+  "q44_40": "Oğlan girdimi? Hələ yox.",
+  "q44_41": "Onlar evə hələ girməyiblər.",
+  "q44_45": "Getmədi (keçmişdə inkar).",
+  "q45_01": "Kişi evə qayıdır.",
+  "q45_02": "Kişi evə qayıtmayacaq.",
+  "q45_03": "Kişi qayıtmayacaq.",
+  "q45_07": "Mən evə qayıtmaq istəyirəm.",
+  "q45_08": "O, səcdə etmədi.",
+  "q45_11": "Onlar evə qayıtmayacaqlar.",
+  "q45_12": "Biz getməyəcəyik.",
+  "q45_14": "Kişilər məscidə gedirlər.",
+  "q45_16": "Atam bazara getməyəcək.",
+  "q45_17": "Qardaşım baxmadı.",
+  "q45_21": "Sən (qadın) şəhərə qayıtmayacaqsan.",
+  "q45_22": "Onlar səcdə etməyəcəklər.",
+  "q45_25": "Sən (qadın) məscidə gedirsən.",
+  "q45_26": "Biz şükür etmədik.",
+  "q45_28": "Oğlan evə qayıtmaq istəyir.",
+  "q45_31": "Kişilər bazara getməyəcəklər.",
+  "q45_32": "Xalq qayıtmaq istəyir.",
+  "q45_36": "Müsəlmanlar dağa baxmadılar.",
+  "q45_38": "Sən səbr etməyəcəksən.",
+  "q45_40": "Sən (qadın) şəhərə getmək istəyirsən.",
+  "q45_43": "Qız səcdə etmək istəyir.",
+  "q45_45": "Müsəlmanlar məscidə getdilər və qayıtmadılar.",
+  "q46_01": "Müsəlmanlar məsciddədir.",
+  "q46_02": "Bunlar müsəlmanlardır.",
+  "q46_06": "Mən müsəlmanlarla məscidə getdim.",
+  "q46_07": "Möminləri gördüm.",
+  "q46_10": "Həqiqətən, möminlər məsciddədir.",
+  "q46_11": "Onlar səbirlidirlər.",
+  "q46_14": "Kafirlər nicat tapanlar deyillər.",
+  "q46_16": "Möminlər gəldi.",
+  "q46_17": "Səbirli insanlar gördüm.",
+  "q46_21": "Müəllimlərin yanında kitab var.",
+  "q46_22": "Həqiqətən, yaxşılıq edənlər salehdirlər.",
+  "q46_25": "Məktəbin müəllimləri gəldi.",
+  "q46_26": "Müsəlmanlar getdi.",
+  "q46_30": "Möminlər kafir deyillər.",
+  "q46_31": "Həqiqətən, yaxşılıq edənlər cənnətdədirlər.",
+  "q46_32": "Allaha ortaq qoşanlar nicat tapanlar deyillər.",
+  "q46_36": "Məktəbin müəllimləri gəldi.",
+  "q46_38": "Onlar ziyana uğrayanların özləridir.",
+  "q46_40": "Bu, məktəbin müəllimlərinin kitabıdır.",
+  "q46_43": "Şəhərin müsəlmanları bazara getdi.",
+  "q46_44": "Şəhərin müsəlmanlarını gördüm.",
+  "q46_45": "Onlar yalançı deyillər."
+ }
+}

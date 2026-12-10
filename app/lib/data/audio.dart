@@ -1,3 +1,4 @@
+import 'dart:async' show unawaited;
 import 'dart:io' show Directory, Platform;
 import 'dart:math' show Random, min;
 
@@ -105,19 +106,27 @@ class AppAudio {
     return p;
   }
 
-  Future<AudioPlayer?> _loadSfx(String asset) =>
-      _sfx.putIfAbsent(asset, () async {
-        try {
-          final p = AudioPlayer();
-          await p.setAsset(asset);
-          _readySfx[asset] = p;
-          return p;
-        } catch (e) {
-          debugPrint('sfx: $asset — $e');
-          _sfx.remove(asset);
-          return null;
-        }
-      });
+  Future<AudioPlayer?> _loadSfx(String asset) => _sfx.putIfAbsent(
+    asset,
+    () async {
+      try {
+        final p = AudioPlayer();
+        await p.setAsset(asset);
+        // Bitən kimi başa qaytar ki, növbəti çalınma tək play() olsun:
+        // çalma anında pause+seek gecikmə verirdi, bitmiş oxuyucuda seek
+        // (Android) faylı yenidən hazırlayır — səs gec və ya yarımçıq gəlirdi.
+        p.processingStateStream.listen((s) {
+          if (s == ProcessingState.completed) unawaited(_rewind(p));
+        });
+        _readySfx[asset] = p;
+        return p;
+      } catch (e) {
+        debugPrint('sfx: $asset — $e');
+        _sfx.remove(asset);
+        return null;
+      }
+    },
+  );
 
   static bool get _isFlutterTest =>
       !kIsWeb && Platform.environment.containsKey('FLUTTER_TEST');
@@ -179,22 +188,32 @@ class AppAudio {
     await _playSfx(completeAsset);
   }
 
+  /// Effekti dayandırıb əvvələ qaytarır (növbəti çalınmaya hazır).
+  static Future<void> _rewind(AudioPlayer p) async {
+    try {
+      await p.pause();
+      await p.seek(Duration.zero);
+    } catch (e) {
+      debugPrint('sfx rewind: $e');
+    }
+  }
+
+  /// Gecikməsiz çalma: hazır oxuyucuda yalnız play() çağırılır, o biri səslər
+  /// gözlənilmədən dayandırılır (əvvəllər hər biri ardıcıl gözlənilirdi).
   Future<void> _playSfx(String asset) async {
     try {
       if (playing.value != null) {
-        await _player?.stop();
         playing.value = null;
+        _player?.stop().ignore();
       }
-      // Əvvəlki effekt hələ çalırsa kəs ki, səslər üst-üstə düşməsin.
       final prev = _lastSfx == null ? null : _readySfx[_lastSfx];
-      if (_lastSfx != asset && prev != null && prev.playing) {
-        await prev.pause();
-      }
       _lastSfx = asset;
-      final p = await _loadSfx(asset);
+      final p = _readySfx[asset] ?? await _loadSfx(asset);
       if (p == null) return;
-      await p.pause();
-      await p.seek(Duration.zero);
+      // Əvvəlki effekt hələ çalırsa kəs ki, səslər üst-üstə düşməsin.
+      if (prev != null && prev != p && prev.playing) unawaited(_rewind(prev));
+      // Eyni səs hələ çalır və ya başa qayıtmayıb (məs. ardıcıl kombo).
+      if (p.playing || p.position > Duration.zero) await _rewind(p);
       await p.play();
     } catch (e) {
       debugPrint('sfx: $asset — $e');

@@ -1,7 +1,7 @@
 // YARADILAN FAYL — content/tools/build_books_3_4.py (mənbə: content/books_3_4.json).
 import '../exercises.dart';
 
-// Kitab 4 · Bölmə 2 — 2-ci (məşq) və 3-cü (çətin) səviyyə.
+// Kitab 4 · Bölmə 2 — 2–5-ci səviyyə (məşq, çətin, möhkəmləndirmə, ustalıq).
 
 // Kitab 4 · Dərs 4 (n 75)
 

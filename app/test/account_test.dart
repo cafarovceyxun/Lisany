@@ -312,6 +312,65 @@ void main() {
       ]);
     });
 
+    test('düzəldilən səhv o biri tərəfdən geri gəlmir', () {
+      const made = '2026-12-08T10:00:00.000Z';
+      const fixed = '2026-12-08T11:00:00.000Z';
+      const again = '2026-12-08T12:00:00.000Z';
+      final server = prog(
+        scores: {'1': 1},
+        mistakes: [
+          {
+            'l': 1,
+            'e': 'q1_01',
+            'w': ['a'],
+            't': made,
+          },
+          // köhnə versiyanın vaxtsız qeydi
+          {'l': 1, 'e': 'q1_02', 'w': <String>[]},
+        ],
+      );
+      final phone = {
+        ...prog(scores: {'1': 1}),
+        'mistakesCleared': {'1|q1_01': fixed, '1|q1_02': fixed},
+      };
+      for (final m in [
+        mergeProgress(phone, server),
+        mergeProgress(server, phone),
+      ]) {
+        expect(m['mistakes'], isEmpty);
+        expect(m['mistakesCleared'], {'1|q1_01': fixed, '1|q1_02': fixed});
+      }
+      // Düzəldiləndən sonra yenidən səhv edilib — qalır, silinmə qeydi düşür.
+      final later = prog(
+        scores: {'1': 1},
+        mistakes: [
+          {
+            'l': 1,
+            'e': 'q1_01',
+            'w': ['b'],
+            't': again,
+          },
+        ],
+      );
+      final m = mergeProgress(mergeProgress(phone, server), later);
+      expect(m['mistakes'], [
+        {
+          'l': 1,
+          'e': 'q1_01',
+          'w': ['b'],
+          't': again,
+        },
+      ]);
+      expect(m['mistakesCleared'], {'1|q1_02': fixed});
+    });
+
+    test('yalnız silinmə qeydi olan tərəf boş sayılmır', () {
+      final phone = {
+        'mistakesCleared': {'1|q1_01': '2026-12-08T11:00Z'},
+      };
+      expect(isEmptyProgress(phone), isFalse);
+    });
+
     test('sonra sıfırlanan tərəf bütövlükdə qalib gəlir', () {
       final old = prog(scores: {'1': 90, '2': 80}, xp: 300);
       final reset = prog(
@@ -365,6 +424,29 @@ void main() {
       s.dispose();
       t.dispose();
     });
+
+    test(
+      'düzəldilən səhv sinxronda geri gəlmir (cihaz → server → cihaz)',
+      () async {
+        var now = DateTime(2026, 12, 8, 10);
+        final s = AppState(clock: () => now);
+        await s.load();
+        s.addMistake(1, 'q1_01', ['بَيْتٌ']);
+        final server = s.exportProgress(); // səhv serverə getdi
+        now = now.add(const Duration(minutes: 5));
+        s.fixMistake(1, 'q1_01');
+        final merged = mergeProgress(s.exportProgress(), server);
+        s.importProgress(merged);
+        expect(s.mistakes, isEmpty);
+        // Yenidən yüklənəndə də silinmə qeydi qalır.
+        final t = AppState(clock: () => now);
+        await t.load();
+        expect(t.clearedMistakes, contains('1|q1_01'));
+        expect(mergeProgress(t.exportProgress(), server)['mistakes'], isEmpty);
+        s.dispose();
+        t.dispose();
+      },
+    );
 
     test('sıfırlama vaxtı yazılır və sinxronda qalib gəlir', () async {
       final s = AppState(clock: () => DateTime(2026, 12, 8, 10));

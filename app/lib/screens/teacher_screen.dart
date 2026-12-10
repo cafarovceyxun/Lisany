@@ -8,6 +8,7 @@ import '../data/account/account_service.dart';
 import '../data/account/classroom.dart';
 import '../data/activity.dart';
 import '../data/app_state.dart' show Mistake, appState;
+import '../data/course.dart' show Lesson;
 import '../data/demo_data.dart';
 import '../data/exercises.dart';
 import '../data/review_bank.dart';
@@ -1022,16 +1023,19 @@ class _LessonGrid extends StatelessWidget {
               final lv =
                   d.lessonLevels[l.n] ??
                   (d.lessonScores.containsKey(l.n) ? 1 : 0);
-              final c = switch (lv) {
-                0 => C.surface2,
-                1 => C.accent.withValues(alpha: 0.35),
-                2 => C.accent.withValues(alpha: 0.65),
-                _ => C.gold,
-              };
+              // Keçilməyib → boz; 1–4 səviyyə → getdikcə tündləşən yaşıl;
+              // bütün səviyyələr (tac) → qızılı.
+              final c = lv == 0
+                  ? C.surface2
+                  : lv >= Lesson.levelCount
+                  ? C.gold
+                  : C.accent.withValues(
+                      alpha: 0.25 + 0.6 * (lv - 1) / (Lesson.levelCount - 2),
+                    );
               return Tooltip(
                 message:
                     '${lessonLabel(l.n)}: '
-                    '${lv == 0 ? 'keçilməyib' : '$lv/3 səviyyə'}'
+                    '${lv == 0 ? 'keçilməyib' : '$lv/${Lesson.levelCount} səviyyə'}'
                     '${d.lessonScores[l.n] == null ? '' : ' · ${d.lessonScores[l.n]}%'}',
                 child: Container(
                   width: 34,

@@ -128,7 +128,7 @@ class PublicSummary {
 class PublicProfile {
   final PublicSummary summary;
 
-  /// Dərs nömrəsi → keçilmiş səviyyə (1..3).
+  /// Dərs nömrəsi → keçilmiş səviyyə (1..5).
   final Map<int, int> lessonLevels;
   final bool isMe, isFriend, requestSent, requestReceived;
   const PublicProfile(

@@ -4,6 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Lisany — Məxfilik siyasəti</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/media/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/media/icon-192.png" />
   <!-- Serverdə: https://lisany.cafarovceyxun.com/privacy (Caddyfile: try_files {path}.html).
        Mətn real davranışla eyni olmalıdır — yeni məlumat toplayan funksiya əlavə edəndə burada da yaz. -->
   <style>
@@ -21,10 +23,14 @@
     a { color: var(--accent); }
     hr { border: 0; border-top: 1px solid var(--border); margin: 48px 0 24px; }
     nav { font-size: 14px; margin-bottom: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 17px;
+      text-decoration: none; margin-bottom: 22px; }
+    .brand img { width: 36px; height: 36px; }
   </style>
 </head>
 <body>
 <main>
+  <a class="brand" href="/"><img src="/media/lisany_mark.png" alt="" />Lisany</a>
   <nav><a href="#az">Azərbaycanca</a> · <a href="#en">English</a></nav>
 
   <section id="az">

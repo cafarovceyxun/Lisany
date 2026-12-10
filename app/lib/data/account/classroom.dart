@@ -47,7 +47,12 @@ Map<String, Object?> teacherView(Map<String, Object?> progress) => {
   'lessonLevels': _m(progress['lessonLevels']),
   'lessonScores': _m(progress['lessonScores']),
   'reviewDone': _m(progress['reviewDone']),
-  'mistakes': progress['mistakes'] is List ? progress['mistakes'] : const [],
+  // Səhvin vaxtı (`t`) müəllimə getmir — razılıq ekranında yoxdur.
+  'mistakes': [
+    if (progress['mistakes'] is List)
+      for (final m in progress['mistakes'] as List)
+        if (m is Map) {'l': m['l'], 'e': m['e'], 'w': m['w']},
+  ],
   'days': {
     for (final e in sumByDay(parseActivity(progress['activity'])).entries)
       e.key: e.value.toJson(),

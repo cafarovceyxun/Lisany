@@ -1,0 +1,1637 @@
+[
+ {
+  "n": 1,
+  "label": "Dərs 1",
+  "ar": "هَذَا",
+  "az": "Bu — yaxın üçün işarə əvəzliyi",
+  "objectives": [
+   "هَذَا ilə sadə ismi cümlə qurmaq",
+   "مَا və مَنْ sualları arasındakı fərq",
+   "أَ sual ədatı və نَعَمْ / لَا cavabları"
+  ],
+  "structure": "هَذَا (bu) yaxında olan, kişi cinsində tək əşya və ya şəxsi göstərir. هَذَا جَبَلٌ cümləsində هَذَا mübtəda, جَبَلٌ xəbərdir. Sonluqdakı tənvin (ـٌ) sözün qeyri-müəyyən olduğunu göstərir.",
+  "keyWords": [
+   [
+    "مَا",
+    "nə?",
+    "əşya haqqında"
+   ],
+   [
+    "مَنْ",
+    "kim?",
+    "insan haqqında"
+   ],
+   [
+    "أَ",
+    "…mı?",
+    "cümləni sual edir"
+   ]
+  ],
+  "examples": [
+   [
+    "هَذَا جَبَلٌ.",
+    "Bu dağdır."
+   ],
+   [
+    "هَذَا بَحْرٌ.",
+    "Bu dənizdir."
+   ],
+   [
+    "مَا هَذَا؟",
+    "Bu nədir?"
+   ],
+   [
+    "هَذَا نَجْمٌ.",
+    "Bu ulduzdur."
+   ],
+   [
+    "مَنْ هَذَا؟",
+    "Bu kimdir?"
+   ],
+   [
+    "هَذَا رَجُلٌ.",
+    "Bu kişidir."
+   ],
+   [
+    "أَهَذَا وَلَدٌ؟",
+    "Bu oğlandır?"
+   ],
+   [
+    "نَعَمْ، هَذَا وَلَدٌ.",
+    "Bəli, bu oğlandır."
+   ],
+   [
+    "أَهَذَا كِتَابٌ؟",
+    "Bu kitabdır?"
+   ],
+   [
+    "لَا، هَذَا قَلَمٌ.",
+    "Xeyr, bu qələmdir."
+   ]
+  ],
+  "vocab": [
+   [
+    "هَذَا",
+    "bu"
+   ],
+   [
+    "جَبَلٌ",
+    "dağ"
+   ],
+   [
+    "بَحْرٌ",
+    "dəniz"
+   ],
+   [
+    "نَجْمٌ",
+    "ulduz"
+   ],
+   [
+    "رَجُلٌ",
+    "kişi"
+   ],
+   [
+    "وَلَدٌ",
+    "oğlan, uşaq"
+   ],
+   [
+    "كِتَابٌ",
+    "kitab"
+   ],
+   [
+    "قَلَمٌ",
+    "qələm"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q01",
+     "kind": "choice",
+     "promptAr": "___ هَذَا؟ هَذَا رَجُلٌ.",
+     "options": [
+      "مَنْ",
+      "مَا"
+     ],
+     "answer": 0,
+     "hint": "İnsan haqqında soruşulur — مَنْ.",
+     "focus": [
+      "مَنْ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q02",
+     "kind": "choice",
+     "promptAr": "___ هَذَا؟ هَذَا جَبَلٌ.",
+     "options": [
+      "مَنْ",
+      "مَا"
+     ],
+     "answer": 1,
+     "hint": "Əşya haqqında soruşulur — مَا.",
+     "focus": [
+      "مَا",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q03",
+     "kind": "listen",
+     "promptAr": "أَهَذَا كِتَابٌ؟",
+     "options": [
+      "Bu kitabdır?",
+      "Bu qələmdir.",
+      "Bu kimdir?"
+     ],
+     "answer": 0,
+     "focus": [
+      "أَ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q07",
+     "kind": "choice",
+     "promptAr": "___ هَذَا؟ هَذَا وَلَدٌ.",
+     "options": [
+      "مَا",
+      "مَنْ"
+     ],
+     "answer": 1,
+     "hint": "Oğlan insandır — مَنْ.",
+     "focus": [
+      "مَنْ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q04",
+     "kind": "order",
+     "promptAz": "Bu qələmdir.",
+     "options": [
+      "قَلَمٌ",
+      "مَا",
+      "هَذَا"
+     ],
+     "orderAnswer": "هَذَا قَلَمٌ",
+     "focus": [
+      "هَذَا",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q08",
+     "kind": "choice",
+     "promptAr": "أَهَذَا قَلَمٌ؟ ___، هَذَا قَلَمٌ.",
+     "options": [
+      "نَعَمْ",
+      "لَا"
+     ],
+     "answer": 0,
+     "hint": "Cavab sualı təsdiqləyir — نَعَمْ (bəli).",
+     "focus": [
+      "نَعَمْ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q15",
+     "kind": "match",
+     "pairs": {
+      "رَجُلٌ": "kişi",
+      "وَلَدٌ": "oğlan",
+      "مَنْ": "kim?",
+      "مَا": "nə?"
+     }
+    },
+    {
+     "id": "q10",
+     "kind": "listen",
+     "promptAr": "مَنْ هَذَا؟",
+     "options": [
+      "Bu nədir?",
+      "Bu kimdir?",
+      "Bu kişidir."
+     ],
+     "answer": 1,
+     "focus": [
+      "مَنْ",
+      "هَذَا"
+     ]
+    },
+    {
+     "id": "q05",
+     "kind": "ending",
+     "promptAr": "هَذَا ___",
+     "options": [
+      "نَجْمٌ",
+      "نَجْمًا",
+      "نَجْمٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mərfu olur — sonluq ـٌ.",
+     "focus": [
+      "ـٌ",
+      "نَجْمٌ"
+     ]
+    },
+    {
+     "id": "q09",
+     "kind": "choice",
+     "promptAr": "أَهَذَا بَحْرٌ؟ ___، هَذَا جَبَلٌ.",
+     "options": [
+      "نَعَمْ",
+      "لَا"
+     ],
+     "answer": 1,
+     "hint": "Dəniz soruşulur, amma bu dağdır — لَا (xeyr).",
+     "focus": [
+      "لَا",
+      "بَحْرٌ",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q12",
+     "kind": "order",
+     "promptAz": "Bu nədir?",
+     "options": [
+      "هَذَا؟",
+      "مَنْ",
+      "مَا"
+     ],
+     "orderAnswer": "مَا هَذَا؟",
+     "focus": [
+      "مَا",
+      "هَذَا"
+     ]
+    },
+    {
+     "id": "q11",
+     "kind": "listen",
+     "promptAr": "لَا، هَذَا نَجْمٌ.",
+     "options": [
+      "Bəli, bu ulduzdur.",
+      "Bu ulduzdur?",
+      "Xeyr, bu ulduzdur."
+     ],
+     "answer": 2,
+     "focus": [
+      "لَا",
+      "نَجْمٌ"
+     ]
+    },
+    {
+     "id": "q14",
+     "kind": "ending",
+     "promptAr": "أَهَذَا ___؟",
+     "options": [
+      "كِتَابًا",
+      "كِتَابٌ",
+      "كِتَابٍ"
+     ],
+     "answer": 1,
+     "hint": "هَذَا-dan sonra gələn isim mərfu olur — sonluq ـٌ.",
+     "focus": [
+      "ـٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q13",
+     "kind": "order",
+     "promptAz": "Bu oğlandır?",
+     "options": [
+      "وَلَدٌ؟",
+      "هَذَا",
+      "أَهَذَا"
+     ],
+     "orderAnswer": "أَهَذَا وَلَدٌ؟",
+     "focus": [
+      "أَ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q06",
+     "kind": "match",
+     "pairs": {
+      "جَبَلٌ": "dağ",
+      "بَحْرٌ": "dəniz",
+      "نَجْمٌ": "ulduz",
+      "قَلَمٌ": "qələm"
+     }
+    }
+   ],
+   "2": [
+    {
+     "id": "q1_16",
+     "kind": "choice",
+     "promptAr": "___ هَذَا؟ هَذَا قَلَمٌ.",
+     "options": [
+      "مَنْ",
+      "مَا"
+     ],
+     "answer": 1,
+     "hint": "Qələm əşyadır — مَا.",
+     "focus": [
+      "مَا",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q1_17",
+     "kind": "choice",
+     "promptAr": "مَنْ هَذَا؟ هَذَا ___.",
+     "options": [
+      "رَجُلٌ",
+      "جَبَلٌ"
+     ],
+     "answer": 0,
+     "hint": "مَنْ ilə insan soruşulur — cavab da insandır: رَجُلٌ.",
+     "focus": [
+      "مَنْ",
+      "رَجُلٌ",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q1_18",
+     "kind": "choice",
+     "promptAr": "أَهَذَا كِتَابٌ؟ ___، هَذَا قَلَمٌ.",
+     "options": [
+      "نَعَمْ",
+      "لَا"
+     ],
+     "answer": 1,
+     "hint": "Kitab soruşulur, amma bu qələmdir — لَا.",
+     "focus": [
+      "لَا",
+      "كِتَابٌ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q1_19",
+     "kind": "choice",
+     "promptAr": "أَهَذَا بَحْرٌ؟ ___، هَذَا بَحْرٌ.",
+     "options": [
+      "لَا",
+      "نَعَمْ"
+     ],
+     "answer": 1,
+     "hint": "Cavab sualı təsdiqləyir — نَعَمْ.",
+     "focus": [
+      "نَعَمْ",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q1_20",
+     "kind": "ending",
+     "promptAr": "هَذَا ___",
+     "options": [
+      "بَحْرٍ",
+      "بَحْرٌ",
+      "بَحْرًا"
+     ],
+     "answer": 1,
+     "hint": "هَذَا-dan sonra xəbər mərfu olur — ـٌ.",
+     "focus": [
+      "ـٌ",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q1_21",
+     "kind": "ending",
+     "promptAr": "أَهَذَا ___؟",
+     "options": [
+      "وَلَدًا",
+      "وَلَدٍ",
+      "وَلَدٌ"
+     ],
+     "answer": 2,
+     "hint": "Sualda da xəbər mərfudur — ـٌ.",
+     "focus": [
+      "ـٌ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q1_22",
+     "kind": "ending",
+     "promptAr": "مَنْ هَذَا؟ هَذَا ___",
+     "options": [
+      "رَجُلًا",
+      "رَجُلٌ",
+      "رَجُلٍ"
+     ],
+     "answer": 1,
+     "focus": [
+      "ـٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q1_23",
+     "kind": "order",
+     "promptAz": "Bu dənizdir.",
+     "options": [
+      "بَحْرٌ",
+      "مَا",
+      "هَذَا"
+     ],
+     "orderAnswer": "هَذَا بَحْرٌ",
+     "focus": [
+      "هَذَا",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q1_24",
+     "kind": "order",
+     "promptAz": "Bu kimdir?",
+     "options": [
+      "هَذَا؟",
+      "مَا",
+      "مَنْ"
+     ],
+     "orderAnswer": "مَنْ هَذَا؟",
+     "hint": "İnsan haqqında soruşulur — مَنْ.",
+     "focus": [
+      "مَنْ",
+      "هَذَا"
+     ]
+    },
+    {
+     "id": "q1_25",
+     "kind": "order",
+     "promptAz": "Bu qələmdir?",
+     "options": [
+      "قَلَمٌ؟",
+      "أَهَذَا",
+      "هَذَا"
+     ],
+     "orderAnswer": "أَهَذَا قَلَمٌ؟",
+     "hint": "Sual ədatı أَ هَذَا-ya bitişir.",
+     "focus": [
+      "أَ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q1_26",
+     "kind": "listen",
+     "promptAr": "هَذَا نَجْمٌ.",
+     "options": [
+      "Bu ulduzdur.",
+      "Bu ulduzdur?",
+      "Bu nədir?"
+     ],
+     "answer": 0,
+     "focus": [
+      "هَذَا",
+      "نَجْمٌ"
+     ]
+    },
+    {
+     "id": "q1_27",
+     "kind": "listen",
+     "promptAr": "أَهَذَا جَبَلٌ؟",
+     "options": [
+      "Bu dağdır.",
+      "Bu dağdır?",
+      "Bu nədir?"
+     ],
+     "answer": 1,
+     "focus": [
+      "أَ",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q1_28",
+     "kind": "listen",
+     "promptAr": "نَعَمْ، هَذَا كِتَابٌ.",
+     "options": [
+      "Xeyr, bu kitabdır.",
+      "Bəli, bu kitabdır.",
+      "Bəli, bu qələmdir."
+     ],
+     "answer": 1,
+     "focus": [
+      "نَعَمْ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q1_29",
+     "kind": "match",
+     "pairs": {
+      "كِتَابٌ": "kitab",
+      "نَعَمْ": "bəli",
+      "لَا": "xeyr",
+      "هَذَا": "bu"
+     }
+    },
+    {
+     "id": "q1_30",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "promptAz": "ulduz",
+     "options": [
+      "نَجْمٌ",
+      "جَبَلٌ",
+      "قَلَمٌ"
+     ],
+     "answer": 0,
+     "focus": [
+      "نَجْمٌ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q1_31",
+     "kind": "choice",
+     "promptAr": "مَنْ هَذَا؟ هَذَا ___.",
+     "options": [
+      "كِتَابٌ",
+      "وَلَدٌ",
+      "بَحْرٌ"
+     ],
+     "answer": 1,
+     "hint": "مَنْ — insan soruşur; cavab insan olmalıdır.",
+     "focus": [
+      "مَنْ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q1_32",
+     "kind": "choice",
+     "promptAr": "مَا هَذَا؟ هَذَا ___.",
+     "options": [
+      "رَجُلٌ",
+      "نَجْمٌ"
+     ],
+     "answer": 1,
+     "hint": "مَا — əşya soruşur: ulduz əşyadır.",
+     "focus": [
+      "مَا",
+      "نَجْمٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q1_33",
+     "kind": "choice",
+     "promptAr": "أَهَذَا جَبَلٌ؟ ___، هَذَا بَحْرٌ.",
+     "options": [
+      "نَعَمْ",
+      "لَا"
+     ],
+     "answer": 1,
+     "focus": [
+      "لَا",
+      "جَبَلٌ",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q1_34",
+     "kind": "choice",
+     "promptAr": "أَهَذَا وَلَدٌ؟ ___، هَذَا وَلَدٌ.",
+     "options": [
+      "لَا",
+      "نَعَمْ"
+     ],
+     "answer": 1,
+     "focus": [
+      "نَعَمْ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q1_35",
+     "kind": "ending",
+     "promptAr": "مَا هَذَا؟ هَذَا ___",
+     "options": [
+      "جَبَلًا",
+      "جَبَلٍ",
+      "جَبَلٌ"
+     ],
+     "answer": 2,
+     "hint": "Xəbər mərfu — ـٌ.",
+     "focus": [
+      "ـٌ",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q1_36",
+     "kind": "ending",
+     "promptAr": "أَهَذَا ___؟",
+     "options": [
+      "قَلَمٍ",
+      "قَلَمًا",
+      "قَلَمٌ",
+      "قَلَمَ"
+     ],
+     "answer": 2,
+     "focus": [
+      "ـٌ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q1_37",
+     "kind": "ending",
+     "promptAr": "نَعَمْ، هَذَا ___.",
+     "options": [
+      "نَجْمًا",
+      "نَجْمٍ",
+      "نَجْمٌ"
+     ],
+     "answer": 2,
+     "focus": [
+      "ـٌ",
+      "نَجْمٌ"
+     ]
+    },
+    {
+     "id": "q1_38",
+     "kind": "order",
+     "promptAz": "Bu kitabdır? Xeyr, bu qələmdir.",
+     "options": [
+      "قَلَمٌ.",
+      "هَذَا",
+      "لَا،",
+      "كِتَابٌ؟",
+      "أَهَذَا",
+      "نَعَمْ،"
+     ],
+     "orderAnswer": "أَهَذَا كِتَابٌ؟ لَا، هَذَا قَلَمٌ.",
+     "focus": [
+      "أَ",
+      "لَا",
+      "كِتَابٌ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q1_39",
+     "kind": "order",
+     "promptAz": "Bu nədir? Bu dağdır.",
+     "options": [
+      "جَبَلٌ.",
+      "هَذَا",
+      "هَذَا؟",
+      "مَا",
+      "مَنْ"
+     ],
+     "orderAnswer": "مَا هَذَا؟ هَذَا جَبَلٌ.",
+     "hint": "Dağ əşyadır — مَنْ yox, مَا.",
+     "focus": [
+      "مَا",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q1_40",
+     "kind": "order",
+     "promptAz": "Bu kimdir? Bu kişidir.",
+     "options": [
+      "رَجُلٌ.",
+      "هَذَا",
+      "هَذَا؟",
+      "مَنْ",
+      "وَلَدٌ."
+     ],
+     "orderAnswer": "مَنْ هَذَا؟ هَذَا رَجُلٌ.",
+     "focus": [
+      "مَنْ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q1_41",
+     "kind": "listen",
+     "promptAr": "أَهَذَا قَلَمٌ؟ لَا، هَذَا كِتَابٌ.",
+     "options": [
+      "Bu qələmdir? Xeyr, bu kitabdır.",
+      "Bu qələmdir? Bəli, bu kitabdır.",
+      "Bu kitabdır? Xeyr, bu qələmdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "أَ",
+      "لَا",
+      "قَلَمٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q1_42",
+     "kind": "listen",
+     "promptAr": "مَنْ هَذَا؟ هَذَا وَلَدٌ.",
+     "options": [
+      "Bu nədir? Bu oğlandır.",
+      "Bu kimdir? Bu oğlandır.",
+      "Bu kimdir? Bu kişidir."
+     ],
+     "answer": 1,
+     "focus": [
+      "مَنْ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q1_43",
+     "kind": "listen",
+     "promptAr": "نَعَمْ، هَذَا جَبَلٌ.",
+     "options": [
+      "Bəli, bu dağdır.",
+      "Xeyr, bu dağdır.",
+      "Bəli, bu dənizdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "نَعَمْ",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q1_44",
+     "kind": "match",
+     "pairs": {
+      "نَجْمٌ": "ulduz",
+      "كِتَابٌ": "kitab",
+      "لَا": "xeyr",
+      "مَا": "nə?"
+     }
+    },
+    {
+     "id": "q1_45",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "promptAz": "Bu kimdir?",
+     "options": [
+      "مَا هَذَا؟",
+      "مَنْ هَذَا؟",
+      "أَهَذَا؟"
+     ],
+     "answer": 1,
+     "focus": [
+      "مَنْ",
+      "هَذَا"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "n": 2,
+  "label": "Dərs 2",
+  "ar": "ذَلِكَ",
+  "az": "O — uzaq üçün işarə əvəzliyi",
+  "objectives": [
+   "ذَلِكَ ilə uzaqdakını göstərmək",
+   "هَذَا (yaxın) və ذَلِكَ (uzaq) fərqi",
+   "وَ ilə iki cümləni bağlamaq"
+  ],
+  "structure": "ذَلِكَ (o) uzaqda olan, kişi cinsində tək əşya və ya şəxsi göstərir. ذَلِكَ بَيْتٌ cümləsində ذَلِكَ mübtəda, بَيْتٌ xəbərdir — quruluş هَذَا ilə eynidir, yalnız məsafə dəyişir. وَ (və) iki cümləni bağlayır: هَذَا مَسْجِدٌ وَذَلِكَ بَيْتٌ.",
+  "keyWords": [
+   [
+    "هَذَا",
+    "bu",
+    "yaxındakı"
+   ],
+   [
+    "ذَلِكَ",
+    "o",
+    "uzaqdakı"
+   ],
+   [
+    "وَ",
+    "və",
+    "bağlayıcı"
+   ]
+  ],
+  "examples": [
+   [
+    "ذَلِكَ بَيْتٌ.",
+    "O evdir."
+   ],
+   [
+    "هَذَا حَجَرٌ.",
+    "Bu daşdır."
+   ],
+   [
+    "مَا ذَلِكَ؟",
+    "O nədir?"
+   ],
+   [
+    "ذَلِكَ نَهَرٌ.",
+    "O çaydır."
+   ],
+   [
+    "أَذَلِكَ جَمَلٌ؟",
+    "O dəvədir?"
+   ],
+   [
+    "لَا، ذَلِكَ حِمَارٌ.",
+    "Xeyr, o eşşəkdir."
+   ],
+   [
+    "أَهَذَا بَابٌ؟",
+    "Bu qapıdır?"
+   ],
+   [
+    "نَعَمْ، هَذَا بَابٌ.",
+    "Bəli, bu qapıdır."
+   ],
+   [
+    "مَنْ ذَلِكَ؟",
+    "O kimdir?"
+   ],
+   [
+    "ذَلِكَ رَجُلٌ، وَهَذَا مَسْجِدٌ.",
+    "O kişidir, bu isə məsciddir."
+   ]
+  ],
+  "vocab": [
+   [
+    "ذَلِكَ",
+    "o (uzaq)"
+   ],
+   [
+    "بَيْتٌ",
+    "ev"
+   ],
+   [
+    "مَسْجِدٌ",
+    "məscid"
+   ],
+   [
+    "بَابٌ",
+    "qapı"
+   ],
+   [
+    "نَهَرٌ",
+    "çay"
+   ],
+   [
+    "حَجَرٌ",
+    "daş"
+   ],
+   [
+    "جَمَلٌ",
+    "dəvə"
+   ],
+   [
+    "حِمَارٌ",
+    "eşşək"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q2_01",
+     "kind": "choice",
+     "label": "Uzaqdakını göstər",
+     "promptAr": "___ جَمَلٌ.",
+     "options": [
+      "هَذَا",
+      "ذَلِكَ"
+     ],
+     "answer": 1,
+     "hint": "Dəvə uzaqdadır — ذَلِكَ.",
+     "focus": [
+      "ذَلِكَ",
+      "جَمَلٌ"
+     ]
+    },
+    {
+     "id": "q2_02",
+     "kind": "choice",
+     "label": "Yaxındakını göstər",
+     "promptAr": "___ حَجَرٌ.",
+     "options": [
+      "ذَلِكَ",
+      "هَذَا"
+     ],
+     "answer": 1,
+     "hint": "Daş yaxındadır — هَذَا.",
+     "focus": [
+      "هَذَا",
+      "حَجَرٌ"
+     ]
+    },
+    {
+     "id": "q2_03",
+     "kind": "listen",
+     "promptAr": "مَا ذَلِكَ؟",
+     "options": [
+      "O nədir?",
+      "Bu nədir?",
+      "O kimdir?"
+     ],
+     "answer": 0,
+     "focus": [
+      "مَا",
+      "ذَلِكَ"
+     ]
+    },
+    {
+     "id": "q2_04",
+     "kind": "order",
+     "promptAz": "O evdir.",
+     "options": [
+      "بَيْتٌ",
+      "ذَلِكَ",
+      "هَذَا"
+     ],
+     "orderAnswer": "ذَلِكَ بَيْتٌ",
+     "focus": [
+      "ذَلِكَ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q2_05",
+     "kind": "choice",
+     "promptAr": "أَذَلِكَ نَهَرٌ؟ ___، ذَلِكَ نَهَرٌ.",
+     "options": [
+      "نَعَمْ",
+      "لَا"
+     ],
+     "answer": 0,
+     "hint": "Cavab sualı təsdiqləyir — نَعَمْ.",
+     "focus": [
+      "نَعَمْ",
+      "نَهَرٌ"
+     ]
+    },
+    {
+     "id": "q2_06",
+     "kind": "match",
+     "pairs": {
+      "بَيْتٌ": "ev",
+      "مَسْجِدٌ": "məscid",
+      "بَابٌ": "qapı",
+      "نَهَرٌ": "çay"
+     }
+    },
+    {
+     "id": "q2_07",
+     "kind": "listen",
+     "promptAr": "لَا، ذَلِكَ حِمَارٌ.",
+     "options": [
+      "Bəli, o eşşəkdir.",
+      "Xeyr, o eşşəkdir.",
+      "Bu eşşəkdir?"
+     ],
+     "answer": 1,
+     "focus": [
+      "لَا",
+      "حِمَارٌ"
+     ]
+    },
+    {
+     "id": "q2_08",
+     "kind": "choice",
+     "promptAr": "___ ذَلِكَ؟ ذَلِكَ رَجُلٌ.",
+     "options": [
+      "مَا",
+      "مَنْ"
+     ],
+     "answer": 1,
+     "hint": "İnsan haqqında soruşulur — مَنْ.",
+     "focus": [
+      "مَنْ",
+      "ذَلِكَ"
+     ]
+    },
+    {
+     "id": "q2_09",
+     "kind": "ending",
+     "promptAr": "ذَلِكَ ___",
+     "options": [
+      "مَسْجِدًا",
+      "مَسْجِدٌ",
+      "مَسْجِدٍ"
+     ],
+     "answer": 1,
+     "hint": "Xəbər mərfu olur — sonluq ـٌ.",
+     "focus": [
+      "ـٌ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q2_10",
+     "kind": "order",
+     "promptAz": "Bu daşdır, o isə qapıdır.",
+     "options": [
+      "وَذَلِكَ",
+      "بَابٌ",
+      "هَذَا",
+      "حَجَرٌ"
+     ],
+     "orderAnswer": "هَذَا حَجَرٌ وَذَلِكَ بَابٌ",
+     "focus": [
+      "وَ",
+      "حَجَرٌ",
+      "بَابٌ"
+     ]
+    },
+    {
+     "id": "q2_11",
+     "kind": "listen",
+     "promptAr": "أَذَلِكَ جَمَلٌ؟",
+     "options": [
+      "Bu dəvədir.",
+      "O nədir?",
+      "O dəvədir?"
+     ],
+     "answer": 2,
+     "focus": [
+      "ذَلِكَ",
+      "جَمَلٌ"
+     ]
+    },
+    {
+     "id": "q2_12",
+     "kind": "choice",
+     "promptAr": "أَذَلِكَ بَيْتٌ؟ ___، ذَلِكَ مَسْجِدٌ.",
+     "options": [
+      "نَعَمْ",
+      "لَا"
+     ],
+     "answer": 1,
+     "hint": "Ev soruşulur, amma o məsciddir — لَا.",
+     "focus": [
+      "لَا",
+      "بَيْتٌ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q2_13",
+     "kind": "ending",
+     "promptAr": "أَذَلِكَ ___؟",
+     "options": [
+      "حَجَرٍ",
+      "حَجَرًا",
+      "حَجَرٌ"
+     ],
+     "answer": 2,
+     "hint": "ذَلِكَ-dən sonra gələn isim mərfu olur — sonluq ـٌ.",
+     "focus": [
+      "ـٌ",
+      "حَجَرٌ"
+     ]
+    },
+    {
+     "id": "q2_14",
+     "kind": "order",
+     "promptAz": "O nədir?",
+     "options": [
+      "ذَلِكَ؟",
+      "مَنْ",
+      "مَا"
+     ],
+     "orderAnswer": "مَا ذَلِكَ؟",
+     "focus": [
+      "مَا",
+      "ذَلِكَ"
+     ]
+    },
+    {
+     "id": "q2_15",
+     "kind": "match",
+     "pairs": {
+      "جَمَلٌ": "dəvə",
+      "حِمَارٌ": "eşşək",
+      "حَجَرٌ": "daş",
+      "ذَلِكَ": "o (uzaq)"
+     }
+    }
+   ],
+   "2": [
+    {
+     "id": "q2_16",
+     "kind": "choice",
+     "label": "Yaxındakını göstər",
+     "promptAr": "ذَلِكَ بَيْتٌ وَ___ مَسْجِدٌ.",
+     "options": [
+      "هَذَا",
+      "ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "Məscid yaxındadır — هَذَا.",
+     "focus": [
+      "هَذَا",
+      "وَ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q2_17",
+     "kind": "choice",
+     "label": "Uzaqdakını göstər",
+     "promptAr": "هَذَا جَبَلٌ وَ___ بَحْرٌ.",
+     "options": [
+      "هَذَا",
+      "ذَلِكَ"
+     ],
+     "answer": 1,
+     "hint": "Dəniz uzaqdadır — ذَلِكَ.",
+     "focus": [
+      "ذَلِكَ",
+      "وَ",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q2_18",
+     "kind": "choice",
+     "promptAr": "___ ذَلِكَ؟ ذَلِكَ وَلَدٌ.",
+     "options": [
+      "مَا",
+      "مَنْ"
+     ],
+     "answer": 1,
+     "hint": "Oğlan insandır — مَنْ.",
+     "focus": [
+      "مَنْ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q2_19",
+     "kind": "choice",
+     "promptAr": "أَذَلِكَ كِتَابٌ؟ ___، ذَلِكَ قَلَمٌ.",
+     "options": [
+      "نَعَمْ",
+      "لَا"
+     ],
+     "answer": 1,
+     "hint": "Kitab soruşulur, amma o qələmdir — لَا.",
+     "focus": [
+      "لَا",
+      "كِتَابٌ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q2_20",
+     "kind": "ending",
+     "promptAr": "ذَلِكَ ___",
+     "options": [
+      "نَهَرًا",
+      "نَهَرٌ",
+      "نَهَرٍ"
+     ],
+     "answer": 1,
+     "hint": "Xəbər mərfu — ـٌ.",
+     "focus": [
+      "ـٌ",
+      "نَهَرٌ"
+     ]
+    },
+    {
+     "id": "q2_21",
+     "kind": "ending",
+     "promptAr": "هَذَا بَابٌ وَذَلِكَ ___",
+     "options": [
+      "بَيْتٍ",
+      "بَيْتٌ",
+      "بَيْتًا"
+     ],
+     "answer": 1,
+     "hint": "İkinci cümlədə də xəbər mərfudur.",
+     "focus": [
+      "ـٌ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q2_22",
+     "kind": "ending",
+     "promptAr": "أَذَلِكَ ___؟",
+     "options": [
+      "جَبَلًا",
+      "جَبَلٌ",
+      "جَبَلٍ"
+     ],
+     "answer": 1,
+     "focus": [
+      "ـٌ",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q2_23",
+     "kind": "order",
+     "promptAz": "O dənizdir.",
+     "options": [
+      "بَحْرٌ",
+      "هَذَا",
+      "ذَلِكَ"
+     ],
+     "orderAnswer": "ذَلِكَ بَحْرٌ",
+     "focus": [
+      "ذَلِكَ",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q2_24",
+     "kind": "order",
+     "promptAz": "Bu kitabdır, o isə qələmdir.",
+     "options": [
+      "وَذَلِكَ",
+      "قَلَمٌ",
+      "هَذَا",
+      "كِتَابٌ"
+     ],
+     "orderAnswer": "هَذَا كِتَابٌ وَذَلِكَ قَلَمٌ",
+     "hint": "وَ sonrakı sözə bitişir: وَذَلِكَ.",
+     "focus": [
+      "وَ",
+      "كِتَابٌ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q2_25",
+     "kind": "order",
+     "promptAz": "O dəvədir?",
+     "options": [
+      "جَمَلٌ؟",
+      "أَذَلِكَ",
+      "ذَلِكَ"
+     ],
+     "orderAnswer": "أَذَلِكَ جَمَلٌ؟",
+     "focus": [
+      "أَ",
+      "جَمَلٌ"
+     ]
+    },
+    {
+     "id": "q2_26",
+     "kind": "listen",
+     "promptAr": "ذَلِكَ بَابٌ.",
+     "options": [
+      "O qapıdır.",
+      "Bu qapıdır.",
+      "O evdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "ذَلِكَ",
+      "بَابٌ"
+     ]
+    },
+    {
+     "id": "q2_27",
+     "kind": "listen",
+     "promptAr": "هَذَا رَجُلٌ وَذَلِكَ وَلَدٌ.",
+     "options": [
+      "Bu kişidir, o isə oğlandır.",
+      "O kişidir, bu isə oğlandır.",
+      "Bu oğlandır, o isə kişidir."
+     ],
+     "answer": 0,
+     "focus": [
+      "وَ",
+      "رَجُلٌ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q2_28",
+     "kind": "listen",
+     "promptAr": "أَذَلِكَ نَجْمٌ؟",
+     "options": [
+      "O ulduzdur.",
+      "O ulduzdur?",
+      "Bu ulduzdur?"
+     ],
+     "answer": 1,
+     "focus": [
+      "ذَلِكَ",
+      "نَجْمٌ"
+     ]
+    },
+    {
+     "id": "q2_29",
+     "kind": "match",
+     "pairs": {
+      "هَذَا": "bu",
+      "وَ": "və",
+      "بَحْرٌ": "dəniz",
+      "كِتَابٌ": "kitab"
+     }
+    },
+    {
+     "id": "q2_30",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "promptAz": "eşşək",
+     "options": [
+      "جَمَلٌ",
+      "حِمَارٌ",
+      "جَبَلٌ"
+     ],
+     "answer": 1,
+     "focus": [
+      "حِمَارٌ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q2_31",
+     "kind": "choice",
+     "label": "Bu daşdır, o isə dəvədir",
+     "promptAr": "هَذَا حَجَرٌ وَ___ جَمَلٌ.",
+     "options": [
+      "هَذَا",
+      "ذَلِكَ"
+     ],
+     "answer": 1,
+     "hint": "\"O isə\" — uzaqdakı: ذَلِكَ.",
+     "focus": [
+      "ذَلِكَ",
+      "وَ",
+      "حَجَرٌ",
+      "جَمَلٌ"
+     ]
+    },
+    {
+     "id": "q2_32",
+     "kind": "choice",
+     "promptAr": "أَذَلِكَ حِمَارٌ؟ ___، ذَلِكَ جَمَلٌ.",
+     "options": [
+      "نَعَمْ",
+      "لَا"
+     ],
+     "answer": 1,
+     "focus": [
+      "لَا",
+      "حِمَارٌ",
+      "جَمَلٌ"
+     ]
+    },
+    {
+     "id": "q2_33",
+     "kind": "choice",
+     "promptAr": "___ ذَلِكَ؟ ذَلِكَ نَهَرٌ.",
+     "options": [
+      "مَنْ",
+      "مَا"
+     ],
+     "answer": 1,
+     "hint": "Çay əşyadır — مَا.",
+     "focus": [
+      "مَا",
+      "نَهَرٌ"
+     ]
+    },
+    {
+     "id": "q2_34",
+     "kind": "choice",
+     "promptAr": "مَنْ ذَلِكَ؟ ذَلِكَ ___.",
+     "options": [
+      "وَلَدٌ",
+      "بَابٌ",
+      "مَسْجِدٌ"
+     ],
+     "answer": 0,
+     "hint": "مَنْ insan soruşur.",
+     "focus": [
+      "مَنْ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q2_35",
+     "kind": "ending",
+     "promptAr": "هَذَا بَيْتٌ وَذَلِكَ ___",
+     "options": [
+      "مَسْجِدًا",
+      "مَسْجِدٍ",
+      "مَسْجِدٌ",
+      "مَسْجِدَ"
+     ],
+     "answer": 2,
+     "hint": "Xəbər mərfu — ـٌ.",
+     "focus": [
+      "ـٌ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q2_36",
+     "kind": "ending",
+     "promptAr": "نَعَمْ، ذَلِكَ ___.",
+     "options": [
+      "نَهَرًا",
+      "نَهَرٍ",
+      "نَهَرٌ"
+     ],
+     "answer": 2,
+     "focus": [
+      "ـٌ",
+      "نَهَرٌ"
+     ]
+    },
+    {
+     "id": "q2_37",
+     "kind": "ending",
+     "promptAr": "مَا هَذَا؟ هَذَا ___ وَذَلِكَ جَبَلٌ.",
+     "options": [
+      "بَحْرًا",
+      "بَحْرٌ",
+      "بَحْرٍ"
+     ],
+     "answer": 1,
+     "focus": [
+      "ـٌ",
+      "بَحْرٌ",
+      "جَبَلٌ"
+     ]
+    },
+    {
+     "id": "q2_38",
+     "kind": "order",
+     "promptAz": "Bu kişidir, o isə oğlandır.",
+     "options": [
+      "هَذَا",
+      "رَجُلٌ",
+      "وَذَلِكَ",
+      "وَلَدٌ.",
+      "وَهَذَا"
+     ],
+     "orderAnswer": "هَذَا رَجُلٌ وَذَلِكَ وَلَدٌ.",
+     "hint": "Yaxın — هَذَا, uzaq — ذَلِكَ.",
+     "focus": [
+      "وَ",
+      "رَجُلٌ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q2_39",
+     "kind": "order",
+     "promptAz": "O kitabdır? Xeyr, o qələmdir.",
+     "options": [
+      "قَلَمٌ.",
+      "ذَلِكَ",
+      "لَا،",
+      "كِتَابٌ؟",
+      "أَذَلِكَ",
+      "هَذَا",
+      "نَعَمْ،"
+     ],
+     "orderAnswer": "أَذَلِكَ كِتَابٌ؟ لَا، ذَلِكَ قَلَمٌ.",
+     "focus": [
+      "أَ",
+      "لَا",
+      "كِتَابٌ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q2_40",
+     "kind": "order",
+     "promptAz": "Bu nədir? Bu daşdır, o isə dəvədir.",
+     "options": [
+      "مَا",
+      "هَذَا؟",
+      "هَذَا",
+      "حَجَرٌ",
+      "وَذَلِكَ",
+      "جَمَلٌ.",
+      "مَنْ"
+     ],
+     "orderAnswer": "مَا هَذَا؟ هَذَا حَجَرٌ وَذَلِكَ جَمَلٌ.",
+     "focus": [
+      "مَا",
+      "وَ",
+      "حَجَرٌ",
+      "جَمَلٌ"
+     ]
+    },
+    {
+     "id": "q2_41",
+     "kind": "listen",
+     "promptAr": "هَذَا بَابٌ وَذَلِكَ بَيْتٌ.",
+     "options": [
+      "Bu qapıdır, o isə evdir.",
+      "O qapıdır, bu isə evdir.",
+      "Bu evdir, o isə qapıdır."
+     ],
+     "answer": 0,
+     "focus": [
+      "وَ",
+      "بَابٌ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q2_42",
+     "kind": "listen",
+     "promptAr": "أَذَلِكَ رَجُلٌ؟ لَا، ذَلِكَ وَلَدٌ.",
+     "options": [
+      "O kişidir? Xeyr, o oğlandır.",
+      "Bu kişidir? Xeyr, bu oğlandır.",
+      "O kişidir? Bəli, o oğlandır."
+     ],
+     "answer": 0,
+     "focus": [
+      "ذَلِكَ",
+      "لَا",
+      "رَجُلٌ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q2_43",
+     "kind": "listen",
+     "promptAr": "مَنْ ذَلِكَ؟ ذَلِكَ رَجُلٌ.",
+     "options": [
+      "Bu kimdir? Bu kişidir.",
+      "O kimdir? O kişidir.",
+      "O nədir? O kişidir."
+     ],
+     "answer": 1,
+     "focus": [
+      "مَنْ",
+      "ذَلِكَ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q2_44",
+     "kind": "match",
+     "pairs": {
+      "هَذَا": "bu",
+      "وَ": "və",
+      "مَنْ": "kim?",
+      "مَسْجِدٌ": "məscid"
+     }
+    },
+    {
+     "id": "q2_45",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "promptAz": "O nədir?",
+     "options": [
+      "مَا ذَلِكَ؟",
+      "مَا هَذَا؟",
+      "مَنْ ذَلِكَ؟"
+     ],
+     "answer": 0,
+     "focus": [
+      "مَا",
+      "ذَلِكَ"
+     ]
+    }
+   ]
+  }
+ }
+]

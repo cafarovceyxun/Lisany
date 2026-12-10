@@ -37,7 +37,7 @@ class ExerciseScreen extends StatefulWidget {
   final List<Ex>? review;
   final String? reviewPart, reviewTitle;
 
-  /// Dərsin səviyyəsi (1..3): 1 — tanışlıq, 2 — məşq, 3 — çətin.
+  /// Dərsin səviyyəsi (1..5): tanışlıq, məşq, çətin, möhkəmləndirmə, ustalıq.
   final int level;
   const ExerciseScreen({
     super.key,
@@ -62,6 +62,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
   bool _checked = false;
   bool _isRight = false;
   int _matchMistakes = 0;
+  Set<String> _matchConfused = const {}; // cütləşdirmədə qarışdırılan sözlər
   int _combo = 0;
 
   static const _praise = [
@@ -121,10 +122,11 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
           if (ids.add(w.id)) w,
       ]..shuffle(_rng);
     } else {
-      // Hər dəfə başqa sıra və variantların başqa yeri. 2–3-cü səviyyəyə
-      // dərsin sözlərindən yazma sualları qoşulur (2 və 3 ədəd).
-      final typing = switch ((widget.level, lessonByN(_lesson))) {
-        (>= 2, final l?) => typeQuizFor(l, widget.level, _rng),
+      // Hər dəfə başqa sıra və variantların başqa yeri. 2–5-ci səviyyəyə
+      // dərsin sözlərindən yazma sualları qoşulur — hər söz bu səviyyələr
+      // boyu 3 dəfə ([typingFor]).
+      final typing = switch (lessonByN(_lesson)) {
+        final l? => typingFor(l, widget.level),
         _ => const <Ex>[],
       };
       _queue = [
@@ -226,6 +228,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       _checked = true;
       _isRight = mistakes == 0;
       _matchMistakes = mistakes;
+      _matchConfused = Set.of(wrongWords);
       if (_isRight) {
         _onRight(ex);
       } else {
@@ -322,6 +325,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       _picked = [];
       _typed = '';
       _checked = false;
+      _matchConfused = const {};
       _matchKey = UniqueKey();
     });
   }
@@ -455,10 +459,8 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
             QuizFooter(
               checked: _checked,
               right: _isRight,
-              hint:
-                  !_isRight && ex.kind != ExKind.match && (_practice || _review)
-                  ? '${ex.hint != null ? '${ex.hint}\n' : ''}${_review ? '"Səhvlər testi"nə əlavə olundu.' : 'Bu sual sonda yenidən gələcək.'}'
-                  : ex.hint,
+              hint: _feedbackNote(ex),
+              translation: translationOf(ex),
               correctText: _correctText(ex),
               ready: _ready,
               hideCheck: ex.kind == ExKind.match,
@@ -503,6 +505,18 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       checked: _checked,
     ),
   };
+
+  /// Cavabdan sonrakı izah: səhvdə həmişə (müəllif izahı və ya sözlərin
+  /// mənası), düzdə yalnız müəllif izahı.
+  String? _feedbackNote(Ex ex) {
+    if (_isRight) return ex.hint;
+    final explain = explainOf(ex, confused: _matchConfused);
+    if (ex.kind == ExKind.match || !(_practice || _review)) return explain;
+    final note = _review
+        ? '"Səhvlər testi"nə əlavə olundu.'
+        : 'Bu sual sonda yenidən gələcək.';
+    return explain == null ? note : '$explain\n$note';
+  }
 
   String? _correctText(Ex ex) => switch (ex.kind) {
     ExKind.order => ex.orderAnswer,
@@ -564,10 +578,6 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
         );
 
       case ExKind.order:
-        final bank = [
-          for (var i = 0; i < ex.options.length; i++)
-            if (!_picked.contains(i)) i,
-        ];
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -634,15 +644,19 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                 alignment: WrapAlignment.center,
                 spacing: 8,
                 runSpacing: 8,
+                // Seçilən söz bankdan silinmir — yerində boz qalır ki,
+                // qalan sözlər sürüşməsin və tələsik toxunuşda səhv söz
+                // seçilməsin.
                 children: [
-                  for (final i in bank)
+                  for (var i = 0; i < ex.options.length; i++)
                     FadeSlideIn(
                       key: ValueKey('b$i'),
                       duration: const Duration(milliseconds: 260),
                       delay: Duration(milliseconds: 40 * i),
                       child: _Chip(
                         ex.options[i],
-                        onTap: _checked
+                        used: _picked.contains(i),
+                        onTap: _checked || _picked.contains(i)
                             ? null
                             : () => setState(() => _picked.add(i)),
                       ),
@@ -913,6 +927,9 @@ class _ExImage extends StatelessWidget {
   }
 }
 
+/// Boşluqlu cümlə. Boşluq `WidgetSpan`-dır (alt xətli qutu): əvvəl boşluq
+/// simvollarından ibarət altdan xətli mətn idi, sətrin sonuna/kənarına
+/// düşəndə boşluq «asılır» və xətt çəkilmirdi.
 class _BlankSentence extends StatelessWidget {
   final String text;
   final String? fill;
@@ -926,19 +943,36 @@ class _BlankSentence extends StatelessWidget {
     String? fillAt(int i) => fills == null
         ? null
         : (fills.length == parts.length - 1 ? fills[i] : (i == 0 ? fill : ''));
+    Widget blank(String? f) {
+      final empty = f == null || f.isEmpty;
+      final c = fill == null ? C.faint : color;
+      return Container(
+        key: const ValueKey('blank'),
+        constraints: const BoxConstraints(minWidth: 72),
+        margin: const EdgeInsets.symmetric(horizontal: 6),
+        padding: const EdgeInsets.symmetric(horizontal: 4),
+        decoration: BoxDecoration(
+          border: Border(bottom: BorderSide(color: c, width: 2.5)),
+        ),
+        child: Text(
+          empty ? ' ' : f,
+          textAlign: TextAlign.center,
+          textDirection: TextDirection.rtl,
+          style: ar(32, color: c),
+        ),
+      );
+    }
+
     return Text.rich(
       TextSpan(
         style: ar(32),
         children: [
           TextSpan(text: parts[0]),
           for (var i = 1; i < parts.length; i++) ...[
-            TextSpan(
-              text: ' ${fillAt(i - 1) ?? '\u2003\u2003\u2003'} ',
-              style: ar(32, color: fill == null ? C.faint : color).copyWith(
-                decoration: TextDecoration.underline,
-                decorationColor: fill == null ? C.faint : color,
-                decorationThickness: 2,
-              ),
+            WidgetSpan(
+              alignment: PlaceholderAlignment.baseline,
+              baseline: TextBaseline.alphabetic,
+              child: blank(fillAt(i - 1)),
             ),
             TextSpan(text: parts[i]),
           ],
@@ -981,34 +1015,51 @@ class _KindTag extends StatelessWidget {
 class _Chip extends StatelessWidget {
   final String text;
   final VoidCallback? onTap;
-  const _Chip(this.text, {this.onTap});
+
+  /// Bankda artıq seçilmiş söz: eyni ölçüdə boz yer tutan.
+  final bool used;
+  const _Chip(this.text, {this.onTap, this.used = false});
   @override
-  Widget build(BuildContext context) => appState.playful
-      ? Chunky(
-          onTap: onTap,
-          color: C.surface,
-          border: C.border,
-          shadow: C.border,
-          depth: 4,
-          radius: const BorderRadius.all(Radius.circular(R.chip)),
-          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 2),
-          child: ArabicText(text, style: ar(28)),
-        )
-      : Material(
-          color: C.surface2,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(12),
-            side: const BorderSide(color: C.border),
-          ),
-          child: InkWell(
-            onTap: onTap,
-            borderRadius: BorderRadius.circular(12),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 6),
-              child: ArabicText(text, style: ar(28)),
+  Widget build(BuildContext context) {
+    // Seçilmiş söz eyni widget-lə, boz rəngdə və görünməz mətnlə çəkilir —
+    // ölçüsü dəqiq eyni qalır, qonşu sözlər tərpənmir.
+    final label = Opacity(
+      opacity: used ? 0 : 1,
+      child: ArabicText(text, style: ar(28)),
+    );
+    return KeyedSubtree(
+      key: used ? const ValueKey('used-chip') : null,
+      child: appState.playful
+          ? Chunky(
+              onTap: used ? null : onTap,
+              color: used ? C.surface2 : C.surface,
+              border: used ? C.surface2 : C.border,
+              shadow: used ? C.surface2 : C.border,
+              depth: 4,
+              radius: const BorderRadius.all(Radius.circular(R.chip)),
+              padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 2),
+              child: label,
+            )
+          : Material(
+              color: used ? C.border : C.surface2,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+                side: const BorderSide(color: C.border),
+              ),
+              child: InkWell(
+                onTap: used ? null : onTap,
+                borderRadius: BorderRadius.circular(12),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 18,
+                    vertical: 6,
+                  ),
+                  child: label,
+                ),
+              ),
             ),
-          ),
-        );
+    );
+  }
 }
 
 class _MatchBoard extends StatefulWidget {
@@ -1141,7 +1192,7 @@ class ResultScreen extends StatelessWidget {
   final int correct, total, xp, lesson;
   final double coverageBefore;
 
-  /// Keçilən səviyyə (1..3) və onun ilk dəfə keçilib-keçilmədiyi.
+  /// Keçilən səviyyə (1..5) və onun ilk dəfə keçilib-keçilmədiyi.
   final int level;
   final bool levelUp;
 

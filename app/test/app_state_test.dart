@@ -168,7 +168,7 @@ void main() {
   });
 
   test(
-    'səviyyələr: 1-ci növbəti dərsi açır, 2–3 ardıcıl, ən yaxşı saxlanır',
+    'səviyyələr: 1-ci növbəti dərsi açır, 2–5 ardıcıl, ən yaxşı saxlanır',
     () async {
       expect(s.levelsDone(1), 0);
       expect(s.nextLevel(1), 1);
@@ -184,17 +184,21 @@ void main() {
         reason: '2-ci səviyyə dərs nəticəsini dəyişmir',
       );
       s.completeLesson(1, 90, level: 3);
+      expect(s.isMastered(1), isFalse, reason: '5 səviyyə var');
+      expect(s.nextLevel(1), 4);
+      s.completeLesson(1, 90, level: 4);
+      s.completeLesson(1, 90, level: 5);
       expect(s.isMastered(1), isTrue);
       expect(s.nextLevel(1), isNull);
       // 1-ci səviyyəni təkrarlamaq səviyyəni aşağı salmır
       s.completeLesson(1, 100, level: 1);
-      expect(s.levelsDone(1), 3);
+      expect(s.levelsDone(1), 5);
       expect(s.lessonScores[1], 100);
       final again = await fresh({
         'lessonScores': ['1|100'],
-        'lessonLevels': ['1|3'],
+        'lessonLevels': ['1|5'],
       });
-      expect(again.levelsDone(1), 3);
+      expect(again.levelsDone(1), 5);
       again.dispose();
     },
   );
@@ -258,6 +262,13 @@ void main() {
         } else if (e.kind != ExKind.match) {
           expect(e.answer, lessThan(e.options.length), reason: e.id);
           expect(e.focus, isNotEmpty, reason: e.id);
+        }
+        // «Yoxla»dan sonra tərcümə və səhvdə izah.
+        if (e.kind == ExKind.choice || e.kind == ExKind.ending) {
+          expect(e.tr, isNotNull, reason: '${e.id}: tərcümə (tr) yoxdur');
+        }
+        if (e.kind != ExKind.match && !e.id.startsWith('t:')) {
+          expect(explainOf(e), isNotNull, reason: '${e.id}: izah yoxdur');
         }
       }
     }

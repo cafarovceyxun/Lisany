@@ -1,0 +1,2701 @@
+[
+ {
+  "n": 6,
+  "label": "Dərs 6",
+  "ar": "هَذِهِ",
+  "az": "Qadın cinsi — هَذِهِ və مِلْكِيَّة (لِـ)",
+  "objectives": [
+   "هَذِهِ ilə yaxındakı qadın cinsli ismi göstərmək",
+   "Təi-mərbutə (ة) və qoşa bədən üzvlərinin (يَدٌ، عَيْنٌ) qadın cinsi olması",
+   "لِمَنْ (kimindir?) sualı və لِـ ön qoşması"
+  ],
+  "structure": "هَذِهِ (bu) yaxında olan, qadın cinsində tək əşya və ya şəxsi göstərir. Ərəb dilində sonu təi-mərbutə (ة) ilə bitən sözlər (جَنَّةٌ), qadın şəxs adları (بِنْتٌ، أُمٌّ، أُخْتٌ), bədən üzvlərinin qoşa olanları (يَدٌ، عَيْنٌ) və bəzi sözlər (نَارٌ، شَمْسٌ، أَرْضٌ) qadın cinsindədir. لِـ (üçün, -ın) ön qoşması mülkiyyət bildirir və sonrakı ismi məcrur edir: لِمَنْ هَذَا؟ لِلرَّجُلِ.",
+  "keyWords": [
+   [
+    "هَذِهِ",
+    "bu (qadın)",
+    "هَذِهِ بِنْتٌ"
+   ],
+   [
+    "ة",
+    "təi-mərbutə",
+    "جَنَّةٌ — qadın əlaməti"
+   ],
+   [
+    "لِمَنْ",
+    "kimindir?",
+    "لِـ + مَنْ"
+   ]
+  ],
+  "examples": [
+   [
+    "هَذَا وَلَدٌ وَهَذِهِ بِنْتٌ.",
+    "Bu oğlandır, bu isə qızdır."
+   ],
+   [
+    "مَنْ هَذِهِ؟ هَذِهِ أُمُّ الْوَلَدِ.",
+    "Bu kimdir? Bu, oğlanın anasıdır."
+   ],
+   [
+    "هَذِهِ أُخْتُ الرَّجُلِ.",
+    "Bu, kişinin bacısıdır."
+   ],
+   [
+    "هَذِهِ يَدٌ وَهَذِهِ عَيْنٌ.",
+    "Bu əldir, bu isə gözdür."
+   ],
+   [
+    "هَذِهِ جَنَّةٌ كَبِيرَةٌ.",
+    "Bu böyük bağçadır."
+   ],
+   [
+    "هَذِهِ نَارٌ قَرِيبَةٌ.",
+    "Bu yaxın oddur."
+   ],
+   [
+    "لِمَنْ هَذَا الْكِتَابُ؟",
+    "Bu kitab kimindir?"
+   ],
+   [
+    "هَذَا لِلْوَلَدِ.",
+    "Bu, oğlanındır."
+   ],
+   [
+    "لِمَنْ هَذَا الْبَيْتُ؟",
+    "Bu ev kimindir?"
+   ],
+   [
+    "هُوَ لِلرَّجُلِ، وَالْحَمْدُ لِلَّهِ.",
+    "O, kişinindir; həmd Allaha məxsusdur."
+   ]
+  ],
+  "vocab": [
+   [
+    "هَذِهِ",
+    "bu (qadın)"
+   ],
+   [
+    "بِنْتٌ",
+    "qız"
+   ],
+   [
+    "أُمٌّ",
+    "ana"
+   ],
+   [
+    "أُخْتٌ",
+    "bacı"
+   ],
+   [
+    "يَدٌ",
+    "əl"
+   ],
+   [
+    "عَيْنٌ",
+    "göz, bulaq"
+   ],
+   [
+    "جَنَّةٌ",
+    "bağça, cənnət"
+   ],
+   [
+    "نَارٌ",
+    "od, alov"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək",
+   "شَمْسٌ": "günəş",
+   "قَمَرٌ": "ay",
+   "مَاءٌ": "su",
+   "كَبِيرٌ": "böyük",
+   "صَغِيرٌ": "kiçik",
+   "جَدِيدٌ": "yeni",
+   "قَدِيمٌ": "köhnə",
+   "قَرِيبٌ": "yaxın",
+   "فِي": "içində, -da/-də",
+   "عَلَى": "üstündə, üzərində",
+   "مِنْ": "-dan/-dən",
+   "إِلَى": "-a/-ə, tərəf",
+   "أَيْنَ": "harada?",
+   "سَمَاءٌ": "səma, göy",
+   "أَرْضٌ": "yer, torpaq",
+   "سُوقٌ": "bazar",
+   "رَسُولٌ": "elçi, rəsul",
+   "رَبٌّ": "Rəbb, sahib",
+   "اسْمٌ": "ad",
+   "ابْنٌ": "oğul",
+   "مِفْتَاحٌ": "açar",
+   "دِينٌ": "din",
+   "نَصْرٌ": "yardım, zəfər",
+   "تَحْتَ": "altında",
+   "هَذِهِ": "bu (qadın)",
+   "بِنْتٌ": "qız",
+   "أُمٌّ": "ana",
+   "أُخْتٌ": "bacı",
+   "يَدٌ": "əl",
+   "عَيْنٌ": "göz, bulaq",
+   "جَنَّةٌ": "bağça, cənnət",
+   "نَارٌ": "od, alov"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q6_01",
+     "kind": "choice",
+     "promptAr": "___ بِنْتٌ.",
+     "options": [
+      "هَذِهِ",
+      "هَذَا"
+     ],
+     "answer": 0,
+     "hint": "بِنْتٌ qadın cinsindədir — هَذِهِ.",
+     "focus": [
+      "هَذِهِ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q6_02",
+     "kind": "choice",
+     "promptAr": "___ يَدٌ.",
+     "options": [
+      "هَذَا",
+      "هَذِهِ"
+     ],
+     "answer": 1,
+     "hint": "Qoşa bədən üzvləri (يَدٌ، عَيْنٌ) qadın cinsindədir — هَذِهِ.",
+     "focus": [
+      "هَذِهِ",
+      "يَدٌ"
+     ]
+    },
+    {
+     "id": "q6_03",
+     "kind": "listen",
+     "promptAr": "هَذِهِ أُمُّ الْوَلَدِ.",
+     "options": [
+      "Bu, oğlanın bacısıdır.",
+      "Bu, oğlanın anasıdır.",
+      "Bu, kişinin oğludur."
+     ],
+     "answer": 1,
+     "focus": [
+      "هَذِهِ",
+      "أُمٌّ"
+     ]
+    },
+    {
+     "id": "q6_04",
+     "kind": "choice",
+     "promptAr": "___ هَذَا الْكِتَابُ؟ هُوَ لِلْوَلَدِ.",
+     "options": [
+      "لِمَنْ",
+      "أَيْنَ",
+      "مَا"
+     ],
+     "answer": 0,
+     "hint": "Mülkiyyət soruşmaq üçün لِمَنْ (kimindir?) işlənir.",
+     "focus": [
+      "لِمَنْ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q6_05",
+     "kind": "order",
+     "promptAz": "Bu, kişinin bacısıdır.",
+     "options": [
+      "أُخْتُ",
+      "الرَّجُلِ",
+      "هَذِهِ"
+     ],
+     "orderAnswer": "هَذِهِ أُخْتُ الرَّجُلِ",
+     "focus": [
+      "هَذِهِ",
+      "أُخْتٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q6_06",
+     "kind": "match",
+     "pairs": {
+      "بِنْتٌ": "qız",
+      "أُمٌّ": "ana",
+      "أُخْتٌ": "bacı",
+      "هَذِهِ": "bu (qadın)"
+     }
+    },
+    {
+     "id": "q6_07",
+     "kind": "ending",
+     "promptAr": "هَذَا الْقَلَمُ لِـ___",
+     "options": [
+      "الْوَلَدِ",
+      "الْوَلَدُ",
+      "الْوَلَدَ"
+     ],
+     "answer": 0,
+     "hint": "لِـ ön qoşması ismi kəsrəli (ـِ) edir: لِلْوَلَدِ.",
+     "focus": [
+      "لِـ",
+      "ـِ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q6_08",
+     "kind": "choice",
+     "promptAr": "___ عَيْنٌ وَ___ نَارٌ.",
+     "options": [
+      "هَذِهِ ... هَذِهِ",
+      "هَذَا ... هَذَا"
+     ],
+     "answer": 0,
+     "hint": "Həm عَيْنٌ, həm نَارٌ qadın cinsindədir.",
+     "focus": [
+      "هَذِهِ",
+      "عَيْنٌ",
+      "نَارٌ"
+     ]
+    },
+    {
+     "id": "q6_09",
+     "kind": "listen",
+     "promptAr": "لِمَنْ هَذَا الْبَيْتُ؟",
+     "options": [
+      "Bu ev haradadır?",
+      "Bu ev kimindir?",
+      "Bu ev yenidir?"
+     ],
+     "answer": 1,
+     "focus": [
+      "لِمَنْ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q6_10",
+     "kind": "choice",
+     "promptAr": "هَذِهِ جَنَّةٌ ___.",
+     "options": [
+      "كَبِيرَةٌ",
+      "كَبِيرٌ"
+     ],
+     "answer": 0,
+     "hint": "Qadın cinsli isimlə xəbər/sifət də ة alır — كَبِيرَةٌ.",
+     "focus": [
+      "ة",
+      "جَنَّةٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q6_11",
+     "kind": "order",
+     "promptAz": "Bu əldir.",
+     "options": [
+      "هَذَا",
+      "يَدٌ",
+      "هَذِهِ"
+     ],
+     "orderAnswer": "هَذِهِ يَدٌ",
+     "focus": [
+      "هَذِهِ",
+      "يَدٌ"
+     ]
+    },
+    {
+     "id": "q6_12",
+     "kind": "listen",
+     "promptAr": "هَذَا وَلَدٌ وَهَذِهِ بِنْتٌ.",
+     "options": [
+      "Bu oğlandır, bu isə qızdır.",
+      "O oğlandır, bu isə anadır.",
+      "Bu kişidir, bu isə bacıdır."
+     ],
+     "answer": 0,
+     "focus": [
+      "وَلَدٌ",
+      "بِنْتٌ",
+      "هَذِهِ"
+     ]
+    },
+    {
+     "id": "q6_13",
+     "kind": "ending",
+     "promptAr": "هَذِهِ ___",
+     "options": [
+      "جَنَّةٌ",
+      "جَنَّةً",
+      "جَنَّةٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mərfu (ـٌ) olur — جَنَّةٌ.",
+     "focus": [
+      "ـٌ",
+      "جَنَّةٌ"
+     ]
+    },
+    {
+     "id": "q6_14",
+     "kind": "order",
+     "promptAz": "Bu kitab kimindir?",
+     "options": [
+      "الْكِتَابُ؟",
+      "هَذَا",
+      "لِمَنْ"
+     ],
+     "orderAnswer": "لِمَنْ هَذَا الْكِتَابُ؟",
+     "focus": [
+      "لِمَنْ",
+      "هَذَا",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q6_15",
+     "kind": "match",
+     "pairs": {
+      "يَدٌ": "əl",
+      "عَيْنٌ": "göz, bulaq",
+      "جَنَّةٌ": "bağça, cənnət",
+      "نَارٌ": "od, alov"
+     }
+    }
+   ],
+   "2": [
+    {
+     "id": "q6_16",
+     "kind": "choice",
+     "promptAr": "___ شَمْسٌ.",
+     "options": [
+      "هَذِهِ",
+      "هَذَا"
+     ],
+     "answer": 0,
+     "hint": "شَمْسٌ qadın cinsindədir — هَذِهِ.",
+     "focus": [
+      "هَذِهِ",
+      "شَمْسٌ"
+     ]
+    },
+    {
+     "id": "q6_17",
+     "kind": "choice",
+     "promptAr": "هَذِهِ ___.",
+     "options": [
+      "قَمَرٌ",
+      "أُخْتٌ"
+     ],
+     "answer": 1,
+     "hint": "هَذِهِ-dən sonra qadın cinsli söz gəlir: أُخْتٌ. قَمَرٌ kişi cinsindədir.",
+     "focus": [
+      "هَذِهِ",
+      "أُخْتٌ",
+      "قَمَرٌ"
+     ]
+    },
+    {
+     "id": "q6_18",
+     "kind": "choice",
+     "promptAr": "هَذَا بَابٌ ___.",
+     "options": [
+      "جَدِيدٌ",
+      "جَدِيدَةٌ"
+     ],
+     "answer": 0,
+     "hint": "بَابٌ kişi cinsindədir, ona görə sifət də ة almır.",
+     "focus": [
+      "بَابٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q6_19",
+     "kind": "choice",
+     "promptAr": "لِمَنْ هَذِهِ؟ ___ لِلْأُمِّ.",
+     "options": [
+      "هِيَ",
+      "هُوَ"
+     ],
+     "answer": 0,
+     "hint": "هَذِهِ qadın cinsindədir, cavabda هِيَ deyilir.",
+     "focus": [
+      "لِمَنْ",
+      "هِيَ",
+      "أُمٌّ"
+     ]
+    },
+    {
+     "id": "q6_20",
+     "kind": "ending",
+     "promptAr": "هَذِهِ يَدُ ___",
+     "options": [
+      "الْأُخْتِ",
+      "الْأُخْتُ",
+      "الْأُخْتَ"
+     ],
+     "answer": 0,
+     "hint": "İzafətdə ikinci söz (müzafün ileyh) məcrur olur: يَدُ الْأُخْتِ.",
+     "focus": [
+      "يَدٌ",
+      "أُخْتٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q6_21",
+     "kind": "ending",
+     "promptAr": "هَذِهِ نَارٌ فِي ___",
+     "options": [
+      "الْبَيْتِ",
+      "الْبَيْتُ",
+      "الْبَيْتَ"
+     ],
+     "answer": 0,
+     "hint": "فِي ön qoşmasından sonra isim kəsrə (ـِ) alır.",
+     "focus": [
+      "نَارٌ",
+      "فِي",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q6_22",
+     "kind": "ending",
+     "promptAr": "هَذِهِ ___",
+     "options": [
+      "بِنْتٌ",
+      "بِنْتٍ",
+      "بِنْتًا"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mərfu olur — tənvinli damma (ـٌ): بِنْتٌ.",
+     "focus": [
+      "بِنْتٌ",
+      "ـٌ"
+     ]
+    },
+    {
+     "id": "q6_23",
+     "kind": "order",
+     "promptAz": "Bu, qızın anasıdır.",
+     "options": [
+      "الْبِنْتِ",
+      "أُمُّ",
+      "هَذِهِ"
+     ],
+     "orderAnswer": "هَذِهِ أُمُّ الْبِنْتِ",
+     "hint": "أُمُّ müzaf olduğu üçün tənvinsizdir, الْبِنْتِ isə məcrurdur.",
+     "focus": [
+      "هَذِهِ",
+      "أُمٌّ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q6_24",
+     "kind": "order",
+     "promptAz": "Bu, qızın gözüdür.",
+     "options": [
+      "هَذَا",
+      "عَيْنُ",
+      "الْبِنْتِ",
+      "هَذِهِ"
+     ],
+     "orderAnswer": "هَذِهِ عَيْنُ الْبِنْتِ",
+     "hint": "عَيْنٌ qadın cinsindədir — هَذِهِ.",
+     "focus": [
+      "هَذِهِ",
+      "عَيْنٌ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q6_25",
+     "kind": "order",
+     "promptAz": "Bu, oğlanın əlidir.",
+     "options": [
+      "يَدُ",
+      "الْوَلَدِ",
+      "هَذِهِ"
+     ],
+     "orderAnswer": "هَذِهِ يَدُ الْوَلَدِ",
+     "focus": [
+      "هَذِهِ",
+      "يَدٌ",
+      "وَلَدٌ"
+     ]
+    },
+    {
+     "id": "q6_26",
+     "kind": "listen",
+     "promptAr": "هَذِهِ عَيْنُ الرَّجُلِ.",
+     "options": [
+      "Bu, kişinin gözüdür.",
+      "Bu, kişinin əlidir.",
+      "Bu, qızın gözüdür."
+     ],
+     "answer": 0,
+     "focus": [
+      "هَذِهِ",
+      "عَيْنٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q6_27",
+     "kind": "listen",
+     "promptAr": "مَنْ هَذِهِ؟ هَذِهِ أُخْتُ الْوَلَدِ.",
+     "options": [
+      "Bu kimdir? Bu, oğlanın bacısıdır.",
+      "Bu kimdir? Bu, oğlanın anasıdır.",
+      "Bu nədir? Bu, oğlanın əlidir."
+     ],
+     "answer": 0,
+     "focus": [
+      "مَنْ",
+      "هَذِهِ",
+      "أُخْتٌ"
+     ]
+    },
+    {
+     "id": "q6_28",
+     "kind": "listen",
+     "promptAr": "هَذِهِ نَارٌ وَهَذِهِ شَمْسٌ.",
+     "options": [
+      "Bu oddur, bu isə günəşdir.",
+      "Bu oddur, bu isə aydır.",
+      "Bu sudur, bu isə günəşdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "نَارٌ",
+      "شَمْسٌ",
+      "وَ"
+     ]
+    },
+    {
+     "id": "q6_29",
+     "kind": "match",
+     "pairs": {
+      "شَمْسٌ": "günəş",
+      "أَرْضٌ": "yer, torpaq",
+      "هَذِهِ": "bu (qadın)",
+      "لِمَنْ": "kimindir?"
+     }
+    },
+    {
+     "id": "q6_30",
+     "kind": "pick",
+     "label": "Mənanı ərəbcə seç",
+     "promptAz": "bacı",
+     "options": [
+      "أُخْتٌ",
+      "أُمٌّ",
+      "بِنْتٌ"
+     ],
+     "answer": 0,
+     "focus": [
+      "أُخْتٌ",
+      "أُمٌّ",
+      "بِنْتٌ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q6_31",
+     "kind": "choice",
+     "promptAr": "أَيْنَ الْأُخْتُ؟ ___ فِي الْبَيْتِ.",
+     "options": [
+      "هِيَ",
+      "هُوَ"
+     ],
+     "answer": 0,
+     "hint": "أُخْتٌ qadın cinsindədir — cavabda هِيَ.",
+     "focus": [
+      "أَيْنَ",
+      "هِيَ",
+      "أُخْتٌ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q6_32",
+     "kind": "choice",
+     "promptAr": "هَذَا بَيْتُ الرَّجُلِ وَ___ يَدُ الرَّجُلِ.",
+     "options": [
+      "هَذِهِ",
+      "هَذَا"
+     ],
+     "answer": 0,
+     "hint": "يَدٌ qoşa bədən üzvüdür, qadın cinsindədir.",
+     "focus": [
+      "بَيْتٌ",
+      "يَدٌ",
+      "هَذِهِ"
+     ]
+    },
+    {
+     "id": "q6_33",
+     "kind": "choice",
+     "promptAr": "مَا ___؟ هَذِهِ عَيْنٌ.",
+     "options": [
+      "هَذِهِ",
+      "هَذَا",
+      "ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "Cavabda هَذِهِ olduğu üçün sual da هَذِهِ ilə qurulur.",
+     "focus": [
+      "مَا",
+      "هَذِهِ",
+      "عَيْنٌ"
+     ]
+    },
+    {
+     "id": "q6_34",
+     "kind": "choice",
+     "promptAr": "لِمَنْ ___ الْكِتَابُ؟ هُوَ لِأُمِّ الْوَلَدِ.",
+     "options": [
+      "هَذَا",
+      "هَذِهِ"
+     ],
+     "answer": 0,
+     "hint": "كِتَابٌ kişi cinsindədir, cavabda da هُوَ işlənib.",
+     "focus": [
+      "لِمَنْ",
+      "كِتَابٌ",
+      "أُمٌّ"
+     ]
+    },
+    {
+     "id": "q6_35",
+     "kind": "ending",
+     "promptAr": "هَذِهِ نَارٌ تَحْتَ ___",
+     "options": [
+      "الْحَجَرِ",
+      "الْحَجَرُ",
+      "الْحَجَرَ"
+     ],
+     "answer": 0,
+     "hint": "تَحْتَ zərfindən sonra isim məcrur (ـِ) olur.",
+     "focus": [
+      "تَحْتَ",
+      "حَجَرٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q6_36",
+     "kind": "ending",
+     "promptAr": "هَذَا قَلَمُ ابْنِ ___",
+     "options": [
+      "الرَّجُلِ",
+      "الرَّجُلُ",
+      "الرَّجُلَ"
+     ],
+     "answer": 0,
+     "hint": "İkili izafətdə sonuncu söz də məcrur olur: قَلَمُ ابْنِ الرَّجُلِ.",
+     "focus": [
+      "قَلَمٌ",
+      "ابْنٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q6_37",
+     "kind": "ending",
+     "promptAr": "هَذِهِ ___",
+     "options": [
+      "أُمٌّ",
+      "أُمٍّ",
+      "أُمًّا",
+      "أُمُّ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər qeyri-müəyyəndir, ona görə ـٌ alır; tək damma müzaf üçündür.",
+     "focus": [
+      "أُمٌّ",
+      "ـٌ",
+      "ـُ"
+     ]
+    },
+    {
+     "id": "q6_38",
+     "kind": "order",
+     "promptAz": "Bu, kişinin qızının əlidir.",
+     "options": [
+      "الرَّجُلِ",
+      "هَذَا",
+      "بِنْتِ",
+      "يَدُ",
+      "هَذِهِ"
+     ],
+     "orderAnswer": "هَذِهِ يَدُ بِنْتِ الرَّجُلِ",
+     "hint": "يَدٌ qadın cinslidir — هَذِهِ. Hər müzafün ileyh məcrurdur.",
+     "focus": [
+      "هَذِهِ",
+      "يَدٌ",
+      "بِنْتٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q6_39",
+     "kind": "order",
+     "promptAz": "Bu oddur, bu isə günəşdir.",
+     "options": [
+      "شَمْسٌ",
+      "وَهَذَا",
+      "هَذِهِ",
+      "نَارٌ",
+      "وَهَذِهِ"
+     ],
+     "orderAnswer": "هَذِهِ نَارٌ وَهَذِهِ شَمْسٌ",
+     "focus": [
+      "هَذِهِ",
+      "نَارٌ",
+      "شَمْسٌ",
+      "وَ"
+     ]
+    },
+    {
+     "id": "q6_40",
+     "kind": "order",
+     "promptAz": "Qız haradadır? O, bazardadır.",
+     "options": [
+      "السُّوقِ",
+      "هُوَ",
+      "أَيْنَ",
+      "فِي",
+      "الْبِنْتُ؟",
+      "هِيَ"
+     ],
+     "orderAnswer": "أَيْنَ الْبِنْتُ؟ هِيَ فِي السُّوقِ",
+     "hint": "بِنْتٌ qadın cinslidir — هِيَ.",
+     "focus": [
+      "أَيْنَ",
+      "بِنْتٌ",
+      "هِيَ",
+      "فِي",
+      "سُوقٌ"
+     ]
+    },
+    {
+     "id": "q6_41",
+     "kind": "listen",
+     "promptAr": "هَذِهِ يَدُ الْأُمِّ.",
+     "options": [
+      "Bu, ananın əlidir.",
+      "Bu, bacının əlidir.",
+      "Bu, ananın gözüdür."
+     ],
+     "answer": 0,
+     "focus": [
+      "هَذِهِ",
+      "يَدٌ",
+      "أُمٌّ"
+     ]
+    },
+    {
+     "id": "q6_42",
+     "kind": "listen",
+     "promptAr": "هَذَا بَيْتُ الْبِنْتِ وَهَذِهِ جَنَّةُ الرَّجُلِ.",
+     "options": [
+      "Bu qızın evidir, bu isə kişinin bağçasıdır.",
+      "Bu kişinin evidir, bu isə qızın bağçasıdır.",
+      "Bu qızın evidir, bu isə kişinin əlidir."
+     ],
+     "answer": 0,
+     "focus": [
+      "بَيْتٌ",
+      "بِنْتٌ",
+      "جَنَّةٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q6_43",
+     "kind": "listen",
+     "promptAr": "مَنْ هَذِهِ؟ هِيَ أُخْتُ الرَّجُلِ.",
+     "options": [
+      "Bu kimdir? O, kişinin bacısıdır.",
+      "Bu kimdir? O, kişinin anasıdır.",
+      "Bu nədir? O, kişinin bacısıdır."
+     ],
+     "answer": 0,
+     "focus": [
+      "مَنْ",
+      "هِيَ",
+      "أُخْتٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q6_44",
+     "kind": "match",
+     "pairs": {
+      "عَيْنٌ": "göz, bulaq",
+      "نَارٌ": "od, alov",
+      "سَمَاءٌ": "səma, göy",
+      "أَرْضٌ": "yer, torpaq"
+     }
+    },
+    {
+     "id": "q6_45",
+     "kind": "pick",
+     "label": "Mənanı ərəbcə seç",
+     "promptAz": "od, alov",
+     "options": [
+      "نَارٌ",
+      "نَهَرٌ",
+      "نَجْمٌ"
+     ],
+     "answer": 0,
+     "focus": [
+      "نَارٌ",
+      "نَهَرٌ",
+      "نَجْمٌ"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "n": 7,
+  "label": "Dərs 7",
+  "ar": "تِلْكَ",
+  "az": "O — qadın cinsi üçün uzaq işarə",
+  "objectives": [
+   "تِلْكَ ilə uzaqdakı qadın cinsli ismi göstərmək",
+   "4 işarə əvəzliyinin cədvəli: هَذَا / ذَلِكَ / هَذِهِ / تِلْكَ",
+   "تِلْكَ ilə sual-cavab cümlələri qurmaq"
+  ],
+  "structure": "تِلْكَ (o) uzaqda olan, qadın cinsində tək əşya və ya şəxsi göstərir. Kişi cinsindəki ذَلِكَ-nin qadın qarşılığıdır. İndi dörd əsas tək işarə əvəzliyini tanıyırsan: yaxın üçün هَذَا (kişi) və هَذِهِ (qadın), uzaq üçün ذَلِكَ (kişi) və تِلْكَ (qadın).",
+  "keyWords": [
+   [
+    "هَذَا",
+    "bu (kişi)",
+    "yaxın"
+   ],
+   [
+    "هَذِهِ",
+    "bu (qadın)",
+    "yaxın"
+   ],
+   [
+    "ذَلِكَ",
+    "o (kişi)",
+    "uzaq"
+   ],
+   [
+    "تِلْكَ",
+    "o (qadın)",
+    "uzaq"
+   ]
+  ],
+  "examples": [
+   [
+    "تِلْكَ شَجَرَةٌ كَبِيرَةٌ.",
+    "O böyük ağacdır."
+   ],
+   [
+    "هَذِهِ نَاقَةٌ وَتِلْكَ شَجَرَةٌ.",
+    "Bu dişi dəvədir, o isə ağacdır."
+   ],
+   [
+    "مَا تِلْكَ؟",
+    "O nədir?"
+   ],
+   [
+    "تِلْكَ سَفِينَةٌ فِي الْبَحْرِ.",
+    "O, dənizdəki gəmidir."
+   ],
+   [
+    "أَتِلْكَ مَدِينَةٌ؟",
+    "O şəhərdir?"
+   ],
+   [
+    "لَا، تِلْكَ قَرْيَةٌ صَغِيرَةٌ.",
+    "Xeyr, o kiçik kənddir."
+   ],
+   [
+    "مَنْ تِلْكَ؟",
+    "O kimdir?"
+   ],
+   [
+    "تِلْكَ بِنْتُ الرَّجُلِ.",
+    "O, kişinin qızıdır."
+   ],
+   [
+    "تِلْكَ آيَةٌ مِنَ اللَّهِ.",
+    "O, Allahdan bir ayədir."
+   ],
+   [
+    "السَّاعَةُ قَرِيبَةٌ.",
+    "Saat (Qiyamət vaxtı) yaxındır."
+   ]
+  ],
+  "vocab": [
+   [
+    "تِلْكَ",
+    "o (qadın, uzaq)"
+   ],
+   [
+    "نَاقَةٌ",
+    "dişi dəvə"
+   ],
+   [
+    "شَجَرَةٌ",
+    "ağac"
+   ],
+   [
+    "مَدِينَةٌ",
+    "şəhər"
+   ],
+   [
+    "قَرْيَةٌ",
+    "kənd, məntəqə"
+   ],
+   [
+    "سَفِينَةٌ",
+    "gəmi"
+   ],
+   [
+    "آيَةٌ",
+    "ayə, əlamət"
+   ],
+   [
+    "سَاعَةٌ",
+    "saat, vaxt"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək",
+   "شَمْسٌ": "günəş",
+   "قَمَرٌ": "ay",
+   "مَاءٌ": "su",
+   "كَبِيرٌ": "böyük",
+   "صَغِيرٌ": "kiçik",
+   "جَدِيدٌ": "yeni",
+   "قَدِيمٌ": "köhnə",
+   "قَرِيبٌ": "yaxın",
+   "فِي": "içində, -da/-də",
+   "عَلَى": "üstündə, üzərində",
+   "مِنْ": "-dan/-dən",
+   "إِلَى": "-a/-ə, tərəf",
+   "أَيْنَ": "harada?",
+   "سَمَاءٌ": "səma, göy",
+   "أَرْضٌ": "yer, torpaq",
+   "سُوقٌ": "bazar",
+   "رَسُولٌ": "elçi, rəsul",
+   "رَبٌّ": "Rəbb, sahib",
+   "اسْمٌ": "ad",
+   "ابْنٌ": "oğul",
+   "مِفْتَاحٌ": "açar",
+   "دِينٌ": "din",
+   "نَصْرٌ": "yardım, zəfər",
+   "تَحْتَ": "altında",
+   "هَذِهِ": "bu (qadın)",
+   "بِنْتٌ": "qız",
+   "أُمٌّ": "ana",
+   "أُخْتٌ": "bacı",
+   "يَدٌ": "əl",
+   "عَيْنٌ": "göz, bulaq",
+   "جَنَّةٌ": "bağça, cənnət",
+   "نَارٌ": "od, alov",
+   "تِلْكَ": "o (qadın, uzaq)",
+   "نَاقَةٌ": "dişi dəvə",
+   "شَجَرَةٌ": "ağac",
+   "مَدِينَةٌ": "şəhər",
+   "قَرْيَةٌ": "kənd, məntəqə",
+   "سَفِينَةٌ": "gəmi",
+   "آيَةٌ": "ayə, əlamət",
+   "سَاعَةٌ": "saat, vaxt"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q7_01",
+     "kind": "choice",
+     "label": "Uzaqdakı qadın ismi göstər",
+     "promptAr": "___ شَجَرَةٌ.",
+     "options": [
+      "تِلْكَ",
+      "ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "شَجَرَةٌ qadın cinsindədir, uzaq üçün تِلْكَ işlənir.",
+     "focus": [
+      "تِلْكَ",
+      "شَجَرَةٌ"
+     ]
+    },
+    {
+     "id": "q7_02",
+     "kind": "choice",
+     "label": "Yaxın yoxsa uzaq?",
+     "promptAr": "هَذِهِ قَرْيَةٌ وَ___ مَدِينَةٌ.",
+     "options": [
+      "تِلْكَ",
+      "ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "مَدِينَةٌ qadın cinsindədir — تِلْكَ.",
+     "focus": [
+      "تِلْكَ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q7_03",
+     "kind": "listen",
+     "promptAr": "تِلْكَ سَفِينَةٌ فِي الْبَحْرِ.",
+     "options": [
+      "O, dənizdəki gəmidir.",
+      "Bu, çaydakı daşdır.",
+      "O, böyük şəhərdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "تِلْكَ",
+      "سَفِينَةٌ",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q7_04",
+     "kind": "order",
+     "promptAz": "O nədir? (qadın cinsi)",
+     "options": [
+      "تِلْكَ؟",
+      "مَا",
+      "مَنْ"
+     ],
+     "orderAnswer": "مَا تِلْكَ؟",
+     "focus": [
+      "مَا",
+      "تِلْكَ"
+     ]
+    },
+    {
+     "id": "q7_05",
+     "kind": "choice",
+     "promptAr": "___ بِنْتُ الرَّجُلِ وَ___ ابْنُ الرَّجُلِ.",
+     "options": [
+      "تِلْكَ ... ذَلِكَ",
+      "ذَلِكَ ... تِلْكَ"
+     ],
+     "answer": 0,
+     "hint": "بِنْتُ qadın (تِلْكَ), ابْنُ kişi (ذَلِكَ).",
+     "focus": [
+      "تِلْكَ",
+      "ذَلِكَ",
+      "بِنْتٌ",
+      "ابْنٌ"
+     ]
+    },
+    {
+     "id": "q7_06",
+     "kind": "match",
+     "pairs": {
+      "تِلْكَ": "o (qadın, uzaq)",
+      "شَجَرَةٌ": "ağac",
+      "مَدِينَةٌ": "şəhər",
+      "قَرْيَةٌ": "kənd, məntəqə"
+     }
+    },
+    {
+     "id": "q7_07",
+     "kind": "listen",
+     "promptAr": "أَتِلْكَ مَدِينَةٌ؟",
+     "options": [
+      "Bu kənddir?",
+      "O şəhərdir?",
+      "O ağacdır?"
+     ],
+     "answer": 1,
+     "focus": [
+      "تِلْكَ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q7_08",
+     "kind": "ending",
+     "promptAr": "تِلْكَ ___",
+     "options": [
+      "نَاقَةٌ",
+      "نَاقَةً",
+      "نَاقَةٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mərfu (ـٌ) olur — نَاقَةٌ.",
+     "focus": [
+      "ـٌ",
+      "نَاقَةٌ"
+     ]
+    },
+    {
+     "id": "q7_09",
+     "kind": "choice",
+     "promptAr": "تِلْكَ سَاعَةٌ ___.",
+     "options": [
+      "جَدِيدَةٌ",
+      "جَدِيدٌ"
+     ],
+     "answer": 0,
+     "hint": "سَاعَةٌ qadın cinsindədir — جَدِيدَةٌ.",
+     "focus": [
+      "سَاعَةٌ",
+      "ة",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q7_10",
+     "kind": "order",
+     "promptAz": "O, kiçik kənddir.",
+     "options": [
+      "صَغِيرَةٌ",
+      "قَرْيَةٌ",
+      "تِلْكَ"
+     ],
+     "orderAnswer": "تِلْكَ قَرْيَةٌ صَغِيرَةٌ",
+     "focus": [
+      "تِلْكَ",
+      "قَرْيَةٌ",
+      "صَغِيرٌ"
+     ]
+    },
+    {
+     "id": "q7_11",
+     "kind": "listen",
+     "promptAr": "تِلْكَ آيَةٌ مِنَ اللَّهِ.",
+     "options": [
+      "O, Allahdan bir ayədir.",
+      "Bu, Allahın kitabıdır.",
+      "O, kişinin qızıdır."
+     ],
+     "answer": 0,
+     "focus": [
+      "تِلْكَ",
+      "آيَةٌ",
+      "مِنْ"
+     ]
+    },
+    {
+     "id": "q7_12",
+     "kind": "choice",
+     "promptAr": "___ تِلْكَ؟ تِلْكَ أُخْتُ الْوَلَدِ.",
+     "options": [
+      "مَنْ",
+      "مَا"
+     ],
+     "answer": 0,
+     "hint": "İnsan haqqında soruşulur — مَنْ.",
+     "focus": [
+      "مَنْ",
+      "تِلْكَ"
+     ]
+    },
+    {
+     "id": "q7_13",
+     "kind": "ending",
+     "promptAr": "السَّفِينَةُ فِي ___",
+     "options": [
+      "الْبَحْرِ",
+      "الْبَحْرُ",
+      "الْبَحْرَ"
+     ],
+     "answer": 0,
+     "hint": "فِي ön qoşmasından sonra isim kəsrəli (ـِ) olur.",
+     "focus": [
+      "فِي",
+      "ـِ",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q7_14",
+     "kind": "order",
+     "promptAz": "Saat yaxındır.",
+     "options": [
+      "السَّاعَةُ",
+      "قَرِيبَةٌ",
+      "قَرِيبٌ"
+     ],
+     "orderAnswer": "السَّاعَةُ قَرِيبَةٌ",
+     "focus": [
+      "سَاعَةٌ",
+      "قَرِيبٌ"
+     ]
+    },
+    {
+     "id": "q7_15",
+     "kind": "match",
+     "pairs": {
+      "نَاقَةٌ": "dişi dəvə",
+      "سَفِينَةٌ": "gəmi",
+      "آيَةٌ": "ayə, əlamət",
+      "سَاعَةٌ": "saat, vaxt"
+     }
+    }
+   ],
+   "2": [
+    {
+     "id": "q7_16",
+     "kind": "choice",
+     "promptAr": "___ سَفِينَةٌ كَبِيرَةٌ.",
+     "options": [
+      "تِلْكَ",
+      "ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "سَفِينَةٌ qadın cinsindədir, uzaq üçün تِلْكَ.",
+     "focus": [
+      "تِلْكَ",
+      "سَفِينَةٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q7_17",
+     "kind": "choice",
+     "promptAr": "هَذَا نَهَرٌ وَ___ شَجَرَةٌ.",
+     "options": [
+      "تِلْكَ",
+      "ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "شَجَرَةٌ qadın cinsindədir — تِلْكَ.",
+     "focus": [
+      "نَهَرٌ",
+      "تِلْكَ",
+      "شَجَرَةٌ"
+     ]
+    },
+    {
+     "id": "q7_18",
+     "kind": "choice",
+     "promptAr": "ذَلِكَ حَجَرٌ ___.",
+     "options": [
+      "صَغِيرٌ",
+      "صَغِيرَةٌ"
+     ],
+     "answer": 0,
+     "hint": "حَجَرٌ kişi cinsindədir (ذَلِكَ), sifət də ة almır.",
+     "focus": [
+      "ذَلِكَ",
+      "حَجَرٌ",
+      "صَغِيرٌ"
+     ]
+    },
+    {
+     "id": "q7_19",
+     "kind": "choice",
+     "promptAr": "مَنْ تِلْكَ؟ ___ أُخْتُ الْوَلَدِ.",
+     "options": [
+      "هِيَ",
+      "هُوَ"
+     ],
+     "answer": 0,
+     "hint": "تِلْكَ qadın cinslidir, cavabda هِيَ.",
+     "focus": [
+      "مَنْ",
+      "تِلْكَ",
+      "هِيَ",
+      "أُخْتٌ"
+     ]
+    },
+    {
+     "id": "q7_20",
+     "kind": "ending",
+     "promptAr": "تِلْكَ نَاقَةٌ تَحْتَ ___",
+     "options": [
+      "الشَّجَرَةِ",
+      "الشَّجَرَةُ",
+      "الشَّجَرَةَ"
+     ],
+     "answer": 0,
+     "hint": "تَحْتَ-dən sonra isim məcrur (ـِ) olur.",
+     "focus": [
+      "تَحْتَ",
+      "شَجَرَةٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q7_21",
+     "kind": "ending",
+     "promptAr": "تِلْكَ آيَةُ ___",
+     "options": [
+      "اللَّهِ",
+      "اللَّهُ",
+      "اللَّهَ"
+     ],
+     "answer": 0,
+     "hint": "آيَةُ müzafdır, müzafün ileyh اللَّهِ məcrur olur.",
+     "focus": [
+      "آيَةٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q7_22",
+     "kind": "ending",
+     "promptAr": "هَذِهِ قَرْيَةٌ وَتِلْكَ ___",
+     "options": [
+      "مَدِينَةٌ",
+      "مَدِينَةً",
+      "مَدِينَةٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mərfu olur — ـٌ: مَدِينَةٌ.",
+     "focus": [
+      "قَرْيَةٌ",
+      "مَدِينَةٌ",
+      "ـٌ"
+     ]
+    },
+    {
+     "id": "q7_23",
+     "kind": "order",
+     "promptAz": "O, şəhərin qapısıdır.",
+     "options": [
+      "الْمَدِينَةِ",
+      "بَابُ",
+      "ذَلِكَ",
+      "تِلْكَ"
+     ],
+     "orderAnswer": "ذَلِكَ بَابُ الْمَدِينَةِ",
+     "hint": "بَابٌ kişi cinslidir — ذَلِكَ.",
+     "focus": [
+      "ذَلِكَ",
+      "بَابٌ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q7_24",
+     "kind": "order",
+     "promptAz": "O, ağacın altındadır.",
+     "options": [
+      "الشَّجَرَةِ",
+      "تَحْتَ",
+      "هُوَ"
+     ],
+     "orderAnswer": "هُوَ تَحْتَ الشَّجَرَةِ",
+     "focus": [
+      "هُوَ",
+      "تَحْتَ",
+      "شَجَرَةٌ"
+     ]
+    },
+    {
+     "id": "q7_25",
+     "kind": "order",
+     "promptAz": "O nədir? O, dişi dəvədir.",
+     "options": [
+      "نَاقَةٌ",
+      "تِلْكَ",
+      "مَا",
+      "تِلْكَ؟"
+     ],
+     "orderAnswer": "مَا تِلْكَ؟ تِلْكَ نَاقَةٌ",
+     "focus": [
+      "مَا",
+      "تِلْكَ",
+      "نَاقَةٌ"
+     ]
+    },
+    {
+     "id": "q7_26",
+     "kind": "listen",
+     "promptAr": "تِلْكَ مَدِينَةٌ كَبِيرَةٌ.",
+     "options": [
+      "O böyük şəhərdir.",
+      "Bu böyük şəhərdir.",
+      "O kiçik şəhərdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "تِلْكَ",
+      "مَدِينَةٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q7_27",
+     "kind": "listen",
+     "promptAr": "أَيْنَ الشَّجَرَةُ؟ هِيَ فِي الْقَرْيَةِ.",
+     "options": [
+      "Ağac haradadır? O, kənddədir.",
+      "Ağac haradadır? O, şəhərdədir.",
+      "Ağac nədir? O, kəndin adıdır."
+     ],
+     "answer": 0,
+     "focus": [
+      "أَيْنَ",
+      "شَجَرَةٌ",
+      "هِيَ",
+      "قَرْيَةٌ"
+     ]
+    },
+    {
+     "id": "q7_28",
+     "kind": "listen",
+     "promptAr": "هَذِهِ نَاقَةٌ وَذَلِكَ حِمَارٌ.",
+     "options": [
+      "Bu dişi dəvədir, o isə eşşəkdir.",
+      "Bu dişi dəvədir, o isə qələmdir.",
+      "O dişi dəvədir, bu isə eşşəkdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "نَاقَةٌ",
+      "حِمَارٌ",
+      "ذَلِكَ"
+     ]
+    },
+    {
+     "id": "q7_29",
+     "kind": "match",
+     "pairs": {
+      "تِلْكَ": "o (qadın, uzaq)",
+      "هَذِهِ": "bu (qadın)",
+      "ذَلِكَ": "o (uzaq)",
+      "هَذَا": "bu"
+     }
+    },
+    {
+     "id": "q7_30",
+     "kind": "pick",
+     "label": "Mənanı ərəbcə seç",
+     "promptAz": "gəmi",
+     "options": [
+      "سَفِينَةٌ",
+      "سَاعَةٌ",
+      "سَمَاءٌ"
+     ],
+     "answer": 0,
+     "focus": [
+      "سَفِينَةٌ",
+      "سَاعَةٌ",
+      "سَمَاءٌ"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q7_31",
+     "kind": "choice",
+     "promptAr": "___ بَيْتٌ وَ___ مَدِينَةٌ.",
+     "options": [
+      "ذَلِكَ ... تِلْكَ",
+      "تِلْكَ ... ذَلِكَ",
+      "هَذِهِ ... ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "بَيْتٌ kişi (ذَلِكَ), مَدِينَةٌ qadın (تِلْكَ).",
+     "focus": [
+      "ذَلِكَ",
+      "تِلْكَ",
+      "بَيْتٌ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q7_32",
+     "kind": "choice",
+     "promptAr": "مَا ___؟ هِيَ شَجَرَةٌ.",
+     "options": [
+      "تِلْكَ",
+      "ذَلِكَ",
+      "هَذَا"
+     ],
+     "answer": 0,
+     "hint": "Cavabda هِيَ və شَجَرَةٌ (qadın) var — uzaq üçün تِلْكَ.",
+     "focus": [
+      "مَا",
+      "تِلْكَ",
+      "شَجَرَةٌ"
+     ]
+    },
+    {
+     "id": "q7_33",
+     "kind": "choice",
+     "promptAr": "___ السَّفِينَةُ؟ هِيَ فِي الْبَحْرِ.",
+     "options": [
+      "أَيْنَ",
+      "مَنْ",
+      "مَا"
+     ],
+     "answer": 0,
+     "hint": "Cavab yer bildirir (فِي الْبَحْرِ) — أَيْنَ.",
+     "focus": [
+      "أَيْنَ",
+      "سَفِينَةٌ",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q7_34",
+     "kind": "choice",
+     "promptAr": "ذَلِكَ حَجَرٌ وَتِلْكَ ___.",
+     "options": [
+      "شَجَرَةٌ",
+      "نَهَرٌ"
+     ],
+     "answer": 0,
+     "hint": "تِلْكَ-dən sonra qadın cinsli söz gəlməlidir.",
+     "focus": [
+      "تِلْكَ",
+      "شَجَرَةٌ",
+      "نَهَرٌ"
+     ]
+    },
+    {
+     "id": "q7_35",
+     "kind": "ending",
+     "promptAr": "تِلْكَ نَاقَةُ ___",
+     "options": [
+      "الرَّجُلِ",
+      "الرَّجُلُ",
+      "الرَّجُلَ"
+     ],
+     "answer": 0,
+     "hint": "Müzafün ileyh həmişə məcrurdur.",
+     "focus": [
+      "نَاقَةٌ",
+      "رَجُلٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q7_36",
+     "kind": "ending",
+     "promptAr": "تِلْكَ سَفِينَةٌ ___",
+     "options": [
+      "كَبِيرَةٌ",
+      "كَبِيرَةً",
+      "كَبِيرَةٍ",
+      "كَبِيرٌ"
+     ],
+     "answer": 0,
+     "hint": "Qadın cinsi (ة) və mərfu (ـٌ) — كَبِيرَةٌ.",
+     "focus": [
+      "سَفِينَةٌ",
+      "كَبِيرٌ",
+      "ـٌ"
+     ]
+    },
+    {
+     "id": "q7_37",
+     "kind": "ending",
+     "promptAr": "الشَّجَرَةُ عَلَى ___",
+     "options": [
+      "الْأَرْضِ",
+      "الْأَرْضُ",
+      "الْأَرْضَ"
+     ],
+     "answer": 0,
+     "focus": [
+      "شَجَرَةٌ",
+      "عَلَى",
+      "أَرْضٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q7_38",
+     "kind": "order",
+     "promptAz": "Bu dişi dəvədir, o isə gəmidir.",
+     "options": [
+      "سَفِينَةٌ",
+      "وَذَلِكَ",
+      "نَاقَةٌ",
+      "وَتِلْكَ",
+      "هَذِهِ"
+     ],
+     "orderAnswer": "هَذِهِ نَاقَةٌ وَتِلْكَ سَفِينَةٌ",
+     "hint": "Hər iki söz qadın cinslidir: هَذِهِ və تِلْكَ.",
+     "focus": [
+      "هَذِهِ",
+      "نَاقَةٌ",
+      "تِلْكَ",
+      "سَفِينَةٌ"
+     ]
+    },
+    {
+     "id": "q7_39",
+     "kind": "order",
+     "promptAz": "O, kişinin oğlunun gəmisidir.",
+     "options": [
+      "الرَّجُلِ",
+      "سَفِينَةُ",
+      "ذَلِكَ",
+      "ابْنِ",
+      "تِلْكَ",
+      "الرَّجُلُ"
+     ],
+     "orderAnswer": "تِلْكَ سَفِينَةُ ابْنِ الرَّجُلِ",
+     "focus": [
+      "تِلْكَ",
+      "سَفِينَةٌ",
+      "ابْنٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q7_40",
+     "kind": "order",
+     "promptAz": "Gəmi haradadır? O, dənizdədir.",
+     "options": [
+      "الْبَحْرِ",
+      "هِيَ",
+      "السَّفِينَةُ؟",
+      "فِي",
+      "أَيْنَ",
+      "هُوَ"
+     ],
+     "orderAnswer": "أَيْنَ السَّفِينَةُ؟ هِيَ فِي الْبَحْرِ",
+     "focus": [
+      "أَيْنَ",
+      "سَفِينَةٌ",
+      "هِيَ",
+      "فِي",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q7_41",
+     "kind": "listen",
+     "promptAr": "ذَلِكَ حِمَارٌ وَتِلْكَ نَاقَةٌ.",
+     "options": [
+      "O eşşəkdir, o isə dişi dəvədir.",
+      "Bu eşşəkdir, o isə dişi dəvədir.",
+      "O eşşəkdir, bu isə dişi dəvədir."
+     ],
+     "answer": 0,
+     "focus": [
+      "ذَلِكَ",
+      "حِمَارٌ",
+      "تِلْكَ",
+      "نَاقَةٌ"
+     ]
+    },
+    {
+     "id": "q7_42",
+     "kind": "listen",
+     "promptAr": "مَنْ تِلْكَ؟ تِلْكَ أُمُّ الْبِنْتِ.",
+     "options": [
+      "O kimdir? O, qızın anasıdır.",
+      "O kimdir? O, qızın bacısıdır.",
+      "Bu kimdir? Bu, qızın anasıdır."
+     ],
+     "answer": 0,
+     "focus": [
+      "مَنْ",
+      "تِلْكَ",
+      "أُمٌّ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q7_43",
+     "kind": "listen",
+     "promptAr": "تِلْكَ نَاقَةٌ عَلَى الْأَرْضِ.",
+     "options": [
+      "O, yerin üstündəki dişi dəvədir.",
+      "O, yerin altındakı dişi dəvədir.",
+      "Bu, yerin üstündəki dişi dəvədir."
+     ],
+     "answer": 0,
+     "focus": [
+      "تِلْكَ",
+      "نَاقَةٌ",
+      "عَلَى",
+      "أَرْضٌ"
+     ]
+    },
+    {
+     "id": "q7_44",
+     "kind": "match",
+     "pairs": {
+      "نَاقَةٌ": "dişi dəvə",
+      "آيَةٌ": "ayə, əlamət",
+      "سَاعَةٌ": "saat, vaxt",
+      "سَمَاءٌ": "səma, göy"
+     }
+    },
+    {
+     "id": "q7_45",
+     "kind": "pick",
+     "label": "Mənanı ərəbcə seç",
+     "promptAz": "kənd, məntəqə",
+     "options": [
+      "قَرْيَةٌ",
+      "قَرِيبٌ",
+      "قَمَرٌ"
+     ],
+     "answer": 0,
+     "focus": [
+      "قَرْيَةٌ",
+      "قَرِيبٌ",
+      "قَمَرٌ"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "n": 8,
+  "label": "Dərs 8",
+  "ar": "الْبَدَلُ",
+  "az": "İşarə + الـ (bu ev) və أَمَامَ / خَلْفَ",
+  "objectives": [
+   "هَذَا بَيْتٌ (Bu evdir) ilə هَذَا الْبَيْتُ (Bu ev…) arasındakı fərq",
+   "أَمَامَ (önündə) və خَلْفَ (arxasında) məkan zərfləri",
+   "Sonu əliflə bitən isimlərin (الدُّنْيَا، هُدًى) sonluğunun dəyişməməsi"
+  ],
+  "structure": "İşarə əvəzliyindən sonra الـ-siz isim gəlsə, tam cümlə olur: هَذَا بَيْتٌ (Bu evdir). الـ-li isim gəlsə, hələ birləşmədir (bədəl) və xəbər tələb edir: هَذَا الْبَيْتُ كَبِيرٌ (Bu ev böyükdür). أَمَامَ (önündə) və خَلْفَ (arxasında) zərflərindən sonra gələn isim məcrur (ـِ) olur. Sonu əliflə bitən الدُّنْيَا kimi sözlərin sonu ön qoşmadan sonra da zahirən dəyişmir: فِي الدُّنْيَا.",
+  "keyWords": [
+   [
+    "هَذَا بَيْتٌ",
+    "Bu evdir.",
+    "tam cümlə"
+   ],
+   [
+    "هَذَا الْبَيْتُ…",
+    "bu ev…",
+    "xəbər lazımdır"
+   ],
+   [
+    "أَمَامَ / خَلْفَ",
+    "önündə / arxasında",
+    "sonrakı isim ـِ alır"
+   ]
+  ],
+  "examples": [
+   [
+    "هَذَا الْبَيْتُ لِلْمَلِكِ.",
+    "Bu ev hökmdarındır."
+   ],
+   [
+    "ذَلِكَ الْبَلَدُ قَرِيبٌ.",
+    "O ölkə yaxındır."
+   ],
+   [
+    "هَذَا الْحَدِيثُ جَدِيدٌ.",
+    "Bu xəbər yenidir."
+   ],
+   [
+    "تِلْكَ الْمَدِينَةُ كَبِيرَةٌ.",
+    "O şəhər böyükdür."
+   ],
+   [
+    "أَيْنَ الشَّجَرَةُ؟",
+    "Ağac haradadır?"
+   ],
+   [
+    "هِيَ أَمَامَ الْبَيْتِ.",
+    "O, evin önündədir."
+   ],
+   [
+    "أَيْنَ السُّوقُ؟",
+    "Bazar haradadır?"
+   ],
+   [
+    "هُوَ خَلْفَ الْمَسْجِدِ.",
+    "O, məscidin arxasındadır."
+   ],
+   [
+    "هَذَا الْمَالُ لِلرَّجُلِ.",
+    "Bu mal kişinindir."
+   ],
+   [
+    "الْكِتَابُ هُدًى فِي الدُّنْيَا.",
+    "Kitab dünyada hidayətdir."
+   ]
+  ],
+  "vocab": [
+   [
+    "أَمَامَ",
+    "önündə, qarşısında"
+   ],
+   [
+    "خَلْفَ",
+    "arxasında"
+   ],
+   [
+    "حَدِيثٌ",
+    "söz, xəbər, hədis"
+   ],
+   [
+    "بَلَدٌ",
+    "ölkə, yurd"
+   ],
+   [
+    "مَلِكٌ",
+    "hökmdar, padşah"
+   ],
+   [
+    "مَالٌ",
+    "mal, sərvət"
+   ],
+   [
+    "دُنْيَا",
+    "dünya"
+   ],
+   [
+    "هُدًى",
+    "hidayət, doğru yol"
+   ]
+  ],
+  "knownSoFar": {
+   "هَذَا": "bu",
+   "جَبَلٌ": "dağ",
+   "بَحْرٌ": "dəniz",
+   "نَجْمٌ": "ulduz",
+   "رَجُلٌ": "kişi",
+   "وَلَدٌ": "oğlan, uşaq",
+   "كِتَابٌ": "kitab",
+   "قَلَمٌ": "qələm",
+   "ذَلِكَ": "o (uzaq)",
+   "بَيْتٌ": "ev",
+   "مَسْجِدٌ": "məscid",
+   "بَابٌ": "qapı",
+   "نَهَرٌ": "çay",
+   "حَجَرٌ": "daş",
+   "جَمَلٌ": "dəvə",
+   "حِمَارٌ": "eşşək",
+   "شَمْسٌ": "günəş",
+   "قَمَرٌ": "ay",
+   "مَاءٌ": "su",
+   "كَبِيرٌ": "böyük",
+   "صَغِيرٌ": "kiçik",
+   "جَدِيدٌ": "yeni",
+   "قَدِيمٌ": "köhnə",
+   "قَرِيبٌ": "yaxın",
+   "فِي": "içində, -da/-də",
+   "عَلَى": "üstündə, üzərində",
+   "مِنْ": "-dan/-dən",
+   "إِلَى": "-a/-ə, tərəf",
+   "أَيْنَ": "harada?",
+   "سَمَاءٌ": "səma, göy",
+   "أَرْضٌ": "yer, torpaq",
+   "سُوقٌ": "bazar",
+   "رَسُولٌ": "elçi, rəsul",
+   "رَبٌّ": "Rəbb, sahib",
+   "اسْمٌ": "ad",
+   "ابْنٌ": "oğul",
+   "مِفْتَاحٌ": "açar",
+   "دِينٌ": "din",
+   "نَصْرٌ": "yardım, zəfər",
+   "تَحْتَ": "altında",
+   "هَذِهِ": "bu (qadın)",
+   "بِنْتٌ": "qız",
+   "أُمٌّ": "ana",
+   "أُخْتٌ": "bacı",
+   "يَدٌ": "əl",
+   "عَيْنٌ": "göz, bulaq",
+   "جَنَّةٌ": "bağça, cənnət",
+   "نَارٌ": "od, alov",
+   "تِلْكَ": "o (qadın, uzaq)",
+   "نَاقَةٌ": "dişi dəvə",
+   "شَجَرَةٌ": "ağac",
+   "مَدِينَةٌ": "şəhər",
+   "قَرْيَةٌ": "kənd, məntəqə",
+   "سَفِينَةٌ": "gəmi",
+   "آيَةٌ": "ayə, əlamət",
+   "سَاعَةٌ": "saat, vaxt",
+   "أَمَامَ": "önündə, qarşısında",
+   "خَلْفَ": "arxasında",
+   "حَدِيثٌ": "söz, xəbər, hədis",
+   "بَلَدٌ": "ölkə, yurd",
+   "مَلِكٌ": "hökmdar, padşah",
+   "مَالٌ": "mal, sərvət",
+   "دُنْيَا": "dünya",
+   "هُدًى": "hidayət, doğru yol"
+  },
+  "levels": {
+   "1": [
+    {
+     "id": "q8_01",
+     "kind": "choice",
+     "label": "\"Bu ev böyükdür\" cümləsini tamamla",
+     "promptAr": "هَذَا ___ كَبِيرٌ.",
+     "options": [
+      "الْبَيْتُ",
+      "بَيْتٌ"
+     ],
+     "answer": 0,
+     "hint": "\"Bu ev …\" demək üçün الـ lazımdır — هَذَا الْبَيْتُ كَبِيرٌ.",
+     "focus": [
+      "هَذَا",
+      "الـ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q8_02",
+     "kind": "choice",
+     "label": "Məna fərqi: هَذَا الْبَلَدُ كَبِيرٌ",
+     "promptAr": "ذَلِكَ ___ قَرِيبٌ.",
+     "options": [
+      "الْبَلَدُ",
+      "بَلَدٌ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər (قَرِيبٌ) ayrıca gəldiyi üçün ذَلِكَ-dən sonra الـ-li isim gəlir.",
+     "focus": [
+      "ذَلِكَ",
+      "بَلَدٌ"
+     ]
+    },
+    {
+     "id": "q8_03",
+     "kind": "listen",
+     "promptAr": "هَذَا الْبَيْتُ لِلْمَلِكِ.",
+     "options": [
+      "Bu ev hökmdarındır.",
+      "Bu, hökmdarın oğludur.",
+      "O ölkə yaxındır."
+     ],
+     "answer": 0,
+     "focus": [
+      "بَيْتٌ",
+      "مَلِكٌ"
+     ]
+    },
+    {
+     "id": "q8_04",
+     "kind": "ending",
+     "promptAr": "الشَّجَرَةُ أَمَامَ ___",
+     "options": [
+      "الْبَيْتِ",
+      "الْبَيْتُ",
+      "الْبَيْتَ"
+     ],
+     "answer": 0,
+     "hint": "أَمَامَ zərfindən sonra isim məcrur (ـِ) olur.",
+     "focus": [
+      "أَمَامَ",
+      "ـِ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q8_05",
+     "kind": "order",
+     "promptAz": "O, məscidin arxasındadır.",
+     "options": [
+      "الْمَسْجِدِ",
+      "خَلْفَ",
+      "هُوَ"
+     ],
+     "orderAnswer": "هُوَ خَلْفَ الْمَسْجِدِ",
+     "focus": [
+      "هُوَ",
+      "خَلْفَ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q8_06",
+     "kind": "match",
+     "pairs": {
+      "أَمَامَ": "önündə, qarşısında",
+      "خَلْفَ": "arxasında",
+      "بَلَدٌ": "ölkə, yurd",
+      "مَلِكٌ": "hökmdar, padşah"
+     }
+    },
+    {
+     "id": "q8_07",
+     "kind": "ending",
+     "promptAr": "السُّوقُ خَلْفَ ___",
+     "options": [
+      "الْمَسْجِدُ",
+      "الْمَسْجِدِ",
+      "الْمَسْجِدَ"
+     ],
+     "answer": 1,
+     "hint": "خَلْفَ (arxasında) sözündən sonra isim kəsrə (ـِ) alır.",
+     "focus": [
+      "خَلْفَ",
+      "ـِ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q8_08",
+     "kind": "choice",
+     "label": "Sonu əliflə bitən isim",
+     "promptAr": "الْكِتَابُ هُدًى فِي ___.",
+     "options": [
+      "الدُّنْيَا",
+      "الدُّنْيِي"
+     ],
+     "answer": 0,
+     "hint": "Sonu əliflə bitən الدُّنْيَا ön qoşmadan sonra da eyni yazılır.",
+     "focus": [
+      "دُنْيَا",
+      "فِي"
+     ]
+    },
+    {
+     "id": "q8_09",
+     "kind": "listen",
+     "promptAr": "هِيَ أَمَامَ الْبَيْتِ.",
+     "options": [
+      "O, evin arxasındadır.",
+      "O, evin önündədir.",
+      "O, evin içindədir."
+     ],
+     "answer": 1,
+     "focus": [
+      "هِيَ",
+      "أَمَامَ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q8_10",
+     "kind": "order",
+     "promptAz": "Bu xəbər yenidir.",
+     "options": [
+      "الْحَدِيثُ",
+      "جَدِيدٌ",
+      "هَذَا"
+     ],
+     "orderAnswer": "هَذَا الْحَدِيثُ جَدِيدٌ",
+     "focus": [
+      "هَذَا",
+      "حَدِيثٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q8_11",
+     "kind": "choice",
+     "promptAr": "___ الْمَدِينَةُ كَبِيرَةٌ.",
+     "options": [
+      "تِلْكَ",
+      "ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "الْمَدِينَةُ qadın cinsindədir — تِلْكَ.",
+     "focus": [
+      "تِلْكَ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q8_12",
+     "kind": "listen",
+     "promptAr": "هَذَا الْمَالُ لِلرَّجُلِ.",
+     "options": [
+      "Bu mal kişinindir.",
+      "Bu kitab oğlanındır.",
+      "Bu ev hökmdarındır."
+     ],
+     "answer": 0,
+     "focus": [
+      "مَالٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q8_13",
+     "kind": "ending",
+     "promptAr": "هَذَا الْمَالُ لِـ___",
+     "options": [
+      "الْمَلِكِ",
+      "الْمَلِكُ",
+      "الْمَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "لِـ ön qoşması ismi kəsrəli (ـِ) edir: لِلْمَلِكِ.",
+     "focus": [
+      "لِـ",
+      "ـِ",
+      "مَلِكٌ"
+     ]
+    },
+    {
+     "id": "q8_14",
+     "kind": "order",
+     "promptAz": "O ölkə yaxındır.",
+     "options": [
+      "قَرِيبٌ",
+      "الْبَلَدُ",
+      "ذَلِكَ"
+     ],
+     "orderAnswer": "ذَلِكَ الْبَلَدُ قَرِيبٌ",
+     "focus": [
+      "ذَلِكَ",
+      "بَلَدٌ",
+      "قَرِيبٌ"
+     ]
+    },
+    {
+     "id": "q8_15",
+     "kind": "match",
+     "pairs": {
+      "حَدِيثٌ": "söz, xəbər, hədis",
+      "مَالٌ": "mal, sərvət",
+      "دُنْيَا": "dünya",
+      "هُدًى": "hidayət, doğru yol"
+     }
+    }
+   ],
+   "2": [
+    {
+     "id": "q8_16",
+     "kind": "choice",
+     "label": "Bu daş kiçikdir",
+     "promptAr": "هَذَا ___ صَغِيرٌ.",
+     "options": [
+      "الْحَجَرُ",
+      "حَجَرٌ"
+     ],
+     "answer": 0,
+     "hint": "\"Bu daş …\" demək üçün الـ lazımdır; xəbər (صَغِيرٌ) ayrıca gəlir.",
+     "focus": [
+      "هَذَا",
+      "حَجَرٌ",
+      "صَغِيرٌ"
+     ]
+    },
+    {
+     "id": "q8_17",
+     "kind": "choice",
+     "label": "Bu qələmdir",
+     "promptAr": "هَذَا ___.",
+     "options": [
+      "قَلَمٌ",
+      "الْقَلَمُ"
+     ],
+     "answer": 0,
+     "hint": "الـ-siz isim tam cümlə yaradır: هَذَا قَلَمٌ.",
+     "focus": [
+      "هَذَا",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q8_18",
+     "kind": "choice",
+     "label": "O ağac böyükdür",
+     "promptAr": "تِلْكَ ___ كَبِيرَةٌ.",
+     "options": [
+      "الشَّجَرَةُ",
+      "شَجَرَةٌ"
+     ],
+     "answer": 0,
+     "hint": "İşarədən sonra الـ-li isim bədəldir, xəbər كَبِيرَةٌ-dir.",
+     "focus": [
+      "تِلْكَ",
+      "شَجَرَةٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q8_19",
+     "kind": "choice",
+     "label": "Bu qız kiçikdir",
+     "promptAr": "هَذِهِ الْبِنْتُ ___.",
+     "options": [
+      "صَغِيرَةٌ",
+      "صَغِيرٌ"
+     ],
+     "answer": 0,
+     "hint": "بِنْتٌ qadın cinsindədir — xəbər də ة alır.",
+     "focus": [
+      "هَذِهِ",
+      "بِنْتٌ",
+      "صَغِيرٌ"
+     ]
+    },
+    {
+     "id": "q8_20",
+     "kind": "ending",
+     "promptAr": "الْكِتَابُ أَمَامَ ___",
+     "options": [
+      "الْبَابِ",
+      "الْبَابُ",
+      "الْبَابَ"
+     ],
+     "answer": 0,
+     "hint": "أَمَامَ-dən sonra isim məcrur (ـِ) olur.",
+     "focus": [
+      "أَمَامَ",
+      "بَابٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q8_21",
+     "kind": "ending",
+     "promptAr": "الْحِمَارُ خَلْفَ ___",
+     "options": [
+      "الْبَيْتِ",
+      "الْبَيْتُ",
+      "الْبَيْتَ"
+     ],
+     "answer": 0,
+     "hint": "خَلْفَ-dən sonra isim kəsrə (ـِ) alır.",
+     "focus": [
+      "خَلْفَ",
+      "حِمَارٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q8_22",
+     "kind": "ending",
+     "promptAr": "ذَلِكَ الْمَلِكُ فِي ___",
+     "options": [
+      "الْمَدِينَةِ",
+      "الْمَدِينَةُ",
+      "الْمَدِينَةَ"
+     ],
+     "answer": 0,
+     "hint": "فِي ön qoşmasından sonra isim məcrurdur.",
+     "focus": [
+      "مَلِكٌ",
+      "فِي",
+      "مَدِينَةٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q8_23",
+     "kind": "order",
+     "promptAz": "Bu ev böyükdür.",
+     "options": [
+      "الْبَيْتُ",
+      "كَبِيرٌ",
+      "هَذَا"
+     ],
+     "orderAnswer": "هَذَا الْبَيْتُ كَبِيرٌ",
+     "focus": [
+      "هَذَا",
+      "بَيْتٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q8_24",
+     "kind": "order",
+     "promptAz": "Qapı evin arxasındadır.",
+     "options": [
+      "خَلْفَ",
+      "الْبَابُ",
+      "أَمَامَ",
+      "الْبَيْتِ"
+     ],
+     "orderAnswer": "الْبَابُ خَلْفَ الْبَيْتِ",
+     "hint": "Arxasında — خَلْفَ, önündə — أَمَامَ.",
+     "focus": [
+      "بَابٌ",
+      "خَلْفَ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q8_25",
+     "kind": "order",
+     "promptAz": "O şəhər köhnədir.",
+     "options": [
+      "قَدِيمَةٌ",
+      "الْمَدِينَةُ",
+      "تِلْكَ"
+     ],
+     "orderAnswer": "تِلْكَ الْمَدِينَةُ قَدِيمَةٌ",
+     "focus": [
+      "تِلْكَ",
+      "مَدِينَةٌ",
+      "قَدِيمٌ"
+     ]
+    },
+    {
+     "id": "q8_26",
+     "kind": "listen",
+     "promptAr": "ذَلِكَ الْمَلِكُ فِي الْبَلَدِ.",
+     "options": [
+      "O hökmdar ölkədədir.",
+      "O hökmdar evdədir.",
+      "Bu hökmdar ölkədədir."
+     ],
+     "answer": 0,
+     "focus": [
+      "ذَلِكَ",
+      "مَلِكٌ",
+      "فِي",
+      "بَلَدٌ"
+     ]
+    },
+    {
+     "id": "q8_27",
+     "kind": "listen",
+     "promptAr": "الشَّجَرَةُ خَلْفَ الْبَيْتِ.",
+     "options": [
+      "Ağac evin arxasındadır.",
+      "Ağac evin önündədir.",
+      "Ev ağacın arxasındadır."
+     ],
+     "answer": 0,
+     "focus": [
+      "شَجَرَةٌ",
+      "خَلْفَ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q8_28",
+     "kind": "listen",
+     "promptAr": "هَذَا الْحَدِيثُ قَدِيمٌ.",
+     "options": [
+      "Bu xəbər köhnədir.",
+      "Bu xəbər yenidir.",
+      "Bu kitab köhnədir."
+     ],
+     "answer": 0,
+     "focus": [
+      "هَذَا",
+      "حَدِيثٌ",
+      "قَدِيمٌ"
+     ]
+    },
+    {
+     "id": "q8_29",
+     "kind": "match",
+     "pairs": {
+      "أَمَامَ": "önündə, qarşısında",
+      "خَلْفَ": "arxasında",
+      "تَحْتَ": "altında",
+      "عَلَى": "üstündə, üzərində"
+     }
+    },
+    {
+     "id": "q8_30",
+     "kind": "pick",
+     "label": "Mənanı ərəbcə seç",
+     "promptAz": "dünya",
+     "options": [
+      "دُنْيَا",
+      "دِينٌ",
+      "هُدًى"
+     ],
+     "answer": 0,
+     "focus": [
+      "دُنْيَا",
+      "دِينٌ",
+      "هُدًى"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "q8_31",
+     "kind": "choice",
+     "promptAr": "تِلْكَ الْمَدِينَةُ ___، وَذَلِكَ الْبَلَدُ ___.",
+     "options": [
+      "كَبِيرَةٌ ... قَرِيبٌ",
+      "كَبِيرٌ ... قَرِيبَةٌ",
+      "كَبِيرَةٌ ... قَرِيبَةٌ"
+     ],
+     "answer": 0,
+     "hint": "مَدِينَةٌ qadın (ة), بَلَدٌ kişi cinsindədir.",
+     "focus": [
+      "مَدِينَةٌ",
+      "بَلَدٌ",
+      "كَبِيرٌ",
+      "قَرِيبٌ"
+     ]
+    },
+    {
+     "id": "q8_32",
+     "kind": "choice",
+     "promptAr": "لِمَنْ هَذَا الْبَيْتُ؟ ___ لِلْمَلِكِ.",
+     "options": [
+      "هُوَ",
+      "هِيَ"
+     ],
+     "answer": 0,
+     "hint": "بَيْتٌ kişi cinsindədir — cavabda هُوَ.",
+     "focus": [
+      "لِمَنْ",
+      "بَيْتٌ",
+      "هُوَ",
+      "مَلِكٌ"
+     ]
+    },
+    {
+     "id": "q8_33",
+     "kind": "choice",
+     "promptAr": "___ الْبَلَدُ قَدِيمٌ.",
+     "options": [
+      "ذَلِكَ",
+      "تِلْكَ",
+      "هَذِهِ"
+     ],
+     "answer": 0,
+     "hint": "بَلَدٌ kişi cinsindədir; uzaq üçün ذَلِكَ.",
+     "focus": [
+      "ذَلِكَ",
+      "بَلَدٌ",
+      "قَدِيمٌ"
+     ]
+    },
+    {
+     "id": "q8_34",
+     "kind": "choice",
+     "label": "Bu kənd yenidir",
+     "promptAr": "هَذِهِ ___ جَدِيدَةٌ.",
+     "options": [
+      "الْقَرْيَةُ",
+      "قَرْيَةٌ"
+     ],
+     "answer": 0,
+     "hint": "\"Bu kənd …\" demək üçün الـ lazımdır, xəbər جَدِيدَةٌ ayrıca gəlir.",
+     "focus": [
+      "هَذِهِ",
+      "قَرْيَةٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q8_35",
+     "kind": "ending",
+     "promptAr": "الْمَلِكُ أَمَامَ ___",
+     "options": [
+      "الْبَيْتِ",
+      "الْبَيْتُ",
+      "الْبَيْتَ",
+      "بَيْتٌ"
+     ],
+     "answer": 0,
+     "hint": "أَمَامَ-dən sonra isim məcrurdur.",
+     "focus": [
+      "مَلِكٌ",
+      "أَمَامَ",
+      "بَيْتٌ",
+      "ـِ"
+     ]
+    },
+    {
+     "id": "q8_36",
+     "kind": "ending",
+     "promptAr": "الْبَابُ خَلْفَ بَيْتِ ___",
+     "options": [
+      "الرَّجُلِ",
+      "الرَّجُلُ",
+      "الرَّجُلَ"
+     ],
+     "answer": 0,
+     "hint": "خَلْفَ-dən sonra بَيْتِ məcrurdur, müzafün ileyh də məcrurdur.",
+     "focus": [
+      "بَابٌ",
+      "خَلْفَ",
+      "بَيْتٌ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q8_37",
+     "kind": "ending",
+     "promptAr": "ذَلِكَ الْحَدِيثُ ___",
+     "options": [
+      "قَدِيمٌ",
+      "قَدِيمًا",
+      "قَدِيمٍ",
+      "قَدِيمَةٌ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mərfu (ـٌ) və kişi cinsli olur.",
+     "focus": [
+      "حَدِيثٌ",
+      "قَدِيمٌ",
+      "ـٌ"
+     ]
+    },
+    {
+     "id": "q8_38",
+     "kind": "order",
+     "promptAz": "Bazar o məscidin arxasındadır.",
+     "options": [
+      "الْمَسْجِدِ",
+      "السُّوقُ",
+      "هَذَا",
+      "ذَلِكَ",
+      "خَلْفَ",
+      "الْمَسْجِدُ"
+     ],
+     "orderAnswer": "السُّوقُ خَلْفَ ذَلِكَ الْمَسْجِدِ",
+     "hint": "خَلْفَ-dən sonrakı birləşmə məcrur olur: ذَلِكَ الْمَسْجِدِ.",
+     "focus": [
+      "سُوقٌ",
+      "خَلْفَ",
+      "ذَلِكَ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q8_39",
+     "kind": "order",
+     "promptAz": "Bu kitab dünyada hidayətdir.",
+     "options": [
+      "هُدًى",
+      "فِي",
+      "هَذَا",
+      "الدُّنْيَا",
+      "الْكِتَابُ",
+      "هَذِهِ"
+     ],
+     "orderAnswer": "هَذَا الْكِتَابُ هُدًى فِي الدُّنْيَا",
+     "focus": [
+      "هَذَا",
+      "كِتَابٌ",
+      "هُدًى",
+      "فِي",
+      "دُنْيَا"
+     ]
+    },
+    {
+     "id": "q8_40",
+     "kind": "order",
+     "promptAz": "Dişi dəvə o evin önündədir.",
+     "options": [
+      "الْبَيْتِ",
+      "النَّاقَةُ",
+      "ذَلِكَ",
+      "أَمَامَ",
+      "تِلْكَ",
+      "الْبَيْتُ"
+     ],
+     "orderAnswer": "النَّاقَةُ أَمَامَ ذَلِكَ الْبَيْتِ",
+     "focus": [
+      "نَاقَةٌ",
+      "أَمَامَ",
+      "ذَلِكَ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q8_41",
+     "kind": "listen",
+     "promptAr": "تِلْكَ الشَّجَرَةُ خَلْفَ الْمَسْجِدِ.",
+     "options": [
+      "O ağac məscidin arxasındadır.",
+      "O ağac məscidin önündədir.",
+      "Bu ağac məscidin arxasındadır."
+     ],
+     "answer": 0,
+     "focus": [
+      "تِلْكَ",
+      "شَجَرَةٌ",
+      "خَلْفَ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q8_42",
+     "kind": "listen",
+     "promptAr": "ذَلِكَ الْمَالُ لِلْمَلِكِ.",
+     "options": [
+      "O mal hökmdarındır.",
+      "Bu mal hökmdarındır.",
+      "O mal kişinindir."
+     ],
+     "answer": 0,
+     "focus": [
+      "ذَلِكَ",
+      "مَالٌ",
+      "مَلِكٌ"
+     ]
+    },
+    {
+     "id": "q8_43",
+     "kind": "listen",
+     "promptAr": "هَذَا بَيْتٌ وَهَذَا الْبَيْتُ كَبِيرٌ.",
+     "options": [
+      "Bu evdir, bu ev isə böyükdür.",
+      "Bu ev böyükdür, bu isə evdir.",
+      "Bu böyük evdir, o isə kiçikdir."
+     ],
+     "answer": 0,
+     "focus": [
+      "هَذَا",
+      "بَيْتٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q8_44",
+     "kind": "match",
+     "pairs": {
+      "دُنْيَا": "dünya",
+      "سُوقٌ": "bazar",
+      "مَسْجِدٌ": "məscid",
+      "مِفْتَاحٌ": "açar"
+     }
+    },
+    {
+     "id": "q8_45",
+     "kind": "pick",
+     "label": "Mənanı ərəbcə seç",
+     "promptAz": "hökmdar, padşah",
+     "options": [
+      "مَلِكٌ",
+      "مَالٌ",
+      "مَاءٌ"
+     ],
+     "answer": 0,
+     "focus": [
+      "مَلِكٌ",
+      "مَالٌ",
+      "مَاءٌ"
+     ]
+    }
+   ]
+  }
+ }
+]

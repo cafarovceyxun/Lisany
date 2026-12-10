@@ -129,8 +129,16 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   Cəm qırıq (`الرِّجَالُ`) qadın feli ilə də işlənə bilər — onu "səhv" variant kimi vermə.
 - **Təmrində peyğəmbərlər haqqında uydurma fakt yazma** (neçə övladı var, harada neçə il qalıb) —
   belə cümlələrdə ümumi isim işlət (`الرَّجُلُ`). Elmi cəhətdən yanlış cümlə də yox («ay ulduzdan böyükdür»).
-- **Səviyyələr:** hər dərsin `exercises` (1-ci), `level2`, `level3` siyahısı var — hər biri 15 təmrin,
-  id-lər `q{n}_16–30` və `q{n}_31–45`, fayllar `app/lib/data/levels/levels_unitN.dart`.
+- **Səviyyələr (2026-12-10-dan 5):** hər dərsin `exercises` (1-ci), `level2`…`level5` siyahısı var — hər biri 15 təmrin,
+  id-lər `q{n}_16–30`, `31–45`, `46–60`, `61–75`, fayllar `app/lib/data/levels/levels_unitN.dart`. Adlar `levelNames`
+  (`level_sheet.dart`): Tanışlıq, Məşq, Çətin, Möhkəmləndirmə, Ustalıq. Boş səviyyə vərəqdə «TEZLİKLƏ» görünür
+  (`Lesson.hasLevel`, `nextLevel`). Tac (`crowns`, `isMastered`) = bütün 5 səviyyə; server tacı müştərinin xülasəsindən götürür.
+- **(2026-12-10) Choice/ending sualında `tr`** — düzgün doldurulmuş cümlənin tərcüməsi, «Yoxla»dan sonra
+  `QuizFooter.translation` göstərir (`translationOf`). Yeni choice/ending sualı `tr`-siz yazma (test yoxlayır).
+  Səhvdə izah `explainOf`: müəllif `hint`-i, yoxdursa `focus` sözlərinin mənası (`gloss`); match-də qarışdırılan sözlər.
+- **(2026-12-10) Boşluq (`___`) `WidgetSpan`-dır** (`_BlankSentence`): əvvəl altdan xətli boşluq simvolları idi, sətrin
+  sonuna/kənarına düşəndə xətt çəkilmirdi. Cümlə qurmada seçilən söz bankda **boz yer tutan** kimi qalır (`_Chip(used:)`) —
+  bankdan silmə, qalan sözlər mərkəzə sürüşür və tələsik toxunuşda səhv söz seçilir (istifadəçi rəyi).
 - **(2026-12-08) Lüğət SVG-lərini app-a birbaşa qoyma:** hamısı `<filter>` (feGaussianBlur parıltı/
   kölgə) işlədir, `flutter_svg` filtrləri atır. App 512 px JPEG alır — `content/tools/build_vocab_images.py`.
 - **(2026-12-08) Loqo/ikonlar:** mənbə `content/branding/lisany_icon.svg`; iOS/Android ikonları, açılış
@@ -147,6 +155,9 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
 - **(2026-12-08) `just_audio` asset keşi köhnəlir:** `setAsset` faylı `<temp>/just_audio_cache/assets/`-ə
   köçürür və fayl varsa yenidən yazmır. Səs eyni adla yenilənəndə (TTS adı mətnin hash-idir) telefon
   köhnəsini çalırdı. `AppAudio.init()` hər açılışda bu qovluğu silir — onu götürmə.
+- **(2026-12-09) Effekt səsi (`_playSfx`) çalma anında yalnız `play()` olmalıdır:** əvvəl hər dəfə `pause` → `seek(0)` → `play`
+  ardıcıl gözlənilirdi, bitmiş oxuyucuda `seek` Android-də yenidən hazırlanma deməkdir — səs gec, yarımçıq çalırdı. İndi
+  oxuyucu bitən kimi `_rewind` ilə başa qayıdır. just_audio-da bitəndən sonra `playing` true qalır, `play()` isə heç nə etmir.
 - **(2026-12-08) Böyük hərf üçün `toUpperCase()` yox, `azUpper()`** (`theme.dart`): Dart dildən
   asılı deyil, `i`-ni `I` edir — düymələrdə "SƏHVLƏRI DÜZƏLT", "DINLƏMƏ" çıxırdı.
 - **(2026-12-08) Animasiyalar `widgets/motion.dart`-dadır** (FadeSlideIn, Shake, Pop, PopIn, Breathe,
@@ -202,7 +213,8 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   sistem klaviaturası yox — istifadəçidə ərəb klaviaturası olmaya bilər. Müqayisə `typedNorm`: hərəkə nəzərə
   alınmır, amma həmzə oturacağı, ة/ه, ى/ي fərqlənir. Boşluqlu söz (`أَحَدَ عَشَرَ`) və `ـ` işarəsi yazılmır
   (`typeable`). Klaviaturaya hərf əlavə/çıxaranda `typing_test` bütün lüğət hərflərini yoxlayır. Səhv yazılış
-  ürək aparmır. 2–3-cü səviyyəyə yazma sualları **işləmə anında** qoşulur (id `t:söz`), data fayllarında yoxdur.
+  ürək aparmır. Yazma sualları **işləmə anında** qoşulur (id `t:söz`), data fayllarında yoxdur: `typingFor` dərsin hər
+  yazıla bilən sözünü 2–5-ci səviyyələr boyu düz 3 dəfə verir (bir səviyyədə təkrarsız, səviyyələr bərabər) — 2026-12-10.
 - **(2026-12-08) Yolda təkrar yan düyündür:** `_NodeKind.review` öz sırasında çəkilmir — əvvəlki düyünün
   sırasında, qarşı kənarda (`_row`/`_SideReview`, `path_home.dart`), zikzak ofsetini də tutmur. Açılanda bölmənin
   öz təkrarı (`unitReview`, günlük qeyd `unit_u<id>`), ümumi Təkrar sekmesinə keçmir.
@@ -251,7 +263,7 @@ serverində (`/opt/lisany`, `lisany-*` konteynerləri, Paramedik nümunəsi), ay
 (Cloudflare DNS, **proksisiz/boz bulud**: proksi 100 MB-dan böyük yükləməni kəsir). AnaMuslim-in
 bazasına, `app_releases`/`apk` bucket-inə və domeninə toxunma (istifadəçinin qərarı). Təfərrüat:
 `backend/README.md`. Kod: `app/lib/data/update/`, `app/lib/widgets/update_ui.dart`,
-`android/.../UpdateBridge.kt`, admin paneli `admin/` (serverdə lisany-web onu domenin kökündə verir),
+`android/.../UpdateBridge.kt`, admin paneli `admin/` (serverdə `/admin/`-də; domenin kökü yükləmə saytıdır — `backend/oracle/web/index.html`),
 buraxılış `app/tool/release_android.sh`, server `backend/oracle/`.
 
 - **(2026-12-08) Oracle-da başqa stack-ın qovluğunu kopyalayanda `docker-compose.yml`-dəki `name:`-ə bax.**
@@ -259,6 +271,14 @@ buraxılış `app/tool/release_android.sh`, server `backend/oracle/`.
   PARAMEDİK layihəsini "Recreate" etməyə başladı (şəbəkə xətası dayandırdı, zərər olmadı). İndi
   `setup-stack.sh` adı dəyişir və hər compose əmri `-p lisany` + `config` yoxlaması ilə gedir. Serverdə
   compose əmrini həmişə `docker compose -p lisany ...` yaz.
+- **(2026-12-09) Sayt domenin kökündədir, admin `/admin/`-də.** Admin fayllarını köhnə kimi `site/`-ın kökünə yazma — `index.html`-i
+  saytın üstünə yazar. Admin `config.js`-i `/config.js`-dən oxuyur (kökdə qalır). Saytdakı Dərs 1 demosu
+  `app/tool/build_web_demo.dart` ilə app məlumatından yaranır — `demo/`-nu əl ilə dəyişmə; Dərs 1 dəyişəndə yenidən yarat.
+  Serverdəki `lisany-web` konteynerində `/tmp` yazılmır — Caddyfile-ı `docker run --rm caddy:2 caddy validate` ilə yoxla.
+- **(2026-12-09) Admin paneli yalnız giriş açarı ilədir:** `is_lisany_admin()` JWT `amr`-ında `passkey` tələb edir, admin parolu
+  `create_admin.sh --lock` ilə bağlanıb. Parolla açılan sessiya özünə yeni açar bağlaya bilir (GoTrue API-si, RLS deyil) — ona görə
+  qapı tək kifayət deyil, parol da bağlı qalmalıdır. Brauzer app hesabının açarını da təklif edir (eyni RP ID) — panel bunu tanıyır.
+  Bərpa: `backend/README.md` → «Admin girişi: giriş açarı».
 - **Server yoxlaması:** `sudo python3 -I /tmp/lisany-oracle/smoke_test.py` (`backend/oracle/smoke_test.py`) —
   RLS, 135 MB yükləmə, public link, Range, bağlı auth admin API; test datası özü silinir.
 - **İmza açarı dəyişməzdir.** Yeniləmə yalnız eyni açarla imzalanmış APK-lar arasında işləyir. Açar
@@ -352,6 +372,9 @@ App: `app/lib/data/account/`, `screens/account_screen.dart`, `screens/social_scr
 - **(2026-12-08) `ListenableBuilder` içində `const` uşaq yenidən qurulmur** — eyni const nüsxə olduğu
   üçün Flutter onu atlayır. Hesab ekranında paylaşma açarları serverdə dəyişsə də köhnə qalırdı;
   uşaq widget-in özü `ListenableBuilder` ilə dinləməlidir.
+- **(2026-12-09) Sinxronda silinmə qeydsiz itir:** birlik birləşməsi düzəldilən səhvi serverdəki köhnə nüsxədən geri
+  gətirirdi. İndi səhvin vaxtı (`t`) və `mistakesCleared` (açar `l|e` → silinmə vaxtı) var; səhv yalnız silinmədən
+  sonra edilibsə qalır. Siyahıdan silinə bilən yeni sinxron sahəsi əlavə edəndə də belə qeyd lazımdır.
 - **(2026-12-08) İrəliləyiş uçdan-uca şifrəlidir** (`data/account/vault.dart`): server `progress_enc`-i saxlayır,
   açıq olan yalnız `progressSummary` (reytinq rəqəmləri + `lesson_levels`). Şifrənin `aad`-ı istifadəçi id-sidir.
   Yeni sinxronlanan sahə avtomatik şifrəli gedir; onu **açıq** xülasəyə əlavə etmək məxfilik qərarıdır — istifadəçidən soruş.

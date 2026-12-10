@@ -1,0 +1,1703 @@
+{
+ "lessons": {
+  "30": {
+   "level4": [
+    {
+     "id": "q30_46",
+     "kind": "choice",
+     "label": "Xəbər mənsub olur",
+     "promptAr": "كَانَ الْقَمَرُ ___ فِي السَّمَاءِ.",
+     "options": [
+      "جَمِيلًا",
+      "جَمِيلٌ"
+     ],
+     "answer": 0,
+     "hint": "كَانَ-ın xəbəri mənsub olur: جَمِيلًا (ـًا).",
+     "focus": [
+      "كَانَ",
+      "قَمَرٌ",
+      "جَمِيلٌ",
+      "ـًا",
+      "سَمَاءٌ"
+     ],
+     "tr": "Ay səmada gözəl idi."
+    },
+    {
+     "id": "q30_47",
+     "kind": "choice",
+     "label": "Fel ismə uyğunlaşır",
+     "promptAr": "___ الْجَمَلُ قَوِيًّا.",
+     "options": [
+      "كَانَ",
+      "كَانَتْ"
+     ],
+     "answer": 0,
+     "hint": "الْجَمَلُ kişi cinsindədir, ona görə fel də kişi formasındadır: كَانَ.",
+     "focus": [
+      "كَانَ",
+      "جَمَلٌ",
+      "قَوِيٌّ"
+     ],
+     "tr": "Dəvə güclü idi."
+    },
+    {
+     "id": "q30_48",
+     "kind": "choice",
+     "label": "Qadın ismi — fel uyğunlaşır",
+     "promptAr": "___ أُخْتِي مَرِيضَةً.",
+     "options": [
+      "كَانَتْ",
+      "كَانَ"
+     ],
+     "answer": 0,
+     "hint": "أُخْتِي qadındır, ona görə fel qadın formasında olur: كَانَتْ.",
+     "focus": [
+      "كَانَتْ",
+      "أُخْتٌ",
+      "مَرِيضٌ"
+     ],
+     "tr": "Bacım xəstə idi."
+    },
+    {
+     "id": "q30_49",
+     "kind": "choice",
+     "promptAr": "إِنَّ الْمَالَ كَانَ ___.",
+     "options": [
+      "كَثِيرًا",
+      "كَثِيرٌ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ ismi mənsub edir (الْمَالَ), كَانَ isə xəbəri mənsub edir: كَثِيرًا.",
+     "focus": [
+      "إِنَّ",
+      "كَانَ",
+      "مَالٌ",
+      "كَثِيرٌ",
+      "ـًا"
+     ],
+     "tr": "Həqiqətən, mal çox idi."
+    },
+    {
+     "id": "q30_50",
+     "kind": "choice",
+     "promptAr": "كَانُوا ___ فِي الْمَدِينَةِ.",
+     "options": [
+      "صَالِحِينَ",
+      "صَالِحُونَ"
+     ],
+     "answer": 0,
+     "hint": "كَانَ-ın xəbəri kişi cəmi olanda mənsubda ـِينَ alır: صَالِحِينَ.",
+     "focus": [
+      "كَانَ",
+      "صَالِحٌ",
+      "مَدِينَةٌ",
+      "فِي"
+     ],
+     "tr": "Onlar şəhərdə saleh idilər."
+    },
+    {
+     "id": "q30_51",
+     "kind": "ending",
+     "promptAr": "كَانَ الْمَسْجِدُ ___",
+     "options": [
+      "وَاسِعًا",
+      "وَاسِعٌ",
+      "وَاسِعٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mənsubdur — tənvinli fəthə: وَاسِعًا.",
+     "focus": [
+      "كَانَ",
+      "مَسْجِدٌ",
+      "وَاسِعٌ",
+      "ـًا"
+     ],
+     "tr": "Məscid geniş idi."
+    },
+    {
+     "id": "q30_52",
+     "kind": "ending",
+     "promptAr": "كَانَتِ الشَّجَرَةُ ___",
+     "options": [
+      "كَبِيرَةً",
+      "كَبِيرَةٌ",
+      "كَبِيرَةٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mənsubdur: كَبِيرَةً (ة üzərində tənvinli fəthə).",
+     "focus": [
+      "كَانَتْ",
+      "شَجَرَةٌ",
+      "كَبِيرٌ",
+      "ـًا"
+     ],
+     "tr": "Ağac böyük idi."
+    },
+    {
+     "id": "q30_53",
+     "kind": "ending",
+     "promptAr": "كُنْتُ رَجُلًا ___",
+     "options": [
+      "صَالِحًا",
+      "صَالِحٌ",
+      "صَالِحٍ"
+     ],
+     "answer": 0,
+     "hint": "رَجُلًا mənsubdur, sifəti də onunla uyğun mənsubdur: صَالِحًا.",
+     "focus": [
+      "كُنْتُ",
+      "رَجُلٌ",
+      "صَالِحٌ",
+      "ـًا"
+     ],
+     "tr": "Mən saleh bir kişi idim."
+    },
+    {
+     "id": "q30_54",
+     "kind": "listen",
+     "promptAr": "كُنْتَ فِي الْبَيْتِ وَكُنْتُ فِي السُّوقِ.",
+     "options": [
+      "Sən evdə idin, mən isə bazarda idim.",
+      "Sən evdəsən, mən isə bazardayam.",
+      "Mən evdə idim, sən isə bazarda idin."
+     ],
+     "answer": 0,
+     "hint": "كُنْتَ — «sən (kişi) idin», كُنْتُ — «mən idim».",
+     "focus": [
+      "كُنْتُ",
+      "بَيْتٌ",
+      "سُوقٌ"
+     ]
+    },
+    {
+     "id": "q30_55",
+     "kind": "listen",
+     "promptAr": "كَانَتِ النَّاقَةُ قَوِيَّةً وَكَانَ الْجَمَلُ ضَعِيفًا.",
+     "options": [
+      "Dişi dəvə güclü, dəvə isə zəif idi.",
+      "Dişi dəvə zəif, dəvə isə güclü idi.",
+      "Dişi dəvə güclüdür, dəvə isə zəifdir."
+     ],
+     "answer": 0,
+     "hint": "كَانَتْ / كَانَ — keçmiş zaman (idi); قَوِيَّةً — güclü, ضَعِيفًا — zəif.",
+     "focus": [
+      "كَانَتْ",
+      "نَاقَةٌ",
+      "جَمَلٌ",
+      "قَوِيٌّ",
+      "ضَعِيفٌ"
+     ]
+    },
+    {
+     "id": "q30_56",
+     "kind": "order",
+     "promptAz": "Sən (kişi) bazarda idin.",
+     "options": [
+      "كُنْتَ",
+      "فِي",
+      "السُّوقِ",
+      "كُنْتِ"
+     ],
+     "orderAnswer": "كُنْتَ فِي السُّوقِ",
+     "hint": "كُنْتَ — «sən (kişi) idin»; كُنْتِ qadına aiddir.",
+     "focus": [
+      "كَانَ",
+      "سُوقٌ",
+      "فِي"
+     ]
+    },
+    {
+     "id": "q30_57",
+     "kind": "order",
+     "promptAz": "Mən xəstə idim, sən isə güclü idin.",
+     "options": [
+      "كُنْتُ",
+      "مَرِيضًا",
+      "وَكُنْتَ",
+      "قَوِيًّا",
+      "قَوِيٌّ"
+     ],
+     "orderAnswer": "كُنْتُ مَرِيضًا وَكُنْتَ قَوِيًّا",
+     "hint": "İki xəbər də كَانَ-dan sonra mənsubdur: مَرِيضًا، قَوِيًّا.",
+     "focus": [
+      "كُنْتُ",
+      "مَرِيضٌ",
+      "قَوِيٌّ",
+      "وَ",
+      "ـًا"
+     ]
+    },
+    {
+     "id": "q30_58",
+     "kind": "match",
+     "pairs": {
+      "كَانَ": "idi",
+      "كُنَّا": "idik",
+      "خَائِفٌ": "qorxan",
+      "خَبِيرٌ": "xəbərdar"
+     }
+    },
+    {
+     "id": "q30_59",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "promptAz": "o (qadın) idi",
+     "options": [
+      "كَانَتْ",
+      "كَانَ",
+      "كُنْتِ",
+      "كُنَّا"
+     ],
+     "answer": 0,
+     "hint": "كَانَتْ — «o (qadın) idi»; كَانَ — «o (kişi) idi».",
+     "focus": [
+      "كَانَتْ",
+      "كَانَ"
+     ]
+    },
+    {
+     "id": "q30_60",
+     "kind": "pick",
+     "label": "Xəbəri seç",
+     "promptAr": "كَانَ الْمَلِكُ ___",
+     "options": [
+      "قَوِيًّا",
+      "قَوِيٌّ",
+      "قَوِيٍّ"
+     ],
+     "answer": 0,
+     "hint": "كَانَ-dan sonra xəbər mənsub olur: قَوِيًّا.",
+     "focus": [
+      "كَانَ",
+      "قَوِيٌّ",
+      "ـًا"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q30_61",
+     "kind": "choice",
+     "label": "Fel və xəbər",
+     "promptAr": "___ الْمَرْأَةُ ___.",
+     "options": [
+      "كَانَتِ ... غَنِيَّةً",
+      "كَانَ ... غَنِيَّةً",
+      "كَانَتِ ... غَنِيَّةٌ"
+     ],
+     "answer": 0,
+     "hint": "Qadın ismi üçün fel qadın formasındadır (كَانَتِ), xəbər isə mənsubdur (غَنِيَّةً).",
+     "focus": [
+      "كَانَتْ",
+      "امْرَأَةٌ",
+      "غَنِيٌّ",
+      "ـًا"
+     ],
+     "tr": "Qadın zəngin idi."
+    },
+    {
+     "id": "q30_62",
+     "kind": "choice",
+     "label": "إِنَّ + كَانَ",
+     "promptAr": "إِنَّ ___ كَانَ ___.",
+     "options": [
+      "الرَّجُلَ ... كَرِيمًا",
+      "الرَّجُلُ ... كَرِيمًا",
+      "الرَّجُلَ ... كَرِيمٌ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّ ismi mənsub edir (الرَّجُلَ), كَانَ isə xəbəri mənsub edir (كَرِيمًا).",
+     "focus": [
+      "إِنَّ",
+      "كَانَ",
+      "رَجُلٌ",
+      "كَرِيمٌ",
+      "ـًا"
+     ],
+     "tr": "Həqiqətən, kişi səxavətli idi."
+    },
+    {
+     "id": "q30_63",
+     "kind": "choice",
+     "promptAr": "لَكِنَّ الْمَاءَ كَانَ ___.",
+     "options": [
+      "قَلِيلًا",
+      "قَلِيلٌ"
+     ],
+     "answer": 0,
+     "hint": "لَكِنَّ ismi mənsub edir (الْمَاءَ), كَانَ xəbəri mənsub edir: قَلِيلًا.",
+     "focus": [
+      "لَكِنَّ",
+      "كَانَ",
+      "مَاءٌ",
+      "قَلِيلٌ",
+      "ـًا"
+     ],
+     "tr": "Lakin su az idi."
+    },
+    {
+     "id": "q30_64",
+     "kind": "choice",
+     "label": "İki xəbər",
+     "promptAr": "كُنَّا ___ وَكُنْتُمْ ___.",
+     "options": [
+      "ظَالِمِينَ ... غَافِلِينَ",
+      "ظَالِمُونَ ... غَافِلِينَ",
+      "ظَالِمِينَ ... غَافِلُونَ"
+     ],
+     "answer": 0,
+     "hint": "كَانَ-ın kişi cəmi xəbəri mənsubda ـِينَ alır: ظَالِمِينَ، غَافِلِينَ.",
+     "focus": [
+      "كُنَّا",
+      "ظَالِمٌ",
+      "غَافِلٌ"
+     ],
+     "tr": "Biz zalım idik, siz isə qafil idiniz."
+    },
+    {
+     "id": "q30_65",
+     "kind": "ending",
+     "promptAr": "كَانَ أَخِي ___",
+     "options": [
+      "خَبِيرًا",
+      "خَبِيرٌ",
+      "خَبِيرٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mənsubdur: خَبِيرًا.",
+     "focus": [
+      "كَانَ",
+      "أَخٌ",
+      "خَبِيرٌ",
+      "ـًا"
+     ],
+     "tr": "Qardaşım xəbərdar idi."
+    },
+    {
+     "id": "q30_66",
+     "kind": "ending",
+     "promptAr": "كَانَتِ الْبِنْتُ فِي ___",
+     "options": [
+      "الْغُرْفَةِ",
+      "الْغُرْفَةُ",
+      "الْغُرْفَةَ"
+     ],
+     "answer": 0,
+     "hint": "فِي-dən sonra isim məcrur olur: الْغُرْفَةِ.",
+     "focus": [
+      "كَانَتْ",
+      "بِنْتٌ",
+      "فِي",
+      "غُرْفَةٌ",
+      "الـ"
+     ],
+     "tr": "Qız otaqda idi."
+    },
+    {
+     "id": "q30_67",
+     "kind": "ending",
+     "promptAr": "كَانَ مِفْتَاحُ الْبَابِ ___",
+     "options": [
+      "قَدِيمًا",
+      "قَدِيمٌ",
+      "قَدِيمٍ"
+     ],
+     "answer": 0,
+     "hint": "İsm مِفْتَاحُ-dur (mərfu), xəbər isə mənsub olur: قَدِيمًا.",
+     "focus": [
+      "كَانَ",
+      "مِفْتَاحٌ",
+      "بَابٌ",
+      "قَدِيمٌ",
+      "ـًا"
+     ],
+     "tr": "Qapının açarı köhnə idi."
+    },
+    {
+     "id": "q30_68",
+     "kind": "listen",
+     "promptAr": "كَانَ الْمَلِكُ عَالِمًا وَكَانَ النَّاسُ فِي السُّوقِ.",
+     "options": [
+      "Hökmdar alim idi, insanlar isə bazarda idilər.",
+      "Hökmdar alim idi, insanlar isə evdə idilər.",
+      "Hökmdar alimdir, insanlar isə bazardadırlar."
+     ],
+     "answer": 0,
+     "hint": "السُّوقِ — bazar; كَانَ — keçmiş zaman (idi).",
+     "focus": [
+      "كَانَ",
+      "مَلِكٌ",
+      "عَالِمٌ",
+      "نَاسٌ",
+      "سُوقٌ"
+     ]
+    },
+    {
+     "id": "q30_69",
+     "kind": "listen",
+     "promptAr": "لَكِنَّ الْبَيْتَ كَانَ كَبِيرًا.",
+     "options": [
+      "Lakin ev böyük idi.",
+      "Həqiqətən, ev böyük idi.",
+      "Lakin ev böyükdür."
+     ],
+     "answer": 0,
+     "hint": "لَكِنَّ — «lakin», إِنَّ — «həqiqətən»; كَانَ — keçmiş zaman.",
+     "focus": [
+      "لَكِنَّ",
+      "كَانَ",
+      "بَيْتٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q30_70",
+     "kind": "listen",
+     "promptAr": "كُنَّا فِي الْمَسْجِدِ قَبْلَ الْفَجْرِ.",
+     "options": [
+      "Biz sübhdən əvvəl məsciddə idik.",
+      "Biz sübhdən sonra məsciddə idik.",
+      "Siz sübhdən əvvəl məsciddə idiniz."
+     ],
+     "answer": 0,
+     "hint": "كُنَّا — «biz idik»; قَبْلَ — «əvvəl», بَعْدَ — «sonra».",
+     "focus": [
+      "كُنَّا",
+      "مَسْجِدٌ",
+      "قَبْلَ",
+      "فَجْرٌ"
+     ]
+    },
+    {
+     "id": "q30_71",
+     "kind": "order",
+     "promptAz": "Sən (qadın) qorxan idin.",
+     "options": [
+      "كُنْتِ",
+      "خَائِفَةً",
+      "خَائِفًا"
+     ],
+     "orderAnswer": "كُنْتِ خَائِفَةً",
+     "hint": "Qadına müraciətdə كُنْتِ; xəbər qadın formasında mənsubdur: خَائِفَةً.",
+     "focus": [
+      "كَانَ",
+      "خَائِفٌ",
+      "ـًا"
+     ]
+    },
+    {
+     "id": "q30_72",
+     "kind": "order",
+     "promptAz": "Həqiqətən, qapı köhnə idi.",
+     "options": [
+      "إِنَّ",
+      "الْبَابَ",
+      "كَانَ",
+      "قَدِيمًا",
+      "الْبَابُ"
+     ],
+     "orderAnswer": "إِنَّ الْبَابَ كَانَ قَدِيمًا",
+     "hint": "إِنَّ-dən sonra isim mənsub olur (الْبَابَ), كَانَ-ın xəbəri də mənsubdur (قَدِيمًا).",
+     "focus": [
+      "إِنَّ",
+      "بَابٌ",
+      "كَانَ",
+      "قَدِيمٌ"
+     ]
+    },
+    {
+     "id": "q30_73",
+     "kind": "order",
+     "promptAz": "Sən zəngin idin, mən isə kasıb idim.",
+     "options": [
+      "كُنْتَ",
+      "غَنِيًّا",
+      "وَكُنْتُ",
+      "فَقِيرًا"
+     ],
+     "orderAnswer": "كُنْتَ غَنِيًّا وَكُنْتُ فَقِيرًا",
+     "hint": "كُنْتَ — «sən (kişi) idin», كُنْتُ — «mən idim»; hər iki xəbər mənsubdur.",
+     "focus": [
+      "كُنْتُ",
+      "غَنِيٌّ",
+      "فَقِيرٌ",
+      "وَ"
+     ]
+    },
+    {
+     "id": "q30_74",
+     "kind": "pick",
+     "label": "Xəbəri seç",
+     "promptAz": "Onlar fasiq idilər: كَانُوا ___",
+     "options": [
+      "فَاسِقِينَ",
+      "فَاسِقُونَ",
+      "فَاسِقًا"
+     ],
+     "answer": 0,
+     "hint": "Kişi cəmi xəbər كَانَ-dan sonra ـِينَ alır: كَانُوا فَاسِقِينَ.",
+     "focus": [
+      "كَانَ",
+      "فَاسِقٌ"
+     ]
+    },
+    {
+     "id": "q30_75",
+     "kind": "match",
+     "pairs": {
+      "كَانَتْ": "idi (qadın)",
+      "كُنْتُ": "idim",
+      "قَوِيٌّ": "güclü",
+      "فَاسِقٌ": "fasiq, itaətsiz"
+     }
+    }
+   ]
+  },
+  "31": {
+   "level4": [
+    {
+     "id": "q31_46",
+     "kind": "choice",
+     "promptAr": "___ الْوَلَدُ الطَّعَامَ.",
+     "options": [
+      "أَكَلَ",
+      "أَكَلْنَ"
+     ],
+     "answer": 0,
+     "hint": "Fail ayrıca isimdirsə (الْوَلَدُ), fel təkdə qalır: أَكَلَ.",
+     "focus": [
+      "أَكَلَ",
+      "وَلَدٌ",
+      "طَعَامٌ"
+     ],
+     "tr": "Oğlan yeməyi yedi."
+    },
+    {
+     "id": "q31_47",
+     "kind": "choice",
+     "promptAr": "نَحْنُ ___ الْمَاءَ.",
+     "options": [
+      "شَرِبْنَا",
+      "شَرِبْتُ",
+      "شَرِبُوا"
+     ],
+     "answer": 0,
+     "hint": "نَحْنُ (biz) üçün sonluq ـنَا-dır: شَرِبْنَا.",
+     "focus": [
+      "شَرِبَ",
+      "نَحْنُ",
+      "مَاءٌ"
+     ],
+     "tr": "Biz suyu içdik."
+    },
+    {
+     "id": "q31_48",
+     "kind": "choice",
+     "promptAr": "أَنْتُمْ ___ رَبَّكُمْ.",
+     "options": [
+      "ذَكَرْتُمْ",
+      "ذَكَرُوا",
+      "ذَكَرْتُنَّ"
+     ],
+     "answer": 0,
+     "hint": "أَنْتُمْ (siz, kişilər) üçün sonluq ـتُمْ-dur: ذَكَرْتُمْ.",
+     "focus": [
+      "ذَكَرَ",
+      "أَنْتُمْ",
+      "رَبٌّ"
+     ],
+     "tr": "Siz (kişilər) Rəbbinizi xatırladınız."
+    },
+    {
+     "id": "q31_49",
+     "kind": "choice",
+     "promptAr": "___ الْمَرْأَةُ فِي الْبَيْتِ.",
+     "options": [
+      "عَمِلَتِ",
+      "عَمِلَ"
+     ],
+     "answer": 0,
+     "hint": "Fail qadın olduğu üçün feldə ـَتْ əlavə olunur: عَمِلَتِ (fail ayrıca isimdir, fel təkdə qalır).",
+     "focus": [
+      "عَمِلَ",
+      "امْرَأَةٌ",
+      "بَيْتٌ"
+     ],
+     "tr": "Qadın evdə işlədi."
+    },
+    {
+     "id": "q31_50",
+     "kind": "choice",
+     "promptAr": "هُنَّ ___ مِنَ الْبَيْتِ.",
+     "options": [
+      "خَرَجْنَ",
+      "خَرَجُوا",
+      "خَرَجَتْ"
+     ],
+     "answer": 0,
+     "hint": "هُنَّ (onlar, qadın) üçün sonluq ـْنَ-dir: خَرَجْنَ.",
+     "focus": [
+      "خَرَجَ",
+      "هُنَّ",
+      "بَيْتٌ"
+     ],
+     "tr": "Onlar (qadınlar) evdən çıxdılar."
+    },
+    {
+     "id": "q31_51",
+     "kind": "ending",
+     "promptAr": "أَنَا ___ كِتَابًا",
+     "options": [
+      "كَتَبْتُ",
+      "كَتَبْتَ",
+      "كَتَبْتِ"
+     ],
+     "answer": 0,
+     "hint": "أَنَا (mən) üçün sonluq ـتُ-dur: كَتَبْتُ.",
+     "focus": [
+      "كَتَبَ",
+      "أَنَا",
+      "كِتَابٌ"
+     ],
+     "tr": "Mən bir kitab yazdım."
+    },
+    {
+     "id": "q31_52",
+     "kind": "ending",
+     "promptAr": "هِيَ ___ رَبَّهَا",
+     "options": [
+      "شَكَرَتْ",
+      "شَكَرْتُ",
+      "شَكَرْنَ"
+     ],
+     "answer": 0,
+     "hint": "هِيَ (o, qadın) üçün sonluq ـَتْ-dir: شَكَرَتْ.",
+     "focus": [
+      "شَكَرَ",
+      "هِيَ",
+      "رَبٌّ"
+     ],
+     "tr": "O (qadın) Rəbbinə şükür etdi."
+    },
+    {
+     "id": "q31_53",
+     "kind": "ending",
+     "promptAr": "أَنْتُنَّ ___ فِي الْبَيْتِ",
+     "options": [
+      "عَمِلْتُنَّ",
+      "عَمِلْتُمْ",
+      "عَمِلْنَ"
+     ],
+     "answer": 0,
+     "hint": "أَنْتُنَّ (siz, qadınlar) üçün sonluq ـتُنَّ-dir: عَمِلْتُنَّ.",
+     "focus": [
+      "عَمِلَ",
+      "أَنْتُنَّ",
+      "بَيْتٌ"
+     ],
+     "tr": "Siz (qadınlar) evdə işlədiniz."
+    },
+    {
+     "id": "q31_54",
+     "kind": "listen",
+     "promptAr": "أَكَلْنَا الطَّعَامَ وَشَرِبْنَا الْمَاءَ.",
+     "options": [
+      "Biz yeməyi yedik və suyu içdik.",
+      "Mən yeməyi yedim və suyu içdim.",
+      "Onlar yeməyi yedilər və suyu içdilər."
+     ],
+     "answer": 0,
+     "hint": "Hər iki fel ـنَا sonluğu ilə — fail «biz»-dir.",
+     "focus": [
+      "أَكَلَ",
+      "شَرِبَ",
+      "نَحْنُ"
+     ]
+    },
+    {
+     "id": "q31_55",
+     "kind": "listen",
+     "promptAr": "ذَكَرْتَ رَبَّكَ فِي صَلَاتِكَ.",
+     "options": [
+      "Sən (kişi) namazında Rəbbini xatırladın.",
+      "Sən (qadın) namazında Rəbbini xatırladın.",
+      "Mən namazımda Rəbbimi xatırladım."
+     ],
+     "answer": 0,
+     "hint": "ـتَ — «sən (kişi)», ـتِ — «sən (qadın)», ـتُ — «mən».",
+     "focus": [
+      "ذَكَرَ",
+      "أَنْتَ",
+      "رَبٌّ",
+      "صَلَاةٌ"
+     ]
+    },
+    {
+     "id": "q31_56",
+     "kind": "order",
+     "promptAz": "Siz (kişilər) Rəbbinizə şükür etdiniz.",
+     "options": [
+      "شَكَرْتُمْ",
+      "رَبَّكُمْ",
+      "شَكَرْتُنَّ"
+     ],
+     "orderAnswer": "شَكَرْتُمْ رَبَّكُمْ",
+     "hint": "Kişilərə müraciət: ـتُمْ; ـتُنَّ isə qadınlara aiddir.",
+     "focus": [
+      "شَكَرَ",
+      "أَنْتُمْ",
+      "رَبٌّ"
+     ]
+    },
+    {
+     "id": "q31_57",
+     "kind": "order",
+     "promptAz": "Onlar (qadınlar) dağdan endilər.",
+     "options": [
+      "نَزَلْنَ",
+      "مِنَ",
+      "الْجَبَلِ"
+     ],
+     "orderAnswer": "نَزَلْنَ مِنَ الْجَبَلِ",
+     "hint": "Qadınlar cəmi üçün feldə ـْنَ sonluğu işlənir: نَزَلْنَ.",
+     "focus": [
+      "نَزَلَ",
+      "هُنَّ",
+      "جَبَلٌ",
+      "مِنْ"
+     ]
+    },
+    {
+     "id": "q31_58",
+     "kind": "match",
+     "pairs": {
+      "ذَكَرَ": "zikr etdi, xatırladı",
+      "عَبَدَ": "ibadət etdi, qulluq etdi",
+      "قَتَلَ": "öldürdü",
+      "رَزَقَ": "ruzi verdi"
+     }
+    },
+    {
+     "id": "q31_59",
+     "kind": "pick",
+     "label": "Düzgün formanı seç",
+     "promptAz": "siz (kişilər) şükür etdiniz",
+     "options": [
+      "شَكَرْتُمْ",
+      "شَكَرْتُنَّ",
+      "شَكَرُوا",
+      "شَكَرْنَا"
+     ],
+     "answer": 0,
+     "hint": "أَنْتُمْ üçün ـتُمْ: شَكَرْتُمْ.",
+     "focus": [
+      "شَكَرَ",
+      "أَنْتُمْ"
+     ]
+    },
+    {
+     "id": "q31_60",
+     "kind": "pick",
+     "label": "Düzgün formanı seç",
+     "promptAz": "mən ibadət etdim",
+     "options": [
+      "عَبَدْتُ",
+      "عَبَدْتَ",
+      "عَبَدْنَا"
+     ],
+     "answer": 0,
+     "hint": "أَنَا üçün ـتُ: عَبَدْتُ.",
+     "focus": [
+      "عَبَدَ",
+      "أَنَا"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q31_61",
+     "kind": "choice",
+     "label": "İki şəxs",
+     "promptAr": "أَنَا ___ مِنَ الْجَبَلِ وَأَنْتَ ___ الْبَابَ.",
+     "options": [
+      "نَزَلْتُ ... فَتَحْتَ",
+      "نَزَلْتَ ... فَتَحْتُ",
+      "نَزَلْتُ ... فَتَحْتُ"
+     ],
+     "answer": 0,
+     "hint": "أَنَا → ـتُ (نَزَلْتُ), أَنْتَ → ـتَ (فَتَحْتَ).",
+     "focus": [
+      "نَزَلَ",
+      "فَتَحَ",
+      "أَنَا",
+      "أَنْتَ"
+     ],
+     "tr": "Mən dağdan endim, sən isə qapını açdın."
+    },
+    {
+     "id": "q31_62",
+     "kind": "choice",
+     "label": "Kişilər və qadınlar",
+     "promptAr": "هُمْ ___ مِنَ الْمَدِينَةِ وَهُنَّ ___ الْبَيْتَ.",
+     "options": [
+      "خَرَجُوا ... دَخَلْنَ",
+      "خَرَجْنَ ... دَخَلُوا",
+      "خَرَجُوا ... دَخَلُوا"
+     ],
+     "answer": 0,
+     "hint": "هُمْ → ـُوا (خَرَجُوا), هُنَّ → ـْنَ (دَخَلْنَ).",
+     "focus": [
+      "خَرَجَ",
+      "دَخَلَ",
+      "هُمْ",
+      "هُنَّ"
+     ],
+     "tr": "Onlar (kişilər) şəhərdən çıxdılar, onlar (qadınlar) isə evə daxil oldular."
+    },
+    {
+     "id": "q31_63",
+     "kind": "choice",
+     "promptAr": "كُنَّا فِي الْمَسْجِدِ وَ___ الْحَدِيثَ.",
+     "options": [
+      "سَمِعْنَا",
+      "سَمِعْتُ",
+      "سَمِعُوا"
+     ],
+     "answer": 0,
+     "hint": "Fail yenə «biz»-dir (كُنَّا), ona görə ـنَا: سَمِعْنَا.",
+     "focus": [
+      "كُنَّا",
+      "سَمِعَ",
+      "مَسْجِدٌ",
+      "حَدِيثٌ"
+     ],
+     "tr": "Biz məsciddə idik və sözü eşitdik."
+    },
+    {
+     "id": "q31_64",
+     "kind": "choice",
+     "promptAr": "إِنَّ الْمَرْأَةَ ___ الْبَابَ.",
+     "options": [
+      "فَتَحَتِ",
+      "فَتَحَ",
+      "فَتَحْنَ"
+     ],
+     "answer": 0,
+     "hint": "Fail təkdə qadındır: feldə ـَتْ əlavə olunur — فَتَحَتِ.",
+     "focus": [
+      "إِنَّ",
+      "امْرَأَةٌ",
+      "فَتَحَ",
+      "بَابٌ"
+     ],
+     "tr": "Həqiqətən, qadın qapını açdı."
+    },
+    {
+     "id": "q31_65",
+     "kind": "choice",
+     "promptAr": "نَحْنُ ___ إِلَى الْمَسْجِدِ بَعْدَ الْفَجْرِ.",
+     "options": [
+      "ذَهَبْنَا",
+      "ذَهَبْتُمْ",
+      "ذَهَبُوا"
+     ],
+     "answer": 0,
+     "hint": "نَحْنُ (biz) üçün sonluq ـنَا-dır: ذَهَبْنَا.",
+     "focus": [
+      "ذَهَبَ",
+      "نَحْنُ",
+      "مَسْجِدٌ",
+      "بَعْدَ",
+      "فَجْرٌ"
+     ],
+     "tr": "Biz sübhdən sonra məscidə getdik."
+    },
+    {
+     "id": "q31_66",
+     "kind": "ending",
+     "promptAr": "أَنْتُنَّ ___ مِنَ الْجَبَلِ",
+     "options": [
+      "نَزَلْتُنَّ",
+      "نَزَلْتُمْ",
+      "نَزَلْنَ"
+     ],
+     "answer": 0,
+     "hint": "أَنْتُنَّ (siz, qadınlar) üçün sonluq ـتُنَّ-dir.",
+     "focus": [
+      "نَزَلَ",
+      "أَنْتُنَّ",
+      "جَبَلٌ"
+     ],
+     "tr": "Siz (qadınlar) dağdan endiniz."
+    },
+    {
+     "id": "q31_67",
+     "kind": "ending",
+     "promptAr": "هُوَ ___ بَابَ الْبَيْتِ",
+     "options": [
+      "فَتَحَ",
+      "فَتَحَتْ",
+      "فَتَحْتُ"
+     ],
+     "answer": 0,
+     "hint": "هُوَ (o, kişi) üçün fel sonluqsuz qalır: فَتَحَ.",
+     "focus": [
+      "فَتَحَ",
+      "هُوَ",
+      "بَابٌ",
+      "بَيْتٌ"
+     ],
+     "tr": "O (kişi) evin qapısını açdı."
+    },
+    {
+     "id": "q31_68",
+     "kind": "ending",
+     "promptAr": "أَنْتِ ___ الْحَدِيثَ",
+     "options": [
+      "سَمِعْتِ",
+      "سَمِعْتَ",
+      "سَمِعْتُ"
+     ],
+     "answer": 0,
+     "hint": "أَنْتِ (sən, qadın) üçün sonluq ـتِ-dir: سَمِعْتِ.",
+     "focus": [
+      "سَمِعَ",
+      "أَنْتِ",
+      "حَدِيثٌ"
+     ],
+     "tr": "Sən (qadın) sözü eşitdin."
+    },
+    {
+     "id": "q31_69",
+     "kind": "listen",
+     "promptAr": "كَانَتِ الْمَرْأَةُ فِي الْبَيْتِ وَسَمِعَتِ الْحَدِيثَ.",
+     "options": [
+      "Qadın evdə idi və sözü eşitdi.",
+      "Qadın evdədir və sözü eşidir.",
+      "Qadınlar evdə idilər və sözü eşitdilər."
+     ],
+     "answer": 0,
+     "hint": "كَانَتِ / سَمِعَتِ — qadın faili, keçmiş zaman, təkdə.",
+     "focus": [
+      "كَانَتْ",
+      "سَمِعَ",
+      "امْرَأَةٌ",
+      "حَدِيثٌ"
+     ]
+    },
+    {
+     "id": "q31_70",
+     "kind": "listen",
+     "promptAr": "ذَهَبْتُ إِلَى السُّوقِ وَأَخَذْتُ الْمِفْتَاحَ.",
+     "options": [
+      "Mən bazara getdim və açarı götürdüm.",
+      "Biz bazara getdik və açarı götürdük.",
+      "Sən bazara getdin və açarı götürdün."
+     ],
+     "answer": 0,
+     "hint": "Hər iki fel ـتُ sonluğu ilə — fail «mən»-dir.",
+     "focus": [
+      "ذَهَبَ",
+      "أَخَذَ",
+      "سُوقٌ",
+      "مِفْتَاحٌ"
+     ]
+    },
+    {
+     "id": "q31_71",
+     "kind": "listen",
+     "promptAr": "خَرَجْتُنَّ مِنَ الْمَدِينَةِ.",
+     "options": [
+      "Siz (qadınlar) şəhərdən çıxdınız.",
+      "Siz (kişilər) şəhərdən çıxdınız.",
+      "Onlar (qadınlar) şəhərdən çıxdılar."
+     ],
+     "answer": 0,
+     "hint": "ـتُنَّ — «siz (qadınlar)», ـتُمْ — «siz (kişilər)», ـْنَ — «onlar (qadınlar)».",
+     "focus": [
+      "خَرَجَ",
+      "أَنْتُنَّ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q31_72",
+     "kind": "order",
+     "promptAz": "Onlar (kişilər) şəhərə daxil oldular.",
+     "options": [
+      "دَخَلُوا",
+      "الْمَدِينَةَ",
+      "دَخَلْنَ"
+     ],
+     "orderAnswer": "دَخَلُوا الْمَدِينَةَ",
+     "hint": "هُمْ üçün ـُوا: دَخَلُوا; ـْنَ qadınlara aiddir.",
+     "focus": [
+      "دَخَلَ",
+      "هُمْ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q31_73",
+     "kind": "order",
+     "promptAz": "Mən sözü eşitdim və doğru dedim.",
+     "options": [
+      "سَمِعْتُ",
+      "الْحَدِيثَ",
+      "وَصَدَقْتُ"
+     ],
+     "orderAnswer": "سَمِعْتُ الْحَدِيثَ وَصَدَقْتُ",
+     "hint": "İki fel də ـتُ sonluğu ilə: «mən».",
+     "focus": [
+      "سَمِعَ",
+      "صَدَقَ",
+      "حَدِيثٌ",
+      "وَ"
+     ]
+    },
+    {
+     "id": "q31_74",
+     "kind": "order",
+     "promptAz": "Mən xəstə idim və evə qayıtdım.",
+     "options": [
+      "كُنْتُ",
+      "مَرِيضًا",
+      "وَرَجَعْتُ",
+      "إِلَى",
+      "الْبَيْتِ"
+     ],
+     "orderAnswer": "كُنْتُ مَرِيضًا وَرَجَعْتُ إِلَى الْبَيْتِ",
+     "hint": "كُنْتُ-un xəbəri mənsubdur (مَرِيضًا); رَجَعْتُ — keçmiş zaman, «mən».",
+     "focus": [
+      "كُنْتُ",
+      "رَجَعَ",
+      "مَرِيضٌ",
+      "بَيْتٌ",
+      "إِلَى"
+     ]
+    },
+    {
+     "id": "q31_75",
+     "kind": "match",
+     "pairs": {
+      "كَتَبَ": "yazdı",
+      "ظَلَمَ": "zülm etdi",
+      "شَرِبَ": "içdi",
+      "رَجَعَ": "qayıtdı"
+     }
+    }
+   ]
+  },
+  "32": {
+   "level4": [
+    {
+     "id": "q32_46",
+     "kind": "choice",
+     "promptAr": "___ أَخِي عَنِ الْحَدِيثِ.",
+     "options": [
+      "سَأَلَنِي",
+      "سَأَلِي"
+     ],
+     "answer": 0,
+     "hint": "Fellə ـِي arasına qoruyucu nun qoyulur: سَأَلَنِي.",
+     "focus": [
+      "سَأَلَ",
+      "ـِي",
+      "أَخٌ",
+      "عَنْ",
+      "حَدِيثٌ"
+     ],
+     "tr": "Qardaşım məndən o söz barədə soruşdu."
+    },
+    {
+     "id": "q32_47",
+     "kind": "choice",
+     "promptAr": "هُوَ ___ مِنَ الْبَيْتِ.",
+     "options": [
+      "أَخْرَجَنِي",
+      "أَخْرَجِي"
+     ],
+     "answer": 0,
+     "hint": "Fel kəsrə ilə bitə bilməz, ona görə ـِي-dən əvvəl nun əlavə olunur: أَخْرَجَنِي.",
+     "focus": [
+      "أَخْرَجَ",
+      "ـِي",
+      "بَيْتٌ"
+     ],
+     "tr": "O məni evdən çıxartdı."
+    },
+    {
+     "id": "q32_48",
+     "kind": "choice",
+     "promptAr": "رَبِّي ___ الْمَالَ.",
+     "options": [
+      "أَعْطَانِي",
+      "أَعْطَايَ"
+     ],
+     "answer": 0,
+     "hint": "أَعْطَى + ـنِي → أَعْطَانِي: qoruyucu nun felin sonunu qoruyur.",
+     "focus": [
+      "أَعْطَى",
+      "ـِي",
+      "رَبٌّ",
+      "مَالٌ"
+     ],
+     "tr": "Rəbbim mənə malı verdi."
+    },
+    {
+     "id": "q32_49",
+     "kind": "choice",
+     "promptAr": "___ كُنْتُ غَافِلًا.",
+     "options": [
+      "لَكِنَّنِي",
+      "لَكِنَّ"
+     ],
+     "answer": 0,
+     "hint": "لَكِنَّ-dən sonra əvəzlik «mən» gələndə qoruyucu nun əlavə olunur: لَكِنَّنِي.",
+     "focus": [
+      "لَكِنَّ",
+      "ـِي",
+      "كُنْتُ",
+      "غَافِلٌ"
+     ],
+     "tr": "Lakin mən qafil idim."
+    },
+    {
+     "id": "q32_50",
+     "kind": "choice",
+     "label": "«Sən (kişi) mənə kömək etdin»",
+     "promptAr": "___ يَا أَخِي.",
+     "options": [
+      "نَصَرْتَنِي",
+      "نَصَرْتَ",
+      "نَصَرْتِنِي"
+     ],
+     "answer": 0,
+     "hint": "Sən (kişi) → ـتَ, «məni» → ـنِي: نَصَرْتَنِي (نَصَرْتِنِي qadına aiddir).",
+     "focus": [
+      "نَصَرَ",
+      "ـِي",
+      "أَنْتَ"
+     ],
+     "tr": "Sən mənə kömək etdin, ey qardaşım."
+    },
+    {
+     "id": "q32_51",
+     "kind": "ending",
+     "promptAr": "كَأَنَّ___ كُنْتُ صَغِيرًا.",
+     "options": [
+      "نِي",
+      "ي",
+      "نَنِي"
+     ],
+     "answer": 0,
+     "hint": "كَأَنَّ + ـِي → كَأَنَّنِي: qoruyucu nun əlavə olunur.",
+     "focus": [
+      "كَأَنَّ",
+      "ـِي",
+      "كُنْتُ",
+      "صَغِيرٌ"
+     ],
+     "tr": "Sanki mən kiçik idim."
+    },
+    {
+     "id": "q32_52",
+     "kind": "ending",
+     "promptAr": "أَنْتِ قَرِيبَةٌ ___",
+     "options": [
+      "مِنِّي",
+      "مِنِي",
+      "مِنْنِي"
+     ],
+     "answer": 0,
+     "hint": "مِنْ + ـِي → مِنِّي: nun ikiqat olur.",
+     "focus": [
+      "مِنْ",
+      "ـِي",
+      "قَرِيبٌ",
+      "أَنْتِ"
+     ],
+     "tr": "Sən (qadın) mənə yaxınsan."
+    },
+    {
+     "id": "q32_53",
+     "kind": "ending",
+     "promptAr": "أُخْتِي ___ كَلِمَةً",
+     "options": [
+      "عَلَّمَتْنِي",
+      "عَلَّمَتِي",
+      "عَلَّمَنِي"
+     ],
+     "answer": 0,
+     "hint": "Fail qadındır (أُخْتِي) — feldə ـَتْ və sonra qoruyucu nun: عَلَّمَتْنِي.",
+     "focus": [
+      "عَلَّمَ",
+      "ـِي",
+      "أُخْتٌ",
+      "كَلِمَةٌ"
+     ],
+     "tr": "Bacım mənə bir söz öyrətdi."
+    },
+    {
+     "id": "q32_54",
+     "kind": "listen",
+     "promptAr": "رَحِمَنِي رَبِّي وَنَجَّانِي مِنَ النَّارِ.",
+     "options": [
+      "Rəbbim mənə rəhm etdi və məni oddan xilas etdi.",
+      "Rəbbim bizə rəhm etdi və bizi oddan xilas etdi.",
+      "Mən Rəbbimə rəhm etdim və onu oddan xilas etdim."
+     ],
+     "answer": 0,
+     "hint": "ـنِي — «məni/mənə»: رَحِمَنِي، نَجَّانِي.",
+     "focus": [
+      "رَحِمَ",
+      "نَجَّى",
+      "رَبٌّ",
+      "نَارٌ"
+     ]
+    },
+    {
+     "id": "q32_55",
+     "kind": "listen",
+     "promptAr": "أَعْطَانِي أَبِي قَلَمًا وَكِتَابًا.",
+     "options": [
+      "Atam mənə bir qələm və bir kitab verdi.",
+      "Atam məndən bir qələm və bir kitab aldı.",
+      "Atam bizə bir qələm və bir kitab verdi."
+     ],
+     "answer": 0,
+     "hint": "أَعْطَانِي — «mənə verdi»; ـنِي «mən»-i bildirir.",
+     "focus": [
+      "أَعْطَى",
+      "أَبٌ",
+      "قَلَمٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q32_56",
+     "kind": "order",
+     "promptAz": "O, mənə bir kitab verdi.",
+     "options": [
+      "أَعْطَانِي",
+      "كِتَابًا",
+      "كِتَابٌ"
+     ],
+     "orderAnswer": "أَعْطَانِي كِتَابًا",
+     "hint": "أَعْطَانِي — «mənə verdi»; ikinci məfulu mənsubdur: كِتَابًا.",
+     "focus": [
+      "أَعْطَى",
+      "ـِي",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q32_57",
+     "kind": "order",
+     "promptAz": "Həqiqətən, mən zəifəm.",
+     "options": [
+      "إِنَّنِي",
+      "ضَعِيفٌ",
+      "ضَعِيفًا"
+     ],
+     "orderAnswer": "إِنَّنِي ضَعِيفٌ",
+     "hint": "إِنَّنِي-dən sonra xəbər mərfudur: ضَعِيفٌ.",
+     "focus": [
+      "إِنَّ",
+      "ـِي",
+      "ضَعِيفٌ"
+     ]
+    },
+    {
+     "id": "q32_58",
+     "kind": "match",
+     "pairs": {
+      "رَحِمَ": "rəhm etdi",
+      "أَخْرَجَ": "çıxartdı",
+      "أَعْطَى": "verdi",
+      "نَجَّى": "xilas etdi, qurtardı"
+     }
+    },
+    {
+     "id": "q32_59",
+     "kind": "pick",
+     "label": "Qoruyucu nunlu formanı seç",
+     "promptAz": "mənə rəhm etdi (kişi)",
+     "options": [
+      "رَحِمَنِي",
+      "رَحِمَتْنِي",
+      "رَحِمَ"
+     ],
+     "answer": 0,
+     "hint": "O (kişi) üçün رَحِمَ + ـنِي → رَحِمَنِي.",
+     "focus": [
+      "رَحِمَ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q32_60",
+     "kind": "pick",
+     "label": "Qoruyucu nunlu formanı seç",
+     "promptAz": "məni yedizdirdi (kişi)",
+     "options": [
+      "أَطْعَمَنِي",
+      "أَطْعَمَتْنِي",
+      "أَطْعَمَ"
+     ],
+     "answer": 0,
+     "hint": "Kişi üçün أَطْعَمَ + ـنِي → أَطْعَمَنِي.",
+     "focus": [
+      "أَطْعَمَ",
+      "ـِي"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q32_61",
+     "kind": "choice",
+     "label": "İki fel",
+     "promptAr": "رَبِّي ___ وَ___ مِنَ النَّارِ.",
+     "options": [
+      "هَدَانِي ... نَجَّانِي",
+      "هَدَتْنِي ... نَجَّانِي",
+      "هَدَانِي ... نَجَّتْنِي"
+     ],
+     "answer": 0,
+     "hint": "رَبِّي kişi cinsindədir, fel də kişi formasında qalır; ـِي-dən əvvəl nun: هَدَانِي، نَجَّانِي.",
+     "focus": [
+      "نَجَّى",
+      "رَبٌّ",
+      "ـِي"
+     ],
+     "tr": "Rəbbim məni doğru yola yönəltdi və məni oddan xilas etdi."
+    },
+    {
+     "id": "q32_62",
+     "kind": "choice",
+     "label": "إِنَّ + كَانَ",
+     "promptAr": "___ ___ غَافِلًا.",
+     "options": [
+      "إِنَّنِي ... كُنْتُ",
+      "إِنَّنِي ... كَانَ",
+      "إِنَّنِي ... كُنْتَ"
+     ],
+     "answer": 0,
+     "hint": "إِنَّنِي — «mən»; deməli feli də «mən» formasındadır: كُنْتُ.",
+     "focus": [
+      "إِنَّ",
+      "ـِي",
+      "كُنْتُ",
+      "غَافِلٌ"
+     ],
+     "tr": "Həqiqətən, mən qafil idim."
+    },
+    {
+     "id": "q32_63",
+     "kind": "choice",
+     "promptAr": "___ كُنْتُ فِي جَنَّةٍ.",
+     "options": [
+      "كَأَنَّنِي",
+      "كَأَنَّهُ",
+      "كَأَنَّكَ"
+     ],
+     "answer": 0,
+     "hint": "كُنْتُ «mən» feli olduğu üçün kəlmə də «mən» ilə: كَأَنَّنِي.",
+     "focus": [
+      "كَأَنَّ",
+      "ـِي",
+      "كُنْتُ",
+      "جَنَّةٌ"
+     ],
+     "tr": "Sanki mən bir bağçada idim."
+    },
+    {
+     "id": "q32_64",
+     "kind": "choice",
+     "label": "Kişi və qadın faili",
+     "promptAr": "أَخِي ___ إِلَى السُّوقِ وَأُخْتِي ___ فِي الْبَيْتِ.",
+     "options": [
+      "أَرْسَلَنِي ... أَطْعَمَتْنِي",
+      "أَرْسَلَتْنِي ... أَطْعَمَتْنِي",
+      "أَرْسَلَنِي ... أَطْعَمَنِي"
+     ],
+     "answer": 0,
+     "hint": "Kişi faili üçün أَرْسَلَنِي, qadın faili üçün أَطْعَمَتْنِي: ـَتْ + qoruyucu nun.",
+     "focus": [
+      "أَرْسَلَ",
+      "أَطْعَمَ",
+      "أَخٌ",
+      "أُخْتٌ",
+      "ـِي"
+     ],
+     "tr": "Qardaşım məni bazara göndərdi, bacım isə məni evdə yedizdirdi."
+    },
+    {
+     "id": "q32_65",
+     "kind": "choice",
+     "label": "«Allah mənə çox ruzi verdi»",
+     "promptAr": "اللَّهُ ___ رِزْقًا كَثِيرًا.",
+     "options": [
+      "رَزَقَنِي",
+      "رَزَقَ",
+      "رَزَقَتْنِي"
+     ],
+     "answer": 0,
+     "hint": "«Mənə» mənası üçün ـِي lazımdır: رَزَقَنِي; Allah kişi cinsində fel alır.",
+     "focus": [
+      "رَزَقَ",
+      "ـِي",
+      "رِزْقٌ",
+      "كَثِيرٌ"
+     ],
+     "tr": "Allah mənə çox ruzi verdi."
+    },
+    {
+     "id": "q32_66",
+     "kind": "ending",
+     "promptAr": "كَانَ أَخِي بَعِيدًا ___",
+     "options": [
+      "عَنِّي",
+      "عَنِي",
+      "عَنْنِي"
+     ],
+     "answer": 0,
+     "hint": "عَنْ + ـِي → عَنِّي: nun ikiqat olur.",
+     "focus": [
+      "كَانَ",
+      "أَخٌ",
+      "بَعِيدٌ",
+      "عَنْ",
+      "ـِي"
+     ],
+     "tr": "Qardaşım məndən uzaq idi."
+    },
+    {
+     "id": "q32_67",
+     "kind": "ending",
+     "promptAr": "لَكِنَّ___ كُنْتُ خَائِفًا.",
+     "options": [
+      "نِي",
+      "ي",
+      "نَنِي"
+     ],
+     "answer": 0,
+     "hint": "لَكِنَّ + ـِي → لَكِنَّنِي: qoruyucu nun.",
+     "focus": [
+      "لَكِنَّ",
+      "ـِي",
+      "كُنْتُ",
+      "خَائِفٌ"
+     ],
+     "tr": "Lakin mən qorxan idim."
+    },
+    {
+     "id": "q32_68",
+     "kind": "ending",
+     "promptAr": "كَانَتْ أُمِّي قَرِيبَةً ___",
+     "options": [
+      "مِنِّي",
+      "مِنِي",
+      "مِنْنِي"
+     ],
+     "answer": 0,
+     "hint": "مِنْ + ـِي → مِنِّي: nun ikiqat olur.",
+     "focus": [
+      "كَانَتْ",
+      "أُمٌّ",
+      "قَرِيبٌ",
+      "مِنْ",
+      "ـِي"
+     ],
+     "tr": "Anam mənə yaxın idi."
+    },
+    {
+     "id": "q32_69",
+     "kind": "listen",
+     "promptAr": "عَلَّمَتْنِي أُمِّي كَلِمَةً وَأَطْعَمَتْنِي.",
+     "options": [
+      "Anam mənə bir söz öyrətdi və məni yedizdirdi.",
+      "Atam mənə bir söz öyrətdi və məni yedizdirdi.",
+      "Anam bir söz öyrətdi, mən isə onu yedizdirdim."
+     ],
+     "answer": 0,
+     "hint": "عَلَّمَتْنِي / أَطْعَمَتْنِي — qadın faili (ana) + «mənə/məni».",
+     "focus": [
+      "عَلَّمَ",
+      "أَطْعَمَ",
+      "أُمٌّ",
+      "كَلِمَةٌ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q32_70",
+     "kind": "listen",
+     "promptAr": "أَنْتَ بَعِيدٌ عَنِّي وَلَكِنَّنِي قَرِيبٌ مِنْكَ.",
+     "options": [
+      "Sən məndən uzaqsan, lakin mən sənə yaxınam.",
+      "Sən mənə yaxınsan, lakin mən səndən uzağam.",
+      "Sən məndən uzaq idin, lakin mən sənə yaxın idim."
+     ],
+     "answer": 0,
+     "hint": "عَنِّي — «məndən», مِنْكَ — «səndən/sənə»; بَعِيدٌ — uzaq, قَرِيبٌ — yaxın.",
+     "focus": [
+      "بَعِيدٌ",
+      "قَرِيبٌ",
+      "عَنْ",
+      "مِنْ",
+      "لَكِنَّ",
+      "ـِي",
+      "ـكَ"
+     ]
+    },
+    {
+     "id": "q32_71",
+     "kind": "listen",
+     "promptAr": "كُنْتُ غَافِلًا وَهَدَانِي رَبِّي.",
+     "options": [
+      "Mən qafil idim və Rəbbim məni doğru yola yönəltdi.",
+      "Mən qafil deyiləm, çünki Rəbbim məni doğru yola yönəltdi.",
+      "Sən qafil idin və Rəbbin səni doğru yola yönəltdi."
+     ],
+     "answer": 0,
+     "hint": "كُنْتُ — «idim»; هَدَانِي — «məni doğru yola yönəltdi».",
+     "focus": [
+      "كُنْتُ",
+      "غَافِلٌ",
+      "رَبٌّ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q32_72",
+     "kind": "order",
+     "promptAz": "Həqiqətən, mən qafil idim.",
+     "options": [
+      "إِنَّنِي",
+      "كُنْتُ",
+      "غَافِلًا",
+      "غَافِلٌ"
+     ],
+     "orderAnswer": "إِنَّنِي كُنْتُ غَافِلًا",
+     "hint": "إِنَّنِي + كُنْتُ; كُنْتُ-un xəbəri mənsubdur: غَافِلًا.",
+     "focus": [
+      "إِنَّ",
+      "ـِي",
+      "كُنْتُ",
+      "غَافِلٌ",
+      "ـًا"
+     ]
+    },
+    {
+     "id": "q32_73",
+     "kind": "order",
+     "promptAz": "Sən (kişi) mənə yaxın idin.",
+     "options": [
+      "كُنْتَ",
+      "قَرِيبًا",
+      "مِنِّي",
+      "قَرِيبٌ"
+     ],
+     "orderAnswer": "كُنْتَ قَرِيبًا مِنِّي",
+     "hint": "كُنْتَ-un xəbəri mənsub (قَرِيبًا); «məndən/mənə» — مِنِّي.",
+     "focus": [
+      "كَانَ",
+      "قَرِيبٌ",
+      "مِنْ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q32_74",
+     "kind": "order",
+     "promptAz": "Kaş mən güclü olaydım.",
+     "options": [
+      "لَيْتَنِي",
+      "كُنْتُ",
+      "قَوِيًّا",
+      "قَوِيٌّ"
+     ],
+     "orderAnswer": "لَيْتَنِي كُنْتُ قَوِيًّا",
+     "hint": "لَيْتَ + ـِي → لَيْتَنِي; كُنْتُ-un xəbəri mənsub: قَوِيًّا.",
+     "focus": [
+      "لَيْتَ",
+      "ـِي",
+      "كُنْتُ",
+      "قَوِيٌّ"
+     ]
+    },
+    {
+     "id": "q32_75",
+     "kind": "match",
+     "pairs": {
+      "عَلَّمَ": "öyrətdi",
+      "أَرْسَلَ": "göndərdi",
+      "أَطْعَمَ": "yedizdirdi",
+      "خَلَقَ": "yaratdı"
+     }
+    }
+   ]
+  }
+ },
+ "tr": {
+  "q30_01": "Ev böyük idi.",
+  "q30_02": "Hava soyuq idi.",
+  "q30_06": "Mən qafil idim.",
+  "q30_07": "Şəhər gözəl idi.",
+  "q30_09": "Qız kiçik idi.",
+  "q30_12": "Mən qafil idim.",
+  "q30_14": "Qız kiçik idi.",
+  "q30_16": "Kişi güclü idi.",
+  "q30_17": "Su az idi.",
+  "q30_21": "Sən (qadın) xəstə idin.",
+  "q30_22": "Hökmdar zalım idi.",
+  "q30_26": "Anam evdə idi.",
+  "q30_27": "Biz zalım idik.",
+  "q30_31": "Qız saleh idi.",
+  "q30_32": "Həqiqətən, ev köhnə idi.",
+  "q30_33": "Siz fasiq bir xalq idiniz.",
+  "q30_34": "Qadın doğru danışan idi, kişi isə yalançı idi.",
+  "q30_40": "Kişi zəngin idi.",
+  "q30_41": "Sən (kişi) doğru danışan idin.",
+  "q30_42": "Qızlar evdə idilər.",
+  "q31_01": "Mən qardaşıma kömək etdim.",
+  "q31_02": "Biz kömək etdik.",
+  "q31_07": "Qız qapını açdı.",
+  "q31_08": "Siz (kişilər) eşitdiniz.",
+  "q31_10": "Onlar Rəbbinə şükür etdilər.",
+  "q31_11": "Mən işlədim.",
+  "q31_16": "Sən doğru dedin, ey qardaşım.",
+  "q31_17": "O (qadın) endi.",
+  "q31_21": "Onlar (qadınlar) evdə işlədilər.",
+  "q31_22": "Onlar kömək etdilər.",
+  "q31_26": "Qızlar dağdan endilər.",
+  "q31_27": "Sən (qadın) doğru dedin.",
+  "q31_31": "Siz (kişilər) qardaşıma kömək etdiniz.",
+  "q31_32": "Onlar dağdan endilər.",
+  "q31_33": "Siz (qadınlar) qapını açdınız.",
+  "q31_34": "Onlar (qadınlar) eşitdilər.",
+  "q31_42": "Qadın sözü eşitdi.",
+  "q31_43": "Sən (kişi) işlədin.",
+  "q32_01": "Allah məni yaratdı.",
+  "q32_02": "Atam məni sevir.",
+  "q32_07": "Atam məni bazara göndərdi.",
+  "q32_08": "Qardaşım mənə öyrətdi.",
+  "q32_10": "Həqiqətən, mən müsəlmanam.",
+  "q32_14": "Kaş mən saleh olaydım.",
+  "q32_15": "Həqiqətən, mən…",
+  "q32_16": "Rəbbim məni doğru yola yönəltdi.",
+  "q32_17": "Anam məni yedizdirdi.",
+  "q32_21": "Evim böyükdür.",
+  "q32_22": "Kaş mən…",
+  "q32_26": "Həqiqətən, mən məsciddəyəm.",
+  "q32_27": "Allah məni belə etdi.",
+  "q32_31": "Rəbbim məni yaratdı.",
+  "q32_32": "Qardaşım mənə kömək etdi.",
+  "q32_33": "Kaş mən salehlərlə birlikdə olaydım.",
+  "q32_34": "Sən məndən uzaqsan.",
+  "q32_35": "Rəbbim məni doğru yola yönəltdi.",
+  "q32_45": "Kitabım böyükdür."
+ }
+}

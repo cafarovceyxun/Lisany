@@ -1,0 +1,142 @@
+import json
+def C(id,p,o,a,tr,hint,focus,label=None):
+    d={"id":id,"kind":"choice","promptAr":p,"options":o,"answer":a,"hint":hint,"focus":focus,"tr":tr}
+    if label: d["label"]=label
+    return d
+def E(id,p,o,a,tr,hint,focus):
+    return {"id":id,"kind":"ending","promptAr":p,"options":o,"answer":a,"hint":hint,"focus":focus,"tr":tr}
+def L(id,p,o,a,hint,focus):
+    return {"id":id,"kind":"listen","promptAr":p,"options":o,"answer":a,"hint":hint,"focus":focus}
+def O(id,az,o,ans,hint,focus):
+    return {"id":id,"kind":"order","promptAz":az,"options":o,"orderAnswer":ans,"hint":hint,"focus":focus}
+def M(id,pairs): return {"id":id,"kind":"match","pairs":pairs}
+def P(id,label,o,a,hint,focus,az=None,ar=None):
+    d={"id":id,"kind":"pick","label":label,"options":o,"answer":a,"hint":hint,"focus":focus}
+    if az: d["promptAz"]=az
+    if ar: d["promptAr"]=ar
+    return d
+def ids(n,b): return lambda i:f"q{n}_{b+i:02d}"
+
+# ---------- Lesson 1 ----------
+i=ids(1,46)
+l1_4=[
+C(i(0),"___ هَذَا؟ هَذَا كِتَابٌ.",["مَنْ","مَا"],1,"Bu nədir? Bu kitabdır.","Kitab əşyadır — مَا.",["مَا","كِتَابٌ"]),
+C(i(1),"أَهَذَا رَجُلٌ؟ ___، هَذَا وَلَدٌ.",["نَعَمْ","لَا"],1,"Bu kişidir? Xeyr, bu oğlandır.","Kişi soruşulur, amma bu oğlandır — لَا (xeyr).",["لَا","رَجُلٌ","وَلَدٌ"]),
+C(i(2),"أَهَذَا نَجْمٌ؟ ___، هَذَا نَجْمٌ.",["لَا","نَعَمْ"],1,"Bu ulduzdur? Bəli, bu ulduzdur.","Cavab sualı təsdiqləyir — نَعَمْ (bəli).",["نَعَمْ","نَجْمٌ"]),
+C(i(3),"أَهَذَا قَلَمٌ؟ لَا، هَذَا ___.",["قَلَمٌ","كِتَابٌ"],1,"Bu qələmdir? Xeyr, bu kitabdır.","لَا ilə cavab verəndə fərqli əşya deyilir: qələm yox, كِتَابٌ.",["لَا","قَلَمٌ","كِتَابٌ"]),
+E(i(4),"لَا، هَذَا ___.",["جَبَلٌ","جَبَلًا","جَبَلٍ"],0,"Xeyr, bu dağdır.","Xəbər mərfu olur — sonluq ـٌ.",["ـٌ","جَبَلٌ","لَا"]),
+E(i(5),"أَهَذَا ___؟ نَعَمْ، هَذَا بَحْرٌ.",["بَحْرٍ","بَحْرٌ","بَحْرًا"],1,"Bu dənizdir? Bəli, bu dənizdir.","هَذَا-dan sonra gələn isim mərfu olur — sonluq ـٌ.",["ـٌ","بَحْرٌ","أَ"]),
+L(i(6),"مَا هَذَا؟ هَذَا نَجْمٌ.",["Bu nədir? Bu ulduzdur.","Bu kimdir? Bu ulduzdur.","Bu nədir? Bu dağdır."],0,"مَا — «nə», نَجْمٌ — «ulduz».",["مَا","نَجْمٌ"]),
+L(i(7),"أَهَذَا رَجُلٌ؟",["Bu kişidir.","Bu kişidir?","Bu kimdir?"],1,"Cümlənin əvvəlindəki أَ onu suala çevirir: «Bu kişidir?».",["أَ","رَجُلٌ"]),
+L(i(8),"لَا، هَذَا بَحْرٌ.",["Bəli, bu dənizdir.","Xeyr, bu dənizdir.","Xeyr, bu dağdır."],1,"لَا — «xeyr», بَحْرٌ — «dəniz».",["لَا","بَحْرٌ"]),
+O(i(9),"Bu ulduzdur? Bəli, bu ulduzdur.",["أَهَذَا","نَجْمٌ؟","نَعَمْ،","هَذَا","نَجْمٌ."],"أَهَذَا نَجْمٌ؟ نَعَمْ، هَذَا نَجْمٌ.","Əvvəl sual (أَهَذَا ... ؟), sonra cavab (نَعَمْ، هَذَا ...).",["أَ","نَعَمْ","نَجْمٌ"]),
+O(i(10),"Bu kimdir? Bu oğlandır.",["مَنْ","هَذَا؟","هَذَا","وَلَدٌ.","مَا"],"مَنْ هَذَا؟ هَذَا وَلَدٌ.","İnsan haqqında soruşulur — مَنْ.",["مَنْ","وَلَدٌ"]),
+O(i(11),"Bu nədir? Bu kitabdır.",["مَا","هَذَا؟","هَذَا","كِتَابٌ.","مَنْ"],"مَا هَذَا؟ هَذَا كِتَابٌ.","Kitab əşyadır — مَا ilə soruşulur.",["مَا","كِتَابٌ"]),
+M(i(12),{"أَ":"…mı?","نَعَمْ":"bəli","قَلَمٌ":"qələm","رَجُلٌ":"kişi"}),
+P(i(13),"Ərəbcəsini seç",["هَذَا بَحْرٌ","هَذَا جَبَلٌ","مَا هَذَا؟"],0,"بَحْرٌ — «dəniz», جَبَلٌ — «dağ».",["هَذَا","بَحْرٌ"],az="Bu dənizdir."),
+P(i(14),"Ərəbcəsini seç",["لَا، هَذَا قَلَمٌ.","نَعَمْ، هَذَا قَلَمٌ.","لَا، هَذَا كِتَابٌ."],0,"«Xeyr» — لَا, «qələm» — قَلَمٌ.",["لَا","قَلَمٌ"],az="Xeyr, bu qələmdir."),
+]
+i=ids(1,61)
+l1_5=[
+C(i(0),"___ هَذَا؟ هَذَا ___.",["مَنْ ... رَجُلٌ","مَا ... رَجُلٌ","مَنْ ... جَبَلٌ"],0,"Bu kimdir? Bu kişidir.","İnsan haqqında soruşulur — مَنْ, cavab da insandır: رَجُلٌ.",["مَنْ","رَجُلٌ"]),
+C(i(1),"أَهَذَا ___؟ ___، هَذَا كِتَابٌ.",["كِتَابٌ ... نَعَمْ","كِتَابٌ ... لَا","قَلَمٌ ... نَعَمْ"],0,"Bu kitabdır? Bəli, bu kitabdır.","Cavabda kitab təsdiqlənir: sual da كِتَابٌ olmalı, cavab نَعَمْ.",["أَ","نَعَمْ","كِتَابٌ"]),
+C(i(2),"أَهَذَا جَبَلٌ؟ ___، هَذَا ___.",["لَا ... بَحْرٌ","نَعَمْ ... بَحْرٌ","لَا ... جَبَلٌ"],0,"Bu dağdır? Xeyr, bu dənizdir.","Dağ soruşulur, amma cavab başqa əşyadır — لَا, بَحْرٌ.",["لَا","جَبَلٌ","بَحْرٌ"]),
+C(i(3),"___ هَذَا؟ أَهَذَا قَلَمٌ؟ نَعَمْ، هَذَا قَلَمٌ.",["مَا","مَنْ"],0,"Bu nədir? Bu qələmdir? Bəli, bu qələmdir.","Qələm əşyadır — مَا.",["مَا","قَلَمٌ","نَعَمْ"]),
+E(i(4),"أَهَذَا ___؟ لَا، هَذَا قَلَمٌ.",["كِتَابٌ","كِتَابًا","كِتَابٍ"],0,"Bu kitabdır? Xeyr, bu qələmdir.","Sualdakı xəbər də mərfudur — sonluq ـٌ.",["ـٌ","كِتَابٌ","لَا"]),
+E(i(5),"أَهَذَا بَحْرٌ؟ لَا، هَذَا ___.",["جَبَلٍ","جَبَلًا","جَبَلٌ"],2,"Bu dənizdir? Xeyr, bu dağdır.","Cavabdakı xəbər mərfu olur — sonluq ـٌ.",["ـٌ","جَبَلٌ","بَحْرٌ"]),
+L(i(6),"أَهَذَا نَجْمٌ؟ لَا، هَذَا قَلَمٌ.",["Bu ulduzdur? Xeyr, bu qələmdir.","Bu ulduzdur? Bəli, bu qələmdir.","Bu qələmdir? Xeyr, bu ulduzdur."],0,"Sual ulduz haqqındadır, cavab لَا ilə qələmi göstərir.",["أَ","لَا","نَجْمٌ","قَلَمٌ"]),
+L(i(7),"مَنْ هَذَا؟ هَذَا رَجُلٌ.",["Bu kimdir? Bu kişidir.","Bu nədir? Bu kişidir.","Bu kimdir? Bu oğlandır."],0,"مَنْ — «kim», رَجُلٌ — «kişi».",["مَنْ","رَجُلٌ"]),
+L(i(8),"أَهَذَا وَلَدٌ؟ نَعَمْ، هَذَا وَلَدٌ.",["Bu oğlandır? Bəli, bu oğlandır.","Bu oğlandır? Xeyr, bu oğlandır.","Bu kimdir? Bəli, bu oğlandır."],0,"Sual أَ ilə başlayır, cavab نَعَمْ — təsdiq.",["أَ","نَعَمْ","وَلَدٌ"]),
+O(i(9),"Bu qələmdir? Xeyr, bu kitabdır.",["أَهَذَا","قَلَمٌ؟","لَا،","هَذَا","كِتَابٌ.","نَعَمْ،"],"أَهَذَا قَلَمٌ؟ لَا، هَذَا كِتَابٌ.","Xeyr deyirik — لَا، nəinki نَعَمْ.",["أَ","لَا","قَلَمٌ","كِتَابٌ"]),
+O(i(10),"Bu nədir? Bu ulduzdur.",["مَا","هَذَا؟","هَذَا","نَجْمٌ.","مَنْ"],"مَا هَذَا؟ هَذَا نَجْمٌ.","Ulduz əşyadır — مَا ilə soruşulur.",["مَا","نَجْمٌ"]),
+O(i(11),"Bu kimdir? Bu oğlandır? Xeyr, bu kişidir.",["مَنْ","هَذَا؟","أَهَذَا","وَلَدٌ؟","لَا،","هَذَا","رَجُلٌ."],"مَنْ هَذَا؟ أَهَذَا وَلَدٌ؟ لَا، هَذَا رَجُلٌ.","Sıra: sual (مَنْ هَذَا؟), yoxlama (أَهَذَا ...؟), cavab (لَا، هَذَا ...).",["مَنْ","أَ","لَا","وَلَدٌ","رَجُلٌ"]),
+M(i(12),{"جَبَلٌ":"dağ","وَلَدٌ":"oğlan","هَذَا":"bu","مَنْ":"kim?"}),
+P(i(13),"Cavabı seç",["هَذَا رَجُلٌ","هَذَا جَبَلٌ","هَذَا قَلَمٌ"],0,"مَنْ insan haqqında soruşur — cavab رَجُلٌ.",["مَنْ","رَجُلٌ"],ar="مَنْ هَذَا؟"),
+P(i(14),"Ərəbcəsini seç",["لَا، هَذَا بَحْرٌ.","نَعَمْ، هَذَا بَحْرٌ.","لَا، هَذَا جَبَلٌ."],0,"«Xeyr» — لَا, «dəniz» — بَحْرٌ.",["لَا","بَحْرٌ"],az="Xeyr, bu dənizdir."),
+]
+
+# ---------- Lesson 2 ----------
+i=ids(2,46)
+l2_4=[
+C(i(0),"ذَلِكَ نَهَرٌ وَ___ حَجَرٌ.",["هَذَا","ذَلِكَ"],0,"O çaydır, bu isə daşdır.","Daş yaxındadır — هَذَا.",["هَذَا","وَ","حَجَرٌ"],label="Yaxındakını göstər"),
+C(i(1),"هَذَا قَلَمٌ وَ___ كِتَابٌ.",["هَذَا","ذَلِكَ"],1,"Bu qələmdir, o isə kitabdır.","Kitab uzaqdadır — ذَلِكَ.",["ذَلِكَ","وَ","كِتَابٌ"],label="Uzaqdakını göstər"),
+C(i(2),"___ ذَلِكَ؟ ذَلِكَ حِمَارٌ.",["مَنْ","مَا"],1,"O nədir? O eşşəkdir.","Eşşək əşya kimi soruşulur — مَا.",["مَا","حِمَارٌ"]),
+C(i(3),"أَذَلِكَ بَابٌ؟ ___، ذَلِكَ بَيْتٌ.",["نَعَمْ","لَا"],1,"O qapıdır? Xeyr, o evdir.","Qapı soruşulur, amma o evdir — لَا.",["لَا","بَابٌ","بَيْتٌ"]),
+E(i(4),"ذَلِكَ ___ وَهَذَا نَهَرٌ.",["جَمَلٌ","جَمَلًا","جَمَلٍ"],0,"O dəvədir, bu isə çaydır.","Xəbər mərfu olur — sonluq ـٌ.",["ـٌ","جَمَلٌ","وَ"]),
+E(i(5),"أَذَلِكَ ___؟ نَعَمْ، ذَلِكَ حِمَارٌ.",["حِمَارٍ","حِمَارًا","حِمَارٌ"],2,"O eşşəkdir? Bəli, o eşşəkdir.","ذَلِكَ-dən sonra gələn isim mərfu olur — sonluq ـٌ.",["ـٌ","حِمَارٌ","أَ"]),
+L(i(6),"أَذَلِكَ حَجَرٌ؟",["O daşdır.","O daşdır?","Bu daşdır?"],1,"أَ cümləni suala çevirir; ذَلِكَ — «o».",["أَ","ذَلِكَ","حَجَرٌ"]),
+L(i(7),"هَذَا جَمَلٌ وَذَلِكَ حِمَارٌ.",["Bu dəvədir, o isə eşşəkdir.","O dəvədir, bu isə eşşəkdir.","Bu eşşəkdir, o isə dəvədir."],0,"هَذَا — yaxın (bu), ذَلِكَ — uzaq (o); جَمَلٌ — dəvə, حِمَارٌ — eşşək.",["هَذَا","ذَلِكَ","جَمَلٌ","حِمَارٌ"]),
+L(i(8),"لَا، ذَلِكَ مَسْجِدٌ.",["Bəli, o məsciddir.","Xeyr, o məsciddir.","Xeyr, bu məsciddir."],1,"لَا — «xeyr», ذَلِكَ — «o».",["لَا","ذَلِكَ","مَسْجِدٌ"]),
+O(i(9),"Bu çaydır, o isə dağdır.",["هَذَا","نَهَرٌ","وَذَلِكَ","جَبَلٌ"],"هَذَا نَهَرٌ وَذَلِكَ جَبَلٌ","Yaxın — هَذَا əvvəl, uzaq — وَذَلِكَ sonra; وَ sözə bitişir.",["وَ","نَهَرٌ","جَبَلٌ"]),
+O(i(10),"O dəvədir? Xeyr, o eşşəkdir.",["أَذَلِكَ","جَمَلٌ؟","لَا،","ذَلِكَ","حِمَارٌ.","نَعَمْ،"],"أَذَلِكَ جَمَلٌ؟ لَا، ذَلِكَ حِمَارٌ.","Xeyr deyirik — لَا، nəinki نَعَمْ.",["أَ","لَا","جَمَلٌ","حِمَارٌ"]),
+O(i(11),"O kimdir? O oğlandır.",["مَنْ","ذَلِكَ؟","ذَلِكَ","وَلَدٌ.","مَا"],"مَنْ ذَلِكَ؟ ذَلِكَ وَلَدٌ.","İnsan haqqında soruşulur — مَنْ.",["مَنْ","وَلَدٌ"]),
+M(i(12),{"بَيْتٌ":"ev","ذَلِكَ":"o","حَجَرٌ":"daş","لَا":"xeyr"}),
+P(i(13),"Ərəbcəsini seç",["ذَلِكَ نَهَرٌ","هَذَا نَهَرٌ","ذَلِكَ بَابٌ"],0,"«O» — ذَلِكَ, «çay» — نَهَرٌ.",["ذَلِكَ","نَهَرٌ"],az="O çaydır."),
+P(i(14),"Ərəbcəsini seç",["بَابٌ","بَيْتٌ","بَحْرٌ"],0,"بَابٌ — qapı, بَيْتٌ — ev, بَحْرٌ — dəniz.",["بَابٌ"],az="qapı"),
+]
+i=ids(2,61)
+l2_5=[
+C(i(0),"هَذَا ___ وَ___ بَيْتٌ.",["مَسْجِدٌ ... ذَلِكَ","مَسْجِدٌ ... هَذَا","بَابٌ ... ذَلِكَ"],0,"Bu məscid, o isə evdir.","Məscid yaxındadır (هَذَا مَسْجِدٌ), ev uzaqdadır (وَذَلِكَ بَيْتٌ).",["هَذَا","ذَلِكَ","مَسْجِدٌ","بَيْتٌ"],label="Bu məscid, o isə evdir"),
+C(i(1),"___ ذَلِكَ؟ ذَلِكَ ___.",["مَنْ ... رَجُلٌ","مَا ... رَجُلٌ","مَنْ ... نَهَرٌ"],0,"O kimdir? O kişidir.","İnsan haqqında soruşulur — مَنْ, cavab da insandır: رَجُلٌ.",["مَنْ","ذَلِكَ","رَجُلٌ"]),
+C(i(2),"أَذَلِكَ ___؟ ___، ذَلِكَ حِمَارٌ.",["حِمَارٌ ... نَعَمْ","حِمَارٌ ... لَا","جَمَلٌ ... نَعَمْ"],0,"O eşşəkdir? Bəli, o eşşəkdir.","Cavabda eşşək təsdiqlənir: sual da حِمَارٌ olmalı, cavab نَعَمْ.",["أَ","نَعَمْ","حِمَارٌ"]),
+C(i(3),"أَهَذَا بَيْتٌ؟ ___، هَذَا مَسْجِدٌ وَذَلِكَ بَيْتٌ.",["نَعَمْ","لَا"],1,"Bu evdir? Xeyr, bu məscid, o isə evdir.","Bu yaxındakı məsciddir, ev uzaqdadır — buna görə لَا.",["لَا","هَذَا","ذَلِكَ","بَيْتٌ","مَسْجِدٌ"]),
+E(i(4),"مَا ذَلِكَ؟ ذَلِكَ ___ وَهَذَا قَلَمٌ.",["كِتَابٍ","كِتَابٌ","كِتَابًا"],1,"O nədir? O kitabdır, bu isə qələmdir.","Xəbər mərfu olur — sonluq ـٌ.",["ـٌ","كِتَابٌ","وَ"]),
+E(i(5),"أَهَذَا جَمَلٌ؟ لَا، هَذَا ___ وَذَلِكَ جَمَلٌ.",["حِمَارٌ","حِمَارًا","حِمَارٍ"],0,"Bu dəvədir? Xeyr, bu eşşəkdir, o isə dəvədir.","İkinci cümlədə də xəbər mərfudur — sonluq ـٌ.",["ـٌ","حِمَارٌ","جَمَلٌ"]),
+L(i(6),"مَا هَذَا؟ هَذَا حَجَرٌ وَذَلِكَ بَابٌ.",["Bu nədir? Bu daşdır, o isə qapıdır.","Bu nədir? Bu qapıdır, o isə daşdır.","Bu kimdir? Bu daşdır, o isə qapıdır."],0,"مَا — «nə», حَجَرٌ — «daş», بَابٌ — «qapı».",["مَا","هَذَا","ذَلِكَ","حَجَرٌ","بَابٌ"]),
+L(i(7),"أَذَلِكَ نَهَرٌ؟ لَا، ذَلِكَ بَحْرٌ.",["O çaydır? Xeyr, o dənizdir.","O çaydır? Bəli, o dənizdir.","Bu çaydır? Xeyr, bu dənizdir."],0,"ذَلِكَ — «o», لَا — «xeyr», نَهَرٌ — «çay», بَحْرٌ — «dəniz».",["أَ","لَا","نَهَرٌ","بَحْرٌ"]),
+L(i(8),"مَنْ ذَلِكَ؟ ذَلِكَ وَلَدٌ وَهَذَا رَجُلٌ.",["O kimdir? O oğlandır, bu isə kişidir.","O kimdir? O kişidir, bu isə oğlandır.","O nədir? O oğlandır, bu isə kişidir."],0,"ذَلِكَ — uzaq: oğlan; هَذَا — yaxın: kişi.",["مَنْ","ذَلِكَ","هَذَا","وَلَدٌ","رَجُلٌ"]),
+O(i(9),"Bu eşşəkdir? Xeyr, bu dəvədir.",["أَهَذَا","حِمَارٌ؟","لَا،","هَذَا","جَمَلٌ.","ذَلِكَ"],"أَهَذَا حِمَارٌ؟ لَا، هَذَا جَمَلٌ.","Cümlədə «bu» deyilir — هَذَا, ذَلِكَ yox.",["أَ","لَا","حِمَارٌ","جَمَلٌ"]),
+O(i(10),"O nədir? O daşdır, bu isə qapıdır.",["مَا","ذَلِكَ؟","ذَلِكَ","حَجَرٌ","وَهَذَا","بَابٌ.","مَنْ"],"مَا ذَلِكَ؟ ذَلِكَ حَجَرٌ وَهَذَا بَابٌ.","Əşya soruşulur — مَا; «bu isə» — وَهَذَا.",["مَا","وَ","حَجَرٌ","بَابٌ"]),
+O(i(11),"Bu kimdir? Bu kişidir, o isə oğlandır.",["مَنْ","هَذَا؟","هَذَا","رَجُلٌ","وَذَلِكَ","وَلَدٌ.","مَا"],"مَنْ هَذَا؟ هَذَا رَجُلٌ وَذَلِكَ وَلَدٌ.","İnsan soruşulur — مَنْ; yaxın — هَذَا, uzaq — وَذَلِكَ.",["مَنْ","وَ","رَجُلٌ","وَلَدٌ"]),
+M(i(12),{"مَسْجِدٌ":"məscid","حِمَارٌ":"eşşək","بَابٌ":"qapı","مَنْ":"kim?"}),
+P(i(13),"Ərəbcəsini seç",["هَذَا حِمَارٌ وَذَلِكَ جَمَلٌ","هَذَا جَمَلٌ وَذَلِكَ حِمَارٌ","ذَلِكَ حِمَارٌ وَهَذَا بَيْتٌ"],0,"Yaxın (bu) — هَذَا: eşşək; uzaq (o) — ذَلِكَ: dəvə.",["هَذَا","ذَلِكَ","حِمَارٌ","جَمَلٌ"],az="Bu eşşəkdir, o isə dəvədir."),
+P(i(14),"Ərəbcəsini seç",["مَنْ ذَلِكَ؟","مَا ذَلِكَ؟","مَنْ هَذَا؟"],0,"«Kim» — مَنْ, «o» — ذَلِكَ.",["مَنْ","ذَلِكَ"],az="O kimdir?"),
+]
+
+tr={}
+raw="""q01|Bu kimdir? Bu kişidir.
+q02|Bu nədir? Bu dağdır.
+q07|Bu kimdir? Bu oğlandır.
+q08|Bu qələmdir? Bəli, bu qələmdir.
+q09|Bu dənizdir? Xeyr, bu dağdır.
+q05|Bu ulduzdur.
+q14|Bu kitabdır?
+q1_16|Bu nədir? Bu qələmdir.
+q1_17|Bu kimdir? Bu kişidir.
+q1_18|Bu kitabdır? Xeyr, bu qələmdir.
+q1_19|Bu dənizdir? Bəli, bu dənizdir.
+q1_20|Bu dənizdir.
+q1_21|Bu oğlandır?
+q1_22|Bu kimdir? Bu kişidir.
+q1_31|Bu kimdir? Bu oğlandır.
+q1_32|Bu nədir? Bu ulduzdur.
+q1_33|Bu dağdır? Xeyr, bu dənizdir.
+q1_34|Bu oğlandır? Bəli, bu oğlandır.
+q1_35|Bu nədir? Bu dağdır.
+q1_36|Bu qələmdir?
+q1_37|Bəli, bu ulduzdur.
+q2_01|O dəvədir.
+q2_02|Bu daşdır.
+q2_05|O çaydır? Bəli, o çaydır.
+q2_08|O kimdir? O kişidir.
+q2_09|O məsciddir.
+q2_12|O evdir? Xeyr, o məsciddir.
+q2_13|O daşdır?
+q2_16|O evdir, bu isə məsciddir.
+q2_17|Bu dağdır, o isə dənizdir.
+q2_18|O kimdir? O oğlandır.
+q2_19|O kitabdır? Xeyr, o qələmdir.
+q2_20|O çaydır.
+q2_21|Bu qapıdır, o isə evdir.
+q2_22|O dağdır?
+q2_31|Bu daşdır, o isə dəvədir.
+q2_32|O eşşəkdir? Xeyr, o dəvədir.
+q2_33|O nədir? O çaydır.
+q2_34|O kimdir? O oğlandır.
+q2_35|Bu evdir, o isə məsciddir.
+q2_36|Bəli, o çaydır.
+q2_37|Bu nədir? Bu dənizdir, o isə dağdır."""
+for l in raw.split("\n"):
+    k,v=l.split("|"); tr[k]=v
+out={"lessons":{"1":{"level4":l1_4,"level5":l1_5},"2":{"level4":l2_4,"level5":l2_5}},"tr":tr}
+json.dump(out,open("out_unit1.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)

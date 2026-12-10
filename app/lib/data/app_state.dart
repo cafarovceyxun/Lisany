@@ -13,21 +13,34 @@ import 'demo_data.dart';
 final shellTab = ValueNotifier<int>(0);
 
 /// Bir səhv: hansı dərsdə, hansı təmrində, hansı söz(lər)də.
+/// [at] — son dəfə nə vaxt səhv edildi (UTC ISO; köhnə qeydlərdə boş). Sinxronda
+/// silinmə qeydi ilə müqayisə üçündür (`progress_sync.dart`).
 class Mistake {
   final int lesson;
   final String exId;
   final List<String> words;
-  const Mistake(this.lesson, this.exId, this.words);
+  final String at;
+  const Mistake(this.lesson, this.exId, this.words, {this.at = ''});
 
-  String encode() => '$lesson|$exId|${words.join(',')}';
+  String get key => mistakeKey(lesson, exId);
+
+  String encode() => '$lesson|$exId|${words.join(',')}|$at';
   static Mistake? decode(String s) {
     final p = s.split('|');
-    if (p.length != 3) return null;
+    if (p.length != 3 && p.length != 4) return null;
     final l = int.tryParse(p[0]);
     if (l == null) return null;
-    return Mistake(l, p[1], p[2].isEmpty ? const [] : p[2].split(','));
+    return Mistake(
+      l,
+      p[1],
+      p[2].isEmpty ? const [] : p[2].split(','),
+      at: p.length == 4 ? p[3] : '',
+    );
   }
 }
+
+/// Səhvin açarı (silinmə qeydləri bu açarla saxlanır).
+String mistakeKey(int lesson, String exId) => '$lesson|$exId';
 
 /// Prototip üçün qlobal vəziyyət, cihazda yadda saxlanır (shared_preferences).
 /// Real app-da Riverpod + drift olacaq.
@@ -57,6 +70,10 @@ class AppState extends ChangeNotifier {
 
   /// Səhvlər (ən köhnədən yeniyə). "Səhvləri düzəlt" məşqi bunlardan qurulur.
   final List<Mistake> mistakes = [];
+
+  /// Düzəldilən səhvlər: açar ([mistakeKey]) → silinmə vaxtı (UTC ISO). Sinxron
+  /// birləşmədir — bu qeyd olmasa, silinən səhv o biri cihazdan/serverdən geri gəlirdi.
+  final Map<String, String> clearedMistakes = {};
 
   /// Təkrar hissələri: hissə id → son tamamlanma günü ('yyyy-mm-dd').
   final Map<String, String> reviewDone = {};
@@ -136,6 +153,14 @@ class AppState extends ChangeNotifier {
             .map(Mistake.decode)
             .whereType<Mistake>(),
       );
+    clearedMistakes
+      ..clear()
+      ..addEntries(
+        (p.getStringList('clearedMistakes') ?? const [])
+            .map((e) => e.split('|'))
+            .where((e) => e.length == 3)
+            .map((e) => MapEntry('${e[0]}|${e[1]}', e[2])),
+      );
     reviewDone
       ..clear()
       ..addEntries(
@@ -186,6 +211,9 @@ class AppState extends ChangeNotifier {
     p.setInt('xp', xp);
     p.setInt('hearts', hearts);
     p.setStringList('mistakes', [for (final m in mistakes) m.encode()]);
+    p.setStringList('clearedMistakes', [
+      for (final e in clearedMistakes.entries) '${e.key}|${e.value}',
+    ]);
     p.setStringList('reviewDone', [
       for (final e in reviewDone.entries) '${e.key}|${e.value}',
     ]);
@@ -220,6 +248,7 @@ class AppState extends ChangeNotifier {
     hearts = maxHearts;
     _regenFrom = null;
     mistakes.clear();
+    clearedMistakes.clear();
     reviewDone.clear();
     activity = {};
     resetAt = _clock().toUtc().toIso8601String();
@@ -239,8 +268,15 @@ class AppState extends ChangeNotifier {
     'lastStudyDay': ?lastStudyDay,
     'reviewDone': {...reviewDone},
     'mistakes': [
-      for (final m in mistakes) {'l': m.lesson, 'e': m.exId, 'w': m.words},
+      for (final m in mistakes)
+        {
+          'l': m.lesson,
+          'e': m.exId,
+          'w': m.words,
+          if (m.at.isNotEmpty) 't': m.at,
+        },
     ],
+    'mistakesCleared': {...clearedMistakes},
     'activity': activityToJson(activity),
   };
 
@@ -287,8 +323,14 @@ class AppState extends ChangeNotifier {
                 if (m['w'] is List)
                   for (final w in m['w'] as List)
                     if (w is String) w,
-              ]),
+              ], at: m['t'] is String ? m['t'] as String : ''),
       ]);
+    clearedMistakes
+      ..clear()
+      ..addAll({
+        for (final e in map(p['mistakesCleared']).entries)
+          if (e.value is String) e.key: e.value as String,
+      });
     activity = parseActivity(p['activity']);
     _checkStreak();
     _changed();
@@ -430,8 +472,20 @@ class AppState extends ChangeNotifier {
       final old = mistakes.removeAt(i);
       words = {...old.words, ...words}.toList();
     }
-    mistakes.add(Mistake(lesson, exId, words));
+    mistakes.add(Mistake(lesson, exId, words, at: _now));
+    clearedMistakes.remove(mistakeKey(lesson, exId));
     _changed();
+  }
+
+  String get _now => _clock().toUtc().toIso8601String();
+
+  /// Səhvi silir və silinməni yadda saxlayır (sinxronda geri gəlməsin). Var idisə true.
+  bool _dropMistake(int lesson, String exId) {
+    final before = mistakes.length;
+    mistakes.removeWhere((m) => m.lesson == lesson && m.exId == exId);
+    if (mistakes.length == before) return false;
+    clearedMistakes[mistakeKey(lesson, exId)] = _now;
+    return true;
   }
 
   /// Dərsin özündə düzgün cavab verildi — səhv silinir (ürək verilmir).
@@ -439,15 +493,13 @@ class AppState extends ChangeNotifier {
       mistakes.any((m) => m.lesson == lesson && m.exId == exId);
 
   void clearMistake(int lesson, String exId) {
-    final before = mistakes.length;
-    mistakes.removeWhere((m) => m.lesson == lesson && m.exId == exId);
-    if (mistakes.length != before) _changed();
+    if (_dropMistake(lesson, exId)) _changed();
   }
 
   /// "Səhvləri düzəlt" məşqində düzgün cavab: səhv silinir, +2 XP,
   /// oyunvari rejimdə itirilən ürək qaytarılır. Ürək verildisə true.
   bool fixMistake(int lesson, String exId) {
-    mistakes.removeWhere((m) => m.lesson == lesson && m.exId == exId);
+    _dropMistake(lesson, exId);
     xp += 2;
     _bump((d) => d.copyWith(fixed: d.fixed + 1));
     _markStudied();
@@ -522,14 +574,17 @@ class AppState extends ChangeNotifier {
   /// Bütün səviyyələr keçilib (tac).
   bool isMastered(int n) => levelsDone(n) >= Lesson.levelCount;
 
-  /// Növbəti keçiləcək səviyyə (1..3); hamısı keçilibsə null.
+  /// Növbəti keçiləcək səviyyə (1..5); hamısı keçilibsə və ya növbəti
+  /// səviyyənin məzmunu hələ hazır deyilsə null.
   int? nextLevel(int n) {
     final d = levelsDone(n);
-    return d >= Lesson.levelCount ? null : d + 1;
+    if (d >= Lesson.levelCount) return null;
+    final l = lessonByN(n);
+    return l == null || l.hasLevel(d + 1) ? d + 1 : null;
   }
 
   /// [level] səviyyəsi bitdi. 1-ci səviyyə dərsi bitmiş sayır (nəticə
-  /// [lessonScores]-ə yazılır və növbəti dərs açılır); 2–3 yalnız səviyyəni artırır.
+  /// [lessonScores]-ə yazılır və növbəti dərs açılır); 2–5 yalnız səviyyəni artırır.
   void completeLesson(int n, int score, {int earnedXp = 0, int level = 1}) {
     xp += earnedXp;
     if (level == 1 || !isDone(n)) {

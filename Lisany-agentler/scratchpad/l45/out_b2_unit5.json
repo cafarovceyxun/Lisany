@@ -1,0 +1,2197 @@
+{
+ "lessons": {
+  "37": {
+   "level4": [
+    {
+     "id": "q37_46",
+     "kind": "choice",
+     "promptAr": "تَشْرَبُ: ___",
+     "options": [
+      "اِشْرَبْ",
+      "اُشْرُبْ"
+     ],
+     "answer": 0,
+     "tr": "Sən içirsən – iç!",
+     "hint": "Muzaride 2-ci kök hərfin hərəkəsi fəthədir (تَشْرَبُ), ona görə əmrdə həmzətul-vəsl kəsrə alır: اِشْرَبْ.",
+     "focus": [
+      "يَشْرَبُ"
+     ],
+     "label": "Həmzətul-vəsl"
+    },
+    {
+     "id": "q37_47",
+     "kind": "choice",
+     "promptAr": "تَخْرُجُ: ___",
+     "options": [
+      "اِخْرُجْ",
+      "اُخْرُجْ"
+     ],
+     "answer": 1,
+     "tr": "Sən çıxırsan – çıx!",
+     "hint": "Muzaride 2-ci kök hərfin hərəkəsi dammadır (تَخْرُجُ), ona görə əmr اُخْرُجْ kimi dammalı həmzətul-vəslə başlayır.",
+     "focus": [
+      "يَخْرُجُ"
+     ],
+     "label": "Həmzətul-vəsl"
+    },
+    {
+     "id": "q37_48",
+     "kind": "choice",
+     "promptAr": "يَا وَلَدُ، ___ الْمَاءَ.",
+     "options": [
+      "اِشْرَبْ",
+      "اِشْرَبِي",
+      "اِشْرَبِ",
+      "اِشْرَبُوا"
+     ],
+     "answer": 2,
+     "tr": "Ey oğlan, suyu iç.",
+     "hint": "Əmrdən sonra الـ gələndə sukun kəsrəyə keçir: اِشْرَبِ الْمَاءَ. اِشْرَبِي qadına, اِشْرَبُوا isə cəmə aiddir.",
+     "focus": [
+      "وَلَدٌ",
+      "مَاءٌ",
+      "يَشْرَبُ"
+     ],
+     "label": "Kişiyə müraciət"
+    },
+    {
+     "id": "q37_49",
+     "kind": "choice",
+     "promptAr": "يَا قَوْمُ، ___ إِلَى الْمَسْجِدِ.",
+     "options": [
+      "اِذْهَبْ",
+      "اِذْهَبِي",
+      "اِذْهَبْنَ",
+      "اِذْهَبُوا"
+     ],
+     "answer": 3,
+     "tr": "Ey qövm, məscidə gedin.",
+     "hint": "قَوْمٌ kişilərdən ibarət cəmdir, ona görə əmrə ـُوا artırılır: اِذْهَبُوا.",
+     "focus": [
+      "قَوْمٌ",
+      "ذَهَبَ"
+     ],
+     "label": "Cəmə müraciət"
+    },
+    {
+     "id": "q37_50",
+     "kind": "ending",
+     "promptAr": "يَا بِنْتُ، ___ إِلَى السُّوقِ.",
+     "options": [
+      "اِذْهَبْ",
+      "اِذْهَبِي",
+      "اِذْهَبُوا"
+     ],
+     "answer": 1,
+     "tr": "Ey qız, bazara get.",
+     "hint": "Qadın təkə müraciətdə əmrin sonuna ـِي artırılır: اِذْهَبِي.",
+     "focus": [
+      "بِنْتٌ",
+      "سُوقٌ"
+     ]
+    },
+    {
+     "id": "q37_51",
+     "kind": "ending",
+     "promptAr": "يَا بَنَاتُ، ___ الْبَابَ.",
+     "options": [
+      "اِفْتَحْ",
+      "اِفْتَحُوا",
+      "اِفْتَحْنَ"
+     ],
+     "answer": 2,
+     "tr": "Ey qızlar, qapını açın.",
+     "hint": "Qadın cəmində əmr ـْنَ ilə bitir: اِفْتَحْنَ; ـُوا yalnız kişi cəmi üçündür.",
+     "focus": [
+      "فَتَحَ",
+      "بَابٌ"
+     ]
+    },
+    {
+     "id": "q37_52",
+     "kind": "ending",
+     "promptAr": "اِجْلِسْ فِي ___",
+     "options": [
+      "الْغُرْفَةِ",
+      "الْغُرْفَةُ",
+      "الْغُرْفَةَ"
+     ],
+     "answer": 0,
+     "tr": "Otaqda otur.",
+     "hint": "فِي ön qoşmadır, ondan sonrakı isim məcrur olur: الْغُرْفَةِ.",
+     "focus": [
+      "فِي",
+      "غُرْفَةٌ"
+     ]
+    },
+    {
+     "id": "q37_53",
+     "kind": "listen",
+     "promptAr": "يَا بِنْتُ، اِشْرَبِي الْمَاءَ.",
+     "options": [
+      "Ey qız, suyu götür.",
+      "Ey qız, suyu iç.",
+      "Qız suyu içdi."
+     ],
+     "answer": 1,
+     "hint": "اِشْرَبِي qadına əmrdir (iç!), keçmiş zaman «içdi» deyil.",
+     "focus": [
+      "بِنْتٌ",
+      "مَاءٌ"
+     ]
+    },
+    {
+     "id": "q37_54",
+     "kind": "listen",
+     "promptAr": "اُدْخُلُوا الْغُرْفَةَ وَاجْلِسُوا.",
+     "options": [
+      "Otaqdan çıxın və oturun.",
+      "Otağa daxil oldular və oturdular.",
+      "Otağa daxil olun və oturun."
+     ],
+     "answer": 2,
+     "hint": "اُدْخُلُوا — «daxil olun» (cəmə əmr), اُخْرُجُوا isə «çıxın» olardı.",
+     "focus": [
+      "دَخَلَ",
+      "غُرْفَةٌ"
+     ]
+    },
+    {
+     "id": "q37_55",
+     "kind": "listen",
+     "promptAr": "يَا أَخِي، اِحْمِلِ الْكِتَابَ إِلَى الْبَيْتِ.",
+     "options": [
+      "Ey qardaş, kitabı evə daşı.",
+      "Ey qardaş, kitabı evdə oxu.",
+      "Qardaşım kitabı evə daşıdı."
+     ],
+     "answer": 0,
+     "hint": "اِحْمِلْ «daşı» deməkdir; إِلَى «-ə» istiqamətini göstərir, fel isə əmrdir.",
+     "focus": [
+      "أَخٌ",
+      "يَحْمِلُ"
+     ]
+    },
+    {
+     "id": "q37_56",
+     "kind": "order",
+     "promptAz": "Ey oğlan, suyu iç.",
+     "options": [
+      "اِشْرَبِي",
+      "الْمَاءَ",
+      "وَلَدُ",
+      "يَا",
+      "اِشْرَبِ"
+     ],
+     "orderAnswer": "يَا وَلَدُ اِشْرَبِ الْمَاءَ",
+     "hint": "Oğlana (kişiyə) əmr sukunlu olur, الـ-dən əvvəl isə kəsrə alır: اِشْرَبِ الْمَاءَ.",
+     "focus": [
+      "وَلَدٌ",
+      "يَشْرَبُ"
+     ]
+    },
+    {
+     "id": "q37_57",
+     "kind": "order",
+     "promptAz": "Ey qızlar, məscidə daxil olun.",
+     "options": [
+      "اُدْخُلْنَ",
+      "الْمَسْجِدَ",
+      "بَنَاتُ",
+      "اُدْخُلُوا",
+      "يَا"
+     ],
+     "orderAnswer": "يَا بَنَاتُ اُدْخُلْنَ الْمَسْجِدَ",
+     "hint": "Qızlara (qadın cəmi) müraciətdə əmr ـْنَ ilə bitir: اُدْخُلْنَ.",
+     "focus": [
+      "دَخَلَ",
+      "مَسْجِدٌ"
+     ]
+    },
+    {
+     "id": "q37_58",
+     "kind": "match",
+     "pairs": {
+      "اُنْظُرْ": "bax",
+      "اُسْجُدْ": "səcdə et",
+      "خُذْ": "götür",
+      "اِصْبِرْ": "səbr et"
+     }
+    },
+    {
+     "id": "q37_59",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "options": [
+      "اُرْجُعْ",
+      "اِرْجِعْ",
+      "تَرْجِعُ"
+     ],
+     "answer": 1,
+     "hint": "رَجَعَ-in muzarisi يَرْجِعُ (kəsrə), ona görə əmr اِرْجِعْ olur; تَرْجِعُ əmr deyil, muzaridir.",
+     "focus": [
+      "يَرْجِعُ"
+     ],
+     "promptAz": "qayıt!"
+    },
+    {
+     "id": "q37_60",
+     "kind": "pick",
+     "label": "Əmri seç",
+     "options": [
+      "يَا إِخْوَانُ، كُلْ وَاشْرَبْ",
+      "يَا إِخْوَانُ، كُلِي وَاشْرَبِي",
+      "يَا إِخْوَانُ، كُلْنَ وَاشْرَبْنَ",
+      "يَا إِخْوَانُ، كُلُوا وَاشْرَبُوا"
+     ],
+     "answer": 3,
+     "hint": "Kişi cəmi ـُوا alır: كُلُوا وَاشْرَبُوا. Əvvəli həmzə olan أَكَلَ-də həmzə düşür (كُلْ).",
+     "focus": [
+      "أَكَلَ",
+      "يَشْرَبُ"
+     ],
+     "promptAz": "Ey qardaşlar, yeyin və için!"
+    }
+   ],
+   "level5": [
+    {
+     "id": "q37_61",
+     "kind": "choice",
+     "promptAr": "يَا أَخِي، ___ الْبَابَ. يَا أُخْتِي، ___ الْكِتَابَ.",
+     "options": [
+      "اِفْتَحِ ... خُذِي",
+      "اِفْتَحِي ... خُذْ",
+      "اِفْتَحْ ... خُذِي",
+      "اِفْتَحِ ... خُذْ"
+     ],
+     "answer": 0,
+     "tr": "Ey qardaş, qapını aç. Ey bacım, kitabı götür.",
+     "hint": "Qardaşa sukunlu əmr (الـ-dən əvvəl kəsrə): اِفْتَحِ; bacıya ـِي: خُذِي. Variantlarda cins ya da sukun/kəsrə səhvdir.",
+     "focus": [
+      "أَخٌ",
+      "أُخْتٌ",
+      "فَتَحَ",
+      "خُذْ"
+     ],
+     "label": "Əmr və cins"
+    },
+    {
+     "id": "q37_62",
+     "kind": "choice",
+     "promptAr": "يَا عَبْدُ، ___ إِنَّ النَّصْرَ قَرِيبٌ.",
+     "options": [
+      "اُصْبُرْ",
+      "اِصْبِرْ",
+      "اِصْبِرِي",
+      "اِصْبِرُوا"
+     ],
+     "answer": 1,
+     "tr": "Ey qul, səbr et, həqiqətən, zəfər yaxındır.",
+     "hint": "صَبَرَ-in muzarisi يَصْبِرُ (kəsrə) olduğundan əmr اِصْبِرْ olur, kişi təkdə sukunla.",
+     "focus": [
+      "عَبْدٌ",
+      "نَصْرٌ",
+      "قَرِيبٌ",
+      "إِنَّ",
+      "اِصْبِرْ"
+     ],
+     "label": "Səbr"
+    },
+    {
+     "id": "q37_63",
+     "kind": "choice",
+     "promptAr": "يَا بَنَاتُ، ___ الْكَلِمَةَ.",
+     "options": [
+      "اُكْتُبْ",
+      "اُكْتُبُوا",
+      "اُكْتُبْنَ",
+      "اُكْتُبِي"
+     ],
+     "answer": 2,
+     "tr": "Ey qızlar, sözü yazın.",
+     "hint": "بَنَاتٌ qadın cəmidir; əmr ـْنَ ilə bitir (اُكْتُبْنَ). Digər variantlar təkə və ya kişi cəminə uyğundur.",
+     "focus": [
+      "كَلِمَةٌ",
+      "كَتَبَ"
+     ],
+     "label": "Qızlara müraciət"
+    },
+    {
+     "id": "q37_64",
+     "kind": "choice",
+     "promptAr": "يَا أَخِي، ___ الْمِفْتَاحَ وَافْتَحِ الْبَابَ.",
+     "options": [
+      "خُذْ",
+      "خُذِي",
+      "اِئْخُذْ",
+      "خُذِ"
+     ],
+     "answer": 3,
+     "tr": "Ey qardaş, açarı götür və qapını aç.",
+     "hint": "أَخَذَ-də həmzə düşür: خُذْ; الْمِفْتَاحَ gəlir deyə sukun kəsrəyə keçir: خُذِ. خُذِي qadına aiddir.",
+     "focus": [
+      "مِفْتَاحٌ",
+      "خُذْ",
+      "بَابٌ"
+     ],
+     "label": "Mənası: «götür»"
+    },
+    {
+     "id": "q37_65",
+     "kind": "ending",
+     "promptAr": "اُدْخُلِ ___ وَاسْجُدْ لِلَّهِ.",
+     "options": [
+      "الْمَسْجِدُ",
+      "الْمَسْجِدَ",
+      "الْمَسْجِدِ"
+     ],
+     "answer": 1,
+     "tr": "Məscidə gir və Allaha səcdə et.",
+     "hint": "اُدْخُلْ keçid felidir, məfulu mənsub olur: الْمَسْجِدَ (ön qoşma yoxdur).",
+     "focus": [
+      "مَسْجِدٌ",
+      "دَخَلَ",
+      "اُسْجُدْ"
+     ]
+    },
+    {
+     "id": "q37_66",
+     "kind": "ending",
+     "promptAr": "يَا أُمِّي، اُنْظُرِي إِلَى ___",
+     "options": [
+      "السَّمَاءُ",
+      "السَّمَاءَ",
+      "السَّمَاءِ"
+     ],
+     "answer": 2,
+     "tr": "Ey ana, səmaya bax.",
+     "hint": "إِلَى ön qoşmadır, ondan sonra məcrur isim gəlir: السَّمَاءِ. اُنْظُرِي annəyə (qadına) əmrdir.",
+     "focus": [
+      "سَمَاءٌ",
+      "إِلَى",
+      "اُنْظُرْ"
+     ]
+    },
+    {
+     "id": "q37_67",
+     "kind": "ending",
+     "promptAr": "يَا أُخْتِي، ___ مَعَ أُمِّكِ إِلَى السُّوقِ.",
+     "options": [
+      "اُخْرُجِي",
+      "اُخْرُجْ",
+      "اُخْرُجُوا"
+     ],
+     "answer": 0,
+     "tr": "Ey bacım, anan ilə bazara çıx.",
+     "hint": "Bacıya (qadın təkə) əmr ـِي ilə bitir: اُخْرُجِي; kişi təkdə sonu sukun olardı.",
+     "focus": [
+      "أُخْتٌ",
+      "خَرَجَ",
+      "مَعَ"
+     ]
+    },
+    {
+     "id": "q37_68",
+     "kind": "listen",
+     "promptAr": "يَا أَبِي، خُذِ الْمِفْتَاحَ وَافْتَحِ الْبَابَ.",
+     "options": [
+      "Ey ata, açarı götür və qapını bağla.",
+      "Ey ata, açarı götür və qapını aç.",
+      "Atam açarı götürdü və qapını açdı."
+     ],
+     "answer": 1,
+     "hint": "خُذِ və اِفْتَحِ iki əmrdir; «bağla» deyil, «aç» (فَتَحَ).",
+     "focus": [
+      "أَبٌ",
+      "فَتَحَ"
+     ]
+    },
+    {
+     "id": "q37_69",
+     "kind": "listen",
+     "promptAr": "يَا إِخْوَانُ، اُنْظُرُوا إِلَى النَّهَرِ، إِنَّهُ وَاسِعٌ.",
+     "options": [
+      "Ey qardaşlar, dənizə baxın, o genişdir.",
+      "Qardaşlar çaya baxdılar, o genişdir.",
+      "Ey qardaşlar, çaya baxın, o genişdir."
+     ],
+     "answer": 2,
+     "hint": "النَّهَرُ «çay»dır, الْبَحْرُ isə «dəniz»; اُنْظُرُوا əmrdir, keçmiş zaman deyil.",
+     "focus": [
+      "نَهَرٌ",
+      "وَاسِعٌ"
+     ]
+    },
+    {
+     "id": "q37_70",
+     "kind": "listen",
+     "promptAr": "يَا بِنْتُ، اِقْرَئِي الْكِتَابَ وَاكْتُبِي الْكَلِمَةَ.",
+     "options": [
+      "Ey qız, kitabı oxu və sözü yaz.",
+      "Ey qız, kitabı yaz və sözü oxu.",
+      "Ey qızlar, kitabı oxuyun və sözü yazın."
+     ],
+     "answer": 0,
+     "hint": "Ardıcıllığa diqqət: اِقْرَئِي (oxu) əvvəl, اكْتُبِي (yaz) sonra; ـِي təkdir, cəm deyil.",
+     "focus": [
+      "قَرَأَ",
+      "كَتَبَ"
+     ]
+    },
+    {
+     "id": "q37_71",
+     "kind": "order",
+     "promptAz": "Ey qızlar, kitabı oxuyun və sözü yazın.",
+     "options": [
+      "وَاكْتُبْنَ",
+      "الْكَلِمَةَ",
+      "الْكِتَابَ",
+      "يَا",
+      "اِقْرَأْنَ",
+      "بَنَاتُ",
+      "وَاكْتُبُوا"
+     ],
+     "orderAnswer": "يَا بَنَاتُ اِقْرَأْنَ الْكِتَابَ وَاكْتُبْنَ الْكَلِمَةَ",
+     "hint": "Qadın cəmində hər iki əmr ـْنَ alır: اِقْرَأْنَ، وَاكْتُبْنَ.",
+     "focus": [
+      "قَرَأَ",
+      "كَتَبَ"
+     ]
+    },
+    {
+     "id": "q37_72",
+     "kind": "order",
+     "promptAz": "Ey ata, kitabı götür və məscidə get.",
+     "options": [
+      "الْمَسْجِدِ",
+      "خُذْ",
+      "يَا",
+      "وَاذْهَبْ",
+      "الْكِتَابَ",
+      "إِلَى",
+      "أَبِي",
+      "خُذِ"
+     ],
+     "orderAnswer": "يَا أَبِي خُذِ الْكِتَابَ وَاذْهَبْ إِلَى الْمَسْجِدِ",
+     "hint": "خُذْ الـ-dən əvvəl خُذِ olur; ikinci əmr وَاذْهَبْ sukunludur.",
+     "focus": [
+      "أَبٌ",
+      "خُذْ",
+      "اِذْهَبْ"
+     ]
+    },
+    {
+     "id": "q37_73",
+     "kind": "match",
+     "pairs": {
+      "اُعْبُدْ": "ibadət et",
+      "اِقْرَأْ": "oxu",
+      "اُكْتُبْ": "yaz",
+      "اِذْهَبْ": "get"
+     }
+    },
+    {
+     "id": "q37_74",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "options": [
+      "يَا بِنْتُ، اِفْتَحْ الْبَابَ",
+      "يَا بِنْتُ، اِفْتَحِ الْبَابَ",
+      "يَا بِنْتُ، اِفْتَحِي الْبَابَ",
+      "يَا بِنْتُ، اِفْتَحُوا الْبَابَ"
+     ],
+     "answer": 2,
+     "hint": "Qıza ـِي ilə əmr verilir: اِفْتَحِي; اِفْتَحِ kişiyə, اِفْتَحُوا isə kişi cəminə aiddir.",
+     "focus": [
+      "بِنْتٌ",
+      "فَتَحَ"
+     ],
+     "promptAz": "Ey qız, qapını aç."
+    },
+    {
+     "id": "q37_75",
+     "kind": "pick",
+     "label": "Əmr felini seç",
+     "options": [
+      "اِعْبُدْ",
+      "تَعْبُدُ",
+      "اُعْبُدْ"
+     ],
+     "answer": 2,
+     "hint": "عَبَدَ-in muzarisi يَعْبُدُ (damma), buna görə əmr dammalı həmzətul-vəslə başlayır: اُعْبُدْ.",
+     "focus": [
+      "يَعْبُدُ"
+     ],
+     "promptAz": "ibadət et!"
+    }
+   ]
+  },
+  "38": {
+   "level4": [
+    {
+     "id": "q38_46",
+     "kind": "choice",
+     "promptAr": "يَا وَلَدُ، لَا ___ إِلَى السُّوقِ.",
+     "options": [
+      "تَذْهَبْ",
+      "تَذْهَبُ",
+      "تَذْهَبَ"
+     ],
+     "answer": 0,
+     "tr": "Ey oğlan, bazara getmə.",
+     "hint": "لَا النَّاهِيَة felin sonunu cəzm edir: لَا تَذْهَبْ. تَذْهَبُ isə «getmirsən» mənasını verərdi.",
+     "focus": [
+      "لَا",
+      "ذَهَبَ"
+     ],
+     "label": "Qadağa"
+    },
+    {
+     "id": "q38_47",
+     "kind": "choice",
+     "promptAr": "لَمْ ___ الرَّجُلُ الْبَابَ.",
+     "options": [
+      "يَفْتَحُ",
+      "يَفْتَحِ",
+      "يَفْتَحَ",
+      "فَتَحَ"
+     ],
+     "answer": 1,
+     "tr": "Kişi qapını açmadı.",
+     "hint": "لَمْ-dən sonra fel cəzm olunur; الـ gələndə sukun kəsrəyə keçir: لَمْ يَفْتَحِ الرَّجُلُ.",
+     "focus": [
+      "لَمْ",
+      "فَتَحَ"
+     ],
+     "label": "Keçmiş inkarı"
+    },
+    {
+     "id": "q38_48",
+     "kind": "choice",
+     "promptAr": "الْبِنْتُ لَنْ ___ الْبَابَ.",
+     "options": [
+      "تَفْتَحْ",
+      "تَفْتَحُ",
+      "تَفْتَحَ",
+      "يَفْتَحَ"
+     ],
+     "answer": 2,
+     "tr": "Qız qapını açmayacaq.",
+     "hint": "لَنْ felin sonunu fəthəyə salır: تَفْتَحَ. Fail qız (müənnəs) olduğu üçün fel تـ ilə başlayır.",
+     "focus": [
+      "لَنْ",
+      "بِنْتٌ"
+     ],
+     "label": "Gələcək inkarı"
+    },
+    {
+     "id": "q38_49",
+     "kind": "choice",
+     "promptAr": "يَا قَوْمُ، لَا ___ مِنَ الْبَيْتِ.",
+     "options": [
+      "تَخْرُجُونَ",
+      "تَخْرُجْ",
+      "تَخْرُجِي",
+      "تَخْرُجُوا"
+     ],
+     "answer": 3,
+     "tr": "Ey qövm, evdən çıxmayın.",
+     "hint": "لَا النَّاهِيَة cəzm etdiyi üçün تَخْرُجُونَ-dakı ن düşür: لَا تَخْرُجُوا.",
+     "focus": [
+      "لَا",
+      "خَرَجَ"
+     ],
+     "label": "Cəmə qadağa"
+    },
+    {
+     "id": "q38_50",
+     "kind": "ending",
+     "promptAr": "الْبِنْتُ لَمْ ___ إِلَى الْبَيْتِ.",
+     "options": [
+      "تَرْجِعُ",
+      "تَرْجِعْ",
+      "تَرْجِعَ"
+     ],
+     "answer": 1,
+     "tr": "Qız evə qayıtmadı.",
+     "hint": "لَمْ felə cəzm verir, sonu sukun qalır: لَمْ تَرْجِعْ. Fəthə لَنْ-ə, damma isə inkarsız muzariyə aiddir.",
+     "focus": [
+      "لَمْ",
+      "رَجَعَ"
+     ]
+    },
+    {
+     "id": "q38_51",
+     "kind": "ending",
+     "promptAr": "أَنْتُمْ لَنْ ___ إِلَى الْمَسْجِدِ.",
+     "options": [
+      "تَذْهَبُونَ",
+      "تَذْهَبَ",
+      "تَذْهَبُوا"
+     ],
+     "answer": 2,
+     "tr": "Siz məscidə getməyəcəksiniz.",
+     "hint": "لَنْ nasb edir: ـُونَ-dakı ن düşür və ـُوا qalır. تَذْهَبَ isə «sən» (təkdə) üçündür.",
+     "focus": [
+      "لَنْ",
+      "ذَهَبَ"
+     ]
+    },
+    {
+     "id": "q38_52",
+     "kind": "ending",
+     "promptAr": "لَا تَأْكُلْ مِنَ ___",
+     "options": [
+      "الشَّجَرَةِ",
+      "الشَّجَرَةُ",
+      "الشَّجَرَةَ"
+     ],
+     "answer": 0,
+     "tr": "Ağacdan yemə.",
+     "hint": "مِنْ ön qoşmadır, ondan sonrakı isim məcrur olur: الشَّجَرَةِ.",
+     "focus": [
+      "مِنْ",
+      "شَجَرَةٌ",
+      "يَأْكُلُ"
+     ]
+    },
+    {
+     "id": "q38_53",
+     "kind": "listen",
+     "promptAr": "لَمْ تَدْخُلِ الْبِنْتُ الْغُرْفَةَ.",
+     "options": [
+      "Qız otağa girməyəcək.",
+      "Qız otağa girmədi.",
+      "Qız otağa girmir."
+     ],
+     "answer": 1,
+     "hint": "لَمْ + cəzm olunmuş fel keçmiş zamanın inkarıdır; gələcək üçün لَنْ lazım olardı.",
+     "focus": [
+      "لَمْ",
+      "دَخَلَ"
+     ]
+    },
+    {
+     "id": "q38_54",
+     "kind": "listen",
+     "promptAr": "لَنْ يَخْرُجَ الْوَلَدُ مِنَ الْبَيْتِ.",
+     "options": [
+      "Oğlan evdən çıxmadı.",
+      "Oğlan evdən çıxmır.",
+      "Oğlan evdən çıxmayacaq."
+     ],
+     "answer": 2,
+     "hint": "Sonu fəthəli يَخْرُجَ və لَنْ gələcək inkarını göstərir.",
+     "focus": [
+      "لَنْ",
+      "خَرَجَ"
+     ]
+    },
+    {
+     "id": "q38_55",
+     "kind": "listen",
+     "promptAr": "قَدْ خَرَجَ الْمَلِكُ مِنَ الْقَصْرِ.",
+     "options": [
+      "Padşah artıq saraydan çıxdı.",
+      "Padşah saraydan çıxmadı.",
+      "Padşah saraya girməyəcək."
+     ],
+     "answer": 0,
+     "hint": "قَدْ + keçmiş fel «artıq» mənası verir; inkar yoxdur.",
+     "focus": [
+      "قَدْ",
+      "مَلِكٌ"
+     ]
+    },
+    {
+     "id": "q38_56",
+     "kind": "order",
+     "promptAz": "Oğlan sözü yazmadı.",
+     "options": [
+      "يَكْتُبُ",
+      "الْوَلَدُ",
+      "الْكَلِمَةَ",
+      "يَكْتُبِ",
+      "لَمْ"
+     ],
+     "orderAnswer": "الْوَلَدُ لَمْ يَكْتُبِ الْكَلِمَةَ",
+     "hint": "لَمْ cəzm edir, الـ gələndə sukun kəsrəyə keçir: يَكْتُبِ الْكَلِمَةَ.",
+     "focus": [
+      "لَمْ",
+      "كَتَبَ"
+     ]
+    },
+    {
+     "id": "q38_57",
+     "kind": "order",
+     "promptAz": "Siz məscidə getməyin.",
+     "options": [
+      "إِلَى",
+      "تَذْهَبُونَ",
+      "تَذْهَبُوا",
+      "لَا",
+      "الْمَسْجِدِ"
+     ],
+     "orderAnswer": "لَا تَذْهَبُوا إِلَى الْمَسْجِدِ",
+     "hint": "Qadağada ن düşür: لَا تَذْهَبُوا. تَذْهَبُونَ qadağa yox, xəbərdir («gedirsiniz»).",
+     "focus": [
+      "لَا",
+      "ذَهَبَ"
+     ]
+    },
+    {
+     "id": "q38_58",
+     "kind": "match",
+     "pairs": {
+      "لَمْ": "-mədi (keçmiş inkarı)",
+      "لَنْ": "-mayacaq (gələcək inkarı)",
+      "قَدْ": "artıq",
+      "تَحْزَنْ": "qüssələnmə"
+     }
+    },
+    {
+     "id": "q38_59",
+     "kind": "pick",
+     "label": "Gələcək inkarını seç",
+     "options": [
+      "لَمْ تَذْهَبِ الْبِنْتُ",
+      "لَنْ تَذْهَبَ الْبِنْتُ",
+      "لَا تَذْهَبُ الْبِنْتُ"
+     ],
+     "answer": 1,
+     "hint": "«Getməyəcək» gələcək inkarıdır — لَنْ + fəthəli fel. لَمْ keçmişi inkar edir.",
+     "focus": [
+      "لَنْ",
+      "ذَهَبَ"
+     ],
+     "promptAz": "Qız getməyəcək."
+    },
+    {
+     "id": "q38_60",
+     "kind": "pick",
+     "label": "Cəzm formasını seç",
+     "options": [
+      "لَنْ أَقْرَأَ",
+      "لَا أَقْرَأُ",
+      "لَمْ أَقْرَأْ"
+     ],
+     "answer": 2,
+     "hint": "«Oxumadım» keçmiş inkardır: لَمْ + cəzm olunmuş أَقْرَأْ.",
+     "focus": [
+      "لَمْ",
+      "قَرَأَ"
+     ],
+     "promptAz": "Mən oxumadım."
+    }
+   ],
+   "level5": [
+    {
+     "id": "q38_61",
+     "kind": "choice",
+     "promptAr": "الْوَلَدُ ___ يَذْهَبْ إِلَى السُّوقِ وَالْبِنْتُ ___ تَدْخُلَ الْبَيْتَ.",
+     "options": [
+      "لَمْ ... لَنْ",
+      "لَنْ ... لَمْ",
+      "لَمْ ... لَمْ",
+      "لَنْ ... لَنْ"
+     ],
+     "answer": 0,
+     "tr": "Oğlan bazara getmədi, qız isə evə girməyəcək.",
+     "hint": "يَذْهَبْ sukunludur — لَمْ; تَدْخُلَ fəthəlidir — لَنْ. Hər ədat öz hərəkəsini tələb edir.",
+     "focus": [
+      "لَمْ",
+      "لَنْ"
+     ],
+     "label": "İki ədat"
+    },
+    {
+     "id": "q38_62",
+     "kind": "choice",
+     "promptAr": "___ تَحْزَنْ، إِنَّ اللَّهَ مَعَنَا.",
+     "options": [
+      "لَنْ",
+      "لَا",
+      "قَدْ"
+     ],
+     "answer": 1,
+     "tr": "Qüssələnmə, həqiqətən, Allah bizimlədir.",
+     "hint": "«Qüssələnmə!» qadağadır: لَا + cəzm (تَحْزَنْ). لَنْ fəthə, قَدْ isə marfu fel tələb edir.",
+     "focus": [
+      "لَا",
+      "تَحْزَنْ",
+      "مَعَ"
+     ],
+     "label": "Qadağa"
+    },
+    {
+     "id": "q38_63",
+     "kind": "choice",
+     "promptAr": "أَنْتِ لَمْ ___ الْبَيْتَ.",
+     "options": [
+      "تَدْخُلِينَ",
+      "تَدْخُلْ",
+      "تَدْخُلِي",
+      "تَدْخُلُوا"
+     ],
+     "answer": 2,
+     "tr": "Sən (qadın) evə girmədin.",
+     "hint": "أَنْتِ üçün muzari تَدْخُلِينَ-dir; لَمْ cəzm etdiyi üçün ن düşür: تَدْخُلِي.",
+     "focus": [
+      "أَنْتِ",
+      "لَمْ"
+     ],
+     "label": "Qadın təkdə"
+    },
+    {
+     "id": "q38_64",
+     "kind": "choice",
+     "promptAr": "يَا وَلَدُ، لَا ___ بِاللَّهِ.",
+     "options": [
+      "تُشْرِكْ",
+      "تُشْرِكُ",
+      "تُشْرِكَ"
+     ],
+     "answer": 0,
+     "tr": "Ey oğul, Allaha şərik qoşma.",
+     "hint": "لَا النَّاهِيَة ilə fel sukunlu olur: لَا تُشْرِكْ. Damma xəbər («şərik qoşursan»), fəthə isə لَنْ-ə aiddir.",
+     "focus": [
+      "لَا",
+      "تُشْرِكْ"
+     ],
+     "label": "Qadağa"
+    },
+    {
+     "id": "q38_65",
+     "kind": "ending",
+     "promptAr": "هَذَا الرَّجُلُ الَّذِي لَمْ ___ الْكِتَابَ.",
+     "options": [
+      "يَقْرَأُ",
+      "يَقْرَأِ",
+      "يَقْرَأَ"
+     ],
+     "answer": 1,
+     "tr": "Bu, kitabı oxumayan kişidir.",
+     "hint": "لَمْ-dən sonra fel cəzm olunur; ardınca الـ gəldiyi üçün sukun kəsrəyə dəyişir: يَقْرَأِ الْكِتَابَ.",
+     "focus": [
+      "الَّذِي",
+      "لَمْ",
+      "قَرَأَ"
+     ]
+    },
+    {
+     "id": "q38_66",
+     "kind": "ending",
+     "promptAr": "لَا تَقْهَرِ ___",
+     "options": [
+      "الضَّعِيفُ",
+      "الضَّعِيفِ",
+      "الضَّعِيفَ"
+     ],
+     "answer": 2,
+     "tr": "Zəifi əzmə.",
+     "hint": "تَقْهَرْ keçid felidir, məfulu mənsub olur: الضَّعِيفَ.",
+     "focus": [
+      "تَقْهَرْ",
+      "ضَعِيفٌ"
+     ]
+    },
+    {
+     "id": "q38_67",
+     "kind": "ending",
+     "promptAr": "لَنْ يَذْهَبَ الْقَوْمُ إِلَى ___",
+     "options": [
+      "الْمَدِينَةِ",
+      "الْمَدِينَةُ",
+      "الْمَدِينَةَ"
+     ],
+     "answer": 0,
+     "tr": "Qövm şəhərə getməyəcək.",
+     "hint": "إِلَى-dən sonra isim məcrur olur: الْمَدِينَةِ; fəthəli يَذْهَبَ isə لَنْ-dən gəlir.",
+     "focus": [
+      "لَنْ",
+      "مَدِينَةٌ",
+      "إِلَى"
+     ]
+    },
+    {
+     "id": "q38_68",
+     "kind": "listen",
+     "promptAr": "لَا تَنْهَرْ أَبَاكَ وَلَا تَقْهَرْ أُمَّكَ.",
+     "options": [
+      "Atan səni azarlamır, anan səni xor görmür.",
+      "Atanı azarlama, anani xor görmə.",
+      "Atanı azarlamadın, ananı da xor görmədin."
+     ],
+     "answer": 1,
+     "hint": "Hər iki لَا qadağa ədatıdır (sukunlu تَنْهَرْ، تَقْهَرْ), xəbər cümləsi deyil.",
+     "focus": [
+      "تَنْهَرْ",
+      "تَقْهَرْ"
+     ]
+    },
+    {
+     "id": "q38_69",
+     "kind": "listen",
+     "promptAr": "إِنَّ الْقَوْمَ لَنْ يَذْهَبُوا إِلَى السُّوقِ وَلَمْ يَدْخُلُوا الْمَدِينَةَ.",
+     "options": [
+      "Həqiqətən, qövm bazara getmədi və şəhərə girməyəcək.",
+      "Həqiqətən, qövm bazara getmir və şəhərə girmir.",
+      "Həqiqətən, qövm bazara getməyəcək və şəhərə girmədi."
+     ],
+     "answer": 2,
+     "hint": "Birinci hissə لَنْ (gələcək inkarı), ikinci hissə لَمْ (keçmiş inkarı) ilədir.",
+     "focus": [
+      "لَنْ",
+      "لَمْ",
+      "إِنَّ"
+     ]
+    },
+    {
+     "id": "q38_70",
+     "kind": "listen",
+     "promptAr": "يَا أُخْتِي، لَا تَدْخُلِي الْغُرْفَةَ، إِنَّ فِيهَا نَارًا.",
+     "options": [
+      "Ey bacım, otağa girmə, orada od var.",
+      "Ey bacım, otağa gir, orada od var.",
+      "Bacım otağa girmədi, orada od var."
+     ],
+     "answer": 0,
+     "hint": "لَا تَدْخُلِي qadına qadağadır; لَا olmasa «gir» mənası çıxardı.",
+     "focus": [
+      "لَا",
+      "نَارٌ",
+      "فِيهَا"
+     ]
+    },
+    {
+     "id": "q38_71",
+     "kind": "order",
+     "promptAz": "Qız sözü yazmadı və kitabı oxumadı.",
+     "options": [
+      "وَلَمْ",
+      "تَقْرَأِ",
+      "الْكَلِمَةَ",
+      "الْكِتَابَ",
+      "تَقْرَأُ",
+      "تَكْتُبِ",
+      "لَمْ",
+      "الْبِنْتُ"
+     ],
+     "orderAnswer": "الْبِنْتُ لَمْ تَكْتُبِ الْكَلِمَةَ وَلَمْ تَقْرَأِ الْكِتَابَ",
+     "hint": "Hər iki felin əvvəlində لَمْ var, sonu cəzm olunur; الـ gəldiyi üçün kəsrə: تَكْتُبِ، تَقْرَأِ.",
+     "focus": [
+      "لَمْ",
+      "كَتَبَ",
+      "قَرَأَ"
+     ]
+    },
+    {
+     "id": "q38_72",
+     "kind": "order",
+     "promptAz": "Qövm bazara getməyəcək.",
+     "options": [
+      "لَنْ",
+      "الْقَوْمُ",
+      "يَذْهَبُونَ",
+      "السُّوقِ",
+      "يَذْهَبُوا",
+      "إِلَى"
+     ],
+     "orderAnswer": "الْقَوْمُ لَنْ يَذْهَبُوا إِلَى السُّوقِ",
+     "hint": "لَنْ-dən sonra ـُونَ-un ن-i düşür: يَذْهَبُوا; يَذْهَبُونَ olsaydı cümlə səhv olardı.",
+     "focus": [
+      "لَنْ",
+      "قَوْمٌ"
+     ]
+    },
+    {
+     "id": "q38_73",
+     "kind": "match",
+     "pairs": {
+      "تَنْهَرْ": "qovma, azarlama",
+      "تُشْرِكْ": "şərik qoşma",
+      "تَقْهَرْ": "xor görmə, əzmə",
+      "تَقْرَبُوا": "yaxınlaşmayın"
+     }
+    },
+    {
+     "id": "q38_74",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "options": [
+      "لَنْ تَذْهَبَ إِلَى الْمَسْجِدِ",
+      "لَنْ تَذْهَبِينَ إِلَى الْمَسْجِدِ",
+      "لَنْ تَذْهَبِي إِلَى الْمَسْجِدِ",
+      "لَمْ تَذْهَبِي إِلَى الْمَسْجِدِ"
+     ],
+     "answer": 2,
+     "hint": "Qadın təkdə لَنْ ilə ن düşür: تَذْهَبِي. تَذْهَبَ kişiyə, لَمْ isə keçmişə aiddir.",
+     "focus": [
+      "لَنْ",
+      "ذَهَبَ"
+     ],
+     "promptAz": "Sən (qadın) məscidə getməyəcəksən."
+    },
+    {
+     "id": "q38_75",
+     "kind": "pick",
+     "label": "Qadağanı seç",
+     "options": [
+      "لَا تَفْتَحُونَ الْبَابَ",
+      "لَمْ تَفْتَحُوا الْبَابَ",
+      "لَنْ تَفْتَحُوا الْبَابَ",
+      "لَا تَفْتَحُوا الْبَابَ"
+     ],
+     "answer": 3,
+     "hint": "Qadağa üçün لَا + ن-siz cəzm forması gərəkdir: تَفْتَحُوا. تَفْتَحُونَ isə «açırsınız» deməkdir.",
+     "focus": [
+      "لَا",
+      "فَتَحَ"
+     ],
+     "promptAz": "Qapını açmayın!"
+    }
+   ]
+  },
+  "39": {
+   "level4": [
+    {
+     "id": "q39_46",
+     "kind": "choice",
+     "promptAr": "هَذَا جَمَلٌ ___.",
+     "options": [
+      "أَصْفَرُ",
+      "صَفْرَاءُ",
+      "صَفْرَاءَ"
+     ],
+     "answer": 0,
+     "tr": "Bu sarı bir dəvədir.",
+     "hint": "جَمَلٌ müzəkkərdir, sifət də kişi cinsində أَصْفَرُ olur; صَفْرَاءُ qadın formasıdır.",
+     "focus": [
+      "جَمَلٌ",
+      "أَصْفَرُ"
+     ],
+     "label": "Kişi cinsi"
+    },
+    {
+     "id": "q39_47",
+     "kind": "choice",
+     "promptAr": "تِلْكَ سَفِينَةٌ ___.",
+     "options": [
+      "أَصْفَرُ",
+      "صَفْرَاءُ",
+      "صَفْرَاءَ"
+     ],
+     "answer": 1,
+     "tr": "O sarı bir gəmidir.",
+     "hint": "سَفِينَةٌ müənnəsdir, sifət فَعْلَاءُ vəzninə düşür: صَفْرَاءُ; خəbər marfudur, ـَ yox.",
+     "focus": [
+      "سَفِينَةٌ",
+      "تِلْكَ"
+     ],
+     "label": "Qadın cinsi"
+    },
+    {
+     "id": "q39_48",
+     "kind": "choice",
+     "promptAr": "ثِيَابُ الْبِنْتِ ___.",
+     "options": [
+      "أَخْضَرُ",
+      "خُضْرًا",
+      "خُضْرٌ"
+     ],
+     "answer": 2,
+     "tr": "Qızın geyimləri yaşıldır.",
+     "hint": "Rəngin cəmi فُعْلٌ vəznindədir: خُضْرٌ; xəbər marfu olduğu üçün tənvin ـٌ ilə.",
+     "focus": [
+      "أَخْضَرُ",
+      "خُضْرٌ"
+     ],
+     "label": "Cəm"
+    },
+    {
+     "id": "q39_49",
+     "kind": "choice",
+     "promptAr": "إِنَّ السَّفِينَةَ ___.",
+     "options": [
+      "بَيْضَاءَ",
+      "أَبْيَضُ",
+      "بِيضٌ",
+      "بَيْضَاءُ"
+     ],
+     "answer": 3,
+     "tr": "Gəmi ağdır.",
+     "hint": "إِنَّ-nin xəbəri marfudur, فَعْلَاءُ qeyri-münsərif olduğu üçün ـُ alır (tənvinsiz): بَيْضَاءُ; سَفِينَةٌ müənnəsdir.",
+     "focus": [
+      "إِنَّ",
+      "سَفِينَةٌ",
+      "بَيْضَاءُ"
+     ],
+     "label": "إِنَّ-nin xəbəri"
+    },
+    {
+     "id": "q39_50",
+     "kind": "ending",
+     "promptAr": "تِلْكَ سَاعَةٌ ___",
+     "options": [
+      "صَفْرَاءٌ",
+      "صَفْرَاءُ",
+      "صَفْرَاءَ"
+     ],
+     "answer": 1,
+     "tr": "O sarı bir saatdır.",
+     "hint": "صَفْرَاءُ qeyri-münsərifdir — tənvin almır, nominativdə ـُ ilə bitir.",
+     "focus": [
+      "سَاعَةٌ",
+      "صَفْرَاءُ"
+     ]
+    },
+    {
+     "id": "q39_51",
+     "kind": "ending",
+     "promptAr": "هَذَا حِمَارٌ ___",
+     "options": [
+      "أَسْوَدٌ",
+      "أَسْوَدَ",
+      "أَسْوَدُ"
+     ],
+     "answer": 2,
+     "tr": "Bu qara bir eşşəkdir.",
+     "hint": "أَسْوَدُ də (أَفْعَلُ) qeyri-münsərifdir: tənvinsiz ـُ ilə bitir, xəbər kimi marfudur.",
+     "focus": [
+      "حِمَارٌ",
+      "أَسْوَدُ"
+     ]
+    },
+    {
+     "id": "q39_52",
+     "kind": "ending",
+     "promptAr": "ثِيَابُ الرَّجُلِ ___",
+     "options": [
+      "سُودٌ",
+      "سُودًا",
+      "سُودٍ"
+     ],
+     "answer": 0,
+     "tr": "Kişinin geyimləri qaradır.",
+     "hint": "Cəm فُعْلٌ isim kimi tənvin alır; خəbər marfu olduğuna görə ـٌ: سُودٌ.",
+     "focus": [
+      "أَسْوَدُ",
+      "سُودٌ"
+     ]
+    },
+    {
+     "id": "q39_53",
+     "kind": "listen",
+     "promptAr": "الشَّجَرَةُ خَضْرَاءُ وَالْوَرَقَةُ صَفْرَاءُ.",
+     "options": [
+      "Ağac sarıdır, yarpaq isə yaşıldır.",
+      "Ağac yaşıldır, yarpaq isə sarıdır.",
+      "Ağaclar yaşıldır, yarpaqlar sarıdır."
+     ],
+     "answer": 1,
+     "hint": "خَضْرَاءُ yaşıl, صَفْرَاءُ sarıdır; rənglərin sırasına və təkliyə diqqət et.",
+     "focus": [
+      "شَجَرَةٌ",
+      "أَخْضَرُ"
+     ]
+    },
+    {
+     "id": "q39_54",
+     "kind": "listen",
+     "promptAr": "لَيْسَ الْجَمَلُ أَسْوَدَ، إِنَّهُ أَبْيَضُ.",
+     "options": [
+      "Dəvə qaradır, o ağ deyil.",
+      "Dəvə qara deyildi, o ağdır.",
+      "Dəvə qara deyil, o ağdır."
+     ],
+     "answer": 2,
+     "hint": "لَيْسَ inkar edir: أَسْوَدَ — qara deyil; إِنَّهُ أَبْيَضُ — o ağdır.",
+     "focus": [
+      "جَمَلٌ",
+      "أَبْيَضُ"
+     ]
+    },
+    {
+     "id": "q39_55",
+     "kind": "listen",
+     "promptAr": "أَيْنَ الْقَلَمُ الْأَحْمَرُ؟",
+     "options": [
+      "Qırmızı qələm haradadır?",
+      "Qara qələm haradadır?",
+      "Qırmızı qələm necədir?"
+     ],
+     "answer": 0,
+     "hint": "أَيْنَ «haradadır» deməkdir, الْأَحْمَرُ isə qırmızıdır.",
+     "focus": [
+      "أَيْنَ",
+      "أَحْمَرُ"
+     ]
+    },
+    {
+     "id": "q39_56",
+     "kind": "order",
+     "promptAz": "Bu qara gəmidir.",
+     "options": [
+      "هَذِهِ",
+      "سَوْدَاءُ",
+      "أَسْوَدُ",
+      "سَفِينَةٌ"
+     ],
+     "orderAnswer": "هَذِهِ سَفِينَةٌ سَوْدَاءُ",
+     "hint": "هَذِهِ müənnəs işarədir, sifət də qadın forması (سَوْدَاءُ) olmalıdır.",
+     "focus": [
+      "هَذِهِ",
+      "سَفِينَةٌ"
+     ]
+    },
+    {
+     "id": "q39_57",
+     "kind": "order",
+     "promptAz": "Şəhərin qapısı ağdır.",
+     "options": [
+      "بَيْضَاءُ",
+      "الْمَدِينَةِ",
+      "بَابُ",
+      "أَبْيَضُ"
+     ],
+     "orderAnswer": "بَابُ الْمَدِينَةِ أَبْيَضُ",
+     "hint": "بَابٌ müzəkkərdir, ona görə sifət أَبْيَضُ olur, بَيْضَاءُ yox.",
+     "focus": [
+      "بَابٌ",
+      "مَدِينَةٌ",
+      "أَبْيَضُ"
+     ]
+    },
+    {
+     "id": "q39_58",
+     "kind": "match",
+     "pairs": {
+      "أَبْيَضُ": "ağ",
+      "أَسْوَدُ": "qara",
+      "أَخْضَرُ": "yaşıl",
+      "أَحْمَرُ": "qırmızı"
+     }
+    },
+    {
+     "id": "q39_59",
+     "kind": "pick",
+     "label": "Qadın formasını seç",
+     "options": [
+      "أَصْفَرُ",
+      "صَفْرَاءُ",
+      "صُفْرٌ"
+     ],
+     "answer": 1,
+     "hint": "Qadın forması أَفْعَلُ → فَعْلَاءُ: أَصْفَرُ → صَفْرَاءُ.",
+     "focus": [
+      "أَصْفَرُ",
+      "صَفْرَاءُ"
+     ],
+     "promptAz": "sarı (qadın cinsi)"
+    },
+    {
+     "id": "q39_60",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "options": [
+      "خَضْرَاءُ",
+      "حُمْرٌ",
+      "خُضْرٌ"
+     ],
+     "answer": 2,
+     "hint": "Cəm فُعْلٌ vəznindədir: أَخْضَرُ → خُضْرٌ; حُمْرٌ qırmızının cəmidir.",
+     "focus": [
+      "أَخْضَرُ",
+      "خُضْرٌ"
+     ],
+     "promptAr": "أَخْضَرُ"
+    }
+   ],
+   "level5": [
+    {
+     "id": "q39_61",
+     "kind": "choice",
+     "promptAr": "هَذَا بَابٌ ___ وَهَذِهِ سَاعَةٌ ___.",
+     "options": [
+      "أَبْيَضُ ... سَوْدَاءُ",
+      "بَيْضَاءُ ... أَسْوَدُ",
+      "أَبْيَضُ ... أَسْوَدُ",
+      "بَيْضَاءُ ... سَوْدَاءُ"
+     ],
+     "answer": 0,
+     "tr": "Bu ağ qapıdır, bu isə qara saatdır.",
+     "hint": "بَابٌ müzəkkər (أَبْيَضُ), سَاعَةٌ müənnəs (سَوْدَاءُ) — hər sifət öz ismi ilə cinsdə uyğunlaşır.",
+     "focus": [
+      "بَابٌ",
+      "سَاعَةٌ",
+      "أَبْيَضُ"
+     ],
+     "label": "İki rəng"
+    },
+    {
+     "id": "q39_62",
+     "kind": "choice",
+     "promptAr": "لَيْسَ الْجَمَلُ ___.",
+     "options": [
+      "أَبْيَضُ",
+      "أَبْيَضَ",
+      "بَيْضَاءَ",
+      "بَيْضَاءُ"
+     ],
+     "answer": 1,
+     "tr": "Dəvə ağ deyil.",
+     "hint": "لَيْسَ-in xəbəri mənsubdur: أَبْيَضَ (qeyri-münsərif olduğu üçün tənvinsiz ـَ); جَمَلٌ müzəkkərdir.",
+     "focus": [
+      "لَيْسَ",
+      "جَمَلٌ",
+      "أَبْيَضُ"
+     ],
+     "label": "لَيْسَ-in xəbəri"
+    },
+    {
+     "id": "q39_63",
+     "kind": "choice",
+     "promptAr": "إِنَّ ثِيَابَ الْمَلِكِ ___.",
+     "options": [
+      "زُرْقًا",
+      "زُرْقٍ",
+      "زُرْقٌ",
+      "أَزْرَقُ"
+     ],
+     "answer": 2,
+     "tr": "Padşahın geyimləri mavidir.",
+     "hint": "إِنَّ-nin xəbəri marfudur; rəng cəmi (زُرْقٌ) isim kimi tənvin alır. أَزْرَقُ təkdir, ثِيَابٌ cəm.",
+     "focus": [
+      "إِنَّ",
+      "زُرْقٌ"
+     ],
+     "label": "إِنَّ və cəm"
+    },
+    {
+     "id": "q39_64",
+     "kind": "choice",
+     "promptAr": "الْبَحْرُ أَزْرَقُ وَالسَّمَاءُ ___.",
+     "options": [
+      "أَزْرَقُ",
+      "زُرْقٌ",
+      "زَرْقَاءَ",
+      "زَرْقَاءُ"
+     ],
+     "answer": 3,
+     "tr": "Dəniz mavidir, səma da mavidir.",
+     "hint": "سَمَاءٌ müənnəsdir, sifət فَعْلَاءُ vəznindədir: زَرْقَاءُ (xəbər marfu, tənvinsiz).",
+     "focus": [
+      "بَحْرٌ",
+      "سَمَاءٌ",
+      "زُرْقٌ"
+     ],
+     "label": "Qadın cinsi"
+    },
+    {
+     "id": "q39_65",
+     "kind": "ending",
+     "promptAr": "الشَّمْسُ صَفْرَاءُ وَالْقَمَرُ ___",
+     "options": [
+      "أَبْيَضَ",
+      "أَبْيَضُ",
+      "أَبْيَضٌ"
+     ],
+     "answer": 1,
+     "tr": "Günəş sarıdır, ay isə ağdır.",
+     "hint": "قَمَرٌ müzəkkərdir, xəbər marfudur; أَبْيَضُ qeyri-münsərif olduğu üçün tənvin almır.",
+     "focus": [
+      "شَمْسٌ",
+      "قَمَرٌ",
+      "أَبْيَضُ"
+     ]
+    },
+    {
+     "id": "q39_66",
+     "kind": "ending",
+     "promptAr": "هَذَا الْبَابُ لَيْسَ ___",
+     "options": [
+      "أَسْوَدُ",
+      "أَسْوَدٍ",
+      "أَسْوَدَ"
+     ],
+     "answer": 2,
+     "tr": "Bu qapı qara deyil.",
+     "hint": "لَيْسَ-dən sonra xəbər mənsub olur: أَسْوَدَ (tənvinsiz).",
+     "focus": [
+      "لَيْسَ",
+      "أَسْوَدُ"
+     ]
+    },
+    {
+     "id": "q39_67",
+     "kind": "ending",
+     "promptAr": "إِنَّ النَّارَ ___",
+     "options": [
+      "حَمْرَاءُ",
+      "حَمْرَاءَ",
+      "حَمْرَاءٌ"
+     ],
+     "answer": 0,
+     "tr": "Həqiqətən, od qırmızıdır.",
+     "hint": "إِنَّ ismi mənsub edir (النَّارَ), xəbəri isə marfudur: حَمْرَاءُ — tənvinsiz.",
+     "focus": [
+      "إِنَّ",
+      "نَارٌ",
+      "أَحْمَرُ"
+     ]
+    },
+    {
+     "id": "q39_68",
+     "kind": "listen",
+     "promptAr": "إِنَّ الْبَحْرَ أَزْرَقُ وَالشَّجَرَةَ خَضْرَاءُ.",
+     "options": [
+      "Həqiqətən, dəniz yaşıldır, ağac isə mavidir.",
+      "Həqiqətən, dəniz mavidir, ağac isə yaşıldır.",
+      "Dəniz mavi deyil, ağac yaşıl deyil."
+     ],
+     "answer": 1,
+     "hint": "أَزْرَقُ — mavi (dəniz), خَضْرَاءُ — yaşıl (ağac); inkar yoxdur.",
+     "focus": [
+      "بَحْرٌ",
+      "شَجَرَةٌ"
+     ]
+    },
+    {
+     "id": "q39_69",
+     "kind": "listen",
+     "promptAr": "ثِيَابُ الرَّجُلِ بِيضٌ وَثِيَابُ الْمَرْأَةِ سُودٌ.",
+     "options": [
+      "Kişinin geyimləri qara, qadının geyimləri ağdır.",
+      "Kişinin geyimləri qırmızı, qadının geyimləri qaradır.",
+      "Kişinin geyimləri ağ, qadının geyimləri qaradır."
+     ],
+     "answer": 2,
+     "hint": "بِيضٌ ağların, سُودٌ qaraların cəmidir; birincisi kişiyə, ikincisi qadına aiddir.",
+     "focus": [
+      "بِيضٌ",
+      "سُودٌ"
+     ]
+    },
+    {
+     "id": "q39_70",
+     "kind": "listen",
+     "promptAr": "لَيْسَتِ السَّاعَةُ حَمْرَاءَ، هِيَ صَفْرَاءُ.",
+     "options": [
+      "Saat qırmızı deyil, sarıdır.",
+      "Saat qırmızıdır, sarı deyil.",
+      "Saatlar qırmızı deyil, sarıdır."
+     ],
+     "answer": 0,
+     "hint": "لَيْسَتِ — «deyil»; حَمْرَاءَ — qırmızı, صَفْرَاءُ — sarı; hər ikisi təkdir.",
+     "focus": [
+      "سَاعَةٌ",
+      "صَفْرَاءُ"
+     ]
+    },
+    {
+     "id": "q39_71",
+     "kind": "order",
+     "promptAz": "Padşahın sarayı ağdır.",
+     "options": [
+      "الْمَلِكِ",
+      "بَيْضَاءُ",
+      "أَبْيَضُ",
+      "قَصْرُ"
+     ],
+     "orderAnswer": "قَصْرُ الْمَلِكِ أَبْيَضُ",
+     "hint": "قَصْرٌ müzəkkərdir, deməli xəbər أَبْيَضُ olur, بَيْضَاءُ yox.",
+     "focus": [
+      "قَصْرٌ",
+      "مَلِكٌ",
+      "أَبْيَضُ"
+     ]
+    },
+    {
+     "id": "q39_72",
+     "kind": "order",
+     "promptAz": "Qadının geyimləri qaradır.",
+     "options": [
+      "الْمَرْأَةِ",
+      "ثِيَابُ",
+      "سُودٌ",
+      "أَسْوَدُ"
+     ],
+     "orderAnswer": "ثِيَابُ الْمَرْأَةِ سُودٌ",
+     "hint": "Geyimlər cəmdir, rəng də cəmdə olur: سُودٌ; təkdə أَسْوَدُ uyğun gəlməz.",
+     "focus": [
+      "امْرَأَةٌ",
+      "سُودٌ"
+     ]
+    },
+    {
+     "id": "q39_73",
+     "kind": "match",
+     "pairs": {
+      "بَيْضَاءُ": "ağ (qadın cinsi)",
+      "صَفْرَاءُ": "sarı (qadın cinsi)",
+      "بِيضٌ": "ağlar (cəm)",
+      "حُمْرٌ": "qırmızılar (cəm)"
+     }
+    },
+    {
+     "id": "q39_74",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "options": [
+      "هَذِهِ شَجَرَةٌ أَصْفَرُ",
+      "هَذَا شَجَرَةٌ صَفْرَاءُ",
+      "هَذِهِ شَجَرَةٌ صَفْرَاءُ",
+      "هَذَا شَجَرَةٌ أَصْفَرُ"
+     ],
+     "answer": 2,
+     "hint": "شَجَرَةٌ müənnəsdir: işarə هَذِهِ, sifət صَفْرَاءُ — hər ikisi qadın cinsindədir.",
+     "focus": [
+      "شَجَرَةٌ",
+      "هَذِهِ",
+      "صَفْرَاءُ"
+     ],
+     "promptAz": "Bu sarı bir ağacdır."
+    },
+    {
+     "id": "q39_75",
+     "kind": "pick",
+     "label": "Ərəbcəsini seç",
+     "options": [
+      "أَزْرَقُ",
+      "زَرْقَاءُ",
+      "زُرْقٌ"
+     ],
+     "answer": 2,
+     "hint": "Cəm فُعْلٌ vəznindədir: زُرْقٌ; أَزْرَقُ kişi, زَرْقَاءُ qadın təkidir.",
+     "focus": [
+      "زُرْقٌ"
+     ],
+     "promptAz": "mavilər (cəm)"
+    }
+   ]
+  },
+  "40": {
+   "level4": [
+    {
+     "id": "q40_46",
+     "kind": "choice",
+     "promptAr": "يُرِيدُ الرَّجُلُ أَنْ ___ الْمَسْجِدَ.",
+     "options": [
+      "يَدْخُلَ",
+      "يَدْخُلُ",
+      "يَدْخُلْ"
+     ],
+     "answer": 0,
+     "tr": "Kişi məscidə girmək istəyir.",
+     "hint": "أَنْ muzarini nasb edir: damma fəthəyə dəyişir — يَدْخُلَ. Sukun (يَدْخُلْ) لَمْ-ə aiddir.",
+     "focus": [
+      "يُرِيدُ",
+      "أَنْ",
+      "رَجُلٌ"
+     ],
+     "label": "أَنْ-dən sonra fel"
+    },
+    {
+     "id": "q40_47",
+     "kind": "choice",
+     "promptAr": "هُمْ يُرِيدُونَ أَنْ ___ الْبَابَ.",
+     "options": [
+      "يَفْتَحُونَ",
+      "يَفْتَحُوا",
+      "يَفْتَحَ",
+      "يَفْتَحْ"
+     ],
+     "answer": 1,
+     "tr": "Onlar qapını açmaq istəyirlər.",
+     "hint": "أَنْ-dən sonra يَفْتَحُونَ-dakı ن düşür: يَفْتَحُوا. Tək يَفْتَحَ isə «o» üçündür.",
+     "focus": [
+      "أَنْ",
+      "فَتَحَ"
+     ],
+     "label": "ن düşür"
+    },
+    {
+     "id": "q40_48",
+     "kind": "choice",
+     "promptAr": "أُرِيدُ ___ أَكْتُبَ كَلِمَةً.",
+     "options": [
+      "لَمْ",
+      "قَدْ",
+      "أَنْ"
+     ],
+     "answer": 2,
+     "tr": "Bir söz yazmaq istəyirəm.",
+     "hint": "İstək felindən sonra fel «-mək» mənasında أَنْ ilə bağlanır; لَمْ və قَدْ burada uyğun deyil.",
+     "focus": [
+      "أُرِيدُ",
+      "أَنْ"
+     ],
+     "label": "Nasb ədatı"
+    },
+    {
+     "id": "q40_49",
+     "kind": "choice",
+     "promptAr": "الْوَلَدُ يَخَافُ أَنْ ___ إِلَى الْبَيْتِ.",
+     "options": [
+      "يَرْجِعُ",
+      "يَرْجِعْ",
+      "رَجَعَ",
+      "يَرْجِعَ"
+     ],
+     "answer": 3,
+     "tr": "Oğlan evə qayıtmaqdan qorxur.",
+     "hint": "يَخَافُ qorxu felidir; ardınca أَنْ + nasb olunmuş muzari gəlir: يَرْجِعَ.",
+     "focus": [
+      "يَخَافُ",
+      "أَنْ",
+      "رَجَعَ"
+     ],
+     "label": "Qorxu"
+    },
+    {
+     "id": "q40_50",
+     "kind": "ending",
+     "promptAr": "أَتُرِيدُ أَنْ ___ الْمَاءَ؟",
+     "options": [
+      "تَشْرَبُ",
+      "تَشْرَبَ",
+      "تَشْرَبْ"
+     ],
+     "answer": 1,
+     "tr": "Su içmək istəyirsən?",
+     "hint": "أَنْ-dən sonra فعل مضارع fəthə alır: تَشْرَبَ. Sual həmzəsi (أَ) cümləni dəyişmir.",
+     "focus": [
+      "أَنْ",
+      "يَشْرَبُ",
+      "مَاءٌ"
+     ]
+    },
+    {
+     "id": "q40_51",
+     "kind": "ending",
+     "promptAr": "يَنْبَغِي لِلْوَلَدِ أَنْ ___",
+     "options": [
+      "يَقْرَأُ",
+      "يَقْرَأْ",
+      "يَقْرَأَ"
+     ],
+     "answer": 2,
+     "tr": "Oğlanın oxuması lazımdır.",
+     "hint": "يَنْبَغِي də أَنْ-dən sonra nasb olunmuş fel gətirir: أَنْ يَقْرَأَ.",
+     "focus": [
+      "يَنْبَغِي",
+      "وَلَدٌ",
+      "يَقْرَأُ"
+     ]
+    },
+    {
+     "id": "q40_52",
+     "kind": "ending",
+     "promptAr": "الْمَرْأَةُ تُرِيدُ أَنْ ___ إِلَى السُّوقِ.",
+     "options": [
+      "تَذْهَبَ",
+      "تَذْهَبُ",
+      "تَذْهَبْ"
+     ],
+     "answer": 0,
+     "tr": "Qadın bazara getmək istəyir.",
+     "hint": "أَنْ felin sonunu fəthəyə salır: تَذْهَبَ. Fail müənnəs olduğu üçün fel تـ ilə başlayır.",
+     "focus": [
+      "أَنْ",
+      "امْرَأَةٌ",
+      "ذَهَبَ"
+     ]
+    },
+    {
+     "id": "q40_53",
+     "kind": "listen",
+     "promptAr": "أُرِيدُ أَنْ أَقْرَأَ الْكِتَابَ الْجَدِيدَ.",
+     "options": [
+      "Yeni kitabı oxudum.",
+      "Yeni kitabı oxumaq istəyirəm.",
+      "Yeni kitabı oxumaq istəmirəm."
+     ],
+     "answer": 1,
+     "hint": "أُرِيدُ أَنْ = «istəyirəm ki / -mək istəyirəm»; inkar ədatı yoxdur.",
+     "focus": [
+      "أُرِيدُ",
+      "قَرَأَ"
+     ]
+    },
+    {
+     "id": "q40_54",
+     "kind": "listen",
+     "promptAr": "لَا يَسْتَطِيعُ الْوَلَدُ أَنْ يَحْمِلَ الْحَجَرَ.",
+     "options": [
+      "Oğlan daşı daşımaq istəyir.",
+      "Oğlan daşı daşıya bilmədi.",
+      "Oğlan daşı daşıya bilmir."
+     ],
+     "answer": 2,
+     "hint": "لَا يَسْتَطِيعُ — «bacarmır»; keçmiş zaman üçün başqa forma lazım olardı.",
+     "focus": [
+      "يَسْتَطِيعُ",
+      "حَجَرٌ"
+     ]
+    },
+    {
+     "id": "q40_55",
+     "kind": "listen",
+     "promptAr": "يَنْبَغِي أَنْ تَذْهَبِي إِلَى الْمَدِينَةِ.",
+     "options": [
+      "Sən (qadın) şəhərə getməlisən.",
+      "Sən (qadın) şəhərə getməyəcəksən.",
+      "Sən (qadın) şəhərə gedirsən."
+     ],
+     "answer": 0,
+     "hint": "يَنْبَغِي أَنْ — «lazımdır/yaraşır» mənasındadır; qadına ـِي ilə müraciət olunur.",
+     "focus": [
+      "يَنْبَغِي",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q40_56",
+     "kind": "order",
+     "promptAz": "Kitabı oxumaq istəyirəm.",
+     "options": [
+      "أَقْرَأَ",
+      "الْكِتَابَ",
+      "أَقْرَأُ",
+      "أَنْ",
+      "أُرِيدُ"
+     ],
+     "orderAnswer": "أُرِيدُ أَنْ أَقْرَأَ الْكِتَابَ",
+     "hint": "أَنْ-dən sonra أَقْرَأُ nasb olunur: أَقْرَأَ.",
+     "focus": [
+      "أُرِيدُ",
+      "أَنْ",
+      "قَرَأَ"
+     ]
+    },
+    {
+     "id": "q40_57",
+     "kind": "order",
+     "promptAz": "Evdən çıxmaq istəmirik.",
+     "options": [
+      "مِنَ",
+      "نُرِيدُ",
+      "لَا",
+      "نَخْرُجُ",
+      "أَنْ",
+      "الْبَيْتِ",
+      "نَخْرُجَ"
+     ],
+     "orderAnswer": "لَا نُرِيدُ أَنْ نَخْرُجَ مِنَ الْبَيْتِ",
+     "hint": "Inkar لَا نُرِيدُ-in əvvəlində durur; نَخْرُجَ isə أَنْ-dən sonra fəthə alır.",
+     "focus": [
+      "لَا",
+      "أَنْ",
+      "خَرَجَ"
+     ]
+    },
+    {
+     "id": "q40_58",
+     "kind": "match",
+     "pairs": {
+      "أَنْ": "ki; -mək (məsdər ədatı)",
+      "يُرِيدُ": "istəyir",
+      "يَنْبَغِي": "lazımdır, yaraşır",
+      "أَخَافُ": "qorxuram"
+     }
+    },
+    {
+     "id": "q40_59",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "options": [
+      "نُرِيدُ أَنْ نَرْجِعُ إِلَى الْبَيْتِ",
+      "نُرِيدُ أَنْ نَرْجِعْ إِلَى الْبَيْتِ",
+      "نُرِيدُ أَنْ نَرْجِعَ إِلَى الْبَيْتِ",
+      "نُرِيدُ نَرْجِعَ إِلَى الْبَيْتِ"
+     ],
+     "answer": 2,
+     "hint": "Düzgün qaydada أَنْ yazılır və fel fəthəli olur: أَنْ نَرْجِعَ.",
+     "focus": [
+      "أَنْ",
+      "رَجَعَ"
+     ],
+     "promptAz": "Evə qayıtmaq istəyirik."
+    },
+    {
+     "id": "q40_60",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "options": [
+      "تُرِيدُونَ أَنْ تَخْرُجُونَ",
+      "تُرِيدُونَ أَنْ تَخْرُجَ",
+      "تُرِيدُونَ أَنْ تَخْرُجْ",
+      "تُرِيدُونَ أَنْ تَخْرُجُوا"
+     ],
+     "answer": 3,
+     "hint": "«Siz» üçün أَنْ-dən sonra ن düşür və ـُوا qalır: تَخْرُجُوا.",
+     "focus": [
+      "أَنْ",
+      "خَرَجَ"
+     ],
+     "promptAz": "Siz çıxmaq istəyirsiniz."
+    }
+   ],
+   "level5": [
+    {
+     "id": "q40_61",
+     "kind": "choice",
+     "promptAr": "أَنَا ___ أَسْتَطِيعُ أَنْ ___ هَذَا الْحَجَرَ.",
+     "options": [
+      "لَا ... أَحْمِلَ",
+      "لَا ... أَحْمِلُ",
+      "لَنْ ... أَحْمِلَ",
+      "لَا ... أَحْمِلْ"
+     ],
+     "answer": 0,
+     "tr": "Mən bu daşı daşıya bilmirəm.",
+     "hint": "أَسْتَطِيعُ-un inkarı sadəcə لَا-dır (fel marfu qalır); ikinci fel isə أَنْ-dən sonra nasb olunur: أَحْمِلَ.",
+     "focus": [
+      "أَنْ",
+      "يَحْمِلُ",
+      "لَا"
+     ],
+     "label": "İnkar + nasb"
+    },
+    {
+     "id": "q40_62",
+     "kind": "choice",
+     "promptAr": "يُرِيدُ اللَّهُ أَنْ ___ عَنْكُمْ.",
+     "options": [
+      "يُخَفِّفُ",
+      "يُخَفِّفَ",
+      "يُخَفِّفْ"
+     ],
+     "answer": 1,
+     "tr": "Allah sizdən (yükü) yüngülləşdirmək istəyir.",
+     "hint": "أَنْ felin sonunu fəthəyə salır: يُخَفِّفَ. Damma sadə xəbər, sukun isə cəzm formasıdır.",
+     "focus": [
+      "يُرِيدُ",
+      "أَنْ",
+      "يُخَفِّفُ",
+      "عَنْ"
+     ],
+     "label": "Quran"
+    },
+    {
+     "id": "q40_63",
+     "kind": "choice",
+     "promptAr": "الْمُسْلِمُونَ يُرِيدُونَ أَنْ ___ لِلَّهِ.",
+     "options": [
+      "يَسْجُدُونَ",
+      "يَسْجُدَ",
+      "يَسْجُدُوا",
+      "يَسْجُدْ"
+     ],
+     "answer": 2,
+     "tr": "Müsəlmanlar Allaha səcdə etmək istəyirlər.",
+     "hint": "Cəm fail üçün nasbda ـُونَ → ـُوا: يَسْجُدُوا. يَسْجُدَ isə təkdə olardı.",
+     "focus": [
+      "مُسْلِمٌ",
+      "يَسْجُدُ",
+      "أَنْ"
+     ],
+     "label": "ن düşür"
+    },
+    {
+     "id": "q40_64",
+     "kind": "choice",
+     "promptAr": "الْمَرْأَةُ ___ أَنْ تَدْخُلَ الْبَيْتَ.",
+     "options": [
+      "يُرِيدُ",
+      "أُرِيدُ",
+      "نُرِيدُ",
+      "تُرِيدُ"
+     ],
+     "answer": 3,
+     "tr": "Qadın evə girmək istəyir.",
+     "hint": "Fail الْمَرْأَةُ müənnəsdir, ona görə istək feli də تُرِيدُ olmalıdır; ardınca أَنْ تَدْخُلَ gəlir.",
+     "focus": [
+      "امْرَأَةٌ",
+      "يُرِيدُ",
+      "أَنْ"
+     ],
+     "label": "Fel uyğunluğu"
+    },
+    {
+     "id": "q40_65",
+     "kind": "ending",
+     "promptAr": "أَنْتُمْ لَا تَسْتَطِيعُونَ أَنْ ___ الْحَجَرَ.",
+     "options": [
+      "تَحْمِلُونَ",
+      "تَحْمِلُوا",
+      "تَحْمِلَ"
+     ],
+     "answer": 1,
+     "tr": "Siz daşı daşıya bilmirsiniz.",
+     "hint": "أَنْ-dən sonra أَنْتُمْ üçün فعل ـُوا ilə bitir (ن düşür): تَحْمِلُوا.",
+     "focus": [
+      "أَنْتُمْ",
+      "يَسْتَطِيعُ",
+      "يَحْمِلُ"
+     ]
+    },
+    {
+     "id": "q40_66",
+     "kind": "ending",
+     "promptAr": "يَنْبَغِي لَكُمْ أَنْ ___ رَبَّكُمْ.",
+     "options": [
+      "تَعْبُدُونَ",
+      "تَعْبُدَ",
+      "تَعْبُدُوا"
+     ],
+     "answer": 2,
+     "tr": "Sizə Rəbbinizə ibadət etmək yaraşır.",
+     "hint": "لَكُمْ cəm xitabdır; أَنْ-dən sonra فعل ـُوا alır: تَعْبُدُوا.",
+     "focus": [
+      "يَنْبَغِي",
+      "رَبٌّ",
+      "يَعْبُدُ"
+     ]
+    },
+    {
+     "id": "q40_67",
+     "kind": "ending",
+     "promptAr": "أُرِيدُ أَنْ أَنْظُرَ إِلَى ___",
+     "options": [
+      "الْقَمَرِ",
+      "الْقَمَرَ",
+      "الْقَمَرُ"
+     ],
+     "answer": 0,
+     "tr": "Aya baxmaq istəyirəm.",
+     "hint": "إِلَى-dən sonra isim məcrur olur: الْقَمَرِ; أَنْظُرَ isə أَنْ-ə görə fəthəlidir.",
+     "focus": [
+      "إِلَى",
+      "قَمَرٌ",
+      "يَنْظُرُ"
+     ]
+    },
+    {
+     "id": "q40_68",
+     "kind": "listen",
+     "promptAr": "لَنْ أَسْتَطِيعَ أَنْ أَذْهَبَ إِلَى الْمَدِينَةِ.",
+     "options": [
+      "Şəhərə gedə bilmədim.",
+      "Şəhərə gedə bilməyəcəyəm.",
+      "Şəhərə getmək istəyirəm."
+     ],
+     "answer": 1,
+     "hint": "لَنْ + أَسْتَطِيعَ gələcək inkarıdır (bacarmayacağam).",
+     "focus": [
+      "لَنْ",
+      "يَسْتَطِيعُ"
+     ]
+    },
+    {
+     "id": "q40_69",
+     "kind": "listen",
+     "promptAr": "وَاللَّهُ يُرِيدُ أَنْ يَتُوبَ عَلَيْكُمْ.",
+     "options": [
+      "Allah sizi cəzalandırmaq istəyir.",
+      "Allah sizin tövbənizi qəbul etdi.",
+      "Allah sizin tövbənizi qəbul etmək istəyir."
+     ],
+     "answer": 2,
+     "hint": "يَتُوبُ عَلَى — tövbəni qəbul edir; يُرِيدُ أَنْ isə «istəyir» deməkdir, keçmiş zaman deyil.",
+     "focus": [
+      "يَتُوبُ",
+      "يُرِيدُ"
+     ]
+    },
+    {
+     "id": "q40_70",
+     "kind": "listen",
+     "promptAr": "الْمَرْأَةُ تَخَافُ أَنْ تَدْخُلَ الْغُرْفَةَ.",
+     "options": [
+      "Qadın otağa girməkdən qorxur.",
+      "Qadın otağa girmək istəyir.",
+      "Qadın otağa girməkdən qorxmur."
+     ],
+     "answer": 0,
+     "hint": "تَخَافُ — «qorxur»; inkar لَا olmadığı üçün «qorxmur» səhvdir.",
+     "focus": [
+      "يَخَافُ",
+      "غُرْفَةٌ"
+     ]
+    },
+    {
+     "id": "q40_71",
+     "kind": "order",
+     "promptAz": "Siz bazara getmək istəyirsiniz?",
+     "options": [
+      "تَذْهَبُوا",
+      "السُّوقِ؟",
+      "أَنْ",
+      "أَتُرِيدُونَ",
+      "إِلَى",
+      "تَذْهَبُونَ"
+     ],
+     "orderAnswer": "أَتُرِيدُونَ أَنْ تَذْهَبُوا إِلَى السُّوقِ؟",
+     "hint": "أَنْ-dən sonra ـُونَ → ـُوا: تَذْهَبُوا; sual həmzəsi (أَ) isə feldən əvvəl yazılır.",
+     "focus": [
+      "أَنْ",
+      "ذَهَبَ"
+     ]
+    },
+    {
+     "id": "q40_72",
+     "kind": "order",
+     "promptAz": "Mən evdən çıxmağa qorxuram.",
+     "options": [
+      "أَخْرُجُ",
+      "أَخْرُجَ",
+      "مِنَ",
+      "الْبَيْتِ",
+      "أَنْ",
+      "أَخَافُ"
+     ],
+     "orderAnswer": "أَخَافُ أَنْ أَخْرُجَ مِنَ الْبَيْتِ",
+     "hint": "Qorxu fellərindən sonra أَنْ gəlir, fel fəthə alır: أَخْرُجَ.",
+     "focus": [
+      "أَخَافُ",
+      "أَنْ",
+      "بَيْتٌ"
+     ]
+    },
+    {
+     "id": "q40_73",
+     "kind": "match",
+     "pairs": {
+      "يَسْتَطِيعُ": "bacarır, gücü çatır",
+      "يَتُوبُ": "tövbə edir",
+      "يَهْدِي": "doğru yola yönəldir",
+      "يُخَفِّفُ": "yüngülləşdirir"
+     }
+    },
+    {
+     "id": "q40_74",
+     "kind": "pick",
+     "label": "Düzgün cümləni seç",
+     "options": [
+      "لَا تُرِيدِينَ أَنْ تَذْهَبِينَ",
+      "لَا تُرِيدِينَ أَنْ تَذْهَبَ",
+      "لَا تُرِيدِينَ أَنْ تَذْهَبِي",
+      "لَا تُرِيدُ أَنْ تَذْهَبِي"
+     ],
+     "answer": 2,
+     "hint": "Qadına həm istək feli (تُرِيدِينَ), həm nasb (تَذْهَبِي) ـِي ilə uyğunlaşır.",
+     "focus": [
+      "أَنْ",
+      "ذَهَبَ"
+     ],
+     "promptAz": "Sən (qadın) getmək istəmirsən."
+    },
+    {
+     "id": "q40_75",
+     "kind": "pick",
+     "label": "Qadağanı seç",
+     "options": [
+      "لَا تَفْتَحُ الْبَابَ",
+      "لَنْ تَفْتَحَ الْبَابَ",
+      "أَنْ تَفْتَحَ الْبَابَ",
+      "لَا تَفْتَحِ الْبَابَ"
+     ],
+     "answer": 3,
+     "hint": "Qadağa لَا النَّاهِيَة + cəzm forması ilə verilir: لَا تَفْتَحِ (الـ-dən əvvəl kəsrə).",
+     "focus": [
+      "لَا",
+      "فَتَحَ"
+     ],
+     "promptAz": "Qapını açma!"
+    }
+   ]
+  }
+ },
+ "tr": {
+  "q37_01": "Bir söz yaz.",
+  "q37_02": "Sən gedirsən – get!",
+  "q37_03": "Sən yazırsan – yaz!",
+  "q37_04": "Ey Əhməd, evə get.",
+  "q37_05": "Ey Fatimə, yaz.",
+  "q37_06": "Ey qardaşlar, baxın.",
+  "q37_07": "Ey qızlar, səbr edin.",
+  "q37_16": "Sən daxil olursan – daxil ol!",
+  "q37_17": "Sən səcdə edirsən – səcdə et!",
+  "q37_18": "Ey qövm, Rəbbinizə ibadət edin.",
+  "q37_19": "Sən götürürsən – götür!",
+  "q37_20": "Ey Məryəm, oxu.",
+  "q37_21": "Ey qardaşlar, gedin.",
+  "q37_22": "Ey oğlan, bax.",
+  "q37_31": "Ey ata, mənimlə məscidə get.",
+  "q37_32": "Ey ana, qapını aç.",
+  "q37_33": "Ey qövm, Allaha səcdə edin.",
+  "q37_34": "Siz gedirsiniz – gedin!",
+  "q37_35": "Ey oğlan, kitabı oxu.",
+  "q37_36": "Ey kişi, aya bax.",
+  "q37_37": "Səbr et, həqiqətən, Allah bağışlayandır.",
+  "q38_01": "Yazma!",
+  "q38_02": "Oğlan getmədi.",
+  "q38_03": "Oğlan getməyəcək.",
+  "q38_04": "Kişi artıq getdi.",
+  "q38_05": "Getmə!",
+  "q38_06": "Yazmadı.",
+  "q38_07": "Yazmayacaq.",
+  "q38_16": "Getməyin!",
+  "q38_17": "Evə girmə.",
+  "q38_18": "Mən bir söz yazmadım.",
+  "q38_19": "Ey oğlan, getmə.",
+  "q38_20": "Girməyin!",
+  "q38_21": "Oğlan getmədi.",
+  "q38_22": "Kişi girməyəcək.",
+  "q38_31": "Ey ata, bazara getmə.",
+  "q38_32": "Oğlan bazara getmədi.",
+  "q38_33": "Sən evə girməyəcəksən.",
+  "q38_34": "Oda yaxınlaşmayın.",
+  "q38_35": "Qüssələnmə, həqiqətən, zəfər yaxındır.",
+  "q38_36": "Bazara getmə.",
+  "q38_37": "Qövm girmədi.",
+  "q39_01": "Bu ağ bir dişi dəvədir.",
+  "q39_02": "Bu ağ bir qapıdır.",
+  "q39_03": "Ağac yaşıldır.",
+  "q39_04": "Bu qara bir qələmdir.",
+  "q39_05": "Bu qara saatdır.",
+  "q39_06": "Bu qırmızı güldür.",
+  "q39_07": "Geyimlər ağdır.",
+  "q39_16": "Yarpaq sarıdır.",
+  "q39_17": "Oğlanın geyimləri qırmızıdır.",
+  "q39_18": "Bu gəmi ağdır.",
+  "q39_19": "Yer yaşıldır.",
+  "q39_20": "Bu yaşıl bir cənnətdir.",
+  "q39_21": "Qapı qaradır.",
+  "q39_22": "Onun geyimləri ağdır.",
+  "q39_31": "Həqiqətən, ağac yaşıldır.",
+  "q39_32": "Yarpaq sarı deyil.",
+  "q39_33": "Həqiqətən, geyimlər ağdır.",
+  "q39_34": "Bu kor bir qadındır.",
+  "q39_35": "Qapı ağdır, saat da ağdır.",
+  "q39_36": "Ev qırmızı deyil.",
+  "q39_37": "Həqiqətən, dişi dəvə sarıdır.",
+  "q40_01": "Getmək istəyirəm.",
+  "q40_02": "Getmək istəyirəm.",
+  "q40_03": "Oğlan oxumaq istəyir.",
+  "q40_04": "Məscidə getmək istəyirik.",
+  "q40_05": "Qız evə girmək istəyir.",
+  "q40_06": "Getməlisən.",
+  "q40_07": "Girməyə qorxuram.",
+  "q40_16": "Qapını açmaq istəyirik.",
+  "q40_17": "Onlar getmək istəyirlər.",
+  "q40_18": "Sən (qadın) kitabı oxumaq istəyirsən.",
+  "q40_19": "Getməlisən.",
+  "q40_20": "Onlar getmək istəyirlər.",
+  "q40_21": "Sən (qadın) getmək istəyirsən.",
+  "q40_22": "Çıxmağa qorxuram.",
+  "q40_31": "Ey ata, bazara getmək istəyirəm.",
+  "q40_32": "Oğlan kitabı oxuya bilmir.",
+  "q40_33": "Allah bizi bağışlamaq istəyir.",
+  "q40_34": "Biz bazara getməyəcəyik.",
+  "q40_35": "Siz getmək istəyirsiniz.",
+  "q40_36": "Sən (qadın) qapını aça bilmirsən.",
+  "q40_37": "Kitabı oxumaq istəyirəm."
+ }
+}

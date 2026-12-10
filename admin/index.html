@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex" />
   <title>Lisany — Buraxılışlar</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/media/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/media/icon-192.png" />
   <style>
     :root {
       --bg: #0b0d10; --surface: #15181d; --surface2: #1d2128; --border: #272c34;
@@ -17,6 +19,7 @@
     main { max-width: 980px; margin: 0 auto; padding: 28px 20px 80px; }
     header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
     header h1 { font-size: 22px; margin: 0; letter-spacing: -0.3px; }
+    header .logo { width: 40px; height: 40px; flex: 0 0 40px; }
     header .who { margin-left: auto; color: var(--muted); font-size: 13px; }
     section { background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
       padding: 20px; margin-bottom: 16px; }
@@ -65,6 +68,7 @@
 <body>
 <main>
   <header>
+    <img class="logo" src="/media/lisany_mark.png" alt="" />
     <h1>Lisany · Buraxılışlar</h1>
     <span class="who" id="who"></span>
     <button class="ghost hidden" id="signout">Çıxış</button>
@@ -77,19 +81,36 @@
 
   <section id="login" class="hidden">
     <h2>Admin girişi</h2>
+    <div class="row">
+      <button id="passkey-login" type="button">Giriş açarı ilə daxil ol</button>
+      <span class="muted small">Siyahıda admin e-poçtun yazılmış açarı seç — «Lisany» / «@ad» app hesabınındır.</span>
+    </div>
+    <details id="password-login" style="margin-top:16px">
+      <summary class="muted small" style="cursor:pointer">Parolla daxil ol (yalnız ilk açarı əlavə etmək və bərpa üçün)</summary>
     <form id="login-form">
       <label for="email">Email</label>
       <input id="email" type="email" autocomplete="username" required />
       <label for="password">Parol</label>
       <input id="password" type="password" autocomplete="current-password" required />
-      <div class="row" style="margin-top:16px"><button type="submit">Daxil ol</button></div>
+      <div class="row" style="margin-top:16px"><button type="submit" class="ghost">Parolla daxil ol</button></div>
     </form>
+    </details>
     <div id="login-msg"></div>
   </section>
 
   <div id="not-admin" class="msg err hidden">
     Bu hesab admin siyahısında deyil (<span class="mono">lisany_admins</span>). Server yazmağa icazə verməyəcək.
   </div>
+  <div id="app-account" class="msg warn hidden">
+    Bu, <b>Lisany app hesabının</b> giriş açarıdır, admin hesabının yox (ikisi eyni domendədir, ona görə brauzer
+    hamısını təklif edir). «Çıxış» → «Parolla daxil ol» ilə admin kimi gir və admin hesabına açar əlavə et.
+    Sonra açarla girəndə siyahıdan <b>admin e-poçtun</b> yazılmış açarı seç.
+  </div>
+  <div id="need-passkey" class="msg warn hidden">
+    Parolla girmisən — server admin hüququnu yalnız <b>giriş açarı</b> ilə açılan sessiyaya verir. Aşağıdan açar əlavə et
+    (əgər yoxdursa), sonra çıxıb «Giriş açarı ilə daxil ol» de.
+  </div>
+
 
   <div id="app" class="hidden">
     <nav class="tabs" id="tabs">
@@ -191,9 +212,26 @@
       <div id="policy-msg"></div>
     </section>
   </div>
+  <section id="passkeys" class="hidden">
+    <div class="row" style="justify-content:space-between">
+      <h2 style="margin:0">Giriş açarları</h2>
+      <button class="ghost" id="passkey-add">Açar əlavə et</button>
+    </div>
+    <p class="muted small">
+      Açarın gizli hissəsi cihazda / parol menecerində qalır, serverə yalnız açıq hissəsi gedir — yazılıb oğurlanası
+      sirr yoxdur. Ən azı <b>iki</b> açar saxla (məs. Mac + telefon); hamısı itərsə bərpa yalnız SSH ilədir
+      (<span class="mono">backend/README.md</span> → «Admin girişi: giriş açarı»).
+    </p>
+    <div class="table-wrap"><table style="min-width:0">
+      <thead><tr><th>Ad</th><th>Yaradılıb</th><th>Son istifadə</th><th></th></tr></thead>
+      <tbody id="passkey-list"></tbody>
+    </table></div>
+    <div id="passkey-msg"></div>
+  </section>
 </main>
 
-<script src="config.js"></script>
-<script type="module" src="app.js"></script>
+<!-- Serverdə /admin/-dədir; config.js domenin kökündədir (sayt da onu oxuyur). -->
+<script src="/config.js"></script>
+<script type="module" src="/admin/app.js"></script>
 </body>
 </html>

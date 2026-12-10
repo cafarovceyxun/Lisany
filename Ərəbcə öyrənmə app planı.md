@@ -99,7 +99,7 @@ Hər dərs bir qrammatik struktur üzərində qurulur. Struktur çoxlu qısa nü
 1. **Onboarding:** məqsəd seçimi (ümumi və ya Quran) və anonim hesab, yəni qeydiyyatsız başlamaq olur.
 2. **Dərs ekranı:** struktur izahı → nümunələr (audio, tərcüməni və hərəkələri aç/bağla, sürət) → "Quranda" → yeni sözlər → təmrinlər → nəticə.
 3. **Təmrinlər (6 tip):** çoxseçimli sual, boşluq doldurma, dinləyib seçmə, uyğunlaşdırma, sözləri düzüb cümlə qurma, düzgün sonluğu seçmə (i'rab).
-   **Səviyyələr (2026-12-08):** hər dərsin 3 səviyyəsi var — 1 tanışlıq, 2 məşq, 3 çətin (hər biri 15 təmrin). 1-ci səviyyə növbəti dərsi açır, 2–3 istəyə bağlı möhkəmləndirmədir; hamısı keçiləndə dərs "mənimsənilir" (tac).
+   **Səviyyələr (2026-12-08):** hər dərsin 5 səviyyəsi var (2026-12-10-dan; əvvəl 3) — 1 tanışlıq, 2 məşq, 3 çətin, 4 möhkəmləndirmə, 5 ustalıq (hər biri 15 təmrin). 1-ci səviyyə növbəti dərsi açır, 2–5 istəyə bağlı möhkəmləndirmədir; dərsin hər sözü 2–5-ci səviyyələrdə 3 dəfə klaviatura ilə yazılır; hamısı keçiləndə dərs "mənimsənilir" (tac).
 4. **Söz kartları:** FSRS ilə gündəlik təkrar; Quranda olan sözlər qarinin səsi ilə səslənir.
 5. **Quran qatı:** sözə toxunanda qarinin səsi çalınır; lemmanın Quranda neçə dəfə işləndiyi göstərilir; "Quran əhatəsi" faizi hesablanır.
 6. **Oflayn rejim:** ilk 3 dərs app-ın içində gəlir, qalanları bir toxunuşla yüklənir.
@@ -610,7 +610,8 @@ Lisany-nin öz Supabase stack-ı (Oracle, `/opt/lisany`) + ayrı domen, `backend
 - [ ] Ceyhun: release açarı (`keytool`) + `android/key.properties`, ehtiyat nüsxəsi
 - [x] Domen: `lisany.cafarovceyxun.com` — `.env` URL-ləri, `~/.lisany-release.env` yenilənib
 - [x] DNS `lisany` → Oracle serveri (DNS only), supabase-caddy bloku, Let's Encrypt; `smoke_test.py --base https://lisany.cafarovceyxun.com` — 32/32
-- [ ] Ceyhun: admin istifadəçi (Studio, SSH tuneli), sonra `lisany_admins`-ə əlavə
+- [x] Ceyhun: admin istifadəçi (Studio, SSH tuneli), sonra `lisany_admins`-ə əlavə
+- [x] Admin paneli yalnız giriş açarı ilə: `is_lisany_admin()` passkey sessiyası tələb edir, admin parolu bağlıdır (2026-12-09, `backend/README.md` → «Admin girişi: giriş açarı»)
 - [x] Yeniləmə kanalları (2026-12-09): APK + Google Play + App Store; admin panelində sekmələr, mağaza versiyası
   (versiya + build), `store_url`; app mağaza build-ində «App Store-da / Google Play-də yenilə» (iOS simulyatorda yoxlandı)
 - [x] Kanal miqrasiyası və yeni admin paneli Oracle-da (2026-12-09; SQL testi serverdə keçdi)

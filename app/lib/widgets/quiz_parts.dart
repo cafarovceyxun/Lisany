@@ -188,6 +188,9 @@ class QuizProgressBar extends StatelessWidget {
 class QuizFooter extends StatelessWidget {
   final bool checked, right, ready, hideCheck, partial;
   final String? hint, correctText, partialNote, praise;
+
+  /// «Yoxla»dan sonra cümlənin tərcüməsi (düz və səhv cavabda).
+  final String? translation;
   final int combo;
   final VoidCallback onCheck, onNext;
   const QuizFooter({
@@ -199,6 +202,7 @@ class QuizFooter extends StatelessWidget {
     required this.onCheck,
     required this.onNext,
     this.hint,
+    this.translation,
     this.correctText,
     this.partial = false,
     this.partialNote,
@@ -317,6 +321,23 @@ class QuizFooter extends StatelessWidget {
                         ),
                 ),
               ],
+            ),
+          ],
+          if (translation != null) ...[
+            const SizedBox(height: 6),
+            Text.rich(
+              TextSpan(
+                children: [
+                  TextSpan(
+                    text: 'Tərcümə: ',
+                    style: ui(14, color: C.muted),
+                  ),
+                  TextSpan(
+                    text: translation,
+                    style: ui(14, weight: FontWeight.w600),
+                  ),
+                ],
+              ),
             ),
           ],
           if (hint != null) ...[

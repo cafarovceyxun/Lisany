@@ -1,0 +1,22 @@
+# Şəxsi sayt (2026-12-09): cafarovceyxun.com — layihələr, /anamuslim/ — AnaMuslim səhifəsi.
+# Mənbə: Lisany repo, backend/oracle/home/. Fayllar /etc/caddy/home-dadır
+# (host: /opt/supabase/volumes/proxy/caddy/home). Cloudflare-da DNS only (boz bulud).
+# Bu blok AnaMuslim Caddy-sinin (supabase-caddy) Caddyfile-ının sonuna əlavə olunub; API bloklarına toxunmur.
+cafarovceyxun.com {
+    encode gzip
+    root * /etc/caddy/home
+    redir /anamuslim /anamuslim/ 308
+    file_server
+    header {
+        -server
+        Cache-Control "no-cache"
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy strict-origin-when-cross-origin
+    }
+}
+
+www.cafarovceyxun.com {
+    redir https://cafarovceyxun.com{uri} 308
+    header -server
+}

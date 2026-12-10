@@ -1,0 +1,1774 @@
+{
+ "lessons": {
+  "16": {
+   "level4": [
+    {
+     "id": "q16_46",
+     "kind": "choice",
+     "label": "Cansız cəm: yaxın",
+     "promptAr": "___ الْأَبْوَابُ الْكَبِيرَةُ فِي الْمَسْجِدِ.",
+     "options": [
+      "هَذِهِ",
+      "هَؤُلَاءِ",
+      "هَذَا"
+     ],
+     "answer": 0,
+     "hint": "الْأَبْوَابُ cansız cəmdir — tək qadın işarəsi هَذِهِ işlənir, هَؤُلَاءِ yox.",
+     "focus": [
+      "هَذِهِ",
+      "بَابٌ",
+      "كَبِيرٌ",
+      "مَسْجِدٌ"
+     ],
+     "tr": "Bu böyük qapılar məscidin içindədir."
+    },
+    {
+     "id": "q16_47",
+     "kind": "choice",
+     "label": "Cansız cəm: uzaq",
+     "promptAr": "___ الْأَنْهَارُ قَرِيبَةٌ مِنَ الْقَرْيَةِ.",
+     "options": [
+      "تِلْكَ",
+      "أُولَئِكَ",
+      "ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "الْأَنْهَارُ cansız cəmdir — uzaq üçün تِلْكَ işlənir.",
+     "focus": [
+      "تِلْكَ",
+      "نَهَرٌ",
+      "قَرِيبٌ",
+      "قَرْيَةٌ"
+     ],
+     "tr": "O çaylar kəndə yaxındır."
+    },
+    {
+     "id": "q16_48",
+     "kind": "choice",
+     "label": "Cansız cəm üçün əvəzlik",
+     "promptAr": "أَيْنَ الْأَحْجَارُ الصَّغِيرَةُ؟ ___ تَحْتَ الْمَاءِ.",
+     "options": [
+      "هِيَ",
+      "هُمْ",
+      "هُنَّ",
+      "هُوَ"
+     ],
+     "answer": 0,
+     "hint": "الْأَحْجَارُ cansız cəmdir — əvəzliyi هِيَ olur (هُمْ، هُنَّ yox).",
+     "focus": [
+      "هِيَ",
+      "حَجَرٌ",
+      "تَحْتَ",
+      "مَاءٌ"
+     ],
+     "tr": "Kiçik daşlar haradadır? Onlar suyun altındadır."
+    },
+    {
+     "id": "q16_49",
+     "kind": "choice",
+     "label": "Sifət uyğunluğu",
+     "promptAr": "تِلْكَ السُّفُنُ ___ وَقَدِيمَةٌ.",
+     "options": [
+      "كَبِيرَةٌ",
+      "كَبِيرٌ",
+      "كَبِيرُونَ"
+     ],
+     "answer": 0,
+     "hint": "السُّفُنُ cansız cəmdir — sifət tək qadın olur: كَبِيرَةٌ.",
+     "focus": [
+      "تِلْكَ",
+      "سَفِينَةٌ",
+      "كَبِيرٌ",
+      "قَدِيمٌ"
+     ],
+     "tr": "O gəmilər böyük və köhnədir."
+    },
+    {
+     "id": "q16_50",
+     "kind": "ending",
+     "promptAr": "تِلْكَ النُّجُومُ فِي السَّمَاءِ ___.",
+     "options": [
+      "بَعِيدَةٌ",
+      "بَعِيدَةً",
+      "بَعِيدَةٍ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər mərfudur — tənvinli damma (ـٌ): بَعِيدَةٌ.",
+     "focus": [
+      "تِلْكَ",
+      "نَجْمٌ",
+      "سَمَاءٌ",
+      "بَعِيدٌ"
+     ],
+     "tr": "O ulduzlar səmada uzaqdır."
+    },
+    {
+     "id": "q16_51",
+     "kind": "ending",
+     "promptAr": "هَذِهِ الْكُتُبُ عَلَى الْحَجَرِ ___.",
+     "options": [
+      "الْكَبِيرِ",
+      "الْكَبِيرُ",
+      "الْكَبِيرَ"
+     ],
+     "answer": 0,
+     "hint": "عَلَى-dən sonra الْحَجَرِ məcrurdur, sifəti də məcrur olur: الْكَبِيرِ.",
+     "focus": [
+      "هَذِهِ",
+      "كِتَابٌ",
+      "عَلَى",
+      "حَجَرٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Bu kitablar böyük daşın üstündədir."
+    },
+    {
+     "id": "q16_52",
+     "kind": "ending",
+     "promptAr": "أَيْنَ مِفْتَاحُ ___ الْقَدِيمِ؟",
+     "options": [
+      "الْبَابِ",
+      "الْبَابُ",
+      "الْبَابَ"
+     ],
+     "answer": 0,
+     "hint": "مِفْتَاحُ müzafdır — müzaf ileyh الْبَابِ məcrur (ـِ) olur.",
+     "focus": [
+      "أَيْنَ",
+      "مِفْتَاحٌ",
+      "بَابٌ",
+      "قَدِيمٌ"
+     ],
+     "tr": "Köhnə qapının açarı haradadır?"
+    },
+    {
+     "id": "q16_53",
+     "kind": "listen",
+     "promptAr": "هَذِهِ الْأَبْوَابُ جَدِيدَةٌ وَتِلْكَ الْبُيُوتُ قَدِيمَةٌ.",
+     "options": [
+      "Bu qapılar yenidir, o evlər isə köhnədir.",
+      "O qapılar yenidir, bu evlər isə köhnədir.",
+      "Bu qapılar köhnədir, o evlər isə yenidir."
+     ],
+     "answer": 0,
+     "hint": "هَذِهِ yaxın (bu), تِلْكَ uzaq (o); جَدِيدَةٌ yeni, قَدِيمَةٌ köhnə deməkdir.",
+     "focus": [
+      "هَذِهِ",
+      "تِلْكَ",
+      "جَدِيدٌ",
+      "قَدِيمٌ"
+     ]
+    },
+    {
+     "id": "q16_54",
+     "kind": "listen",
+     "promptAr": "أَيْنَ الْقُصُورُ الْكَبِيرَةُ؟ هِيَ بَعِيدَةٌ.",
+     "options": [
+      "Böyük saraylar haradadır? Onlar uzaqdır.",
+      "Böyük saray haradadır? O uzaqdır.",
+      "Böyük saraylar haradadır? Onlar yaxındır."
+     ],
+     "answer": 0,
+     "hint": "الْقُصُورُ cansız cəmdir, هِيَ ilə əvəzlənir; بَعِيدَةٌ uzaq deməkdir.",
+     "focus": [
+      "أَيْنَ",
+      "هِيَ",
+      "بَعِيدٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q16_55",
+     "kind": "listen",
+     "promptAr": "لِمَنْ تِلْكَ الْأَقْلَامُ؟ هِيَ لِلْعَالِمِ.",
+     "options": [
+      "O qələmlər kimindir? Onlar alimindir.",
+      "Bu qələmlər kimindir? Onlar alimindir.",
+      "O qələm kimindir? O, alimindir."
+     ],
+     "answer": 0,
+     "hint": "تِلْكَ الْأَقْلَامُ — «o qələmlər»; لِلْعَالِمِ — alimindir.",
+     "focus": [
+      "لِمَنْ",
+      "تِلْكَ",
+      "قَلَمٌ",
+      "عَالِمٌ"
+     ]
+    },
+    {
+     "id": "q16_56",
+     "kind": "order",
+     "promptAz": "Bu böyük bazarlar köhnədir.",
+     "options": [
+      "الْكَبِيرَةُ",
+      "قَدِيمَةٌ",
+      "الْأَسْوَاقُ",
+      "هَذِهِ",
+      "قَدِيمٌ"
+     ],
+     "orderAnswer": "هَذِهِ الْأَسْوَاقُ الْكَبِيرَةُ قَدِيمَةٌ",
+     "hint": "Cansız cəm: هَذِهِ + isim + sifət + xəbər, hamısı tək qadın formasında.",
+     "focus": [
+      "هَذِهِ",
+      "سُوقٌ",
+      "كَبِيرٌ",
+      "قَدِيمٌ"
+     ]
+    },
+    {
+     "id": "q16_57",
+     "kind": "order",
+     "promptAz": "Bu qələmlər kiçik, o kitablar isə böyükdür.",
+     "options": [
+      "هَذِهِ",
+      "الْأَقْلَامُ",
+      "صَغِيرَةٌ",
+      "وَتِلْكَ",
+      "الْكُتُبُ",
+      "كَبِيرَةٌ",
+      "كَبِيرٌ"
+     ],
+     "orderAnswer": "هَذِهِ الْأَقْلَامُ صَغِيرَةٌ وَتِلْكَ الْكُتُبُ كَبِيرَةٌ",
+     "hint": "Hər iki xəbər tək qadındır: صَغِيرَةٌ، كَبِيرَةٌ.",
+     "focus": [
+      "هَذِهِ",
+      "تِلْكَ",
+      "قَلَمٌ",
+      "كِتَابٌ",
+      "صَغِيرٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q16_58",
+     "kind": "order",
+     "promptAz": "Bu böyük kitablar kimindir?",
+     "options": [
+      "الْكَبِيرَةُ؟",
+      "الْكُتُبُ",
+      "هَذِهِ",
+      "لِمَنْ",
+      "هَؤُلَاءِ"
+     ],
+     "orderAnswer": "لِمَنْ هَذِهِ الْكُتُبُ الْكَبِيرَةُ؟",
+     "hint": "الْكُتُبُ cansız cəmdir — هَذِهِ işlənir, هَؤُلَاءِ yox.",
+     "focus": [
+      "لِمَنْ",
+      "هَذِهِ",
+      "كِتَابٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q16_59",
+     "kind": "match",
+     "pairs": {
+      "مَالٌ": "mal, sərvət",
+      "بَلَدٌ": "ölkə, yurd",
+      "حَدِيثٌ": "söz, xəbər, hədis",
+      "مَلِكٌ": "hökmdar, padşah"
+     }
+    },
+    {
+     "id": "q16_60",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "بَابٌ",
+     "options": [
+      "أَبْوَابٌ",
+      "بَابَاتٌ",
+      "بُوبُونَ"
+     ],
+     "answer": 0,
+     "hint": "Qırıq cəm: بَابٌ → أَبْوَابٌ (qapılar).",
+     "focus": [
+      "بَابٌ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q16_61",
+     "kind": "choice",
+     "label": "Yaxın və uzaq",
+     "promptAr": "___ الْجِبَالُ قَرِيبَةٌ وَ___ الْقُصُورُ بَعِيدَةٌ.",
+     "options": [
+      "هَذِهِ ... تِلْكَ",
+      "هَذِهِ ... أُولَئِكَ",
+      "هَؤُلَاءِ ... أُولَئِكَ",
+      "هَذَا ... ذَلِكَ"
+     ],
+     "answer": 0,
+     "hint": "Dağlar və saraylar cansız cəmdir — yaxın üçün هَذِهِ, uzaq üçün تِلْكَ.",
+     "focus": [
+      "هَذِهِ",
+      "تِلْكَ",
+      "جَبَلٌ",
+      "قَصْرٌ"
+     ],
+     "tr": "Bu dağlar yaxındır, o saraylar uzaqdır."
+    },
+    {
+     "id": "q16_62",
+     "kind": "choice",
+     "label": "Əvəzlik və məcrur isim",
+     "promptAr": "أَيْنَ الْأَقْلَامُ؟ ___ عَلَى ___ الْجَدِيدِ.",
+     "options": [
+      "هِيَ ... الْكِتَابِ",
+      "هُنَّ ... الْكِتَابِ",
+      "هِيَ ... الْكِتَابُ"
+     ],
+     "answer": 0,
+     "hint": "الْأَقْلَامُ cansız cəmdir — هِيَ; عَلَى-dən sonra isim və sifəti məcrurdur: الْكِتَابِ الْجَدِيدِ.",
+     "focus": [
+      "هِيَ",
+      "عَلَى",
+      "كِتَابٌ",
+      "جَدِيدٌ"
+     ],
+     "tr": "Qələmlər haradadır? Onlar yeni kitabın üstündədir."
+    },
+    {
+     "id": "q16_63",
+     "kind": "choice",
+     "label": "İki nisbi əvəzlik",
+     "promptAr": "الْكُتُبُ ___ فِي الْمَسْجِدِ قَدِيمَةٌ وَالْأَقْلَامُ ___ عَلَى الْحَجَرِ جَدِيدَةٌ.",
+     "options": [
+      "الَّتِي ... الَّتِي",
+      "الَّذِي ... الَّتِي",
+      "الَّتِي ... الَّذِي"
+     ],
+     "answer": 0,
+     "hint": "Hər iki isim cansız cəmdir — tək qadın nisbi əvəzliyi الَّتِي işlənir.",
+     "focus": [
+      "الَّتِي",
+      "كِتَابٌ",
+      "قَلَمٌ",
+      "حَجَرٌ"
+     ],
+     "tr": "Məsciddəki kitablar köhnədir, daşın üstündəki qələmlər isə yenidir."
+    },
+    {
+     "id": "q16_64",
+     "kind": "choice",
+     "label": "İnsan yoxsa cansız?",
+     "promptAr": "تِلْكَ الْقُصُورُ ___ وَأُولَئِكَ الْمُؤْمِنُونَ ___.",
+     "options": [
+      "كَبِيرَةٌ ... صَالِحُونَ",
+      "كَبِيرُونَ ... صَالِحُونَ",
+      "كَبِيرَةٌ ... صَالِحَةٌ"
+     ],
+     "answer": 0,
+     "hint": "Saraylar cansızdır → tək qadın (كَبِيرَةٌ); möminlər insandır → cəm (صَالِحُونَ).",
+     "focus": [
+      "تِلْكَ",
+      "أُولَئِكَ",
+      "قَصْرٌ",
+      "مُؤْمِنٌ",
+      "صَالِحٌ"
+     ],
+     "tr": "O saraylar böyükdür, o möminlər isə salehdir."
+    },
+    {
+     "id": "q16_65",
+     "kind": "ending",
+     "promptAr": "أَبْوَابُ تِلْكَ ___ قَدِيمَةٌ.",
+     "options": [
+      "الْمَدِينَةِ",
+      "الْمَدِينَةُ",
+      "الْمَدِينَةَ"
+     ],
+     "answer": 0,
+     "hint": "أَبْوَابُ müzafdır — müzaf ileyh الْمَدِينَةِ məcrur (ـِ) olur.",
+     "focus": [
+      "بَابٌ",
+      "تِلْكَ",
+      "مَدِينَةٌ",
+      "قَدِيمٌ"
+     ],
+     "tr": "O şəhərin qapıları köhnədir."
+    },
+    {
+     "id": "q16_66",
+     "kind": "ending",
+     "promptAr": "هَذِهِ الْكُتُبُ فِي بَيْتِ ___ الصَّالِحِ.",
+     "options": [
+      "الرَّجُلِ",
+      "الرَّجُلُ",
+      "الرَّجُلَ"
+     ],
+     "answer": 0,
+     "hint": "بَيْتِ müzafdır — الرَّجُلِ müzaf ileyh olaraq məcrurdur; sifət الصَّالِحِ də məcrurdur.",
+     "focus": [
+      "هَذِهِ",
+      "كِتَابٌ",
+      "بَيْتٌ",
+      "رَجُلٌ",
+      "صَالِحٌ"
+     ],
+     "tr": "Bu kitablar saleh kişinin evindədir."
+    },
+    {
+     "id": "q16_67",
+     "kind": "ending",
+     "promptAr": "تِلْكَ الطُّرُقُ إِلَى ___ بَعِيدَةٌ.",
+     "options": [
+      "الْقَرْيَةِ",
+      "الْقَرْيَةُ",
+      "الْقَرْيَةَ"
+     ],
+     "answer": 0,
+     "hint": "إِلَى ön qoşmadır — ondan sonra isim məcrur (ـِ) olur.",
+     "focus": [
+      "تِلْكَ",
+      "طَرِيقٌ",
+      "إِلَى",
+      "قَرْيَةٌ"
+     ],
+     "tr": "Kəndə gedən o yollar uzaqdır."
+    },
+    {
+     "id": "q16_68",
+     "kind": "listen",
+     "promptAr": "هَؤُلَاءِ الْمُسْلِمُونَ فِي الْمَسْجِدِ وَتِلْكَ الْكُتُبُ عَلَى الْحَجَرِ.",
+     "options": [
+      "Bu müsəlmanlar məsciddədir, o kitablar isə daşın üstündədir.",
+      "O müsəlmanlar məsciddədir, bu kitablar isə daşın üstündədir.",
+      "Bu müsəlman məsciddədir, o kitab isə daşın üstündədir."
+     ],
+     "answer": 0,
+     "hint": "هَؤُلَاءِ insan cəmi üçündür (bu), تِلْكَ cansız cəm üçün uzaq işarədir (o).",
+     "focus": [
+      "هَؤُلَاءِ",
+      "تِلْكَ",
+      "مُسْلِمٌ",
+      "كِتَابٌ"
+     ]
+    },
+    {
+     "id": "q16_69",
+     "kind": "listen",
+     "promptAr": "أَيْنَ الْأَنْهَارُ الْكَبِيرَةُ؟ هِيَ أَمَامَ الْقَرْيَةِ.",
+     "options": [
+      "Böyük çaylar haradadır? Onlar kəndin qarşısındadır.",
+      "Böyük çaylar haradadır? Onlar kəndin arxasındadır.",
+      "Böyük çay haradadır? O, kəndin qarşısındadır."
+     ],
+     "answer": 0,
+     "hint": "أَمَامَ — «qarşısında», خَلْفَ — «arxasında»; الْأَنْهَارُ cəmdir.",
+     "focus": [
+      "أَيْنَ",
+      "هِيَ",
+      "أَمَامَ",
+      "قَرْيَةٌ"
+     ]
+    },
+    {
+     "id": "q16_70",
+     "kind": "listen",
+     "promptAr": "هَذِهِ الْكُتُبُ لِلْعَالِمِ وَتِلْكَ الْأَقْلَامُ لِلْمَلِكِ.",
+     "options": [
+      "Bu kitablar alimindir, o qələmlər isə hökmdarındır.",
+      "Bu kitablar hökmdarındır, o qələmlər isə alimindir.",
+      "Bu kitab alimindir, o qələm isə hökmdarındır."
+     ],
+     "answer": 0,
+     "hint": "لِلْعَالِمِ — alimindir, لِلْمَلِكِ — hökmdarındır; هَذِهِ yaxın, تِلْكَ uzaqdır.",
+     "focus": [
+      "هَذِهِ",
+      "تِلْكَ",
+      "عَالِمٌ",
+      "مَلِكٌ"
+     ]
+    },
+    {
+     "id": "q16_71",
+     "kind": "order",
+     "promptAz": "Bu kitablar köhnədir, o qələmlər isə yenidir.",
+     "options": [
+      "هَذِهِ",
+      "الْكُتُبُ",
+      "قَدِيمَةٌ",
+      "وَتِلْكَ",
+      "الْأَقْلَامُ",
+      "جَدِيدَةٌ",
+      "جَدِيدٌ"
+     ],
+     "orderAnswer": "هَذِهِ الْكُتُبُ قَدِيمَةٌ وَتِلْكَ الْأَقْلَامُ جَدِيدَةٌ",
+     "hint": "Cansız cəmin xəbəri tək qadındır: قَدِيمَةٌ، جَدِيدَةٌ.",
+     "focus": [
+      "هَذِهِ",
+      "تِلْكَ",
+      "كِتَابٌ",
+      "قَلَمٌ",
+      "قَدِيمٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q16_72",
+     "kind": "order",
+     "promptAz": "Daşın üstündəki kitablar köhnədir.",
+     "options": [
+      "الْكُتُبُ",
+      "الَّتِي",
+      "عَلَى",
+      "الْحَجَرِ",
+      "قَدِيمَةٌ",
+      "الَّذِي"
+     ],
+     "orderAnswer": "الْكُتُبُ الَّتِي عَلَى الْحَجَرِ قَدِيمَةٌ",
+     "hint": "Cansız cəmdən sonra tək qadın nisbi əvəzliyi gəlir: الَّتِي.",
+     "focus": [
+      "الَّتِي",
+      "كِتَابٌ",
+      "عَلَى",
+      "حَجَرٌ",
+      "قَدِيمٌ"
+     ]
+    },
+    {
+     "id": "q16_73",
+     "kind": "order",
+     "promptAz": "O böyük saraylar kimindir?",
+     "options": [
+      "لِمَنْ",
+      "تِلْكَ",
+      "الْقُصُورُ",
+      "الْكَبِيرَةُ؟",
+      "أُولَئِكَ"
+     ],
+     "orderAnswer": "لِمَنْ تِلْكَ الْقُصُورُ الْكَبِيرَةُ؟",
+     "hint": "الْقُصُورُ cansız cəmdir — uzaq üçün تِلْكَ, sifət الْكَبِيرَةُ.",
+     "focus": [
+      "لِمَنْ",
+      "تِلْكَ",
+      "قَصْرٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q16_74",
+     "kind": "match",
+     "pairs": {
+      "قَوْمٌ": "qövm, xalq",
+      "قَلْبٌ": "qəlb, ürək",
+      "عِلْمٌ": "elm, bilik",
+      "لُغَةٌ": "dil"
+     }
+    },
+    {
+     "id": "q16_75",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "جَبَلٌ",
+     "options": [
+      "جِبَالٌ",
+      "جَبَلُونَ",
+      "جَبَلَاتٌ"
+     ],
+     "answer": 0,
+     "hint": "Qırıq cəm: جَبَلٌ → جِبَالٌ (dağlar).",
+     "focus": [
+      "جَبَلٌ"
+     ]
+    }
+   ]
+  },
+  "17": {
+   "level4": [
+    {
+     "id": "q17_46",
+     "kind": "choice",
+     "label": "Cansız cəm + sifət",
+     "promptAr": "فِي تِلْكَ الْمَدِينَةِ قُصُورٌ ___.",
+     "options": [
+      "جَمِيلَةٌ",
+      "جَمِيلٌ",
+      "جَمِيلُونَ"
+     ],
+     "answer": 0,
+     "hint": "قُصُورٌ cansız cəmdir — sifəti tək qadın olur: جَمِيلَةٌ.",
+     "focus": [
+      "تِلْكَ",
+      "مَدِينَةٌ",
+      "قَصْرٌ",
+      "جَمِيلٌ"
+     ],
+     "tr": "O şəhərdə gözəl saraylar var."
+    },
+    {
+     "id": "q17_47",
+     "kind": "choice",
+     "label": "İzafət + xəbər",
+     "promptAr": "أَبْوَابُ ذَلِكَ الْبَيْتِ ___.",
+     "options": [
+      "صَغِيرَةٌ",
+      "صَغِيرٌ",
+      "صَغِيرُونَ"
+     ],
+     "answer": 0,
+     "hint": "أَبْوَابُ cansız cəmdir — xəbər tək qadın: صَغِيرَةٌ.",
+     "focus": [
+      "بَابٌ",
+      "ذَلِكَ",
+      "بَيْتٌ",
+      "صَغِيرٌ"
+     ],
+     "tr": "O evin qapıları kiçikdir."
+    },
+    {
+     "id": "q17_48",
+     "kind": "choice",
+     "label": "Əvəzlik",
+     "promptAr": "الْأَقْلَامُ عَلَى الْكِتَابِ، ___ جَدِيدَةٌ.",
+     "options": [
+      "هِيَ",
+      "هُمْ",
+      "هُنَّ",
+      "هُوَ"
+     ],
+     "answer": 0,
+     "hint": "الْأَقْلَامُ cansız cəmdir — əvəzliyi هِيَ olur.",
+     "focus": [
+      "هِيَ",
+      "قَلَمٌ",
+      "عَلَى",
+      "جَدِيدٌ"
+     ],
+     "tr": "Qələmlər kitabın üstündədir, onlar yenidir."
+    },
+    {
+     "id": "q17_49",
+     "kind": "choice",
+     "label": "Miqdar sifəti",
+     "promptAr": "فِي الْقَرْيَةِ أَشْجَارٌ ___.",
+     "options": [
+      "كَثِيرَةٌ",
+      "كَثِيرٌ",
+      "كَثِيرُونَ"
+     ],
+     "answer": 0,
+     "hint": "أَشْجَارٌ cansız cəmdir — كَثِيرَةٌ tək qadın formasındadır.",
+     "focus": [
+      "قَرْيَةٌ",
+      "شَجَرَةٌ",
+      "كَثِيرٌ"
+     ],
+     "tr": "Kənddə çoxlu ağaclar var."
+    },
+    {
+     "id": "q17_50",
+     "kind": "ending",
+     "promptAr": "فِي الْمَسْجِدِ كُتُبٌ ___.",
+     "options": [
+      "كَثِيرَةٌ",
+      "كَثِيرَةً",
+      "كَثِيرَةٍ"
+     ],
+     "answer": 0,
+     "hint": "كُتُبٌ tənvinli damma ilə mərfudur — sifəti də mərfu olur: كَثِيرَةٌ.",
+     "focus": [
+      "مَسْجِدٌ",
+      "كِتَابٌ",
+      "كَثِيرٌ"
+     ],
+     "tr": "Məsciddə çoxlu kitablar var."
+    },
+    {
+     "id": "q17_51",
+     "kind": "ending",
+     "promptAr": "أَبْوَابُ ___ الْكَبِيرَةِ جَمِيلَةٌ.",
+     "options": [
+      "الْمَدِينَةِ",
+      "الْمَدِينَةُ",
+      "الْمَدِينَةَ"
+     ],
+     "answer": 0,
+     "hint": "أَبْوَابُ müzafdır; sifət الْكَبِيرَةِ məcrurdur, deməli isim də الْمَدِينَةِ olur.",
+     "focus": [
+      "بَابٌ",
+      "مَدِينَةٌ",
+      "كَبِيرٌ",
+      "جَمِيلٌ"
+     ],
+     "tr": "Böyük şəhərin qapıları gözəldir."
+    },
+    {
+     "id": "q17_52",
+     "kind": "ending",
+     "promptAr": "الْأَحْجَارُ تَحْتَ ___ كَثِيرَةٌ.",
+     "options": [
+      "الشَّجَرَةِ",
+      "الشَّجَرَةُ",
+      "الشَّجَرَةَ"
+     ],
+     "answer": 0,
+     "hint": "تَحْتَ ön qoşmadır — ondan sonra isim məcrur (ـِ) olur.",
+     "focus": [
+      "حَجَرٌ",
+      "تَحْتَ",
+      "شَجَرَةٌ",
+      "كَثِيرٌ"
+     ],
+     "tr": "Ağacın altında daşlar çoxdur."
+    },
+    {
+     "id": "q17_53",
+     "kind": "listen",
+     "promptAr": "فِي الْجَنَّةِ سُرُرٌ مَرْفُوعَةٌ وَأَنْهَارٌ كَثِيرَةٌ.",
+     "options": [
+      "Cənnətdə hündür taxtlar və çoxlu çaylar var.",
+      "Cənnətdə hündür taxtlar və az çaylar var.",
+      "Cənnətdə hündür taxt və çoxlu çay var."
+     ],
+     "answer": 0,
+     "hint": "سُرُرٌ və أَنْهَارٌ cəmdir; كَثِيرَةٌ — çox, قَلِيلَةٌ — az.",
+     "focus": [
+      "جَنَّةٌ",
+      "سَرِيرٌ",
+      "نَهَرٌ",
+      "كَثِيرٌ"
+     ]
+    },
+    {
+     "id": "q17_54",
+     "kind": "listen",
+     "promptAr": "أَبْوَابُ الْبَيْتِ الْجَدِيدِ جَمِيلَةٌ.",
+     "options": [
+      "Yeni evin qapıları gözəldir.",
+      "Yeni evin qapısı gözəldir.",
+      "Köhnə evin qapıları gözəldir."
+     ],
+     "answer": 0,
+     "hint": "أَبْوَابُ — qapılar (cəm); الْجَدِيدِ — yeni; جَمِيلَةٌ — gözəl.",
+     "focus": [
+      "بَابٌ",
+      "بَيْتٌ",
+      "جَدِيدٌ",
+      "جَمِيلٌ"
+     ]
+    },
+    {
+     "id": "q17_55",
+     "kind": "listen",
+     "promptAr": "الْكُتُبُ عَلَى السَّرِيرِ وَالْأَقْلَامُ تَحْتَ السَّرِيرِ.",
+     "options": [
+      "Kitablar taxtın üstündə, qələmlər isə taxtın altındadır.",
+      "Kitablar taxtın altında, qələmlər isə taxtın üstündədir.",
+      "Kitablar və qələmlər taxtın üstündədir."
+     ],
+     "answer": 0,
+     "hint": "عَلَى — üstündə, تَحْتَ — altında.",
+     "focus": [
+      "كِتَابٌ",
+      "قَلَمٌ",
+      "سَرِيرٌ",
+      "عَلَى",
+      "تَحْتَ"
+     ]
+    },
+    {
+     "id": "q17_56",
+     "kind": "order",
+     "promptAz": "Böyük məscidin qapıları açıqdır.",
+     "options": [
+      "مَفْتُوحَةٌ",
+      "الْكَبِيرِ",
+      "الْمَسْجِدِ",
+      "أَبْوَابُ",
+      "الْمَسْجِدُ"
+     ],
+     "orderAnswer": "أَبْوَابُ الْمَسْجِدِ الْكَبِيرِ مَفْتُوحَةٌ",
+     "hint": "İzafətdə müzaf ileyh məcrurdur (الْمَسْجِدِ), xəbər tək qadındır (مَفْتُوحَةٌ).",
+     "focus": [
+      "بَابٌ",
+      "مَسْجِدٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q17_57",
+     "kind": "order",
+     "promptAz": "Böyük şəhərin qapıları genişdir.",
+     "options": [
+      "أَبْوَابُ",
+      "الْمَدِينَةِ",
+      "الْكَبِيرَةِ",
+      "وَاسِعَةٌ",
+      "وَاسِعٌ"
+     ],
+     "orderAnswer": "أَبْوَابُ الْمَدِينَةِ الْكَبِيرَةِ وَاسِعَةٌ",
+     "hint": "Sifət الْكَبِيرَةِ مَدِينَةٌ-yə aiddir, xəbər isə cəmə uyğun tək qadındır: وَاسِعَةٌ.",
+     "focus": [
+      "بَابٌ",
+      "مَدِينَةٌ",
+      "كَبِيرٌ",
+      "وَاسِعٌ"
+     ]
+    },
+    {
+     "id": "q17_58",
+     "kind": "order",
+     "promptAz": "Cənnətin meyvələri çoxdur və gözəldir.",
+     "options": [
+      "ثِمَارُ",
+      "الْجَنَّةِ",
+      "كَثِيرَةٌ",
+      "وَجَمِيلَةٌ",
+      "وَجَمِيلٌ"
+     ],
+     "orderAnswer": "ثِمَارُ الْجَنَّةِ كَثِيرَةٌ وَجَمِيلَةٌ",
+     "hint": "Cansız cəmin hər iki xəbəri tək qadındır: كَثِيرَةٌ، جَمِيلَةٌ.",
+     "focus": [
+      "جَنَّةٌ",
+      "كَثِيرٌ",
+      "جَمِيلٌ"
+     ]
+    },
+    {
+     "id": "q17_59",
+     "kind": "match",
+     "pairs": {
+      "ثَمَرٌ": "meyvə, bəhrə",
+      "طَعَامٌ": "yemək, qida",
+      "وَاسِعٌ": "geniş",
+      "مَرْفُوعٌ": "uca, hündür"
+     }
+    },
+    {
+     "id": "q17_60",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "قَلَمٌ",
+     "options": [
+      "أَقْلَامٌ",
+      "قَلَمُونَ",
+      "قَلَامٌ"
+     ],
+     "answer": 0,
+     "hint": "Qırıq cəm: قَلَمٌ → أَقْلَامٌ (qələmlər).",
+     "focus": [
+      "قَلَمٌ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q17_61",
+     "kind": "choice",
+     "label": "İnsan və cansız",
+     "promptAr": "فِي ذَلِكَ الْبَلَدِ مُسْلِمُونَ ___ وَبُيُوتٌ ___.",
+     "options": [
+      "صَالِحُونَ ... وَاسِعَةٌ",
+      "صَالِحَةٌ ... وَاسِعُونَ",
+      "صَالِحُونَ ... وَاسِعُونَ"
+     ],
+     "answer": 0,
+     "hint": "Müsəlmanlar insandır → ـُونَ; evlər cansız cəmdir → tək qadın.",
+     "focus": [
+      "بَلَدٌ",
+      "مُسْلِمٌ",
+      "صَالِحٌ",
+      "بَيْتٌ",
+      "وَاسِعٌ"
+     ],
+     "tr": "O ölkədə saleh müsəlmanlar və geniş evlər var."
+    },
+    {
+     "id": "q17_62",
+     "kind": "choice",
+     "label": "İki cansız cəm",
+     "promptAr": "هَذِهِ الْقُصُورُ ___ وَتِلْكَ الْأَسْوَاقُ ___.",
+     "options": [
+      "قَدِيمَةٌ ... وَاسِعَةٌ",
+      "قَدِيمَةٌ ... وَاسِعٌ",
+      "قَدِيمُونَ ... وَاسِعَةٌ"
+     ],
+     "answer": 0,
+     "hint": "Hər iki isim cansız cəmdir — hər iki xəbər tək qadındır.",
+     "focus": [
+      "هَذِهِ",
+      "تِلْكَ",
+      "قَصْرٌ",
+      "سُوقٌ",
+      "قَدِيمٌ",
+      "وَاسِعٌ"
+     ],
+     "tr": "Bu saraylar köhnədir, o bazarlar isə genişdir."
+    },
+    {
+     "id": "q17_63",
+     "kind": "choice",
+     "label": "Nisbi əvəzlik",
+     "promptAr": "الصُّحُفُ ___ عَلَى السَّرِيرِ مُطَهَّرَةٌ.",
+     "options": [
+      "الَّتِي",
+      "الَّذِي"
+     ],
+     "answer": 0,
+     "hint": "الصُّحُفُ cansız cəmdir — tək qadın nisbi əvəzliyi الَّتِي işlənir.",
+     "focus": [
+      "الَّتِي",
+      "سَرِيرٌ",
+      "مُطَهَّرٌ"
+     ],
+     "tr": "Taxtın üstündəki səhifələr pakdır."
+    },
+    {
+     "id": "q17_64",
+     "kind": "choice",
+     "label": "Əvəzlik seçimi",
+     "promptAr": "أَيْنَ الْأَوْلَادُ؟ ___ فِي الْمَسْجِدِ. وَأَيْنَ الْكُتُبُ؟ ___ فِي الْبَيْتِ.",
+     "options": [
+      "هُمْ ... هِيَ",
+      "هِيَ ... هُمْ",
+      "هُمْ ... هُمْ"
+     ],
+     "answer": 0,
+     "hint": "Oğlanlar insandır → هُمْ; kitablar cansız cəmdir → هِيَ.",
+     "focus": [
+      "هُمْ",
+      "هِيَ",
+      "وَلَدٌ",
+      "كِتَابٌ"
+     ],
+     "tr": "Oğlanlar haradadır? Onlar məsciddədir. Kitablar haradadır? Onlar evdədir."
+    },
+    {
+     "id": "q17_65",
+     "kind": "ending",
+     "promptAr": "تِلْكَ الْبُيُوتُ الْقَدِيمَةُ فِي ___ الْبَعِيدَةِ.",
+     "options": [
+      "الْقَرْيَةِ",
+      "الْقَرْيَةُ",
+      "الْقَرْيَةَ"
+     ],
+     "answer": 0,
+     "hint": "فِي-dən sonra isim məcrurdur; sifət الْبَعِيدَةِ də məcrur olduğu üçün isim الْقَرْيَةِ olur.",
+     "focus": [
+      "تِلْكَ",
+      "بَيْتٌ",
+      "قَدِيمٌ",
+      "قَرْيَةٌ",
+      "بَعِيدٌ"
+     ],
+     "tr": "O köhnə evlər uzaq kənddədir."
+    },
+    {
+     "id": "q17_66",
+     "kind": "ending",
+     "promptAr": "ثِمَارُ هَذِهِ ___ كَثِيرَةٌ.",
+     "options": [
+      "الْأَشْجَارِ",
+      "الْأَشْجَارُ",
+      "الْأَشْجَارَ"
+     ],
+     "answer": 0,
+     "hint": "ثِمَارُ müzafdır — müzaf ileyh الْأَشْجَارِ məcrurdur (ـِ).",
+     "focus": [
+      "هَذِهِ",
+      "شَجَرَةٌ",
+      "كَثِيرٌ"
+     ],
+     "tr": "Bu ağacların meyvələri çoxdur."
+    },
+    {
+     "id": "q17_67",
+     "kind": "ending",
+     "promptAr": "فِي الْجَنَّةِ سُرُرٌ مَرْفُوعَةٌ وَثِمَارٌ ___.",
+     "options": [
+      "كَثِيرَةٌ",
+      "كَثِيرَةً",
+      "كَثِيرَةٍ",
+      "كَثِيرٌ"
+     ],
+     "answer": 0,
+     "hint": "ثِمَارٌ cansız cəm və qeyri-müəyyəndir — sifəti tənvinli damma ilə tək qadındır: كَثِيرَةٌ.",
+     "focus": [
+      "جَنَّةٌ",
+      "سَرِيرٌ",
+      "مَرْفُوعٌ",
+      "كَثِيرٌ"
+     ],
+     "tr": "Cənnətdə hündür taxtlar və çoxlu meyvələr var."
+    },
+    {
+     "id": "q17_68",
+     "kind": "listen",
+     "promptAr": "هَذِهِ الْقُصُورُ قَدِيمَةٌ وَتِلْكَ السُّفُنُ جَدِيدَةٌ وَالْأَسْوَاقُ وَاسِعَةٌ.",
+     "options": [
+      "Bu saraylar köhnədir, o gəmilər yenidir, bazarlar isə genişdir.",
+      "Bu saraylar yenidir, o gəmilər köhnədir, bazarlar isə genişdir.",
+      "Bu saraylar köhnədir, o gəmilər yenidir, bazarlar isə kiçikdir."
+     ],
+     "answer": 0,
+     "hint": "قَدِيمَةٌ — köhnə, جَدِيدَةٌ — yeni, وَاسِعَةٌ — geniş.",
+     "focus": [
+      "هَذِهِ",
+      "تِلْكَ",
+      "قَصْرٌ",
+      "سَفِينَةٌ",
+      "سُوقٌ",
+      "وَاسِعٌ"
+     ]
+    },
+    {
+     "id": "q17_69",
+     "kind": "listen",
+     "promptAr": "أَيْنَ السُّفُنُ الْكَبِيرَةُ؟ هِيَ فِي الْبَحْرِ.",
+     "options": [
+      "Böyük gəmilər haradadır? Onlar dənizdədir.",
+      "Böyük gəmi haradadır? O, dənizdədir.",
+      "Böyük gəmilər haradadır? Onlar çaydadır."
+     ],
+     "answer": 0,
+     "hint": "السُّفُنُ cəmdir (هِيَ — onlar); الْبَحْرِ — dəniz.",
+     "focus": [
+      "أَيْنَ",
+      "سَفِينَةٌ",
+      "هِيَ",
+      "بَحْرٌ"
+     ]
+    },
+    {
+     "id": "q17_70",
+     "kind": "listen",
+     "promptAr": "أَبْوَابُ ذَلِكَ الْمَسْجِدِ مَفْتُوحَةٌ وَكُتُبُهُ قَيِّمَةٌ.",
+     "options": [
+      "O məscidin qapıları açıqdır, kitabları isə dəyərlidir.",
+      "O məscidin qapıları açıqdır, kitabları isə köhnədir.",
+      "Bu məscidin qapıları açıqdır, kitabları isə dəyərlidir."
+     ],
+     "answer": 0,
+     "hint": "ذَلِكَ — o, كُتُبُهُ — onun kitabları; قَيِّمَةٌ — dəyərli.",
+     "focus": [
+      "بَابٌ",
+      "ذَلِكَ",
+      "مَسْجِدٌ",
+      "كِتَابٌ",
+      "قَيِّمٌ"
+     ]
+    },
+    {
+     "id": "q17_71",
+     "kind": "order",
+     "promptAz": "Bu yeni qələmlər çoxdur.",
+     "options": [
+      "الْجَدِيدَةُ",
+      "كَثِيرَةٌ",
+      "هَذِهِ",
+      "الْأَقْلَامُ",
+      "كَثِيرٌ"
+     ],
+     "orderAnswer": "هَذِهِ الْأَقْلَامُ الْجَدِيدَةُ كَثِيرَةٌ",
+     "hint": "Sifət də, xəbər də cansız cəmə uyğun tək qadındır.",
+     "focus": [
+      "هَذِهِ",
+      "قَلَمٌ",
+      "جَدِيدٌ",
+      "كَثِيرٌ"
+     ]
+    },
+    {
+     "id": "q17_72",
+     "kind": "order",
+     "promptAz": "Bu kitablar dəyərlidir, o səhifələr isə pakdır.",
+     "options": [
+      "هَذِهِ",
+      "الْكُتُبُ",
+      "قَيِّمَةٌ",
+      "وَتِلْكَ",
+      "الصُّحُفُ",
+      "مُطَهَّرَةٌ",
+      "قَيِّمٌ"
+     ],
+     "orderAnswer": "هَذِهِ الْكُتُبُ قَيِّمَةٌ وَتِلْكَ الصُّحُفُ مُطَهَّرَةٌ",
+     "hint": "Hər iki xəbər tək qadındır: قَيِّمَةٌ، مُطَهَّرَةٌ.",
+     "focus": [
+      "هَذِهِ",
+      "تِلْكَ",
+      "كِتَابٌ",
+      "قَيِّمٌ",
+      "مُطَهَّرٌ"
+     ]
+    },
+    {
+     "id": "q17_73",
+     "kind": "order",
+     "promptAz": "Hökmdarın kitabları dəyərlidir, sarayın qapıları isə böyükdür.",
+     "options": [
+      "كُتُبُ",
+      "الْمَلِكِ",
+      "قَيِّمَةٌ",
+      "وَأَبْوَابُ",
+      "الْقَصْرِ",
+      "كَبِيرَةٌ",
+      "قَيِّمٌ"
+     ],
+     "orderAnswer": "كُتُبُ الْمَلِكِ قَيِّمَةٌ وَأَبْوَابُ الْقَصْرِ كَبِيرَةٌ",
+     "hint": "İzafətdə müzaf ileyh məcrurdur (الْمَلِكِ، الْقَصْرِ); xəbərlər tək qadındır.",
+     "focus": [
+      "كِتَابٌ",
+      "مَلِكٌ",
+      "بَابٌ",
+      "قَصْرٌ",
+      "قَيِّمٌ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q17_74",
+     "kind": "match",
+     "pairs": {
+      "قَيِّمٌ": "doğru, dəyərli",
+      "كَرِيمٌ": "səxavətli, şərəfli",
+      "حَكِيمٌ": "hikmətli",
+      "فَقِيرٌ": "kasıb, fəqir"
+     }
+    },
+    {
+     "id": "q17_75",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "حَجَرٌ",
+     "options": [
+      "أَحْجَارٌ",
+      "حَجَرُونَ",
+      "أَحْجُرٌ"
+     ],
+     "answer": 0,
+     "hint": "Qırıq cəm: حَجَرٌ → أَحْجَارٌ (daşlar).",
+     "focus": [
+      "حَجَرٌ"
+     ]
+    }
+   ]
+  },
+  "18": {
+   "level4": [
+    {
+     "id": "q18_46",
+     "kind": "choice",
+     "label": "İkili işarə (kişi)",
+     "promptAr": "___ وَلَدَانِ صَغِيرَانِ.",
+     "options": [
+      "هَذَانِ",
+      "هَاتَانِ",
+      "هَذَا",
+      "هَؤُلَاءِ"
+     ],
+     "answer": 0,
+     "hint": "وَلَدَانِ kişi ikilisidir — işarə əvəzliyi هَذَانِ olur.",
+     "focus": [
+      "هَذَانِ",
+      "وَلَدٌ",
+      "صَغِيرٌ"
+     ],
+     "tr": "Bu ikisi kiçik oğlandır."
+    },
+    {
+     "id": "q18_47",
+     "kind": "choice",
+     "label": "İkili işarə (qadın)",
+     "promptAr": "___ أُخْتَانِ كَبِيرَتَانِ.",
+     "options": [
+      "هَاتَانِ",
+      "هَذَانِ",
+      "هَذِهِ"
+     ],
+     "answer": 0,
+     "hint": "أُخْتَانِ qadın ikilisidir — هَاتَانِ işlənir.",
+     "focus": [
+      "هَاتَانِ",
+      "أُخْتٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Bu ikisi böyük bacıdır."
+    },
+    {
+     "id": "q18_48",
+     "kind": "choice",
+     "label": "İkili sifət",
+     "promptAr": "الْكِتَابَانِ ___.",
+     "options": [
+      "جَدِيدَانِ",
+      "جَدِيدٌ",
+      "جَدِيدَةٌ"
+     ],
+     "answer": 0,
+     "hint": "الْكِتَابَانِ ikilidir — xəbər də ikili olur: جَدِيدَانِ.",
+     "focus": [
+      "كِتَابٌ",
+      "جَدِيدٌ"
+     ],
+     "tr": "Hər iki kitab yenidir."
+    },
+    {
+     "id": "q18_49",
+     "kind": "choice",
+     "label": "İkili isim + sifət",
+     "promptAr": "فِي الْبَيْتِ بَابَانِ ___.",
+     "options": [
+      "كَبِيرَانِ",
+      "كَبِيرٌ",
+      "كَبِيرَةٌ"
+     ],
+     "answer": 0,
+     "hint": "بَابَانِ ikilidir — sifəti də ikili olur: كَبِيرَانِ.",
+     "focus": [
+      "بَيْتٌ",
+      "بَابٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Evdə iki böyük qapı var."
+    },
+    {
+     "id": "q18_50",
+     "kind": "ending",
+     "promptAr": "كَمْ ___ فِي الْمَدِينَةِ الْكَبِيرَةِ؟",
+     "options": [
+      "سُوقًا",
+      "سُوقٌ",
+      "سُوقٍ"
+     ],
+     "answer": 0,
+     "hint": "كَمْ-dən sonra isim TƏK və tənvinli fəthəli (ـًا) olur: سُوقًا.",
+     "focus": [
+      "كَمْ",
+      "سُوقٌ",
+      "مَدِينَةٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Böyük şəhərdə neçə bazar var?"
+    },
+    {
+     "id": "q18_51",
+     "kind": "ending",
+     "promptAr": "عِنْدِي ___ كَبِيرَانِ.",
+     "options": [
+      "بَيْتَانِ",
+      "بَيْتٌ",
+      "بَيْتَيْنِ"
+     ],
+     "answer": 0,
+     "hint": "بَيْتَانِ mübtədadır — mərfu ikili sonluğu ـَانِ: بَيْتَانِ.",
+     "focus": [
+      "عِنْدَ",
+      "بَيْتٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Məndə iki böyük ev var."
+    },
+    {
+     "id": "q18_52",
+     "kind": "ending",
+     "promptAr": "كَمْ ___ فِي السَّمَاءِ؟",
+     "options": [
+      "نَجْمًا",
+      "نَجْمٌ",
+      "نَجْمٍ"
+     ],
+     "answer": 0,
+     "hint": "كَمْ + tək isim + ـًا: نَجْمًا.",
+     "focus": [
+      "كَمْ",
+      "نَجْمٌ",
+      "سَمَاءٌ"
+     ],
+     "tr": "Səmada neçə ulduz var?"
+    },
+    {
+     "id": "q18_53",
+     "kind": "listen",
+     "promptAr": "هَاتَانِ الْمَدِينَتَانِ كَبِيرَتَانِ وَبَعِيدَتَانِ.",
+     "options": [
+      "Bu iki şəhər böyük və uzaqdır.",
+      "Bu iki şəhər böyük və yaxındır.",
+      "Bu şəhərlər böyük və uzaqdır."
+     ],
+     "answer": 0,
+     "hint": "هَاتَانِ və ـَتَانِ sonluqları qadın ikilisidir (iki şəhər).",
+     "focus": [
+      "هَاتَانِ",
+      "مَدِينَةٌ",
+      "كَبِيرٌ",
+      "بَعِيدٌ"
+     ]
+    },
+    {
+     "id": "q18_54",
+     "kind": "listen",
+     "promptAr": "كَمْ كِتَابًا عَلَى السَّرِيرِ؟",
+     "options": [
+      "Taxtın üstündə neçə kitab var?",
+      "Taxtın üstündə iki kitab var.",
+      "Taxtın altında neçə kitab var?"
+     ],
+     "answer": 0,
+     "hint": "كَمْ — neçə? (sual), عَلَى — üstündə.",
+     "focus": [
+      "كَمْ",
+      "كِتَابٌ",
+      "عَلَى",
+      "سَرِيرٌ"
+     ]
+    },
+    {
+     "id": "q18_55",
+     "kind": "listen",
+     "promptAr": "لِلْوَلَدِ أُذُنَانِ وَعَيْنَانِ وَرِجْلَانِ.",
+     "options": [
+      "Oğlanın iki qulağı, iki gözü və iki ayağı var.",
+      "Oğlanın iki qulağı, iki əli və iki ayağı var.",
+      "Oğlanın iki qulağı, iki gözü və iki əli var."
+     ],
+     "answer": 0,
+     "hint": "أُذُنَانِ — iki qulaq, عَيْنَانِ — iki göz, رِجْلَانِ — iki ayaq.",
+     "focus": [
+      "وَلَدٌ",
+      "أُذُنٌ",
+      "عَيْنٌ",
+      "رِجْلٌ"
+     ]
+    },
+    {
+     "id": "q18_56",
+     "kind": "order",
+     "promptAz": "Məndə iki yeni qələm var.",
+     "options": [
+      "عِنْدِي",
+      "قَلَمَانِ",
+      "جَدِيدَانِ",
+      "جَدِيدٌ"
+     ],
+     "orderAnswer": "عِنْدِي قَلَمَانِ جَدِيدَانِ",
+     "hint": "İsim və sifət ikilidir: قَلَمَانِ جَدِيدَانِ.",
+     "focus": [
+      "عِنْدَ",
+      "قَلَمٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q18_57",
+     "kind": "order",
+     "promptAz": "Bu iki ağac kimindir?",
+     "options": [
+      "لِمَنْ",
+      "هَاتَانِ",
+      "الشَّجَرَتَانِ؟",
+      "هَذَانِ"
+     ],
+     "orderAnswer": "لِمَنْ هَاتَانِ الشَّجَرَتَانِ؟",
+     "hint": "شَجَرَتَانِ qadın ikilisidir — هَاتَانِ işlənir.",
+     "focus": [
+      "لِمَنْ",
+      "هَاتَانِ",
+      "شَجَرَةٌ"
+     ]
+    },
+    {
+     "id": "q18_58",
+     "kind": "order",
+     "promptAz": "Bu şəhərdə neçə məscid var?",
+     "options": [
+      "كَمْ",
+      "مَسْجِدًا",
+      "فِي",
+      "هَذِهِ",
+      "الْمَدِينَةِ؟",
+      "مَسْجِدٌ"
+     ],
+     "orderAnswer": "كَمْ مَسْجِدًا فِي هَذِهِ الْمَدِينَةِ؟",
+     "hint": "كَمْ cümlənin əvvəlində gəlir, ardınca tək isim ـًا ilə: مَسْجِدًا.",
+     "focus": [
+      "كَمْ",
+      "مَسْجِدٌ",
+      "هَذِهِ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q18_59",
+     "kind": "match",
+     "pairs": {
+      "يَوْمٌ": "gün",
+      "نَهَارٌ": "gündüz",
+      "لَيْلٌ": "gecə",
+      "سَنَةٌ": "il"
+     }
+    },
+    {
+     "id": "q18_60",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "يَوْمٌ",
+     "options": [
+      "أَيَّامٌ",
+      "يَوْمَانِ",
+      "يَوْمُونَ"
+     ],
+     "answer": 0,
+     "hint": "Qırıq cəm: يَوْمٌ → أَيَّامٌ (günlər); يَوْمَانِ isə ikilidir (iki gün).",
+     "focus": [
+      "يَوْمٌ"
+     ]
+    }
+   ],
+   "level5": [
+    {
+     "id": "q18_61",
+     "kind": "choice",
+     "label": "İkili xəbər",
+     "promptAr": "___ بِنْتَانِ ___.",
+     "options": [
+      "هَاتَانِ ... كَبِيرَتَانِ",
+      "هَذَانِ ... كَبِيرَانِ",
+      "هَاتَانِ ... كَبِيرَانِ"
+     ],
+     "answer": 0,
+     "hint": "بِنْتَانِ qadın ikilisidir — هَاتَانِ və sifət كَبِيرَتَانِ.",
+     "focus": [
+      "هَاتَانِ",
+      "بِنْتٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Bu ikisi böyük qızdır."
+    },
+    {
+     "id": "q18_62",
+     "kind": "choice",
+     "label": "كَمْ və cavab",
+     "promptAr": "كَمْ ___ عِنْدَكَ؟ عِنْدِي ___ اثْنَانِ.",
+     "options": [
+      "أَخًا ... أَخَوَانِ",
+      "أَخٌ ... أَخَوَانِ",
+      "أَخًا ... أَخَيْنِ"
+     ],
+     "answer": 0,
+     "hint": "كَمْ-dən sonra ـًا (أَخًا); cavabda mübtəda mərfu ikili: أَخَوَانِ.",
+     "focus": [
+      "كَمْ",
+      "أَخٌ",
+      "اثْنَانِ",
+      "عِنْدَ"
+     ],
+     "tr": "Neçə qardaşın var? Məndə iki qardaş var."
+    },
+    {
+     "id": "q18_63",
+     "kind": "choice",
+     "label": "Cansız cəm və ikili",
+     "promptAr": "الْكُتُبُ ___ وَالْكِتَابَانِ ___.",
+     "options": [
+      "جَدِيدَةٌ ... قَدِيمَانِ",
+      "جَدِيدَةٌ ... قَدِيمٌ",
+      "جَدِيدَانِ ... قَدِيمَانِ"
+     ],
+     "answer": 0,
+     "hint": "الْكُتُبُ cansız cəmdir → tək qadın; الْكِتَابَانِ ikilidir → ـَانِ.",
+     "focus": [
+      "كِتَابٌ",
+      "جَدِيدٌ",
+      "قَدِيمٌ"
+     ],
+     "tr": "Kitablar yenidir, iki kitab isə köhnədir."
+    },
+    {
+     "id": "q18_64",
+     "kind": "choice",
+     "label": "İnsan cəmi və ikili",
+     "promptAr": "هَؤُلَاءِ الْأَوْلَادُ ___ وَهَذَانِ الْوَلَدَانِ ___.",
+     "options": [
+      "صَالِحُونَ ... صَالِحَانِ",
+      "صَالِحُونَ ... صَالِحٌ",
+      "صَالِحَانِ ... صَالِحُونَ"
+     ],
+     "answer": 0,
+     "hint": "İnsan cəmi → ـُونَ; ikili → ـَانِ.",
+     "focus": [
+      "هَؤُلَاءِ",
+      "هَذَانِ",
+      "وَلَدٌ",
+      "صَالِحٌ"
+     ],
+     "tr": "Bu oğlanlar salehdir, bu iki oğlan da salehdir."
+    },
+    {
+     "id": "q18_65",
+     "kind": "ending",
+     "promptAr": "هَاتَانِ ___ جَمِيلَتَانِ.",
+     "options": [
+      "قَرْيَتَانِ",
+      "قَرْيَتَيْنِ",
+      "قَرْيَةٌ",
+      "قَرْيَاتٌ"
+     ],
+     "answer": 0,
+     "hint": "Qadın ikilisində ة → ت: قَرْيَتَانِ; xəbər mərfudur, ona görə ـَانِ.",
+     "focus": [
+      "هَاتَانِ",
+      "قَرْيَةٌ",
+      "جَمِيلٌ"
+     ],
+     "tr": "Bunlar iki gözəl kənddir."
+    },
+    {
+     "id": "q18_66",
+     "kind": "ending",
+     "promptAr": "الْأَقْلَامُ تَحْتَ ___ الْجَدِيدَيْنِ.",
+     "options": [
+      "الْكِتَابَيْنِ",
+      "الْكِتَابَانِ",
+      "الْكِتَابِ"
+     ],
+     "answer": 0,
+     "hint": "تَحْتَ-dən sonra isim məcrur olur; ikilidə məcrur sonluq ـَيْنِ: الْكِتَابَيْنِ.",
+     "focus": [
+      "قَلَمٌ",
+      "تَحْتَ",
+      "كِتَابٌ",
+      "جَدِيدٌ"
+     ],
+     "tr": "Qələmlər iki yeni kitabın altındadır."
+    },
+    {
+     "id": "q18_67",
+     "kind": "ending",
+     "promptAr": "كَمْ ___ فِي الْقَصْرِ الْكَبِيرِ؟",
+     "options": [
+      "بَابًا",
+      "بَابٌ",
+      "بَابٍ",
+      "أَبْوَابٌ"
+     ],
+     "answer": 0,
+     "hint": "كَمْ-dən sonra tək isim ـًا ilə gəlir: بَابًا.",
+     "focus": [
+      "كَمْ",
+      "بَابٌ",
+      "قَصْرٌ",
+      "كَبِيرٌ"
+     ],
+     "tr": "Böyük sarayda neçə qapı var?"
+    },
+    {
+     "id": "q18_68",
+     "kind": "listen",
+     "promptAr": "هَاتَانِ الْأُخْتَانِ كَبِيرَتَانِ وَهَذَانِ الْأَخَوَانِ صَغِيرَانِ.",
+     "options": [
+      "Bu iki bacı böyükdür, bu iki qardaş isə kiçikdir.",
+      "Bu iki bacı kiçikdir, bu iki qardaş isə böyükdür.",
+      "Bu iki qardaş böyükdür, bu iki bacı isə kiçikdir."
+     ],
+     "answer": 0,
+     "hint": "هَاتَانِ qadın, هَذَانِ kişi ikilisidir: أُخْتَانِ — iki bacı, أَخَوَانِ — iki qardaş.",
+     "focus": [
+      "هَاتَانِ",
+      "هَذَانِ",
+      "أُخْتٌ",
+      "أَخٌ",
+      "كَبِيرٌ",
+      "صَغِيرٌ"
+     ]
+    },
+    {
+     "id": "q18_69",
+     "kind": "listen",
+     "promptAr": "لِلْوَلَدِ يَدَانِ وَرِجْلَانِ وَقَلْبٌ وَاحِدٌ.",
+     "options": [
+      "Oğlanın iki əli, iki ayağı və bir ürəyi var.",
+      "Oğlanın iki əli, iki ayağı və iki ürəyi var.",
+      "Oğlanın bir əli, iki ayağı və bir ürəyi var."
+     ],
+     "answer": 0,
+     "hint": "يَدَانِ — iki əl, رِجْلَانِ — iki ayaq, قَلْبٌ وَاحِدٌ — bir ürək.",
+     "focus": [
+      "وَلَدٌ",
+      "يَدٌ",
+      "رِجْلٌ",
+      "قَلْبٌ",
+      "وَاحِدٌ"
+     ]
+    },
+    {
+     "id": "q18_70",
+     "kind": "listen",
+     "promptAr": "كَمْ بَابًا فِي الْقَصْرِ؟ فِيهِ بَابَانِ كَبِيرَانِ.",
+     "options": [
+      "Sarayda neçə qapı var? Orada iki böyük qapı var.",
+      "Sarayda neçə qapı var? Orada iki kiçik qapı var.",
+      "Evdə neçə qapı var? Orada iki böyük qapı var."
+     ],
+     "answer": 0,
+     "hint": "الْقَصْرِ — saray, بَابَانِ كَبِيرَانِ — iki böyük qapı.",
+     "focus": [
+      "كَمْ",
+      "بَابٌ",
+      "قَصْرٌ",
+      "فِيهِ",
+      "كَبِيرٌ"
+     ]
+    },
+    {
+     "id": "q18_71",
+     "kind": "order",
+     "promptAz": "Bu iki yeni qələm kimindir?",
+     "options": [
+      "لِمَنْ",
+      "هَذَانِ",
+      "الْقَلَمَانِ",
+      "الْجَدِيدَانِ؟",
+      "هَذِهِ"
+     ],
+     "orderAnswer": "لِمَنْ هَذَانِ الْقَلَمَانِ الْجَدِيدَانِ؟",
+     "hint": "قَلَمَانِ kişi ikilisidir — هَذَانِ; sifət də ikilidir: الْجَدِيدَانِ.",
+     "focus": [
+      "لِمَنْ",
+      "هَذَانِ",
+      "قَلَمٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q18_72",
+     "kind": "order",
+     "promptAz": "Bu alimin neçə kitabı var?",
+     "options": [
+      "كَمْ",
+      "كِتَابًا",
+      "عِنْدَ",
+      "هَذَا",
+      "الْعَالِمِ؟",
+      "الْعَالِمُ؟"
+     ],
+     "orderAnswer": "كَمْ كِتَابًا عِنْدَ هَذَا الْعَالِمِ؟",
+     "hint": "عِنْدَ-dən sonra isim məcrurdur: الْعَالِمِ؛ كَمْ-dən sonra isim ـًا ilə gəlir: كِتَابًا.",
+     "focus": [
+      "كَمْ",
+      "كِتَابٌ",
+      "عِنْدَ",
+      "هَذَا",
+      "عَالِمٌ"
+     ]
+    },
+    {
+     "id": "q18_73",
+     "kind": "order",
+     "promptAz": "Bu iki oğlan salehdir, bu iki qız isə kiçikdir.",
+     "options": [
+      "هَذَانِ",
+      "الْوَلَدَانِ",
+      "صَالِحَانِ",
+      "وَهَاتَانِ",
+      "الْبِنْتَانِ",
+      "صَغِيرَتَانِ",
+      "صَغِيرَانِ"
+     ],
+     "orderAnswer": "هَذَانِ الْوَلَدَانِ صَالِحَانِ وَهَاتَانِ الْبِنْتَانِ صَغِيرَتَانِ",
+     "hint": "Kişi ikilisi: صَالِحَانِ; qadın ikilisi: صَغِيرَتَانِ.",
+     "focus": [
+      "هَذَانِ",
+      "هَاتَانِ",
+      "وَلَدٌ",
+      "بِنْتٌ",
+      "صَالِحٌ",
+      "صَغِيرٌ"
+     ]
+    },
+    {
+     "id": "q18_74",
+     "kind": "match",
+     "pairs": {
+      "اثْنَانِ": "iki",
+      "هَذَانِ": "bu ikisi (kişi)",
+      "شَهْرٌ": "ay (təqvim)",
+      "نَهَارٌ": "gündüz"
+     }
+    },
+    {
+     "id": "q18_75",
+     "kind": "pick",
+     "label": "Cəmini seç",
+     "promptAr": "رِجْلٌ",
+     "options": [
+      "أَرْجُلٌ",
+      "رِجْلَانِ",
+      "رِجْلُونَ"
+     ],
+     "answer": 0,
+     "hint": "Qırıq cəm: رِجْلٌ → أَرْجُلٌ (ayaqlar); رِجْلَانِ isə ikilidir (iki ayaq).",
+     "focus": [
+      "رِجْلٌ"
+     ]
+    }
+   ]
+  }
+ },
+ "tr": {
+  "q16_01": "Bu kitablar yenidir.",
+  "q16_02": "O saraylar böyükdür.",
+  "q16_04": "Qələmlər haradadır? Onlar evdədir.",
+  "q16_07": "Bu kişilər salehdir, bu evlər isə köhnədir.",
+  "q16_09": "Çaylar böyükdür.",
+  "q16_11": "Daşın üstündəki kitablar yenidir.",
+  "q16_13": "Bu yollar uzaqdır.",
+  "q16_16": "Bu çaylar böyükdür.",
+  "q16_17": "Bu müsəlmanlar məsciddədir.",
+  "q16_18": "Evlər haradadır? Onlar kənddədir.",
+  "q16_19": "Şəhərdəki saraylar böyükdür.",
+  "q16_20": "O ağaclar böyükdür.",
+  "q16_21": "Bu meyvələr ağacdandır.",
+  "q16_22": "Kitablar evdədir.",
+  "q16_31": "Saraylar haradadır? Onlar uzaqdır.",
+  "q16_32": "O dağlar böyükdür, bu möminlər isə salehdir.",
+  "q16_33": "O saraylar kimindir?",
+  "q16_34": "Bacılar haradadır? Onlar evdədir.",
+  "q16_35": "O saraylar uzaqdır.",
+  "q16_36": "Bu kitablar ev sahibinindir.",
+  "q16_37": "O çaylar böyük şəhərdədir.",
+  "q17_01": "Onlarda dəyərli kitablar var.",
+  "q17_02": "Orada hündür taxtlar var.",
+  "q17_04": "Kənddə ağaclar çoxdur.",
+  "q17_07": "Dənizdə gəmilər azdır.",
+  "q17_09": "Sarayın qapıları böyükdür.",
+  "q17_11": "Bunlar pak səhifələrdir.",
+  "q17_13": "Səhifələr taxtın üstündədir.",
+  "q17_16": "Evdə yeni kitablar var.",
+  "q17_17": "Evlərin qapıları kiçikdir.",
+  "q17_18": "Yer üzündə çaylar çoxdur.",
+  "q17_19": "Bunlar geniş evlərdir.",
+  "q17_20": "Kənddə ağaclar çoxdur.",
+  "q17_21": "Məscidin qapıları böyükdür.",
+  "q17_22": "Bunlar hündür taxtlardır.",
+  "q17_31": "O evlər geniş, ağaclar isə çoxdur.",
+  "q17_32": "Bu müsəlmanlar salehdir, bu kitablar isə dəyərlidir.",
+  "q17_33": "Sarayın qapıları böyükdür, cənnətin taxtları isə hündürdür.",
+  "q17_34": "Kənddə az evlər var, onlar kiçikdir.",
+  "q17_35": "Yeni evin qapıları böyükdür.",
+  "q17_36": "Sarayda çoxlu taxtlar var.",
+  "q17_37": "Dağda daşlar çoxdur.",
+  "q18_01": "Məndə iki kitab var.",
+  "q18_02": "Səndə neçə qələm var?",
+  "q18_04": "Bu ikisi saleh kişidir.",
+  "q18_05": "Bu ikisi kiçik qızdır.",
+  "q18_09": "Bu ikisi böyük ağacdır.",
+  "q18_11": "Evdə neçə qapı var?",
+  "q18_13": "Oğlanın iki əli və iki ayağı var.",
+  "q18_16": "Məndə iki yeni kitab var.",
+  "q18_17": "Bu ikisi böyük qapıdır.",
+  "q18_18": "Bu ikisi böyük şəhərdir.",
+  "q18_19": "Neçə qardaşın var?",
+  "q18_20": "Şəhərdə neçə məscid var?",
+  "q18_21": "Mənim iki kiçik qardaşım var.",
+  "q18_22": "Kənddə neçə ev var?",
+  "q18_31": "Bu kitablar yenidir, bu iki qələm də yenidir.",
+  "q18_32": "O ağaclar böyükdür, bu ikisi isə kiçik ağacdır.",
+  "q18_33": "Səndə neçə kitab var? Məndə iki kitab var.",
+  "q18_34": "İki kənd uzaqdır, evlər isə azdır.",
+  "q18_35": "Bu ikisi böyük dənizdir.",
+  "q18_36": "Cənnətdə neçə ağac var?",
+  "q18_37": "Mənim iki kiçik bacım var."
+ }
+}

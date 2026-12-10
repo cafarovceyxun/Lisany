@@ -1,0 +1,1602 @@
+{
+ "lessons": {
+  "62": {
+   "level4": [
+    {
+     "id": "q62_46",
+     "kind": "choice",
+     "label": "Kişi cəmi üçün mövsulu seç",
+     "promptAr": "الْمُؤْمِنُونَ ___ يَخَافُونَ اللَّهَ صَادِقُونَ.",
+     "options": [
+      "الَّذِينَ",
+      "اللَّاتِي",
+      "الَّذِي"
+     ],
+     "answer": 0,
+     "hint": "الْمُؤْمِنُونَ kişi cəmidir, ona görə mövsul əvəzliyi الَّذِينَ olur.",
+     "focus": [
+      "الَّذِينَ"
+     ],
+     "tr": "Allahdan qorxan möminlər doğru danışandırlar."
+    },
+    {
+     "id": "q62_47",
+     "kind": "choice",
+     "label": "Qadın cəmi üçün mövsulu seç",
+     "promptAr": "النِّسَاءُ ___ يَشْكُرْنَ رَبَّهُنَّ مُؤْمِنَاتٌ.",
+     "options": [
+      "اللَّاتِي",
+      "الَّذِينَ",
+      "اللَّتَانِ"
+     ],
+     "answer": 0,
+     "hint": "Cəm qadın üçün mövsul اللَّاتِي-dir; يَشْكُرْنَ də qadın cəmi felidir.",
+     "focus": [
+      "اللَّاتِي"
+     ],
+     "tr": "Rəbbinə şükür edən qadınlar mömin qadınlardır."
+    },
+    {
+     "id": "q62_48",
+     "kind": "choice",
+     "label": "Qadın təsniyə mövsulunu seç (rəf halı)",
+     "promptAr": "الْمَرْأَتَانِ ___ دَخَلَتَا الْمَسْجِدَ صَالِحَتَانِ.",
+     "options": [
+      "اللَّتَانِ",
+      "اللَّذَانِ",
+      "اللَّاتِي"
+     ],
+     "answer": 0,
+     "hint": "İki qadın üçün rəf halında təsniyə mövsul اللَّتَانِ olur.",
+     "focus": [
+      "اللَّتَانِ"
+     ],
+     "tr": "Məscidə daxil olan iki qadın salehdir."
+    },
+    {
+     "id": "q62_49",
+     "kind": "choice",
+     "label": "Ağıllı varlıq üçün ümumi mövsulu seç",
+     "promptAr": "أُحِبُّ ___ يَشْكُرُ اللَّهَ.",
+     "options": [
+      "مَنْ",
+      "مَا",
+      "الَّتِي"
+     ],
+     "answer": 0,
+     "hint": "Şükür edən insan ağıllı varlıqdır, ona görə مَنْ işlənir (مَا ağılsızlar üçündür).",
+     "focus": [
+      "مَنْ",
+      "أُحِبُّ"
+     ],
+     "tr": "Allaha şükür edən kəsi sevirəm."
+    },
+    {
+     "id": "q62_50",
+     "kind": "ending",
+     "label": "يَا أَيُّهَا-dan sonra düzgün sonluğu seç",
+     "promptAr": "يَا أَيُّهَا ___، اِتَّقِ اللَّهَ.",
+     "options": [
+      "النَّبِيَّ",
+      "النَّبِيُّ",
+      "النَّبِيِّ"
+     ],
+     "answer": 1,
+     "hint": "أَيُّهَا-dan sonra gələn الـ-li isim mərfudur: النَّبِيُّ.",
+     "focus": [
+      "أَيُّهَا",
+      "الـ"
+     ],
+     "tr": "Ey peyğəmbər, Allahdan qorx."
+    },
+    {
+     "id": "q62_51",
+     "kind": "ending",
+     "label": "يَا أَيَّتُهَا-dan sonra düzgün sonluğu seç",
+     "promptAr": "يَا أَيَّتُهَا ___، اُذْكُرِي رَبَّكِ.",
+     "options": [
+      "الْمَرْأَةَ",
+      "الْمَرْأَةُ",
+      "الْمَرْأَةِ"
+     ],
+     "answer": 1,
+     "hint": "Qadın nidası يَا أَيَّتُهَا-dan sonra isim mərfu olur: الْمَرْأَةُ.",
+     "focus": [
+      "أَيَّتُهَا",
+      "الـ"
+     ],
+     "tr": "Ey qadın, Rəbbini zikr et."
+    },
+    {
+     "id": "q62_52",
+     "kind": "ending",
+     "label": "Qarşıdakı müəyyən dosta nida (nəkirayi-məqsudə)",
+     "promptAr": "يَا ___، اِذْهَبْ إِلَى السُّوقِ.",
+     "options": [
+      "صَاحِبُ",
+      "صَاحِبًا",
+      "صَاحِبٍ"
+     ],
+     "answer": 0,
+     "hint": "Qarşıdakı müəyyən şəxsə nida tənvinsiz damma üzərində məbni olur: يَا صَاحِبُ.",
+     "focus": [
+      "صَاحِبٌ",
+      "يَا"
+     ],
+     "tr": "Ey dost, bazara get."
+    },
+    {
+     "id": "q62_53",
+     "kind": "listen",
+     "promptAr": "الْمُسْلِمُونَ الَّذِينَ يَشْكُرُونَ رَبَّهُمْ يُحِبُّونَ الْخَيْرَ.",
+     "options": [
+      "Rəbbinə şükür edən müsəlmanlar xeyri sevirlər.",
+      "Rəbbinə şükür edən müsəlmanlar xeyri sevmirlər.",
+      "Rəbbinə şükür edən müsəlman qadınlar xeyri sevirlər."
+     ],
+     "answer": 0,
+     "hint": "الَّذِينَ يَشْكُرُونَ – şükür edən kişilər; يُحِبُّونَ təsdiqdir (inkar yoxdur).",
+     "focus": [
+      "الَّذِينَ",
+      "مُسْلِمٌ"
+     ]
+    },
+    {
+     "id": "q62_54",
+     "kind": "listen",
+     "promptAr": "يَا أَيَّتُهَا الْمَرْأَةُ، اُشْكُرِي اللَّهَ عَلَى نِعْمَتِهِ.",
+     "options": [
+      "Ey qadın, Allaha Onun nemətinə görə şükür et.",
+      "Ey kişi, Allaha Onun nemətinə görə şükür et.",
+      "Ey qadınlar, Allahın nemətini unutmayın."
+     ],
+     "answer": 0,
+     "hint": "يَا أَيَّتُهَا qadına müraciətdir, اُشْكُرِي də qadına yönəlmiş əmrdir.",
+     "focus": [
+      "أَيَّتُهَا",
+      "امْرَأَةٌ"
+     ]
+    },
+    {
+     "id": "q62_55",
+     "kind": "listen",
+     "promptAr": "الْبِنْتَانِ اللَّتَانِ خَرَجَتَا مِنَ الْغُرْفَةِ أُخْتَانِ.",
+     "options": [
+      "Otaqdan çıxan iki qız bacıdır.",
+      "Otaqdan çıxan iki oğlan qardaşdır.",
+      "Otağa daxil olan qızlar bacılardır."
+     ],
+     "answer": 0,
+     "hint": "اللَّتَانِ iki qıza aiddir; خَرَجَتَا – çıxdılar, أُخْتَانِ – iki bacı.",
+     "focus": [
+      "اللَّتَانِ",
+      "أُخْتٌ"
+     ]
+    },
+    {
+     "id": "q62_56",
+     "kind": "order",
+     "promptAz": "Allahdan qorxan kişilər gəldilər.",
+     "options": [
+      "جَاءَ",
+      "الرِّجَالُ",
+      "الَّذِينَ",
+      "يَخَافُونَ",
+      "اللَّهَ",
+      "اللَّاتِي"
+     ],
+     "orderAnswer": "جَاءَ الرِّجَالُ الَّذِينَ يَخَافُونَ اللَّهَ",
+     "hint": "Fel cəmdən əvvəl təkdə qalır (جَاءَ), kişi cəmi üçün mövsul الَّذِينَ-dir.",
+     "focus": [
+      "الَّذِينَ",
+      "جَاءَ"
+     ]
+    },
+    {
+     "id": "q62_57",
+     "kind": "order",
+     "promptAz": "Ey qadın, haqq üzərində səbir et.",
+     "options": [
+      "يَا",
+      "أَيَّتُهَا",
+      "الْمَرْأَةُ",
+      "اِصْبِرِي",
+      "عَلَى",
+      "الْحَقِّ",
+      "أَيُّهَا"
+     ],
+     "orderAnswer": "يَا أَيَّتُهَا الْمَرْأَةُ اِصْبِرِي عَلَى الْحَقِّ",
+     "hint": "Qadına nida يَا أَيَّتُهَا + mərfu isimlə qurulur; əmr də qadın formasındadır: اِصْبِرِي.",
+     "focus": [
+      "أَيَّتُهَا",
+      "حَقٌّ"
+     ]
+    },
+    {
+     "id": "q62_58",
+     "kind": "match",
+     "pairs": {
+      "الَّذِينَ": "o kəslər ki (kişi cəm)",
+      "أَيَّتُهَا": "ey (qadın nida)",
+      "نَفْسٌ": "nəfs, can, öz",
+      "اللَّذَانِ": "o iki kəs ki (kişi)"
+     }
+    },
+    {
+     "id": "q62_59",
+     "kind": "pick",
+     "label": "Məarifənin növü: xüsusi ad",
+     "options": [
+      "مَكَّةُ",
+      "نَهَرٌ",
+      "هَذَا"
+     ],
+     "answer": 0,
+     "hint": "مَكَّةُ şəhərin xüsusi adıdır; xüsusi ad məarifənin növlərindən biridir.",
+     "focus": [
+      "مَكَّةُ"
+     ],
+     "promptAz": "Hansı söz xüsusi addır (الْعَلَمُ)?"
+    },
+    {
+     "id": "q62_60",
+     "kind": "pick",
+     "label": "Düzgün nida ifadəsini seç",
+     "options": [
+      "يَا أَيُّهَا الْمَرْأَةُ",
+      "يَا أَيَّتُهَا الْمَرْأَةُ",
+      "يَا أَيَّتُهَا الرَّجُلُ"
+     ],
+     "answer": 1,
+     "hint": "الْمَرْأَةُ qadındır, ona يَا أَيَّتُهَا işlənir; kişiyə isə يَا أَيُّهَا.",
+     "focus": [
+      "أَيَّتُهَا",
+      "أَيُّهَا"
+     ],
+     "promptAz": "Hansı nida ifadəsi düzgündür?"
+    }
+   ],
+   "level5": [
+    {
+     "id": "q62_61",
+     "kind": "choice",
+     "label": "Hər iki boşluğa uyğun mövsulları seç",
+     "promptAr": "الرَّجُلُ ___ يَعْمَلُ فِي السُّوقِ وَالْمَرْأَةُ ___ تَعْمَلُ فِي الْبَيْتِ صَالِحَانِ.",
+     "options": [
+      "الَّذِي ... الَّتِي",
+      "الَّتِي ... الَّذِي",
+      "الَّذِينَ ... اللَّاتِي"
+     ],
+     "answer": 0,
+     "hint": "Tək kişi üçün الَّذِي, tək qadın üçün الَّتِي işlənir; cəm formalar tək ismə uyğun deyil.",
+     "focus": [
+      "الَّذِي",
+      "الَّتِي"
+     ],
+     "tr": "Bazarda işləyən kişi və evdə işləyən qadın salehdirlər."
+    },
+    {
+     "id": "q62_62",
+     "kind": "choice",
+     "label": "Nida vasitəsini və ismi seç",
+     "promptAr": "يَا ___ ___، اُذْكُرْ رَبَّكَ.",
+     "options": [
+      "أَيُّهَا ... الْعَبْدُ",
+      "أَيَّتُهَا ... الْعَبْدُ",
+      "أَيُّهَا ... الْعَبْدَ"
+     ],
+     "answer": 0,
+     "hint": "Kişi üçün أَيُّهَا lazımdır və ondan sonra gələn isim mərfu olur: الْعَبْدُ.",
+     "focus": [
+      "أَيُّهَا",
+      "عَبْدٌ"
+     ],
+     "tr": "Ey bəndə, Rəbbini zikr et."
+    },
+    {
+     "id": "q62_63",
+     "kind": "choice",
+     "label": "Ağılsız varlıq üçün mövsulu seç",
+     "promptAr": "أَكَلَ الْوَلَدُ ___ وَضَعَتْهُ الْأُمُّ عَلَى السَّرِيرِ.",
+     "options": [
+      "مَا",
+      "الَّذِينَ",
+      "اللَّاتِي"
+     ],
+     "answer": 0,
+     "hint": "Yeyilən şey ağılsız varlıqdır, ona görə ümumi mövsul مَا işlənir.",
+     "focus": [
+      "مَا",
+      "وَلَدٌ"
+     ],
+     "tr": "Oğlan ananın çarpayının üstünə qoyduğunu yedi."
+    },
+    {
+     "id": "q62_64",
+     "kind": "choice",
+     "label": "Təsniyə mövsulunun nəsb halını seç",
+     "promptAr": "رَأَيْتُ الْبِنْتَيْنِ ___ خَرَجَتَا مِنَ الْبَيْتِ.",
+     "options": [
+      "اللَّتَيْنِ",
+      "اللَّتَانِ",
+      "اللَّذَيْنِ"
+     ],
+     "answer": 0,
+     "hint": "الْبِنْتَيْنِ nəsb halındadır və qadın təsniyədir, mövsul da eyni olmalıdır: اللَّتَيْنِ.",
+     "focus": [
+      "اللَّتَانِ",
+      "بِنْتٌ"
+     ],
+     "tr": "Evdən çıxan iki qızı gördüm."
+    },
+    {
+     "id": "q62_65",
+     "kind": "ending",
+     "label": "Muzaf münadanın sonluğunu seç",
+     "promptAr": "يَا ___ اللَّهِ، اِصْبِرْ.",
+     "options": [
+      "عَبْدُ",
+      "عَبْدَ",
+      "عَبْدِ"
+     ],
+     "answer": 1,
+     "hint": "İzafəli münada (muzaf) nəsb olunur: يَا عَبْدَ اللَّهِ.",
+     "focus": [
+      "عَبْدٌ",
+      "يَا"
+     ],
+     "tr": "Ey Allahın qulu, səbir et."
+    },
+    {
+     "id": "q62_66",
+     "kind": "ending",
+     "label": "Ümumi müraciətdə düzgün sonluğu seç",
+     "promptAr": "يَا ___، لَا تَظْلِمْ أَحَدًا.",
+     "options": [
+      "ظَالِمُ",
+      "ظَالِمًا",
+      "ظَالِمٍ"
+     ],
+     "answer": 1,
+     "hint": "Qeyri-müəyyən ümumi müraciətdə (nəkirayi-qeyri-məqsudə) isim mənsub qalır: يَا ظَالِمًا.",
+     "focus": [
+      "ظَالِمٌ",
+      "يَا"
+     ],
+     "tr": "Ey zalım, heç kəsə zülm etmə."
+    },
+    {
+     "id": "q62_67",
+     "kind": "listen",
+     "promptAr": "يَا أَيُّهَا النَّاسُ، اُعْبُدُوا اللَّهَ الَّذِي خَلَقَكُمْ.",
+     "options": [
+      "Ey insanlar, sizi yaradan Allaha ibadət edin.",
+      "Ey möminlər, Allahdan qorxun və səbr edin.",
+      "Ey insan, səni yaradan Allaha ibadət et."
+     ],
+     "answer": 0,
+     "hint": "يَا أَيُّهَا النَّاسُ cəmə müraciətdir; اُعْبُدُوا da cəmə əmrdir (tək deyil).",
+     "focus": [
+      "أَيُّهَا",
+      "نَاسٌ"
+     ]
+    },
+    {
+     "id": "q62_68",
+     "kind": "listen",
+     "promptAr": "الْمَرْأَةُ الَّتِي تَقْرَأُ الْقُرْآنَ فِي الْمَسْجِدِ تُحِبُّ اللَّهَ.",
+     "options": [
+      "Məsciddə Quran oxuyan qadın Allahı sevir.",
+      "Məsciddə Quran oxuyan qadınlar Allahı sevirlər.",
+      "Evdə Quran oxuyan qadın Allahı sevir."
+     ],
+     "answer": 0,
+     "hint": "الَّتِي tək qadına aiddir, فِي الْمَسْجِدِ isə «məsciddə» deməkdir.",
+     "focus": [
+      "الَّتِي",
+      "قُرْآنٌ"
+     ]
+    },
+    {
+     "id": "q62_69",
+     "kind": "listen",
+     "promptAr": "أُحِبُّ مَنْ يَعْمَلُ صَالِحًا وَلَا أُحِبُّ مَنْ يَظْلِمُ النَّاسَ.",
+     "options": [
+      "Saleh iş görən kəsi sevirəm, insanlara zülm edəni sevmirəm.",
+      "Saleh iş görən kəsi sevmirəm, insanlara zülm edəni sevirəm.",
+      "Saleh əməl edənlər insanlara zülm edən kəsi sevmirlər."
+     ],
+     "answer": 0,
+     "hint": "Birinci hissə təsdiq, ikinci hissə وَلَا ilə inkardır; فاعل «mən»dir (أُحِبُّ).",
+     "focus": [
+      "مَنْ",
+      "أُحِبُّ"
+     ]
+    },
+    {
+     "id": "q62_70",
+     "kind": "order",
+     "promptAz": "Allaha ibadət edən iki kişi salehdir.",
+     "options": [
+      "الرَّجُلَانِ",
+      "اللَّذَانِ",
+      "يَعْبُدَانِ",
+      "اللَّهَ",
+      "صَالِحَانِ",
+      "اللَّذَيْنِ"
+     ],
+     "orderAnswer": "الرَّجُلَانِ اللَّذَانِ يَعْبُدَانِ اللَّهَ صَالِحَانِ",
+     "hint": "Mübtəda الرَّجُلَانِ rəf halındadır, ona uyğun mövsul اللَّذَانِ olur.",
+     "focus": [
+      "اللَّذَانِ",
+      "رَجُلٌ"
+     ]
+    },
+    {
+     "id": "q62_71",
+     "kind": "order",
+     "promptAz": "Məscidə daxil olan iki qadın gəldi.",
+     "options": [
+      "جَاءَتِ",
+      "الْمَرْأَتَانِ",
+      "اللَّتَانِ",
+      "دَخَلَتَا",
+      "الْمَسْجِدَ",
+      "اللَّذَانِ"
+     ],
+     "orderAnswer": "جَاءَتِ الْمَرْأَتَانِ اللَّتَانِ دَخَلَتَا الْمَسْجِدَ",
+     "hint": "Fel təsniyə fail-dən əvvəl təkdə qalır (جَاءَتِ), qadın təsniyə mövsulu اللَّتَانِ-dir.",
+     "focus": [
+      "اللَّتَانِ",
+      "جَاءَ"
+     ]
+    },
+    {
+     "id": "q62_72",
+     "kind": "match",
+     "pairs": {
+      "الَّذِي": "o kəs ki (tək kişi)",
+      "الَّتِي": "o kəs ki (tək qadın)",
+      "اللَّاتِي": "o qadınlar ki (cəm)",
+      "مُتَّقٍ": "müttəqi, Allahdan qorxan"
+     }
+    },
+    {
+     "id": "q62_73",
+     "kind": "pick",
+     "label": "Düzgün nida cümləsini seç",
+     "options": [
+      "يَا أَيُّهَا النَّفْسُ، اِصْبِرْ.",
+      "يَا أَيَّتُهَا النَّفْسُ، اِصْبِرِي.",
+      "يَا أَيَّتُهَا النَّفْسَ، اِصْبِرِي."
+     ],
+     "answer": 1,
+     "hint": "النَّفْسُ qadın cinslidir: يَا أَيَّتُهَا + mərfu isim, əmr də qadın formasında (اِصْبِرِي).",
+     "focus": [
+      "أَيَّتُهَا",
+      "نَفْسٌ"
+     ],
+     "promptAz": "Nida baxımından düzgün cümləni seç:"
+    },
+    {
+     "id": "q62_74",
+     "kind": "pick",
+     "label": "Məarifə yoxsa nəkirə?",
+     "options": [
+      "كِتَابُ رَجُلٍ",
+      "قَلَمُ يُوسُفَ",
+      "بَابٌ كَبِيرٌ"
+     ],
+     "answer": 1,
+     "hint": "Məarifəyə (xüsusi ad يُوسُفَ) izafə olunan isim müəyyən olur; qalan ikisi nəkirədir.",
+     "focus": [
+      "يُوسُفُ",
+      "قَلَمٌ"
+     ],
+     "promptAz": "Hansı birləşmə məarifədir (müəyyəndir)?"
+    },
+    {
+     "id": "q62_75",
+     "kind": "pick",
+     "label": "«Allahı zikr edən qadınlar»",
+     "options": [
+      "النِّسَاءُ اللَّاتِي يَذْكُرْنَ اللَّهَ",
+      "النِّسَاءُ الَّذِينَ يَذْكُرْنَ اللَّهَ",
+      "النِّسَاءُ الَّتِي يَذْكُرْنَ اللَّهَ"
+     ],
+     "answer": 0,
+     "hint": "Qadın cəmi üçün mövsul اللَّاتِي-dir; الَّذِينَ kişi cəmi, الَّتِي tək qadın üçündür.",
+     "focus": [
+      "اللَّاتِي",
+      "ذَكَرَ"
+     ],
+     "promptAz": "«Allahı zikr edən qadınlar» ifadəsini ərəbcə seç:"
+    }
+   ]
+  },
+  "63": {
+   "level4": [
+    {
+     "id": "q63_46",
+     "kind": "choice",
+     "label": "Muzaf olan təsniyəni seç",
+     "promptAr": "___ الْمُعَلِّمِ جَدِيدَانِ.",
+     "options": [
+      "كِتَابَانِ",
+      "كِتَابَا",
+      "كِتَابٌ"
+     ],
+     "answer": 1,
+     "hint": "Təsniyə muzaf olduqda sondakı ن düşür: كِتَابَانِ ← كِتَابَا الْمُعَلِّمِ.",
+     "focus": [
+      "مُعَلِّمٌ",
+      "ـَانِ"
+     ],
+     "tr": "Müəllimin iki kitabı yenidir."
+    },
+    {
+     "id": "q63_47",
+     "kind": "choice",
+     "label": "Kişi cəmi muzafı (rəf halı)",
+     "promptAr": "___ الْقَرْيَةِ يَشْكُرُونَ اللَّهَ.",
+     "options": [
+      "طَالِبُونَ",
+      "طَالِبُو",
+      "طَالِبِي"
+     ],
+     "answer": 1,
+     "hint": "Düzgün kişi cəmi muzaf olduqda ن düşür; rəf halında ـُو qalır: طَالِبُو.",
+     "focus": [
+      "طَالِبٌ",
+      "ـُونَ"
+     ],
+     "tr": "Kəndin tələbələri Allaha şükür edirlər."
+    },
+    {
+     "id": "q63_48",
+     "kind": "choice",
+     "label": "Qadın üçün «hər ikisi» + əvəzlik (rəf)",
+     "promptAr": "جَاءَتِ الْبِنْتَانِ ___ إِلَى الْبَيْتِ.",
+     "options": [
+      "كِلْتَاهُمَا",
+      "كِلَاهُمَا",
+      "كِلْتَيْهِمَا"
+     ],
+     "answer": 0,
+     "hint": "Qadın üçün كِلْتَا işlənir; əvəzliklə rəf halında كِلْتَاهُمَا olur (cərdə كِلْتَيْهِمَا).",
+     "focus": [
+      "كِلْتَا",
+      "بِنْتٌ"
+     ],
+     "tr": "Hər iki qız evə gəldi."
+    },
+    {
+     "id": "q63_49",
+     "kind": "choice",
+     "label": "«Mənim müəllimlərimi» (cəm, nəsb) formasını seç",
+     "promptAr": "رَأَيْتُ ___ فِي الْمَسْجِدِ.",
+     "options": [
+      "مُعَلِّمِي",
+      "مُعَلِّمِيَّ",
+      "مُعَلِّمُونِي"
+     ],
+     "answer": 1,
+     "hint": "Kişi cəmi + ـِي birləşəndə iki ي qovuşur: مُعَلِّمِيَّ (təşdidli). مُعَلِّمِي isə təkdir.",
+     "focus": [
+      "مُعَلِّمٌ",
+      "ـِي"
+     ],
+     "tr": "Məsciddə müəllimlərimi gördüm."
+    },
+    {
+     "id": "q63_50",
+     "kind": "ending",
+     "label": "Muzafun ileyh-in düzgün sonluğunu seç",
+     "promptAr": "قَرَأْتُ كِتَابَيِ ___.",
+     "options": [
+      "الطَّالِبُ",
+      "الطَّالِبِ",
+      "الطَّالِبَ"
+     ],
+     "answer": 1,
+     "hint": "İzafədə muzafun ileyh həmişə məcrurdur: الطَّالِبِ.",
+     "focus": [
+      "كِتَابٌ",
+      "طَالِبٌ"
+     ],
+     "tr": "Tələbənin iki kitabını oxudum."
+    },
+    {
+     "id": "q63_51",
+     "kind": "ending",
+     "label": "كِلَا-dan sonra düzgün forma",
+     "promptAr": "كِلَا ___ كَبِيرٌ.",
+     "options": [
+      "الْبَابَيْنِ",
+      "الْبَابَانِ",
+      "الْبَابِ"
+     ],
+     "answer": 0,
+     "hint": "كِلَا-dan sonra gələn isim təsniyə cər halındadır: الْبَابَيْنِ (tək isim yox).",
+     "focus": [
+      "كِلَا",
+      "بَابٌ"
+     ],
+     "tr": "Hər iki qapı böyükdür."
+    },
+    {
+     "id": "q63_52",
+     "kind": "ending",
+     "label": "بِـ-dən sonra düzgün sonluğu seç",
+     "promptAr": "اِئْتِ بِ___ يَا طَالِبُ.",
+     "options": [
+      "الْمِفْتَاحِ",
+      "الْمِفْتَاحَ",
+      "الْمِفْتَاحُ"
+     ],
+     "answer": 0,
+     "hint": "بِـ ön qoşması ismi məcrur edir: بِالْمِفْتَاحِ. اِئْتِ بِـ – «gətir».",
+     "focus": [
+      "اِئْتِ",
+      "مِفْتَاحٌ"
+     ],
+     "tr": "Ey tələbə, açarı gətir."
+    },
+    {
+     "id": "q63_53",
+     "kind": "listen",
+     "promptAr": "كِتَابَا الْمُعَلِّمِ الْجَدِيدَانِ عَلَى السَّرِيرِ.",
+     "options": [
+      "Müəllimin iki yeni kitabı çarpayının üstündədir.",
+      "Müəllimin yeni kitabı çarpayının altındadır.",
+      "Müəllimlərin kitabları otaqdadır."
+     ],
+     "answer": 0,
+     "hint": "كِتَابَا – iki kitab, عَلَى السَّرِيرِ – çarpayının üstündə.",
+     "focus": [
+      "كِتَابٌ",
+      "سَرِيرٌ"
+     ]
+    },
+    {
+     "id": "q63_54",
+     "kind": "listen",
+     "promptAr": "يَا مُعَلِّمُ، اِئْتِ بِالْقَلَمِ وَالْوَرَقِ.",
+     "options": [
+      "Ey müəllim, qələmi və vərəqi gətir.",
+      "Ey tələbə, qələmi və vərəqi gətir.",
+      "Ey müəllim, qələmi və kitabı gətir."
+     ],
+     "answer": 0,
+     "hint": "يَا مُعَلِّمُ – müəllimə müraciət, اِئْتِ بِ – gətir; وَرَقٌ – vərəq.",
+     "focus": [
+      "اِئْتِ",
+      "مُعَلِّمٌ"
+     ]
+    },
+    {
+     "id": "q63_55",
+     "kind": "listen",
+     "promptAr": "سَأَلْتُ مُعَلِّمِيَّ عَنِ الْحَقِّ وَالْخَيْرِ.",
+     "options": [
+      "Müəllimlərimdən haqq və xeyir barədə soruşdum.",
+      "Müəllimimdən haqq və xeyir barədə soruşdum.",
+      "Müəllimlər məndən haqq barədə soruşdular."
+     ],
+     "answer": 0,
+     "hint": "مُعَلِّمِيَّ (təşdidli) cəm «müəllimlərim» deməkdir; təkdə مُعَلِّمِي olardı.",
+     "focus": [
+      "مُعَلِّمٌ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q63_56",
+     "kind": "order",
+     "promptAz": "Şəhərin tələbələri doğru danışandırlar.",
+     "options": [
+      "طَالِبُو",
+      "الْمَدِينَةِ",
+      "صَادِقُونَ",
+      "طَالِبُونَ"
+     ],
+     "orderAnswer": "طَالِبُو الْمَدِينَةِ صَادِقُونَ",
+     "hint": "Muzaf olan düzgün kişi cəmində ن düşür: طَالِبُو الْمَدِينَةِ; xəbər isə ن ilə qalır.",
+     "focus": [
+      "طَالِبٌ",
+      "مَدِينَةٌ"
+     ]
+    },
+    {
+     "id": "q63_57",
+     "kind": "order",
+     "promptAz": "İki əlimi göyə uzatdım və Rəbbimə dua etdim.",
+     "options": [
+      "مَدَدْتُ",
+      "يَدَيَّ",
+      "إِلَى",
+      "السَّمَاءِ",
+      "وَدَعَوْتُ",
+      "رَبِّي",
+      "يَدَايَ"
+     ],
+     "orderAnswer": "مَدَدْتُ يَدَيَّ إِلَى السَّمَاءِ وَدَعَوْتُ رَبِّي",
+     "hint": "Nəsb halında təsniyə + ـِي: يَدَيَّ. يَدَايَ yalnız rəf halında işlənir.",
+     "focus": [
+      "يَدٌ",
+      "ـِي"
+     ]
+    },
+    {
+     "id": "q63_58",
+     "kind": "match",
+     "pairs": {
+      "مُعَلِّمٌ": "müəllim",
+      "طَالِبٌ": "tələbə",
+      "أَتَى": "gəldi",
+      "يَأْتِي": "gəlir"
+     }
+    },
+    {
+     "id": "q63_59",
+     "kind": "pick",
+     "label": "Təsniyə rəf + ـِي",
+     "options": [
+      "عَيْنَايَ",
+      "عَيْنَيَّ",
+      "عَيْنِي"
+     ],
+     "answer": 0,
+     "hint": "Rəf halında təsniyə əlifdən sonra يَ alır: عَيْنَايَ (nəsb-cərdə عَيْنَيَّ).",
+     "focus": [
+      "عَيْنٌ",
+      "ـِي"
+     ],
+     "promptAz": "«Mənim iki gözüm» (rəf halı) ərəbcə hansıdır?"
+    },
+    {
+     "id": "q63_60",
+     "kind": "pick",
+     "label": "كِلَا + əvəzlik (nəsb)",
+     "options": [
+      "رَأَيْتُ الرَّجُلَيْنِ كِلَاهُمَا.",
+      "رَأَيْتُ الرَّجُلَيْنِ كِلَيْهِمَا.",
+      "رَأَيْتُ الرَّجُلَيْنِ كِلْتَيْهِمَا."
+     ],
+     "answer": 1,
+     "hint": "Əvəzliklə كِلَا təsniyə kimi hallanır; nəsbdə كِلَيْهِمَا. كِلْتَيْهِمَا qadın üçündür.",
+     "focus": [
+      "كِلَا",
+      "رَجُلٌ"
+     ],
+     "promptAz": "«İki kişini, hər ikisini gördüm» cümləsinin düzgün yazılışını seç:"
+    }
+   ],
+   "level5": [
+    {
+     "id": "q63_61",
+     "kind": "choice",
+     "label": "Hər iki boşluğa uyğun muzafları seç",
+     "promptAr": "___ الْمَدِينَةِ وَ ___ الْقَرْيَةِ مُؤْمِنُونَ.",
+     "options": [
+      "مُعَلِّمُو ... طَالِبُو",
+      "مُعَلِّمُونَ ... طَالِبُونَ",
+      "مُعَلِّمِي ... طَالِبِي"
+     ],
+     "answer": 0,
+     "hint": "Mübtəda rəf halındadır və muzaf olduğu üçün ن düşür: مُعَلِّمُو، طَالِبُو.",
+     "focus": [
+      "مُعَلِّمٌ",
+      "طَالِبٌ"
+     ],
+     "tr": "Şəhərin müəllimləri və kəndin tələbələri möminlərdir."
+    },
+    {
+     "id": "q63_62",
+     "kind": "choice",
+     "label": "كِلَا və كِلْتَا əvəzliklə (iki boşluq)",
+     "promptAr": "جَاءَ الطَّالِبَانِ ___ وَسَأَلْتُ الْبِنْتَيْنِ ___.",
+     "options": [
+      "كِلَاهُمَا ... كِلْتَيْهِمَا",
+      "كِلَيْهِمَا ... كِلْتَاهُمَا",
+      "كِلَاهُمَا ... كِلْتَاهُمَا"
+     ],
+     "answer": 0,
+     "hint": "Birinci cümlədə rəf halı (كِلَاهُمَا), ikincidə qız üçün nəsb halı (كِلْتَيْهِمَا) lazımdır.",
+     "focus": [
+      "كِلَا",
+      "كِلْتَا"
+     ],
+     "tr": "Hər iki tələbə gəldi və hər iki qızdan soruşdum."
+    },
+    {
+     "id": "q63_63",
+     "kind": "choice",
+     "label": "Cəm + ـِي və mövsul",
+     "promptAr": "أُحِبُّ ___ الَّذِينَ عَلَّمُونِي الدَّرْسَ.",
+     "options": [
+      "مُعَلِّمِيَّ",
+      "مُعَلِّمِي",
+      "مُعَلِّمِينَ"
+     ],
+     "answer": 0,
+     "hint": "Cəm olduğu üçün مُعَلِّمِيَّ (təşdidli) lazımdır; الَّذِينَ də cəm müəllimlərə uyğundur.",
+     "focus": [
+      "مُعَلِّمٌ",
+      "الَّذِينَ"
+     ],
+     "tr": "Mənə dərsi öyrədən müəllimlərimi sevirəm."
+    },
+    {
+     "id": "q63_64",
+     "kind": "ending",
+     "label": "اِئْتِ-dən sonra düzgün sonluğu seç",
+     "promptAr": "أَخَذَ الطَّالِبُ ___ مِنَ الْمُعَلِّمِ وَأَخَذَ يَكْتُبُ.",
+     "options": [
+      "الْقَلَمَ",
+      "الْقَلَمُ",
+      "الْقَلَمِ"
+     ],
+     "answer": 0,
+     "hint": "Birinci أَخَذَ tam feldir («götürdü»), məfulu nəsb olunur: الْقَلَمَ.",
+     "focus": [
+      "أَخَذَ",
+      "قَلَمٌ"
+     ],
+     "tr": "Tələbə müəllimdən qələmi götürdü və yazmağa başladı."
+    },
+    {
+     "id": "q63_65",
+     "kind": "ending",
+     "label": "İzafədə cəm muzafından sonrakı ismin sonluğu",
+     "promptAr": "نَظَرْتُ إِلَى مُعَلِّمِي ___.",
+     "options": [
+      "الْقَرْيَةِ",
+      "الْقَرْيَةُ",
+      "الْقَرْيَةَ"
+     ],
+     "answer": 0,
+     "hint": "Muzafun ileyh məcrurdur: مُعَلِّمِي الْقَرْيَةِ (nəsb-cər halında cəm muzafı ـِي ilə bitir).",
+     "focus": [
+      "قَرْيَةٌ",
+      "مُعَلِّمٌ"
+     ],
+     "tr": "Kəndin müəllimlərinə baxdım."
+    },
+    {
+     "id": "q63_66",
+     "kind": "ending",
+     "label": "كِلَا-dan sonra xəbərin sonluğu",
+     "promptAr": "كِلَا الرَّجُلَيْنِ ___.",
+     "options": [
+      "صَالِحٌ",
+      "صَالِحًا",
+      "صَالِحٍ"
+     ],
+     "answer": 0,
+     "hint": "كِلَا mübtədadır (təqdiri rəf), xəbər isə tək və mərfu olur: صَالِحٌ.",
+     "focus": [
+      "كِلَا",
+      "صَالِحٌ"
+     ],
+     "tr": "Hər iki kişi salehdir."
+    },
+    {
+     "id": "q63_67",
+     "kind": "listen",
+     "promptAr": "سَأَلْتُ مُعَلِّمِي الْقَرْيَةِ عَنْ كِلْتَا الْبِنْتَيْنِ.",
+     "options": [
+      "Kəndin müəllimlərindən hər iki qız barədə soruşdum.",
+      "Kəndin müəllimləri hər iki qızdan soruşdular.",
+      "Kəndin müəlliminə iki qızı göndərdim."
+     ],
+     "answer": 0,
+     "hint": "سَأَلْتُ – soruşdum; مُعَلِّمِي الْقَرْيَةِ – kəndin müəllimləri (nəsb), كِلْتَا الْبِنْتَيْنِ – hər iki qız.",
+     "focus": [
+      "كِلْتَا",
+      "سَأَلَ"
+     ]
+    },
+    {
+     "id": "q63_68",
+     "kind": "listen",
+     "promptAr": "يَا طَالِبُ، اِئْتِ بِالْقَلَمَيْنِ وَأْتِ بِالْوَرَقِ.",
+     "options": [
+      "Ey tələbə, iki qələmi gətir və vərəqi də gətir.",
+      "Ey müəllim, iki qələmi gətir və vərəqi də gətir.",
+      "Ey tələbə, qələmi gətir və iki vərəqi də gətir."
+     ],
+     "answer": 0,
+     "hint": "الْقَلَمَيْنِ – iki qələm, الْوَرَقِ – vərəq; يَا طَالِبُ – tələbəyə müraciət.",
+     "focus": [
+      "اِئْتِ",
+      "طَالِبٌ"
+     ]
+    },
+    {
+     "id": "q63_69",
+     "kind": "listen",
+     "promptAr": "سَمِعْتُ مُعَلِّمِيَّ يَقُولُونَ الْحَقَّ.",
+     "options": [
+      "Müəllimlərimin haqqı dediyini eşitdim.",
+      "Müəllimimin haqqı dediyini eşitdim.",
+      "Müəllimlərimin haqqı demədiyini eşitdim."
+     ],
+     "answer": 0,
+     "hint": "مُعَلِّمِيَّ – müəllimlərim (cəm); يَقُولُونَ də cəmdir və təsdiqdir.",
+     "focus": [
+      "مُعَلِّمٌ",
+      "حَقٌّ"
+     ]
+    },
+    {
+     "id": "q63_70",
+     "kind": "order",
+     "promptAz": "Məscidin iki yeni qapısını açdım.",
+     "options": [
+      "فَتَحْتُ",
+      "بَابَيِ",
+      "الْمَسْجِدِ",
+      "الْجَدِيدَيْنِ",
+      "بَابَا"
+     ],
+     "orderAnswer": "فَتَحْتُ بَابَيِ الْمَسْجِدِ الْجَدِيدَيْنِ",
+     "hint": "Nəsb halında təsniyə muzaf ن-sız olur: بَابَيِ. Sifət də təsniyə nəsb-cərdədir: الْجَدِيدَيْنِ.",
+     "focus": [
+      "بَابٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "id": "q63_71",
+     "kind": "order",
+     "promptAz": "Qələmi gətir və vərəqi də gətir.",
+     "options": [
+      "اِئْتِ",
+      "بِالْقَلَمِ",
+      "وَأْتِ",
+      "بِالْوَرَقِ",
+      "وَاِئْتِ"
+     ],
+     "orderAnswer": "اِئْتِ بِالْقَلَمِ وَأْتِ بِالْوَرَقِ",
+     "hint": "Bağlayıcı وَ-dan sonra اِئْتِ-in vəsl həmzəsi düşür və وَأْتِ olur.",
+     "focus": [
+      "اِئْتِ",
+      "قَلَمٌ"
+     ]
+    },
+    {
+     "id": "q63_72",
+     "kind": "match",
+     "pairs": {
+      "أَتَى": "gəldi",
+      "يَأْتِي": "gəlir",
+      "كِلْتَا": "hər ikisi (qadın)",
+      "طَالِبٌ": "tələbə"
+     }
+    },
+    {
+     "id": "q63_73",
+     "kind": "pick",
+     "label": "Nəsb halında kişi cəmi muzafı",
+     "options": [
+      "رَأَيْتُ طَالِبُو الْمَدِينَةِ.",
+      "رَأَيْتُ طَالِبِي الْمَدِينَةِ.",
+      "رَأَيْتُ طَالِبُونَ الْمَدِينَةِ."
+     ],
+     "answer": 1,
+     "hint": "Məful nəsb halındadır, kişi cəmi nəsbdə ـِي alır və muzaf olduğundan ن düşür: طَالِبِي.",
+     "focus": [
+      "طَالِبٌ",
+      "مَدِينَةٌ"
+     ],
+     "promptAz": "Nəsb halında kişi cəmi muzafı düzgün olan cümləni seç:"
+    },
+    {
+     "id": "q63_74",
+     "kind": "pick",
+     "label": "Məqsur isim + ـِي",
+     "options": [
+      "هُدَايَ وَعَصَايَ",
+      "هُدَيَّ وَعَصَيَّ",
+      "هُدِي وَعَصِي"
+     ],
+     "answer": 0,
+     "hint": "Sonu sakin əliflə bitən məqsur isim ـِي-yə qoşulanda ي fəthə alır: هُدَايَ، عَصَايَ.",
+     "focus": [
+      "هُدًى",
+      "عَصًا"
+     ],
+     "promptAz": "«Mənim hidayətim və mənim əsam» sözlərinin düzgün cütünü seç:"
+    },
+    {
+     "id": "q63_75",
+     "kind": "pick",
+     "label": "كِلَا qaydası",
+     "options": [
+      "جَاءَ كِلَا الرَّجُلَيْنِ.",
+      "جَاءَ كِلَيْ الرَّجُلَيْنِ.",
+      "جَاءَ كِلَاهُمَا الرَّجُلَيْنِ."
+     ],
+     "answer": 0,
+     "hint": "Açıq isimə izafədə كِلَا dəyişmir; كِلَاهُمَا isə yalnız ismin yerinə (və ya ondan sonra) işlənir.",
+     "focus": [
+      "كِلَا",
+      "رَجُلٌ"
+     ],
+     "promptAz": "Hansı cümlədə كِلَا düzgün işlənib?"
+    }
+   ]
+  },
+  "64": {
+   "level4": [
+    {
+     "id": "q64_46",
+     "kind": "choice",
+     "label": "Başlanğıc felinin xəbərini seç",
+     "promptAr": "شَرَعَ الْوَلَدُ ___ الْقُرْآنَ.",
+     "options": [
+      "يَقْرَأُ",
+      "أَنْ يَقْرَأَ",
+      "قَرَأَ"
+     ],
+     "answer": 0,
+     "hint": "Başlanğıc felinin xəbəri أَنْ-siz muzari fel olur: شَرَعَ ... يَقْرَأُ.",
+     "focus": [
+      "شَرَعَ",
+      "يَقْرَأُ"
+     ],
+     "tr": "Oğlan Quran oxumağa başladı."
+    },
+    {
+     "id": "q64_47",
+     "kind": "choice",
+     "label": "Qadın cinsli ismlə xəbərin uyğunluğu",
+     "promptAr": "بَدَأَتِ الْبِنْتُ ___ إِلَى الْمُعَلِّمِ.",
+     "options": [
+      "تَنْظُرُ",
+      "يَنْظُرُ",
+      "تَنْظُرَ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər olan muzari fel qadın ismə uyğun gəlir (تَنْظُرُ) və mərfu qalır, أَنْ yoxdur.",
+     "focus": [
+      "بَدَأَ",
+      "يَنْظُرُ"
+     ],
+     "tr": "Qız müəllimə baxmağa başladı."
+    },
+    {
+     "id": "q64_48",
+     "kind": "choice",
+     "label": "Kişi cəmi ilə muzari xəbər",
+     "promptAr": "أَخَذَ الْمُؤْمِنُونَ ___ اللَّهَ.",
+     "options": [
+      "يَذْكُرُونَ",
+      "يَذْكُرُ",
+      "يَذْكُرَانِ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər olan muzari fel mübtəda ilə uzlaşır: كَثِير möminlər – يَذْكُرُونَ.",
+     "focus": [
+      "أَخَذَ",
+      "ـُونَ"
+     ],
+     "tr": "Möminlər Allahı zikr etməyə başladılar."
+    },
+    {
+     "id": "q64_49",
+     "kind": "choice",
+     "label": "Başlanğıc felini seç",
+     "promptAr": "___ الرَّجُلُ يَعْمَلُ فِي الْبَيْتِ.",
+     "options": [
+      "جَعَلَ",
+      "يَجْعَلُ",
+      "اِجْعَلْ"
+     ],
+     "answer": 0,
+     "hint": "Başlanğıc feli yalnız mazi formasında işlənir: جَعَلَ، يَجْعَلُ yox.",
+     "focus": [
+      "جَعَلَ",
+      "يَعْمَلُ"
+     ],
+     "tr": "Kişi evdə işləməyə başladı."
+    },
+    {
+     "id": "q64_50",
+     "kind": "ending",
+     "label": "Başlanğıc felinin ismini seç",
+     "promptAr": "طَفِقَ ___ يَشْكُرُ اللَّهَ.",
+     "options": [
+      "الْمُسْلِمُ",
+      "الْمُسْلِمَ",
+      "الْمُسْلِمِ"
+     ],
+     "answer": 0,
+     "hint": "Başlanğıc felinin ismi كَانَ-dəki kimi mərfu olur: الْمُسْلِمُ.",
+     "focus": [
+      "طَفِقَ",
+      "مُسْلِمٌ"
+     ],
+     "tr": "Müsəlman Allaha şükür etməyə başladı."
+    },
+    {
+     "id": "q64_51",
+     "kind": "ending",
+     "label": "Muzari xəbərin məfulunu seç",
+     "promptAr": "بَدَأَتِ الْمَرْأَةُ تَكْتُبُ ___.",
+     "options": [
+      "الْجُمْلَةَ",
+      "الْجُمْلَةُ",
+      "الْجُمْلَةِ"
+     ],
+     "answer": 0,
+     "hint": "تَكْتُبُ keçidli feldir, məfulu nəsb olunur: الْجُمْلَةَ.",
+     "focus": [
+      "جُمْلَةٌ",
+      "يَكْتُبُ"
+     ],
+     "tr": "Qadın cümləni yazmağa başladı."
+    },
+    {
+     "id": "q64_52",
+     "kind": "ending",
+     "label": "İsmi cümlənin xəbərini seç",
+     "promptAr": "الْعِلْمُ ___ لِلْقَلْبِ.",
+     "options": [
+      "نُورٌ",
+      "نُورًا",
+      "نُورٍ"
+     ],
+     "answer": 0,
+     "hint": "İsmi cümlədə xəbər mübtəda kimi mərfudur: نُورٌ.",
+     "focus": [
+      "عِلْمٌ",
+      "نُورٌ"
+     ],
+     "tr": "Elm qəlb üçün nurdur."
+    },
+    {
+     "id": "q64_53",
+     "kind": "listen",
+     "promptAr": "شَرَعَ الْمُعَلِّمُ يَكْتُبُ الدَّرْسَ عَلَى الْوَرَقِ.",
+     "options": [
+      "Müəllim dərsi vərəqin üzərinə yazmağa başladı.",
+      "Müəllim dərsi vərəqdən oxumağa başladı.",
+      "Tələbə dərsi vərəqin üzərinə yazmağa başladı."
+     ],
+     "answer": 0,
+     "hint": "شَرَعَ ... يَكْتُبُ – yazmağa başladı; الْمُعَلِّمُ – müəllim; عَلَى الْوَرَقِ – vərəqin üzərinə.",
+     "focus": [
+      "شَرَعَ",
+      "وَرَقٌ"
+     ]
+    },
+    {
+     "id": "q64_54",
+     "kind": "listen",
+     "promptAr": "طَفِقَتِ الْبِنْتَانِ تَنْظُرَانِ إِلَى السَّمَاءِ.",
+     "options": [
+      "İki qız göyə baxmağa başladı.",
+      "İki qız yerə baxmağa başladı.",
+      "Qız göyə baxdı."
+     ],
+     "answer": 0,
+     "hint": "طَفِقَتِ ... تَنْظُرَانِ – təsniyə, baxmağa başladılar; السَّمَاءِ – göy.",
+     "focus": [
+      "طَفِقَ",
+      "سَمَاءٌ"
+     ]
+    },
+    {
+     "id": "q64_55",
+     "kind": "listen",
+     "promptAr": "جَاءَ الرَّجُلُ وَأَخَذَ يَذْكُرُ رَبَّهُ فِي اللَّيْلِ.",
+     "options": [
+      "Kişi gəldi və gecə Rəbbini zikr etməyə başladı.",
+      "Kişi gəldi və gündüz Rəbbini zikr etməyə başladı.",
+      "Kişi gecə Rəbbindən qorxub çıxdı."
+     ],
+     "answer": 0,
+     "hint": "أَخَذَ يَذْكُرُ – zikr etməyə başladı; فِي اللَّيْلِ – gecə.",
+     "focus": [
+      "أَخَذَ",
+      "لَيْلٌ"
+     ]
+    },
+    {
+     "id": "q64_56",
+     "kind": "order",
+     "promptAz": "Möminlər Allaha şükür etməyə başladılar.",
+     "options": [
+      "شَرَعَ",
+      "الْمُؤْمِنُونَ",
+      "يَشْكُرُونَ",
+      "اللَّهَ",
+      "أَنْ"
+     ],
+     "orderAnswer": "شَرَعَ الْمُؤْمِنُونَ يَشْكُرُونَ اللَّهَ",
+     "hint": "Başlanğıc felindən sonra xəbər أَنْ-siz muzari olur; fel cəmdən əvvəl təkdə qalır.",
+     "focus": [
+      "شَرَعَ",
+      "يَشْكُرُ"
+     ]
+    },
+    {
+     "id": "q64_57",
+     "kind": "order",
+     "promptAz": "Müəllim gözəl bir cümlə yazmağa başladı.",
+     "options": [
+      "أَخَذَ",
+      "الْمُعَلِّمُ",
+      "يَكْتُبُ",
+      "جُمْلَةً",
+      "جَمِيلَةً",
+      "كَتَبَ"
+     ],
+     "orderAnswer": "أَخَذَ الْمُعَلِّمُ يَكْتُبُ جُمْلَةً جَمِيلَةً",
+     "hint": "أَخَذَ burada başlanğıc felidir, xəbəri muzari يَكْتُبُ-dur (mazi كَتَبَ yox).",
+     "focus": [
+      "أَخَذَ",
+      "جُمْلَةٌ"
+     ]
+    },
+    {
+     "id": "q64_58",
+     "kind": "match",
+     "pairs": {
+      "جُمْلَةٌ": "cümlə",
+      "فِعْلٌ": "fel, iş",
+      "حَرْفٌ": "hərf, ədat",
+      "وَرَقٌ": "yarpaq, vərəq"
+     }
+    },
+    {
+     "id": "q64_59",
+     "kind": "pick",
+     "label": "Cümlənin növünü tanı",
+     "options": [
+      "جُمْلَةٌ اسْمِيَّةٌ",
+      "جُمْلَةٌ فِعْلِيَّةٌ",
+      "حَرْفٌ"
+     ],
+     "answer": 0,
+     "hint": "Cümlə isimlə (الشَّمْسُ) başlayır, ona görə ismi cümlədir.",
+     "focus": [
+      "جُمْلَةٌ",
+      "سِرَاجٌ"
+     ],
+     "promptAz": "«الشَّمْسُ سِرَاجٌ فِي السَّمَاءِ» hansı növ cümlədir?"
+    },
+    {
+     "id": "q64_60",
+     "kind": "pick",
+     "label": "Başlanğıc feli qaydasına uyğun cümlə",
+     "options": [
+      "أَخَذَ الْوَلَدُ يَكْتُبُ.",
+      "أَخَذَ الْوَلَدُ أَنْ يَكْتُبَ.",
+      "أَخَذَ الْوَلَدُ كَاتِبًا."
+     ],
+     "answer": 0,
+     "hint": "Başlanğıc felinin xəbəri yalnız أَنْ-siz muzari fel olur: أَخَذَ الْوَلَدُ يَكْتُبُ.",
+     "focus": [
+      "أَخَذَ",
+      "يَكْتُبُ"
+     ],
+     "promptAz": "Hansı cümlə başlanğıc feli qaydasına uyğundur?"
+    }
+   ],
+   "level5": [
+    {
+     "id": "q64_61",
+     "kind": "choice",
+     "label": "Başlanğıc feli və xəbəri (iki boşluq)",
+     "promptAr": "___ الطُّلَّابُ ___ الدَّرْسَ.",
+     "options": [
+      "شَرَعَ ... يَقْرَؤُونَ",
+      "يَشْرَعُ ... قَرَؤُوا",
+      "شَرَعَ ... أَنْ يَقْرَؤُوا"
+     ],
+     "answer": 0,
+     "hint": "Başlanğıc feli mazidir (شَرَعَ), xəbəri isə أَنْ-siz muzaridir (يَقْرَؤُونَ).",
+     "focus": [
+      "شَرَعَ",
+      "يَقْرَأُ"
+     ],
+     "tr": "Tələbələr dərsi oxumağa başladılar."
+    },
+    {
+     "id": "q64_62",
+     "kind": "choice",
+     "label": "Təsniyə ilə başlanğıc feli (iki boşluq)",
+     "promptAr": "___ الْمُعَلِّمَانِ ___ الْجُمْلَةَ عَلَى الْوَرَقِ.",
+     "options": [
+      "أَخَذَ ... يَكْتُبَانِ",
+      "أَخَذَا ... يَكْتُبَانِ",
+      "أَخَذَ ... يَكْتُبُ"
+     ],
+     "answer": 0,
+     "hint": "Fel fail-dən əvvəl təkdə (أَخَذَ), xəbər olan muzari isə təsniyə ilə uzlaşır (يَكْتُبَانِ).",
+     "focus": [
+      "أَخَذَ",
+      "ـَانِ"
+     ],
+     "tr": "İki müəllim cümləni vərəqin üzərinə yazmağa başladı."
+    },
+    {
+     "id": "q64_63",
+     "kind": "choice",
+     "label": "Qadın təsniyə ilə xəbər",
+     "promptAr": "طَفِقَتِ الْمَرْأَتَانِ ___ فِي الْمَسْجِدِ.",
+     "options": [
+      "تَقْرَآنِ",
+      "تَقْرَأُ",
+      "أَنْ تَقْرَآ"
+     ],
+     "answer": 0,
+     "hint": "Xəbər təsniyə qadın ismə uyğun gəlir: تَقْرَآنِ; أَنْ qadağandır.",
+     "focus": [
+      "طَفِقَ",
+      "امْرَأَةٌ"
+     ],
+     "tr": "İki qadın məsciddə oxumağa başladı."
+    },
+    {
+     "id": "q64_64",
+     "kind": "ending",
+     "label": "Tam fel kimi أَخَذَ-in məfulunu seç",
+     "promptAr": "أَخَذَ الطَّالِبُ ___ مِنَ الْمُعَلِّمِ وَأَخَذَ يَكْتُبُ.",
+     "options": [
+      "الْقَلَمَ",
+      "الْقَلَمُ",
+      "الْقَلَمِ"
+     ],
+     "answer": 0,
+     "hint": "Birinci أَخَذَ tam feldir («götürdü»), məfulu nəsb olunur: الْقَلَمَ.",
+     "focus": [
+      "أَخَذَ",
+      "قَلَمٌ"
+     ],
+     "tr": "Tələbə müəllimdən qələmi götürdü və yazmağa başladı."
+    },
+    {
+     "id": "q64_65",
+     "kind": "ending",
+     "label": "Başlanğıc feli: qadın ismi",
+     "promptAr": "طَفِقَتِ ___ تَقْرَأُ الْقُرْآنَ.",
+     "options": [
+      "الْمَرْأَةُ",
+      "الْمَرْأَةَ",
+      "الْمَرْأَةِ"
+     ],
+     "answer": 0,
+     "hint": "Başlanğıc felinin ismi mərfudur: الْمَرْأَةُ; xəbər تَقْرَأُ muzaridir.",
+     "focus": [
+      "طَفِقَ",
+      "امْرَأَةٌ"
+     ],
+     "tr": "Qadın Quran oxumağa başladı."
+    },
+    {
+     "id": "q64_66",
+     "kind": "ending",
+     "label": "İzafədə sonluğu seç",
+     "promptAr": "شَرَعَ الْمُعَلِّمُ يَقْرَأُ فِي كِتَابِ ___.",
+     "options": [
+      "اللَّهِ",
+      "اللَّهُ",
+      "اللَّهَ"
+     ],
+     "answer": 0,
+     "hint": "Muzafun ileyh məcrurdur: كِتَابِ اللَّهِ.",
+     "focus": [
+      "شَرَعَ",
+      "كِتَابٌ"
+     ],
+     "tr": "Müəllim Allahın kitabından oxumağa başladı."
+    },
+    {
+     "id": "q64_67",
+     "kind": "listen",
+     "promptAr": "شَرَعَ الطُّلَّابُ يَكْتُبُونَ وَأَخَذَ الْمُعَلِّمُ يَقْرَأُ الدَّرْسَ.",
+     "options": [
+      "Tələbələr yazmağa, müəllim isə dərsi oxumağa başladı.",
+      "Tələbələr dərsi oxumağa, müəllim isə yazmağa başladı.",
+      "Tələbələr yazdılar və müəllim dərsi oxudu."
+     ],
+     "answer": 0,
+     "hint": "İki başlanğıc feli var (شَرَعَ، أَخَذَ): «başladı»; tələbələr yazır, müəllim oxuyur.",
+     "focus": [
+      "شَرَعَ",
+      "أَخَذَ"
+     ]
+    },
+    {
+     "id": "q64_68",
+     "kind": "listen",
+     "promptAr": "الْقُرْآنُ سِرَاجٌ لِلْقَلْبِ وَنُورٌ لِلنَّاسِ.",
+     "options": [
+      "Quran qəlb üçün çıraq, insanlar üçün nurdur.",
+      "Quran qəlbə nur gətirdi, insanlar çıraq yandırdılar.",
+      "Qəlb Quran üçün çıraq, insanlar isə nurdur."
+     ],
+     "answer": 0,
+     "hint": "Cümlə ismi cümlədir: الْقُرْآنُ mübtəda, سِرَاجٌ وَنُورٌ xəbərdir.",
+     "focus": [
+      "سِرَاجٌ",
+      "نُورٌ"
+     ]
+    },
+    {
+     "id": "q64_69",
+     "kind": "listen",
+     "promptAr": "طَفِقَ الْكَافِرُ يَنْظُرُ إِلَى النَّارِ وَيَخَافُ.",
+     "options": [
+      "Kafir oda baxmağa və qorxmağa başladı.",
+      "Kafir odun yanına getdi və qorxmadı.",
+      "Mömin cənnətə baxmağa başladı."
+     ],
+     "answer": 0,
+     "hint": "طَفِقَ ... يَنْظُرُ – baxmağa başladı; النَّارِ – od, وَيَخَافُ – və qorxur.",
+     "focus": [
+      "طَفِقَ",
+      "نَارٌ"
+     ]
+    },
+    {
+     "id": "q64_70",
+     "kind": "order",
+     "promptAz": "İki qız Rəbbinə şükür etməyə başladı.",
+     "options": [
+      "جَعَلَتِ",
+      "الْبِنْتَانِ",
+      "تَشْكُرَانِ",
+      "رَبَّهُمَا",
+      "تَشْكُرُ"
+     ],
+     "orderAnswer": "جَعَلَتِ الْبِنْتَانِ تَشْكُرَانِ رَبَّهُمَا",
+     "hint": "Qadın təsniyə: fel təkdə qalır (جَعَلَتِ), xəbər olan muzari təsniyə olur (تَشْكُرَانِ).",
+     "focus": [
+      "جَعَلَ",
+      "بِنْتٌ"
+     ]
+    },
+    {
+     "id": "q64_71",
+     "kind": "order",
+     "promptAz": "İki tələbə cümləni yazmağa başladı.",
+     "options": [
+      "بَدَأَ",
+      "الطَّالِبَانِ",
+      "يَكْتُبَانِ",
+      "الْجُمْلَةَ",
+      "تَكْتُبَانِ"
+     ],
+     "orderAnswer": "بَدَأَ الطَّالِبَانِ يَكْتُبَانِ الْجُمْلَةَ",
+     "hint": "Kişi təsniyəsi üçün muzari يَكْتُبَانِ olur (تَكْتُبَانِ qadındır); أَنْ yoxdur.",
+     "focus": [
+      "بَدَأَ",
+      "جُمْلَةٌ"
+     ]
+    },
+    {
+     "id": "q64_72",
+     "kind": "match",
+     "pairs": {
+      "شَرَعَ": "başladı (başlanğıc feli)",
+      "طَفِقَ": "başladı (dərhal)",
+      "حَرْفٌ": "hərf, ədat",
+      "خَلْقٌ": "yaradılış, məxluq"
+     }
+    },
+    {
+     "id": "q64_73",
+     "kind": "pick",
+     "label": "Qaydanı pozan cümləni tap",
+     "options": [
+      "شَرَعَ الطَّالِبُ يَقْرَأُ.",
+      "شَرَعَ الطَّالِبُ أَنْ يَقْرَأَ.",
+      "شَرَعَ الطَّالِبُ يَكْتُبُ."
+     ],
+     "answer": 1,
+     "hint": "Başlanğıc felinin xəbərində أَنْ qoymaq olmaz, çünki iş artıq başlayıb.",
+     "focus": [
+      "شَرَعَ",
+      "أَنْ"
+     ],
+     "promptAz": "Hansı cümlə başlanğıc feli qaydasını pozur?"
+    },
+    {
+     "id": "q64_74",
+     "kind": "pick",
+     "label": "Feli cümlə və başlanğıc feli",
+     "options": [
+      "الطَّالِبُ يَقْرَأُ الدَّرْسَ.",
+      "أَخَذَ الطَّالِبُ يَقْرَأُ الدَّرْسَ.",
+      "قَرَأَ الطَّالِبُ الدَّرْسَ."
+     ],
+     "answer": 1,
+     "hint": "Yalnız ikinci cümlədə أَخَذَ «başladı» mənasında, xəbəri muzari يَقْرَأُ ilə işlənib.",
+     "focus": [
+      "أَخَذَ",
+      "دَرْسٌ"
+     ],
+     "promptAz": "Hansı cümlədə başlanğıc feli işlənib?"
+    },
+    {
+     "id": "q64_75",
+     "kind": "pick",
+     "label": "Başlanğıc feli yalnız mazi",
+     "options": [
+      "شَرَعَ",
+      "طَفِقَ",
+      "يَشْرَعُ"
+     ],
+     "answer": 2,
+     "hint": "Başlanğıc felləri yalnız mazi formasındadır; muzari يَشْرَعُ bu mənada işlənmir.",
+     "focus": [
+      "شَرَعَ",
+      "طَفِقَ"
+     ],
+     "promptAz": "Başlanğıc feli yalnız mazi formada işlənir. Hansı forma bu qaydaya uyğun DEYİL?"
+    }
+   ]
+  }
+ },
+ "tr": {
+  "q62_01": "Səbir edən müsəlmanlar nicat tapanlardır.",
+  "q62_02": "Məscidə daxil olan qadınlar salehdirlər.",
+  "q62_03": "Ey kişi, haqq üzərində səbir et.",
+  "q62_04": "Ey nəfs, Allaha şükür et.",
+  "q62_05": "Ey kişi, evə daxil ol.",
+  "q62_06": "Ey mömin, Quranı oxu.",
+  "q62_16": "Şəhərdə işləyən iki kişi gəldi.",
+  "q62_17": "Dərsi oxuyan iki qız bunlardır.",
+  "q62_18": "Saleh iş görən kəsi sevirəm.",
+  "q62_19": "Ey qafil, Allahı zikr etməyi unutma.",
+  "q62_20": "Ey oğlan, kitabını oxu.",
+  "q62_21": "Ey müsəlman, Allahı çox zikr et.",
+  "q62_31": "Məscidə daxil olan iki kişidən soruşdum.",
+  "q62_32": "Kənddə olan iki bağa baxdım.",
+  "q62_33": "Kitabda yazdığın şeyi oxudum.",
+  "q62_34": "Ey elm sahibi, bildiyinlə əməl et.",
+  "q62_35": "Ey bəndə, Allahın nemətinə şükür et.",
+  "q62_36": "Ey qız, dərsi əzbərlə.",
+  "q63_01": "Tələbənin iki kitabı yenidir.",
+  "q63_02": "Şəhərin müəllimləri doğru danışan alimlərdir.",
+  "q63_03": "Hər iki bağ gözəldir.",
+  "q63_04": "Məscidin iki qapısı açıqdır.",
+  "q63_05": "Hər iki tələbə doğru danışandır.",
+  "q63_06": "Kəndin müsəlmanları xeyri sevirlər.",
+  "q63_16": "Şəhərin müəllimlərindən elm haqqında soruşdum.",
+  "q63_17": "Bu, yeriyərkən istifadə etdiyim əsamdır.",
+  "q63_18": "Hər iki tələbə məscidə gəldi.",
+  "q63_19": "Tələbənin iki kitabını oxudum.",
+  "q63_20": "Bunlar mənim iki əlimdir.",
+  "q63_21": "Otağa get və qələmi gətir.",
+  "q63_31": "Hər iki tələbədən kitab haqqında soruşdum.",
+  "q63_32": "Səhər hər iki otağı açdım.",
+  "q63_33": "Dənizdə hər iki gəmiyə baxdım.",
+  "q63_34": "Kasıba kömək üçün iki əlimi uzatdım.",
+  "q63_35": "Məsciddə hər iki tələbəyə baxdım.",
+  "q63_36": "Müəllimlərim bu gün gəldilər və bizə dərsi öyrətdilər.",
+  "q64_01": "Tələbə dərsi oxumağa başladı.",
+  "q64_02": "Müəllim vərəqin üzərinə yazmağa başladı.",
+  "q64_03": "Kişi Rəbbini zikr etməyə başladı.",
+  "q64_04": "Tələbə cümləni yazmağa başladı.",
+  "q64_05": "Oğlan Quranı dinləməyə başladı.",
+  "q64_06": "Elm qaranlıqda çıraqdır.",
+  "q64_16": "Qız hərfləri yazmağa başladı.",
+  "q64_17": "Tələbələr müəllimin sözünü dinləməyə başladılar.",
+  "q64_18": "Qadınlar Quran oxumağa başladılar.",
+  "q64_19": "Tələbə kitaba baxmağa başladı.",
+  "q64_20": "Tələbə vərəqin üzərinə bir cümlə yazdı.",
+  "q64_21": "Mömin Allaha Onun nemətinə görə şükür etməyə başladı.",
+  "q64_31": "Tələbə dərsi vərəqin üzərinə yazmağa başladı.",
+  "q64_32": "İki tələbə dərsi birlikdə oxumağa başladı.",
+  "q64_33": "Müəllimlər tələbələrə ərəb dilini öyrətməyə başladılar.",
+  "q64_34": "Mömin Rəbbinə tövbə etməyə başladı.",
+  "q64_35": "Tələbə vərəqi müəllimdən götürdü.",
+  "q64_36": "Müsəlmanlar məscidin qapılarını açmağa başladılar."
+ }
+}

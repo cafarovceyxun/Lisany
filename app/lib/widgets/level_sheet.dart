@@ -10,13 +10,15 @@ import '../theme.dart';
 import 'common.dart';
 import 'hearts_sheet.dart';
 
-/// Səviyyə adları (1..3).
-const levelNames = ['Tanışlıq', 'Məşq', 'Çətin'];
+/// Səviyyə adları (1..5).
+const levelNames = ['Tanışlıq', 'Məşq', 'Çətin', 'Möhkəmləndirmə', 'Ustalıq'];
 
-String levelName(int level) => levelNames[(level - 1).clamp(0, 2)];
+String levelName(int level) =>
+    levelNames[(level - 1).clamp(0, levelNames.length - 1)];
 
-/// "1-ci səviyyə", "3-cü səviyyə".
-String levelOrdinal(int level) => '$level-${level == 3 ? 'cü' : 'ci'} səviyyə';
+/// "1-ci səviyyə", "3-cü səviyyə", "4-cü səviyyə".
+String levelOrdinal(int level) =>
+    '$level-${level == 3 || level == 4 ? 'cü' : 'ci'} səviyyə';
 
 /// Dərsin səviyyə göstəricisi: keçilən səviyyələr dolu nöqtə.
 class LevelDots extends StatelessWidget {
@@ -169,9 +171,11 @@ class _LevelSheet extends StatelessWidget {
             Center(child: LevelDots(done, size: 10)),
             const SizedBox(height: 6),
             Text(
-              next == null
+              next != null
+                  ? 'Növbəti: ${levelOrdinal(next)} · ${levelName(next)}'
+                  : done >= Lesson.levelCount
                   ? 'Bütün səviyyələr keçilib — istədiyini təkrarla.'
-                  : 'Növbəti: ${levelOrdinal(next)} · ${levelName(next)}',
+                  : 'Növbəti səviyyə tezliklə əlavə olunacaq.',
               textAlign: TextAlign.center,
               style: ui(13, color: C.muted),
             ),
@@ -191,6 +195,8 @@ class _LevelSheet extends StatelessWidget {
                 score: lv == 1 ? appState.lessonScores[lesson.n] : null,
                 state: lv <= done
                     ? _TileState.done
+                    : !lesson.hasLevel(lv)
+                    ? _TileState.soon
                     : lv == next
                     ? _TileState.next
                     : appState.teacherMode
@@ -215,8 +221,9 @@ class _LevelSheet extends StatelessWidget {
   }
 }
 
-/// `open` — müəllim baxışında sırası çatmamış, amma açıq səviyyə.
-enum _TileState { done, next, open, locked }
+/// `open` — müəllim baxışında sırası çatmamış, amma açıq səviyyə;
+/// `soon` — məzmunu hələ yazılmayıb.
+enum _TileState { done, next, open, locked, soon }
 
 class _LevelTile extends StatelessWidget {
   final int level, count;
@@ -233,17 +240,19 @@ class _LevelTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final locked = state == _TileState.locked;
+    final soon = state == _TileState.soon;
+    final locked = state == _TileState.locked || soon;
     final color = switch (state) {
       _TileState.done => P.gold,
       _TileState.next => P.green,
       _TileState.open => P.blue,
-      _TileState.locked => C.faint,
+      _TileState.locked || _TileState.soon => C.faint,
     };
     final action = switch (state) {
       _TileState.done => 'TƏKRARLA',
       _TileState.next => 'BAŞLA',
       _TileState.open => 'BAX',
+      _TileState.soon => 'TEZLİKLƏ',
       _TileState.locked => '',
     };
     return Opacity(
@@ -252,7 +261,11 @@ class _LevelTile extends StatelessWidget {
         onTap: locked
             ? () => ScaffoldMessenger.of(context).showSnackBar(
                 SnackBar(
-                  content: Text('Əvvəlcə ${levelOrdinal(level - 1)}ni keç.'),
+                  content: Text(
+                    soon
+                        ? '${levelOrdinal(level)} hazırlanır — tezliklə əlavə olunacaq.'
+                        : 'Əvvəlcə ${levelOrdinal(level - 1)}ni keç.',
+                  ),
                 ),
               )
             : onTap,
@@ -276,7 +289,7 @@ class _LevelTile extends StatelessWidget {
                     color: color,
                     size: 24,
                   ),
-                  _TileState.locked => const Icon(
+                  _TileState.locked || _TileState.soon => const Icon(
                     Icons.lock_rounded,
                     color: C.faint,
                     size: 20,
@@ -300,7 +313,7 @@ class _LevelTile extends StatelessWidget {
                   const SizedBox(height: 2),
                   Text(
                     [
-                      '$count təmrin',
+                      if (!soon) '$count təmrin',
                       if (level == 1) 'növbəti dərsi açır',
                       if (score != null) 'ən yaxşı: $score%',
                     ].join(' · '),
