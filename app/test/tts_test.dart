@@ -3,6 +3,9 @@ import 'dart:io';
 
 import 'package:lisany/data/course.dart';
 import 'package:lisany/data/tts.dart';
+
+import 'audio_source.dart';
+
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -18,8 +21,8 @@ void main() {
     ) as Map<String, dynamic>;
     for (final entry in manifest.entries) {
       expect(
-        File('assets/audio/tts/${entry.key}').existsSync(),
-        isTrue,
+        audioSource('assets/audio/tts/${entry.key}'),
+        isNotNull,
         reason: '${entry.key} (${entry.value})',
       );
     }

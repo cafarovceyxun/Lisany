@@ -39,13 +39,25 @@ python3 -I content/tools/fetch_audio.py ayah|wbw|all [--only 31:11,14:52]   # da
 
 ## Quran say göstəriciləri
 
-Lüğətdəki "Quranda N×" rəqəmləri `content/tools/quran_counts.py` ilə Tanzil mətnindən **təxmini**
-sayılıb (önlük/şəkilçi atılır, forma uyğunluğu; fel törəmələri sayılmır). Quranic Arabic Corpus
-lemma sayları ilə üst-üstə düşməyə bilər — yayımdan əvvəl Corpus ilə yoxlanmalıdır.
+Lüğətdəki "Quranda N×" rəqəmləri **Quranic Arabic Corpus** morfologiyasındandır
+(`content/raw/quranic-corpus-morphology-0.4.zip`, v0.4, © Kais Dukes, GNU GPL — fayl dəyişdirilmədən saxlanır;
+şərt: mənbə göstərilsin və corpus.quran.com-a link verilsin — app-ın «Mənbələr» vərəqində var). Yükləmə:
+corpus.quran.com/download (e-poçt + şərtlərin qəbulu, istifadəçi endirdi 2026-12-11).
+
+Hər lüğət sözünün say qaydası `content/quran_counts.json`-dadır (`spec` + `count`), qayda dili skriptin
+başındadır. Qısa: lüğət forması lemmanın özüdürsə (كَتَبَ, بَيْتٌ) lemmanın bütün formaları (+ lüğətdə yazılan
+cəmin ayrıca lemması), təsrif olunmuş formadırsa (كُنْتُ, يَكْتُبُ, لَمْ يَكُنْ, رَجُلَيْنِ) yalnız həmin forma.
+Quranda olmayan söz — 0.
 
 ```bash
-python3 -I content/tools/quran_counts.py ذلك بيت:بيوت مسجد:مساجد
+python3 -I content/tools/quran_corpus_counts.py           # JSON Corpus ilə uyğundurmu
+python3 -I content/tools/quran_corpus_counts.py --update  # spec dəyişəndən sonra count-ları yenilə
+python3 -I content/tools/quran_corpus_counts.py --apply   # rəqəmləri course.dart, lessons/*.dart, books_3_4.json-a yaz
 ```
+
+Yeni lüğət sözü əlavə edəndə `quran_counts.json`-a qayda yaz (`app/test/quran_counts_test.dart` yoxlayır).
+Köhnə `content/tools/quran_counts.py` (Tanzil mətnindən forma uyğunluğu ilə təxmini say) artıq işlədilmir:
+onun rəqəmlərinin ~60%-i Corpus-dan fərqli idi (məs. أُمٌّ 248 — أَمْ bağlayıcısı da sayılırdı; فِيهِ 374, əslində 128).
 
 ## "Quranda" ayələrinin seçimi
 

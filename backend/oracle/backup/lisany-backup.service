@@ -1,0 +1,16 @@
+[Unit]
+Description=Lisany DB yedəyi (pg_dump → age → Oracle Object Storage)
+Wants=network-online.target docker.service
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/lisany-backup
+# Aşağı prioritet: app trafiki ilə yarışmasın.
+Nice=10
+IOSchedulingClass=idle
+# Yüngül sərtləşdirmə (/usr, /etc yalnız oxu). `strict`/ProtectHome docker CLI-ni (socket,
+# /root/.docker) sındıra bilər — yoxlamadan sərtləşdirmə.
+ProtectSystem=full
+PrivateTmp=true
+NoNewPrivileges=true

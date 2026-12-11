@@ -1183,6 +1183,13 @@ class _ProfileEditorState extends State<_ProfileEditor> {
     final typed = _cleanUsername(_name.text);
     final changed = typed != p.username;
     final hasName = p.username != null;
+    // Sinif üzvü adı silə bilməz (server `in_class` qaytarır): müəllim şagirdi adla görür, adsız üzv
+    // siyahıdan düşürdü və çıxarıla bilmirdi. Siyahı köhnədirsə (müəllim və s.) server özü deyir.
+    final clearBlocked =
+        changed &&
+        typed == null &&
+        hasName &&
+        accountService.joinedClasses.isNotEmpty;
     return Panel(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1199,7 +1206,7 @@ class _ProfileEditorState extends State<_ProfileEditor> {
                   onChanged: (_) => setState(() {}),
                 ),
               ),
-              if (changed) ...[
+              if (changed && !clearBlocked) ...[
                 const SizedBox(width: 8),
                 Padding(
                   padding: const EdgeInsets.only(top: 8),
@@ -1222,6 +1229,14 @@ class _ProfileEditorState extends State<_ProfileEditor> {
             '3–20 simvol: kiçik latın hərfi, rəqəm, _ və nöqtə.',
             style: ui(12, color: C.faint),
           ),
+          if (clearBlocked)
+            Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Text(
+                accountErrorText(const AccountException('in_class')),
+                style: ui(12, color: C.muted, height: 1.4),
+              ),
+            ),
           _ErrorText(_error),
           const SizedBox(height: 4),
           _Switch(

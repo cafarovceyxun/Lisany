@@ -1,0 +1,11 @@
+[Unit]
+Description=Lisany DB yedəyi — hər gecə
+
+[Timer]
+# Bakı vaxtı ilə 04:15 (server UTC-dədirsə 00:15 UTC). Server bağlı idisə açılanda bir dəfə işləyir.
+OnCalendar=*-*-* 04:15:00 Asia/Baku
+RandomizedDelaySec=10min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

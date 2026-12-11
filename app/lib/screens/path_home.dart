@@ -9,6 +9,7 @@ import '../data/review_bank.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/hearts_sheet.dart';
+import '../widgets/homework.dart';
 import '../widgets/level_sheet.dart';
 import '../widgets/motion.dart';
 import 'exercise_screen.dart';
@@ -78,11 +79,57 @@ class PathHome extends StatelessWidget {
     final node = u.nodes[idx];
     final s = appState;
     if (node.kind == PathNodeKind.lesson) return s.statusOf(node.lesson!);
-    // Təkrar və Quran düyünləri bölmənin bir dərsi bitəndən sonra açılır.
+    // Təkrar və Quran düyünləri bölmənin bir dərsi bitəndən sonra açılır;
+    // müəllim baxışında həmişə açıqdır (bütün dərslərlə, [_practiceLessons]).
     if (u.lessons.any(s.isDone)) {
       return LessonStatus.done;
     }
-    return LessonStatus.locked;
+    return s.teacherMode ? LessonStatus.open : LessonStatus.locked;
+  }
+
+  /// Təkrar/Quran düyünü üçün dərslər (müəllim baxışında bölmənin hamısı).
+  static List<Lesson> _practiceLessons(PathUnit u) => [
+    for (final n in unitPracticeLessons(
+      u,
+      teacher: appState.teacherMode,
+      isDone: appState.isDone,
+    ))
+      ?lessonByN(n),
+  ];
+
+  static void _openLesson(
+    BuildContext context,
+    Lesson lesson,
+    LessonStatus st,
+  ) {
+    // Bitmiş dərs: səviyyə seçimi (2–5-ci səviyyə, təkrar, izah).
+    // Müəllim baxışında hər dərs belə açılır — istənilən səviyyəyə baxmaq olur.
+    if (st == LessonStatus.done || appState.teacherMode) {
+      openLevelSheet(context, lesson);
+      return;
+    }
+    if (appState.outOfHearts) {
+      openHeartsSheetAndRoute(context, lesson: lesson.n);
+      return;
+    }
+    Navigator.of(context)
+        .push(MaterialPageRoute(builder: (_) => LessonScreen(lesson: lesson)));
+  }
+
+  /// Ev tapşırığından: yoldakı dərs düyünü kimi açılır; bağlı dərsdə izah.
+  static void _openHomework(BuildContext context, Lesson lesson) {
+    final st = appState.statusOf(lesson.n);
+    if (st == LessonStatus.locked) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            '${lesson.label} hələ bağlıdır — yolda əvvəlki dərsləri bitir.',
+          ),
+        ),
+      );
+      return;
+    }
+    _openLesson(context, lesson, st);
   }
 
   void _tap(BuildContext context, PathUnit u, int idx) {
@@ -93,19 +140,7 @@ class PathHome extends StatelessWidget {
         ? lessonByN(node.lesson!)
         : null;
     if (lesson != null && st != LessonStatus.locked) {
-      // Bitmiş dərs: səviyyə seçimi (2–5-ci səviyyə, təkrar, izah).
-      // Müəllim baxışında hər dərs belə açılır — istənilən səviyyəyə baxmaq olur.
-      if (st == LessonStatus.done || appState.teacherMode) {
-        openLevelSheet(context, lesson);
-        return;
-      }
-      if (appState.outOfHearts) {
-        openHeartsSheetAndRoute(context, lesson: lesson.n);
-        return;
-      }
-      Navigator.of(
-        context,
-      ).push(MaterialPageRoute(builder: (_) => LessonScreen(lesson: lesson)));
+      _openLesson(context, lesson, st);
     } else if (st == LessonStatus.locked) {
       m.showSnackBar(
         const SnackBar(
@@ -113,13 +148,9 @@ class PathHome extends StatelessWidget {
         ),
       );
     } else if (node.kind == PathNodeKind.review) {
-      // Bölmənin öz təkrarı: yalnız bu bölmənin bitmiş dərsləri, qarışıq
+      // Bölmənin öz təkrarı: bu bölmənin bitmiş dərsləri, qarışıq
       // suallar (sözlər, dinləmə, qrammatika, yazma). Ürək itmir.
-      final done = [
-        for (final n in u.nodes)
-          if (n.kind == PathNodeKind.lesson && appState.isDone(n.lesson!))
-            ?lessonByN(n.lesson!),
-      ];
+      final done = _practiceLessons(u);
       Navigator.of(context).push(
         MaterialPageRoute(
           builder: (_) => ExerciseScreen(
@@ -130,12 +161,9 @@ class PathHome extends StatelessWidget {
         ),
       );
     } else if (node.kind == PathNodeKind.quran) {
-      // Bölmənin bitmiş dərslərinin ayələri (düyün ən azı biri bitəndə açılır).
-      final done = [
-        for (final n in u.nodes)
-          if (n.kind == PathNodeKind.lesson && appState.isDone(n.lesson!))
-            ?lessonByN(n.lesson!),
-      ];
+      // Bölmənin bitmiş dərslərinin ayələri (düyün ən azı biri bitəndə açılır;
+      // müəllim baxışında bütün dərslərin ayələri).
+      final done = _practiceLessons(u);
       Navigator.of(context).push(
         MaterialPageRoute(
           builder: (_) => QuranPracticeScreen(
@@ -175,6 +203,7 @@ class PathHome extends StatelessWidget {
                     return ListView(
                       padding: const EdgeInsets.fromLTRB(16, 8, 16, 40),
                       children: [
+                        HomeworkPanel(onOpen: (l) => _openHomework(context, l)),
                         for (final u in pathUnits) ...[
                           if (u.n == 1 && u.book > 1) _BookHeader(u.book),
                           _UnitBanner(

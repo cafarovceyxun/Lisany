@@ -1,0 +1,3522 @@
+{
+ "lex:hadha": {
+  "ar": "هَذَا",
+  "spec": "F:ha`*aA:MS",
+  "count": 225
+ },
+ "lex:jabal": {
+  "ar": "جَبَلٌ",
+  "spec": "L:jabal",
+  "count": 39
+ },
+ "lex:bahr": {
+  "ar": "بَحْرٌ",
+  "spec": "L:baHor",
+  "count": 41
+ },
+ "lex:najm": {
+  "ar": "نَجْمٌ",
+  "spec": "L:n~ajom",
+  "count": 13
+ },
+ "lex:rajul": {
+  "ar": "رَجُلٌ",
+  "spec": "L:rajul+rijaAl",
+  "count": 57
+ },
+ "lex:walad": {
+  "ar": "وَلَدٌ",
+  "spec": "L:walad",
+  "count": 56
+ },
+ "lex:kitab": {
+  "ar": "كِتَابٌ",
+  "spec": "L:kita`b",
+  "count": 260
+ },
+ "lex:qalam": {
+  "ar": "قَلَمٌ",
+  "spec": "L:qalam",
+  "count": 4
+ },
+ "lex:dhalika": {
+  "ar": "ذَلِكَ",
+  "spec": "F:*a`lik:MS",
+  "count": 430
+ },
+ "lex:bayt": {
+  "ar": "بَيْتٌ",
+  "spec": "L:bayot",
+  "count": 65
+ },
+ "lex:masjid": {
+  "ar": "مَسْجِدٌ",
+  "spec": "L:masojid",
+  "count": 28
+ },
+ "lex:bab": {
+  "ar": "بَابٌ",
+  "spec": "L:baAb",
+  "count": 27
+ },
+ "lex:nahar": {
+  "ar": "نَهَرٌ",
+  "spec": "L:nahar",
+  "count": 54
+ },
+ "lex:hajar": {
+  "ar": "حَجَرٌ",
+  "spec": "L:Hajar+HijaArap",
+  "count": 12
+ },
+ "lex:jamal": {
+  "ar": "جَمَلٌ",
+  "spec": "L:jamal",
+  "count": 1
+ },
+ "lex:himar": {
+  "ar": "حِمَارٌ",
+  "spec": "L:HimaAr",
+  "count": 5
+ },
+ "lex:shams": {
+  "ar": "شَمْسٌ",
+  "spec": "L:$amos",
+  "count": 33
+ },
+ "lex:qamar": {
+  "ar": "قَمَرٌ",
+  "spec": "L:qamar",
+  "count": 27
+ },
+ "lex:ma": {
+  "ar": "مَاءٌ",
+  "spec": "L:maA^'",
+  "count": 63
+ },
+ "lex:kabir": {
+  "ar": "كَبِيرٌ",
+  "spec": "L:kabiyr",
+  "count": 40
+ },
+ "lex:saghir": {
+  "ar": "صَغِيرٌ",
+  "spec": "L:Sagiyr",
+  "count": 3
+ },
+ "lex:jadid": {
+  "ar": "جَدِيدٌ",
+  "spec": "L:jadiyd",
+  "count": 8
+ },
+ "lex:qadim": {
+  "ar": "قَدِيمٌ",
+  "spec": "L:qadiym",
+  "count": 3
+ },
+ "lex:qarib": {
+  "ar": "قَرِيبٌ",
+  "spec": "L:qariyb",
+  "count": 26
+ },
+ "lex:fi": {
+  "ar": "فِي",
+  "spec": "L:fiY",
+  "count": 1701
+ },
+ "lex:ala": {
+  "ar": "عَلَى",
+  "spec": "L:EalaY`",
+  "count": 1445
+ },
+ "lex:min": {
+  "ar": "مِنْ",
+  "spec": "L:min",
+  "count": 3226
+ },
+ "lex:ila": {
+  "ar": "إِلَى",
+  "spec": "L:<ilaY`",
+  "count": 742
+ },
+ "lex:ayna": {
+  "ar": "أَيْنَ",
+  "spec": "F:>ayon:INTG",
+  "count": 12
+ },
+ "lex:sama": {
+  "ar": "سَمَاءٌ",
+  "spec": "L:samaA^'",
+  "count": 310
+ },
+ "lex:ard": {
+  "ar": "أَرْضٌ",
+  "spec": "L:>aroD",
+  "count": 461
+ },
+ "lex:suq": {
+  "ar": "سُوقٌ",
+  "spec": "L:s~uwq",
+  "count": 4
+ },
+ "lex:rasul": {
+  "ar": "رَسُولٌ",
+  "spec": "L:rasuwl",
+  "count": 332
+ },
+ "lex:rabb": {
+  "ar": "رَبٌّ",
+  "spec": "L:rab~",
+  "count": 975
+ },
+ "lex:ism": {
+  "ar": "اسْمٌ",
+  "spec": "L:{som",
+  "count": 39
+ },
+ "lex:ibn": {
+  "ar": "ابْنٌ",
+  "spec": "L:{bon",
+  "count": 63
+ },
+ "lex:miftah": {
+  "ar": "مِفْتَاحٌ",
+  "spec": "L:mafaAtiH",
+  "count": 3
+ },
+ "lex:din": {
+  "ar": "دِينٌ",
+  "spec": "L:diyn",
+  "count": 92
+ },
+ "lex:nasr": {
+  "ar": "نَصْرٌ",
+  "spec": "L:naSor",
+  "count": 22
+ },
+ "lex:tahta": {
+  "ar": "تَحْتَ",
+  "spec": "L:taHot",
+  "count": 51
+ },
+ "lex:hadhihi": {
+  "ar": "هَذِهِ",
+  "spec": "F:ha`*aA:FS",
+  "count": 47
+ },
+ "lex:bint": {
+  "ar": "بِنْتٌ",
+  "spec": "L:{bonat+banaAt",
+  "count": 19
+ },
+ "lex:umm": {
+  "ar": "أُمٌّ",
+  "spec": "L:>um~",
+  "count": 35
+ },
+ "lex:ukht": {
+  "ar": "أُخْتٌ",
+  "spec": "L:>uxot",
+  "count": 14
+ },
+ "lex:yad": {
+  "ar": "يَدٌ",
+  "spec": "L:yad",
+  "count": 120
+ },
+ "lex:ayn": {
+  "ar": "عَيْنٌ",
+  "spec": "L:Eayon",
+  "count": 57
+ },
+ "lex:jannah": {
+  "ar": "جَنَّةٌ",
+  "spec": "L:jan~ap",
+  "count": 147
+ },
+ "lex:nar": {
+  "ar": "نَارٌ",
+  "spec": "L:naAr",
+  "count": 145
+ },
+ "lex:tilka": {
+  "ar": "تِلْكَ",
+  "spec": "F:*a`lik:FS",
+  "count": 41
+ },
+ "lex:naqah": {
+  "ar": "نَاقَةٌ",
+  "spec": "L:naAqap",
+  "count": 7
+ },
+ "lex:shajarah": {
+  "ar": "شَجَرَةٌ",
+  "spec": "L:$ajarap",
+  "count": 19
+ },
+ "lex:madinah": {
+  "ar": "مَدِينَةٌ",
+  "spec": "L:madiynap",
+  "count": 14
+ },
+ "lex:qaryah": {
+  "ar": "قَرْيَةٌ",
+  "spec": "L:qaroyap",
+  "count": 57
+ },
+ "lex:safinah": {
+  "ar": "سَفِينَةٌ",
+  "spec": "L:safiynap",
+  "count": 4
+ },
+ "lex:ayah": {
+  "ar": "آيَةٌ",
+  "spec": "L:'aAyap",
+  "count": 382
+ },
+ "lex:saa": {
+  "ar": "سَاعَةٌ",
+  "spec": "L:saAEap",
+  "count": 48
+ },
+ "lex:amama": {
+  "ar": "أَمَامَ",
+  "spec": "L:>amaAm",
+  "count": 1
+ },
+ "lex:khalfa": {
+  "ar": "خَلْفَ",
+  "spec": "L:xalof",
+  "count": 22
+ },
+ "lex:hadith": {
+  "ar": "حَدِيثٌ",
+  "spec": "L:Hadiyv",
+  "count": 28
+ },
+ "lex:balad": {
+  "ar": "بَلَدٌ",
+  "spec": "L:balad",
+  "count": 14
+ },
+ "lex:malik": {
+  "ar": "مَلِكٌ",
+  "spec": "L:malik",
+  "count": 15
+ },
+ "lex:mal": {
+  "ar": "مَالٌ",
+  "spec": "L:maAl",
+  "count": 86
+ },
+ "lex:dunya": {
+  "ar": "دُنْيَا",
+  "spec": "F:d~unoyaA:FS",
+  "count": 115
+ },
+ "lex:huda": {
+  "ar": "هُدًى",
+  "spec": "L:hudFY",
+  "count": 85
+ },
+ "lex:alladhi": {
+  "ar": "الَّذِي",
+  "spec": "F:{l~a*iY:MS",
+  "count": 304
+ },
+ "lex:inda": {
+  "ar": "عِنْدَ",
+  "spec": "L:Eind",
+  "count": 197
+ },
+ "lex:karim": {
+  "ar": "كَرِيمٌ",
+  "spec": "L:kariym",
+  "count": 30
+ },
+ "lex:azim": {
+  "ar": "عَظِيمٌ",
+  "spec": "L:EaZiym",
+  "count": 120
+ },
+ "lex:hakim": {
+  "ar": "حَكِيمٌ",
+  "spec": "L:Hakiym",
+  "count": 97
+ },
+ "lex:alim": {
+  "ar": "عَالِمٌ",
+  "spec": "L:Ea`lim",
+  "count": 18
+ },
+ "lex:salih": {
+  "ar": "صَالِحٌ",
+  "spec": "L:Sa`liH",
+  "count": 65
+ },
+ "lex:baid": {
+  "ar": "بَعِيدٌ",
+  "spec": "L:baEiyd",
+  "count": 25
+ },
+ "lex:ab": {
+  "ar": "أَبٌ",
+  "spec": "L:>abN+A^baA'",
+  "count": 110
+ },
+ "lex:akh": {
+  "ar": "أَخٌ",
+  "spec": "L:>ax+<ixowapN",
+  "count": 82
+ },
+ "lex:maa": {
+  "ar": "مَعَ",
+  "spec": "L:maE",
+  "count": 159
+ },
+ "lex:qawm": {
+  "ar": "قَوْمٌ",
+  "spec": "L:qawom",
+  "count": 383
+ },
+ "lex:qalb": {
+  "ar": "قَلْبٌ",
+  "spec": "L:qalob",
+  "count": 132
+ },
+ "lex:ilm": {
+  "ar": "عِلْمٌ",
+  "spec": "L:Eilom",
+  "count": 105
+ },
+ "lex:lughah": {
+  "ar": "لُغَةٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:wahid": {
+  "ar": "وَاحِدٌ",
+  "spec": "L:wa`Hid",
+  "count": 30
+ },
+ "lex:fihi": {
+  "ar": "فِيهِ",
+  "spec": "S:fiY:3MS",
+  "count": 128
+ },
+ "lex:fiha": {
+  "ar": "فِيهَا",
+  "spec": "S:fiY:3FS",
+  "count": 244
+ },
+ "lex:minhu": {
+  "ar": "مِنْهُ",
+  "spec": "S:min:3MS",
+  "count": 90
+ },
+ "lex:uhibbu": {
+  "ar": "أُحِبُّ",
+  "spec": "F:>aHobabo:IMPF,1S",
+  "count": 1
+ },
+ "lex:yuhibbu": {
+  "ar": "يُحِبُّ",
+  "spec": "F:>aHobabo:IMPF,3MS",
+  "count": 43
+ },
+ "lex:khayr": {
+  "ar": "خَيْرٌ",
+  "spec": "L:xayor+xayora`t",
+  "count": 188
+ },
+ "lex:haqq": {
+  "ar": "حَقٌّ",
+  "spec": "L:Haq~",
+  "count": 247
+ },
+ "lex:salam": {
+  "ar": "سَلَامٌ",
+  "spec": "L:sala`m",
+  "count": 42
+ },
+ "lex:anti": {
+  "ar": "أَنْتِ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:allati": {
+  "ar": "الَّتِي",
+  "spec": "F:{l~a*iY:FS",
+  "count": 68
+ },
+ "lex:kayfa": {
+  "ar": "كَيْفَ",
+  "spec": "L:kayof",
+  "count": 83
+ },
+ "lex:hal": {
+  "ar": "حَالٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:imraah": {
+  "ar": "امْرَأَةٌ",
+  "spec": "L:{mora>at+nisaA^'",
+  "count": 85
+ },
+ "lex:dhahaba": {
+  "ar": "ذَهَبَ",
+  "spec": "L:*ahaba",
+  "count": 35
+ },
+ "lex:kharaja": {
+  "ar": "خَرَجَ",
+  "spec": "L:xaraja",
+  "count": 53
+ },
+ "lex:dakhala": {
+  "ar": "دَخَلَ",
+  "spec": "L:daxala",
+  "count": 76
+ },
+ "lex:haula": {
+  "ar": "هَؤُلَاءِ",
+  "spec": "F:ha`*aA:P",
+  "count": 46
+ },
+ "lex:ulaika": {
+  "ar": "أُولَئِكَ",
+  "spec": "F:>uwla`^}ik:P",
+  "count": 204
+ },
+ "lex:hum": {
+  "ar": "هُمْ",
+  "spec": "P:3MP",
+  "count": 443
+ },
+ "lex:hunna": {
+  "ar": "هُنَّ",
+  "spec": "P:3FP",
+  "count": 7
+ },
+ "lex:muslim": {
+  "ar": "مُسْلِمٌ",
+  "spec": "L:musolim",
+  "count": 39
+ },
+ "lex:mumin": {
+  "ar": "مُؤْمِنٌ",
+  "spec": "L:mu&omin",
+  "count": 202
+ },
+ "lex:nabi": {
+  "ar": "نَبِيٌّ",
+  "spec": "L:n~abiY~",
+  "count": 75
+ },
+ "lex:sahib": {
+  "ar": "صَاحِبٌ",
+  "spec": "L:SaAHib+>aSoHa`b",
+  "count": 88
+ },
+ "lex:antum": {
+  "ar": "أَنْتُمْ",
+  "spec": "P:2MP",
+  "count": 141
+ },
+ "lex:nahnu": {
+  "ar": "نَحْنُ",
+  "spec": "P:1P",
+  "count": 88
+ },
+ "lex:ayyu": {
+  "ar": "أَيُّ",
+  "spec": "L:>aY~",
+  "count": 60
+ },
+ "lex:nas": {
+  "ar": "نَاسٌ",
+  "spec": "F:n~aAs:MP",
+  "count": 241
+ },
+ "lex:abd": {
+  "ar": "عَبْدٌ",
+  "spec": "L:Eabod",
+  "count": 131
+ },
+ "lex:shahid": {
+  "ar": "شَهِيدٌ",
+  "spec": "L:$ahiyd",
+  "count": 56
+ },
+ "lex:ghani": {
+  "ar": "غَنِيٌّ",
+  "spec": "F:ganiY~:MS",
+  "count": 20
+ },
+ "lex:faqir": {
+  "ar": "فَقِيرٌ",
+  "spec": "L:faqiyr",
+  "count": 12
+ },
+ "lex:antunna": {
+  "ar": "أَنْتُنَّ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:qabla": {
+  "ar": "قَبْلَ",
+  "spec": "L:qabol",
+  "count": 242
+ },
+ "lex:bada": {
+  "ar": "بَعْدَ",
+  "spec": "L:baEod",
+  "count": 199
+ },
+ "lex:salah": {
+  "ar": "صَلَاةٌ",
+  "spec": "L:Salaw`p",
+  "count": 83
+ },
+ "lex:fajr": {
+  "ar": "فَجْرٌ",
+  "spec": "L:fajor",
+  "count": 6
+ },
+ "lex:layl": {
+  "ar": "لَيْلٌ",
+  "spec": "L:layol",
+  "count": 84
+ },
+ "lex:nahar_day": {
+  "ar": "نَهَارٌ",
+  "spec": "L:nahaAr",
+  "count": 57
+ },
+ "lex:yawm": {
+  "ar": "يَوْمٌ",
+  "spec": "L:yawom",
+  "count": 405
+ },
+ "lex:qasr": {
+  "ar": "قَصْرٌ",
+  "spec": "L:qaSor",
+  "count": 4
+ },
+ "lex:thamar": {
+  "ar": "ثَمَرٌ",
+  "spec": "L:vamar",
+  "count": 5
+ },
+ "lex:taam": {
+  "ar": "طَعَامٌ",
+  "spec": "L:TaEaAm",
+  "count": 24
+ },
+ "lex:libas": {
+  "ar": "لِبَاسٌ",
+  "spec": "L:libaAs",
+  "count": 10
+ },
+ "lex:sabil": {
+  "ar": "سَبِيلٌ",
+  "spec": "L:sabiyl",
+  "count": 176
+ },
+ "lex:sirat": {
+  "ar": "صِرَاطٌ",
+  "spec": "L:Sira`T",
+  "count": 45
+ },
+ "lex:tariq": {
+  "ar": "طَرِيقٌ",
+  "spec": "L:Tariyq",
+  "count": 4
+ },
+ "lex:kalimah": {
+  "ar": "كَلِمَةٌ",
+  "spec": "L:kalimap+kalima`t",
+  "count": 42
+ },
+ "lex:qayyim": {
+  "ar": "قَيِّمٌ",
+  "spec": "L:qay~im",
+  "count": 5
+ },
+ "lex:marfu": {
+  "ar": "مَرْفُوعٌ",
+  "spec": "L:marofuwE",
+  "count": 1
+ },
+ "lex:mutahhar": {
+  "ar": "مُطَهَّرٌ",
+  "spec": "L:m~uTah~arap",
+  "count": 5
+ },
+ "lex:wasi": {
+  "ar": "وَاسِعٌ",
+  "spec": "L:wa`siE",
+  "count": 9
+ },
+ "lex:kathir": {
+  "ar": "كَثِيرٌ",
+  "spec": "L:kaviyr",
+  "count": 63
+ },
+ "lex:qalil": {
+  "ar": "قَلِيلٌ",
+  "spec": "L:qaliyl",
+  "count": 70
+ },
+ "lex:jamil": {
+  "ar": "جَمِيلٌ",
+  "spec": "L:jamiyl",
+  "count": 7
+ },
+ "lex:sarir": {
+  "ar": "سَرِيرٌ",
+  "spec": "L:surur",
+  "count": 6
+ },
+ "lex:kam": {
+  "ar": "كَمْ",
+  "spec": "L:kam",
+  "count": 21
+ },
+ "lex:hadhani": {
+  "ar": "هَذَانِ",
+  "spec": "F:ha`*a`n:MD",
+  "count": 2
+ },
+ "lex:hatani": {
+  "ar": "هَاتَانِ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ithnan": {
+  "ar": "اثْنَانِ",
+  "spec": "F:{vonayon:MD",
+  "count": 13
+ },
+ "lex:udhun": {
+  "ar": "أُذُنٌ",
+  "spec": "L:>u*unN",
+  "count": 18
+ },
+ "lex:rijl": {
+  "ar": "رِجْلٌ",
+  "spec": "L:rijol",
+  "count": 15
+ },
+ "lex:shahar": {
+  "ar": "شَهْرٌ",
+  "spec": "L:$ahor",
+  "count": 21
+ },
+ "lex:sanah": {
+  "ar": "سَنَةٌ",
+  "spec": "L:sanap",
+  "count": 7
+ },
+ "lex:thalathah": {
+  "ar": "ثَلَاثَةٌ",
+  "spec": "L:vala`vap",
+  "count": 13
+ },
+ "lex:arbaah": {
+  "ar": "أَرْبَعَةٌ",
+  "spec": "L:>arobaEap",
+  "count": 9
+ },
+ "lex:khamsah": {
+  "ar": "خَمْسَةٌ",
+  "spec": "L:xamosap",
+  "count": 3
+ },
+ "lex:sittah": {
+  "ar": "سِتَّةٌ",
+  "spec": "L:sit~ap",
+  "count": 7
+ },
+ "lex:sabah": {
+  "ar": "سَبْعَةٌ",
+  "spec": "L:saboEap",
+  "count": 4
+ },
+ "lex:thamaniyah": {
+  "ar": "ثَمَانِيَةٌ",
+  "spec": "L:vama`niyap",
+  "count": 4
+ },
+ "lex:tisah": {
+  "ar": "تِسْعَةٌ",
+  "spec": "L:tisoEap",
+  "count": 2
+ },
+ "lex:asharah": {
+  "ar": "عَشَرَةٌ",
+  "spec": "L:Ea$arap",
+  "count": 2
+ },
+ "lex:thalath": {
+  "ar": "ثَلَاثٌ",
+  "spec": "L:vala`v",
+  "count": 8
+ },
+ "lex:arba": {
+  "ar": "أَرْبَعٌ",
+  "spec": "L:>arobaE",
+  "count": 7
+ },
+ "lex:khams": {
+  "ar": "خَمْسٌ",
+  "spec": "L:xumus",
+  "count": 1
+ },
+ "lex:sitt": {
+  "ar": "سِتٌّ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:sab": {
+  "ar": "سَبْعٌ",
+  "spec": "L:saboE",
+  "count": 23
+ },
+ "lex:ashr": {
+  "ar": "عَشْرٌ",
+  "spec": "L:Ea$or",
+  "count": 7
+ },
+ "lex:ghurfah": {
+  "ar": "غُرْفَةٌ",
+  "spec": "L:gurofap",
+  "count": 5
+ },
+ "lex:darajah": {
+  "ar": "دَرَجَةٌ",
+  "spec": "L:darajap",
+  "count": 18
+ },
+ "lex:kull": {
+  "ar": "كُلُّ",
+  "spec": "L:kul~",
+  "count": 359
+ },
+ "lex:bad": {
+  "ar": "بَعْضُ",
+  "spec": "L:baEoD",
+  "count": 157
+ },
+ "lex:lawn": {
+  "ar": "لَوْنٌ",
+  "spec": "L:lawon",
+  "count": 9
+ },
+ "lex:nur": {
+  "ar": "نُورٌ",
+  "spec": "L:nuwr",
+  "count": 43
+ },
+ "lex:zulmah": {
+  "ar": "ظُلْمَةٌ",
+  "spec": "L:Zuluma`t",
+  "count": 23
+ },
+ "lex:rahmah": {
+  "ar": "رَحْمَةٌ",
+  "spec": "L:raHomap",
+  "count": 114
+ },
+ "lex:hikmah": {
+  "ar": "حِكْمَةٌ",
+  "spec": "L:Hikomap",
+  "count": 20
+ },
+ "lex:nimah": {
+  "ar": "نِعْمَةٌ",
+  "spec": "L:niEomap",
+  "count": 50
+ },
+ "lex:abyad": {
+  "ar": "أَبْيَضُ",
+  "spec": "L:>aboyaD",
+  "count": 8
+ },
+ "lex:aswad": {
+  "ar": "أَسْوَدُ",
+  "spec": "L:>asowad+suwd",
+  "count": 2
+ },
+ "lex:akhdar": {
+  "ar": "أَخْضَرُ",
+  "spec": "L:>axoDar+xuDor",
+  "count": 6
+ },
+ "lex:ahmar": {
+  "ar": "أَحْمَرُ",
+  "spec": "L:Humor",
+  "count": 1
+ },
+ "lex:asfar": {
+  "ar": "أَصْفَرُ",
+  "spec": "L:Sufor+SaforaA^'",
+  "count": 2
+ },
+ "lex:akbar": {
+  "ar": "أَكْبَرُ",
+  "spec": "L:>akobar",
+  "count": 24
+ },
+ "lex:ahsan": {
+  "ar": "أَحْسَنُ",
+  "spec": "L:>aHosan",
+  "count": 36
+ },
+ "lex:jahannam": {
+  "ar": "جَهَنَّمُ",
+  "spec": "L:jahan~am",
+  "count": 77
+ },
+ "lex:ibrahim": {
+  "ar": "إِبْرَاهِيمُ",
+  "spec": "L:<iboraAhiym",
+  "count": 69
+ },
+ "lex:yusuf": {
+  "ar": "يُوسُفُ",
+  "spec": "L:yuwsuf",
+  "count": 27
+ },
+ "lex:maryam": {
+  "ar": "مَرْيَمُ",
+  "spec": "L:maroyam",
+  "count": 34
+ },
+ "lex:makkah": {
+  "ar": "مَكَّةُ",
+  "spec": "L:mak~ap",
+  "count": 1
+ },
+ "lex:misr": {
+  "ar": "مِصْرُ",
+  "spec": "L:miSor",
+  "count": 5
+ },
+ "lex:firawn": {
+  "ar": "فِرْعَوْنُ",
+  "spec": "L:firoEawon",
+  "count": 74
+ },
+ "lex:sulayman": {
+  "ar": "سُلَيْمَانُ",
+  "spec": "L:sulayoma`n",
+  "count": 17
+ },
+ "lex:ismail": {
+  "ar": "إِسْمَاعِيلُ",
+  "spec": "L:<isomaAEiyl",
+  "count": 12
+ },
+ "lex:inna": {
+  "ar": "إِنَّ",
+  "spec": "L:<in~",
+  "count": 1682
+ },
+ "lex:laalla": {
+  "ar": "لَعَلَّ",
+  "spec": "L:laEal~",
+  "count": 123
+ },
+ "lex:lakinna": {
+  "ar": "لَكِنَّ",
+  "spec": "L:la`kin~",
+  "count": 57
+ },
+ "lex:kaanna": {
+  "ar": "كَأَنَّ",
+  "spec": "L:ka>an~",
+  "count": 29
+ },
+ "lex:layta": {
+  "ar": "لَيْتَ",
+  "spec": "L:layot",
+  "count": 14
+ },
+ "lex:ghafur": {
+  "ar": "غَفُورٌ",
+  "spec": "L:gafuwr",
+  "count": 91
+ },
+ "lex:usr": {
+  "ar": "عُسْرٌ",
+  "spec": "L:Eusor",
+  "count": 5
+ },
+ "lex:yusr": {
+  "ar": "يُسْرٌ",
+  "spec": "L:yusor",
+  "count": 7
+ },
+ "lex:laysa": {
+  "ar": "لَيْسَ",
+  "spec": "L:l~ayosa",
+  "count": 89
+ },
+ "lex:lastu": {
+  "ar": "لَسْتُ",
+  "spec": "F:l~ayosa:PERF,1S",
+  "count": 2
+ },
+ "lex:marid": {
+  "ar": "مَرِيضٌ",
+  "spec": "L:m~ariyD",
+  "count": 10
+ },
+ "lex:sadiq": {
+  "ar": "صَادِقٌ",
+  "spec": "L:SaAdiq",
+  "count": 59
+ },
+ "lex:kadhib": {
+  "ar": "كَاذِبٌ",
+  "spec": "L:ka`*ib",
+  "count": 32
+ },
+ "lex:zalim": {
+  "ar": "ظَالِمٌ",
+  "spec": "L:ZaAlim",
+  "count": 129
+ },
+ "lex:ghafil": {
+  "ar": "غَافِلٌ",
+  "spec": "L:ga`fil",
+  "count": 27
+ },
+ "lex:jahil": {
+  "ar": "جَاهِلٌ",
+  "spec": "L:jaAhil",
+  "count": 10
+ },
+ "lex:asghar": {
+  "ar": "أَصْغَرُ",
+  "spec": "L:>aSogar",
+  "count": 2
+ },
+ "lex:aqrab": {
+  "ar": "أَقْرَبُ",
+  "spec": "L:>aqorab",
+  "count": 19
+ },
+ "lex:akthar": {
+  "ar": "أَكْثَرُ",
+  "spec": "L:>akovar",
+  "count": 80
+ },
+ "lex:aqall": {
+  "ar": "أَقَلُّ",
+  "spec": "L:>aqal~",
+  "count": 2
+ },
+ "lex:aala": {
+  "ar": "أَعْلَى",
+  "spec": "L:>aEolaY`",
+  "count": 9
+ },
+ "lex:alam": {
+  "ar": "أَعْلَمُ",
+  "spec": "L:>aEolam",
+  "count": 49
+ },
+ "lex:azam": {
+  "ar": "أَعْظَمُ",
+  "spec": "L:>aEoZam",
+  "count": 3
+ },
+ "lex:ahabb": {
+  "ar": "أَحَبُّ",
+  "spec": "L:>aHab~",
+  "count": 3
+ },
+ "lex:kataba": {
+  "ar": "كَتَبَ",
+  "spec": "L:kataba",
+  "count": 49
+ },
+ "lex:zalama": {
+  "ar": "ظَلَمَ",
+  "spec": "L:Zalama",
+  "count": 110
+ },
+ "lex:fataha": {
+  "ar": "فَتَحَ",
+  "spec": "L:fataHa",
+  "count": 16
+ },
+ "lex:akala": {
+  "ar": "أَكَلَ",
+  "spec": "L:>akala",
+  "count": 93
+ },
+ "lex:shariba": {
+  "ar": "شَرِبَ",
+  "spec": "L:$ariba",
+  "count": 15
+ },
+ "lex:khalaqa": {
+  "ar": "خَلَقَ",
+  "spec": "L:xalaqa",
+  "count": 184
+ },
+ "lex:samia": {
+  "ar": "سَمِعَ",
+  "spec": "L:samiEa",
+  "count": 78
+ },
+ "lex:rajaa": {
+  "ar": "رَجَعَ",
+  "spec": "L:rajaEa",
+  "count": 79
+ },
+ "lex:qaraa": {
+  "ar": "قَرَأَ",
+  "spec": "L:qara>a",
+  "count": 16
+ },
+ "lex:akhadha": {
+  "ar": "أَخَذَ",
+  "spec": "L:>axa*a",
+  "count": 127
+ },
+ "lex:jaa": {
+  "ar": "جَاءَ",
+  "spec": "L:jaA^'a",
+  "count": 278
+ },
+ "lex:saala": {
+  "ar": "سَأَلَ",
+  "spec": "L:sa>ala",
+  "count": 106
+ },
+ "lex:daraba": {
+  "ar": "ضَرَبَ",
+  "spec": "L:Daraba",
+  "count": 55
+ },
+ "lex:nazala": {
+  "ar": "نَزَلَ",
+  "spec": "L:nazala",
+  "count": 6
+ },
+ "lex:quran": {
+  "ar": "قُرْآنٌ",
+  "spec": "L:quro'aAn",
+  "count": 70
+ },
+ "lex:rizq": {
+  "ar": "رِزْقٌ",
+  "spec": "L:rizoq",
+  "count": 55
+ },
+ "lex:zanna": {
+  "ar": "ظَنَّ",
+  "spec": "L:Zan~a",
+  "count": 47
+ },
+ "lex:hasiba": {
+  "ar": "حَسِبَ",
+  "spec": "L:Hasiba",
+  "count": 44
+ },
+ "lex:wajada": {
+  "ar": "وَجَدَ",
+  "spec": "L:wajada",
+  "count": 106
+ },
+ "lex:zaama": {
+  "ar": "زَعَمَ",
+  "spec": "L:zaEama",
+  "count": 13
+ },
+ "lex:jaala": {
+  "ar": "جَعَلَ",
+  "spec": "L:jaEala",
+  "count": 340
+ },
+ "lex:masbur": {
+  "ar": "مَسْحُورٌ",
+  "spec": "F:m~asoHuwr:PASS",
+  "count": 4
+ },
+ "lex:lulu": {
+  "ar": "لُؤْلُؤٌ",
+  "spec": "L:lu&olu&",
+  "count": 6
+ },
+ "lex:daif": {
+  "ar": "ضَعِيفٌ",
+  "spec": "L:DaEiyf",
+  "count": 8
+ },
+ "lex:kana": {
+  "ar": "كَانَ",
+  "spec": "L:kaAna",
+  "count": 1358
+ },
+ "lex:kanat": {
+  "ar": "كَانَتْ",
+  "spec": "F:kaAna:PERF,3FS",
+  "count": 37
+ },
+ "lex:kuntu": {
+  "ar": "كُنْتُ",
+  "spec": "F:kaAna:PERF,1S",
+  "count": 19
+ },
+ "lex:kunna": {
+  "ar": "كُنَّا",
+  "spec": "F:kaAna:PERF,1P",
+  "count": 82
+ },
+ "lex:khabir": {
+  "ar": "خَبِيرٌ",
+  "spec": "L:xabiyr",
+  "count": 45
+ },
+ "lex:khaif": {
+  "ar": "خَائِفٌ",
+  "spec": "L:xaA^}if",
+  "count": 3
+ },
+ "lex:qawiyy": {
+  "ar": "قَوِيٌّ",
+  "spec": "F:qawiY~:MS",
+  "count": 11
+ },
+ "lex:fasiq": {
+  "ar": "فَاسِقٌ",
+  "spec": "L:faAsiq",
+  "count": 37
+ },
+ "lex:nasara": {
+  "ar": "نَصَرَ",
+  "spec": "L:naSara",
+  "count": 59
+ },
+ "lex:sadaqa": {
+  "ar": "صَدَقَ",
+  "spec": "L:Sadaqa",
+  "count": 15
+ },
+ "lex:razaqa": {
+  "ar": "رَزَقَ",
+  "spec": "L:razaqa",
+  "count": 61
+ },
+ "lex:qatala": {
+  "ar": "قَتَلَ",
+  "spec": "L:qatala",
+  "count": 83
+ },
+ "lex:shakara": {
+  "ar": "شَكَرَ",
+  "spec": "L:$akara",
+  "count": 46
+ },
+ "lex:abada": {
+  "ar": "عَبَدَ",
+  "spec": "L:Eabada",
+  "count": 122
+ },
+ "lex:dhakara": {
+  "ar": "ذَكَرَ",
+  "spec": "L:*akara",
+  "count": 84
+ },
+ "lex:amila": {
+  "ar": "عَمِلَ",
+  "spec": "L:Eamila",
+  "count": 276
+ },
+ "lex:rahima": {
+  "ar": "رَحِمَ",
+  "spec": "L:r~aHima",
+  "count": 28
+ },
+ "lex:akhraja": {
+  "ar": "أَخْرَجَ",
+  "spec": "L:>axoraja",
+  "count": 99
+ },
+ "lex:ata": {
+  "ar": "أَعْطَى",
+  "spec": "L:>aEoTaY`",
+  "count": 8
+ },
+ "lex:allama": {
+  "ar": "عَلَّمَ",
+  "spec": "L:Eal~ama",
+  "count": 41
+ },
+ "lex:arsala": {
+  "ar": "أَرْسَلَ",
+  "spec": "L:>arosala",
+  "count": 130
+ },
+ "lex:najja": {
+  "ar": "نَجَّى",
+  "spec": "L:naj~aY`",
+  "count": 37
+ },
+ "lex:atama": {
+  "ar": "أَطْعَمَ",
+  "spec": "L:>aToEama",
+  "count": 13
+ },
+ "lex:anha": {
+  "ar": "عَنْ",
+  "spec": "L:Ean",
+  "count": 465
+ },
+ "lex:yaktub": {
+  "ar": "يَكْتُبُ",
+  "spec": "F:kataba:IMPF,3MS",
+  "count": 4
+ },
+ "lex:yaqra": {
+  "ar": "يَقْرَأُ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:yasma": {
+  "ar": "يَسْمَعُ",
+  "spec": "F:samiEa:IMPF,3MS",
+  "count": 8
+ },
+ "lex:yahmil": {
+  "ar": "يَحْمِلُ",
+  "spec": "F:Hamala:IMPF,3MS",
+  "count": 4
+ },
+ "lex:yaftah": {
+  "ar": "يَفْتَحُ",
+  "spec": "F:fataHa:IMPF,3MS",
+  "count": 2
+ },
+ "lex:yanzur": {
+  "ar": "يَنْظُرُ",
+  "spec": "F:n~aZara:IMPF,3MS",
+  "count": 9
+ },
+ "lex:yakul": {
+  "ar": "يَأْكُلُ",
+  "spec": "F:>akala:IMPF,3MS",
+  "count": 10
+ },
+ "lex:yashrab": {
+  "ar": "يَشْرَبُ",
+  "spec": "F:$ariba:IMPF,3MS",
+  "count": 3
+ },
+ "lex:sawfa": {
+  "ar": "سَوْفَ",
+  "spec": "L:sawof",
+  "count": 42
+ },
+ "lex:yalam": {
+  "ar": "يَعْلَمُ",
+  "spec": "F:Ealima:IMPF,3MS,!PASS,!JUS",
+  "count": 100
+ },
+ "lex:yarji": {
+  "ar": "يَرْجِعُ",
+  "spec": "F:rajaEa:IMPF,3MS",
+  "count": 5
+ },
+ "lex:yabud": {
+  "ar": "يَعْبُدُ",
+  "spec": "F:Eabada:IMPF,3MS",
+  "count": 8
+ },
+ "lex:yansur": {
+  "ar": "يَنْصُرُ",
+  "spec": "F:naSara:IMPF,3MS",
+  "count": 15
+ },
+ "lex:yahkum": {
+  "ar": "يَحْكُمُ",
+  "spec": "F:Hakama:IMPF,3MS",
+  "count": 22
+ },
+ "lex:yadkhul": {
+  "ar": "يَدْخُلُ",
+  "spec": "F:daxala:IMPF,3MS,!PASS,!JUS",
+  "count": 1
+ },
+ "lex:yakhruj": {
+  "ar": "يَخْرُجُ",
+  "spec": "F:xaraja:IMPF,3MS,!PASS",
+  "count": 11
+ },
+ "lex:anna": {
+  "ar": "أَنَّ",
+  "spec": "L:<in~",
+  "count": 1682
+ },
+ "lex:qala": {
+  "ar": "قَالَ",
+  "spec": "L:qaAla",
+  "count": 1618
+ },
+ "lex:yashhad": {
+  "ar": "يَشْهَدُ",
+  "spec": "F:$ahida:IMPF,3MS",
+  "count": 7
+ },
+ "lex:yazunn": {
+  "ar": "يَظُنُّ",
+  "spec": "F:Zan~a:IMPF,3MS",
+  "count": 2
+ },
+ "lex:yakhaf": {
+  "ar": "يَخَافُ",
+  "spec": "F:xaAfa:IMPF,3MS",
+  "count": 6
+ },
+ "lex:yarif": {
+  "ar": "يَعْرِفُ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:yafal": {
+  "ar": "يَفْعَلُ",
+  "spec": "F:faEala:IMPF,3MS",
+  "count": 19
+ },
+ "lex:yadhkur": {
+  "ar": "يَذْكُرُ",
+  "spec": "F:*akara:IMPF,3MS,!PASS",
+  "count": 3
+ },
+ "lex:yakhluq": {
+  "ar": "يَخْلُقُ",
+  "spec": "F:xalaqa:IMPF,3MS",
+  "count": 16
+ },
+ "lex:yarzuq": {
+  "ar": "يَرْزُقُ",
+  "spec": "F:razaqa:IMPF,3MS",
+  "count": 12
+ },
+ "lex:yasjud": {
+  "ar": "يَسْجُدُ",
+  "spec": "F:sajada:IMPF,3MS",
+  "count": 3
+ },
+ "lex:yashkur": {
+  "ar": "يَشْكُرُ",
+  "spec": "F:$akara:IMPF,3MS",
+  "count": 3
+ },
+ "lex:yaghfir": {
+  "ar": "يَغْفِرُ",
+  "spec": "F:gafara:IMPF,3MS",
+  "count": 35
+ },
+ "lex:yaskun": {
+  "ar": "يَسْكُنُ",
+  "spec": "F:sakana:IMPF,3MS",
+  "count": 1
+ },
+ "lex:yamlik": {
+  "ar": "يَمْلِكُ",
+  "spec": "F:malakato:IMPF,3MS",
+  "count": 8
+ },
+ "lex:yamal": {
+  "ar": "يَعْمَلُ",
+  "spec": "F:Eamila:IMPF,3MS",
+  "count": 14
+ },
+ "lex:iqra": {
+  "ar": "اِقْرَأْ",
+  "spec": "F:qara>a:IMPV,2MS",
+  "count": 3
+ },
+ "lex:uktub": {
+  "ar": "اُكْتُبْ",
+  "spec": "F:kataba:IMPV,2MS",
+  "count": 3
+ },
+ "lex:idhhab": {
+  "ar": "اِذْهَبْ",
+  "spec": "F:*ahaba:IMPV,2MS",
+  "count": 7
+ },
+ "lex:unzur": {
+  "ar": "اُنْظُرْ",
+  "spec": "F:n~aZara:IMPV,2MS",
+  "count": 28
+ },
+ "lex:u3bud": {
+  "ar": "اُعْبُدْ",
+  "spec": "F:Eabada:IMPV,2MS",
+  "count": 6
+ },
+ "lex:isbir": {
+  "ar": "اِصْبِرْ",
+  "spec": "F:Sabara:IMPV,2MS",
+  "count": 19
+ },
+ "lex:usjud": {
+  "ar": "اُسْجُدْ",
+  "spec": "F:sajada:IMPV,2MS",
+  "count": 2
+ },
+ "lex:khudh": {
+  "ar": "خُذْ",
+  "spec": "F:>axa*a:IMPV,2MS",
+  "count": 9
+ },
+ "lex:lam": {
+  "ar": "لَمْ",
+  "spec": "L:lam",
+  "count": 353
+ },
+ "lex:lan": {
+  "ar": "لَنْ",
+  "spec": "L:lan",
+  "count": 106
+ },
+ "lex:qad": {
+  "ar": "قَدْ",
+  "spec": "L:qad",
+  "count": 406
+ },
+ "lex:tanhar": {
+  "ar": "تَنْهَرْ",
+  "spec": "L:tanoharo",
+  "count": 2
+ },
+ "lex:tahzan": {
+  "ar": "تَحْزَنْ",
+  "spec": "F:yaHozun:IMPF,2MS,JUS",
+  "count": 2
+ },
+ "lex:tushrik": {
+  "ar": "تُشْرِكْ",
+  "spec": "F:>a$oraka:IMPF,2MS,JUS",
+  "count": 2
+ },
+ "lex:taqrabu": {
+  "ar": "تَقْرَبُوا",
+  "spec": "F:yaqorabu:IMPF,2MP",
+  "count": 8
+ },
+ "lex:taqhar": {
+  "ar": "تَقْهَرْ",
+  "spec": "L:taqoharo",
+  "count": 1
+ },
+ "lex:baydaa": {
+  "ar": "بَيْضَاءُ",
+  "spec": "F:>aboyaD:FS",
+  "count": 6
+ },
+ "lex:safraa": {
+  "ar": "صَفْرَاءُ",
+  "spec": "L:SaforaA^'",
+  "count": 1
+ },
+ "lex:bid": {
+  "ar": "بِيضٌ",
+  "spec": "F:>aboyaD:P",
+  "count": 1
+ },
+ "lex:humr": {
+  "ar": "حُمْرٌ",
+  "spec": "L:Humor",
+  "count": 1
+ },
+ "lex:sud": {
+  "ar": "سُودٌ",
+  "spec": "L:suwd",
+  "count": 1
+ },
+ "lex:khudr": {
+  "ar": "خُضْرٌ",
+  "spec": "L:xuDor",
+  "count": 5
+ },
+ "lex:zurq": {
+  "ar": "زُرْقٌ",
+  "spec": "L:zuroq",
+  "count": 1
+ },
+ "lex:umy": {
+  "ar": "عُمْيٌ",
+  "spec": "F:>aEomaY`:MP",
+  "count": 8
+ },
+ "lex:an_nasb": {
+  "ar": "أَنْ",
+  "spec": "L:>an",
+  "count": 625
+ },
+ "lex:yurid": {
+  "ar": "يُرِيدُ",
+  "spec": "F:>araAda:IMPF,3MS",
+  "count": 52
+ },
+ "lex:yastati3": {
+  "ar": "يَسْتَطِيعُ",
+  "spec": "F:{sotaTaAEa:IMPF,3MS",
+  "count": 4
+ },
+ "lex:yanbaghi": {
+  "ar": "يَنْبَغِي",
+  "spec": "F:yan[bagiY:IMPF,3MS",
+  "count": 6
+ },
+ "lex:akhaf": {
+  "ar": "أَخَافُ",
+  "spec": "F:xaAfa:IMPF,1S",
+  "count": 23
+ },
+ "lex:yukhaffif": {
+  "ar": "يُخَفِّفُ",
+  "spec": "F:xaf~afa:IMPF,3MS,!PASS",
+  "count": 2
+ },
+ "lex:yatub": {
+  "ar": "يَتُوبُ",
+  "spec": "F:taAba:IMPF,3MS",
+  "count": 13
+ },
+ "lex:yahdi": {
+  "ar": "يَهْدِي",
+  "spec": "F:hadaY:IMPF,3MS",
+  "count": 82
+ },
+ "lex:yabudu": {
+  "ar": "يَعْبُدُوا",
+  "spec": "F:Eabada:IMPF,3MP",
+  "count": 19
+ },
+ "lex:taqulu": {
+  "ar": "تَقُولُوا",
+  "spec": "F:qaAla:IMPF,2MP",
+  "count": 27
+ },
+ "lex:takhafu": {
+  "ar": "تَخَافُوا",
+  "spec": "F:xaAfa:IMPF,2MP",
+  "count": 7
+ },
+ "lex:tahzanu": {
+  "ar": "تَحْزَنُوا",
+  "spec": "F:yaHozun:IMPF,2MP",
+  "count": 5
+ },
+ "lex:tashkuru": {
+  "ar": "تَشْكُرُوا",
+  "spec": "F:$akara:IMPF,2MP",
+  "count": 20
+ },
+ "lex:yazlima": {
+  "ar": "يَظْلِمَ",
+  "spec": "F:Zalama:IMPF,3MS",
+  "count": 8
+ },
+ "lex:tattaqu": {
+  "ar": "تَتَّقُوا",
+  "spec": "F:{t~aqaY`:IMPF,2MP",
+  "count": 30
+ },
+ "lex:taqtulu": {
+  "ar": "تَقْتُلُوا",
+  "spec": "F:qatala:IMPF,2MP",
+  "count": 14
+ },
+ "lex:tasbiru": {
+  "ar": "تَصْبِرُوا",
+  "spec": "F:Sabara:IMPF,2MP",
+  "count": 6
+ },
+ "lex:abadan": {
+  "ar": "أَبَدًا",
+  "spec": "L:>abadFA",
+  "count": 28
+ },
+ "lex:ghadan": {
+  "ar": "غَدًا",
+  "spec": "L:gad",
+  "count": 5
+ },
+ "lex:tanalu": {
+  "ar": "تَنَالُوا",
+  "spec": "F:yanaAlu:IMPF,2MP",
+  "count": 1
+ },
+ "lex:numina": {
+  "ar": "نُؤْمِنَ",
+  "spec": "F:'aAmana:IMPF,1P",
+  "count": 14
+ },
+ "lex:tastatia": {
+  "ar": "تَسْتَطِيعَ",
+  "spec": "F:{sotaTaAEa:IMPF,2MS",
+  "count": 6
+ },
+ "lex:yadurru": {
+  "ar": "يَضُرُّوا",
+  "spec": "F:yaDur~a:IMPF,3MP",
+  "count": 7
+ },
+ "lex:yakhluqu": {
+  "ar": "يَخْلُقُوا",
+  "spec": "F:xalaqa:IMPF,3MP",
+  "count": 6
+ },
+ "lex:jannatan": {
+  "ar": "جَنَّتَانِ",
+  "spec": "F:jan~ap:FD",
+  "count": 8
+ },
+ "lex:aynayn": {
+  "ar": "عَيْنَيْنِ",
+  "spec": "F:Eayon:FD",
+  "count": 7
+ },
+ "lex:rajulayn": {
+  "ar": "رَجُلَيْنِ",
+  "spec": "F:rajul:MD",
+  "count": 5
+ },
+ "lex:walidayn": {
+  "ar": "وَالِدَيْنِ",
+  "spec": "F:waAlid:MD",
+  "count": 10
+ },
+ "lex:zawjayn": {
+  "ar": "زَوْجَيْنِ",
+  "spec": "F:zawoj:MD",
+  "count": 7
+ },
+ "lex:shahrayn": {
+  "ar": "شَهْرَيْنِ",
+  "spec": "F:$ahor:MD",
+  "count": 2
+ },
+ "lex:ukhtayn": {
+  "ar": "أُخْتَيْنِ",
+  "spec": "F:>uxot:FD",
+  "count": 1
+ },
+ "lex:bahrayn": {
+  "ar": "بَحْرَيْنِ",
+  "spec": "F:baHor:MD",
+  "count": 5
+ },
+ "lex:lamma": {
+  "ar": "لَمَّا",
+  "spec": "L:lam~aA",
+  "count": 156
+ },
+ "lex:yalid": {
+  "ar": "يَلِدْ",
+  "spec": "F:walada:IMPF,3MS,JUS",
+  "count": 2
+ },
+ "lex:yakun": {
+  "ar": "يَكُنْ",
+  "spec": "F:kaAna:IMPF,3MS,JUS",
+  "count": 39
+ },
+ "lex:yajid": {
+  "ar": "يَجِدْ",
+  "spec": "F:wajada:IMPF,3MS,JUS",
+  "count": 10
+ },
+ "lex:yadhuqu": {
+  "ar": "يَذُوقُوا",
+  "spec": "F:*aAqu:IMPF,3MP",
+  "count": 5
+ },
+ "lex:yadkhul_jazm": {
+  "ar": "يَدْخُلْ",
+  "spec": "F:daxala:IMPF,3MS,JUS",
+  "count": 2
+ },
+ "lex:yalam_jazm": {
+  "ar": "يَعْلَمْ",
+  "spec": "F:Ealima:IMPF,3MS,JUS",
+  "count": 8
+ },
+ "lex:yarham_jazm": {
+  "ar": "يَرْحَمْ",
+  "spec": "F:r~aHima:IMPF,3MS,JUS",
+  "count": 2
+ },
+ "lex:yazlim_raf": {
+  "ar": "يَظْلِمُ",
+  "spec": "F:Zalama:IMPF,3MS",
+  "count": 8
+ },
+ "lex:yasbir": {
+  "ar": "يَصْبِرُ",
+  "spec": "F:Sabara:IMPF,3MS",
+  "count": 1
+ },
+ "lex:yarham": {
+  "ar": "يَرْحَمُ",
+  "spec": "F:r~aHima:IMPF,3MS,!JUS",
+  "count": 3
+ },
+ "lex:yaqtul": {
+  "ar": "يَقْتُلُ",
+  "spec": "F:qatala:IMPF,3MS,!PASS",
+  "count": 2
+ },
+ "lex:yadrib": {
+  "ar": "يَضْرِبُ",
+  "spec": "F:Daraba:IMPF,3MS",
+  "count": 6
+ },
+ "lex:yabath": {
+  "ar": "يَبْعَثُ",
+  "spec": "F:baEava:IMPF,3MS",
+  "count": 13
+ },
+ "lex:yahzan": {
+  "ar": "يَحْزَنُ",
+  "spec": "F:yaHozun:IMPF,3MS",
+  "count": 9
+ },
+ "lex:yakhlud": {
+  "ar": "يَخْلُدُ",
+  "spec": "L:yaxoludo",
+  "count": 2
+ },
+ "lex:muflih": {
+  "ar": "مُفْلِحٌ",
+  "spec": "L:mufoliHuwn",
+  "count": 13
+ },
+ "lex:sabir": {
+  "ar": "صَابِرٌ",
+  "spec": "L:SaAbir",
+  "count": 20
+ },
+ "lex:muhsin": {
+  "ar": "مُحْسِنٌ",
+  "spec": "L:muHosin",
+  "count": 38
+ },
+ "lex:kafir": {
+  "ar": "كَافِرٌ",
+  "spec": "L:kaAfir+ka`firuwn",
+  "count": 156
+ },
+ "lex:khasir": {
+  "ar": "خَاسِرٌ",
+  "spec": "L:xa`siriyn",
+  "count": 32
+ },
+ "lex:shakir": {
+  "ar": "شَاكِرٌ",
+  "spec": "L:$aAkir",
+  "count": 14
+ },
+ "lex:sajid": {
+  "ar": "سَاجِدٌ",
+  "spec": "L:saAjid",
+  "count": 23
+ },
+ "lex:mushrik": {
+  "ar": "مُشْرِكٌ",
+  "spec": "L:mu$orik",
+  "count": 44
+ },
+ "lex:ahada_ashar": {
+  "ar": "أَحَدَ عَشَرَ",
+  "spec": "B:>aHad Ea$ar",
+  "count": 1
+ },
+ "lex:ithna_ashar": {
+  "ar": "اثْنَا عَشَرَ",
+  "spec": "B:{vonayon Ea$ar;B:{vonatayon Ea$orap",
+  "count": 5
+ },
+ "lex:tisata_ashar": {
+  "ar": "تِسْعَةَ عَشَرَ",
+  "spec": "B:tisoEap Ea$ar",
+  "count": 1
+ },
+ "lex:ishrun": {
+  "ar": "عِشْرُونَ",
+  "spec": "L:Ei$oruwn",
+  "count": 1
+ },
+ "lex:thalathun": {
+  "ar": "ثَلَاثُونَ",
+  "spec": "F:vala`v:MP",
+  "count": 2
+ },
+ "lex:arbaun": {
+  "ar": "أَرْبَعُونَ",
+  "spec": "F:>arobaE:MP",
+  "count": 4
+ },
+ "lex:mia": {
+  "ar": "مِائَةٌ",
+  "spec": "L:miA}ap",
+  "count": 10
+ },
+ "lex:alf": {
+  "ar": "أَلْفٌ",
+  "spec": "L:>alof",
+  "count": 14
+ },
+ "lex:yakunu": {
+  "ar": "يَكُونُ",
+  "spec": "F:kaAna:IMPF,3MS,!JUS",
+  "count": 54
+ },
+ "lex:kun": {
+  "ar": "كُنْ",
+  "spec": "F:kaAna:IMPV,2MS",
+  "count": 11
+ },
+ "lex:kuntum": {
+  "ar": "كُنْتُمْ",
+  "spec": "F:kaAna:PERF,2MP",
+  "count": 199
+ },
+ "lex:ma_zala": {
+  "ar": "مَا زَالَ",
+  "spec": "L:zaAlat",
+  "count": 8
+ },
+ "lex:asbaha": {
+  "ar": "أَصْبَحَ",
+  "spec": "L:>aSobaHa",
+  "count": 28
+ },
+ "lex:yamur": {
+  "ar": "يَأْمُرُ",
+  "spec": "F:>amara:IMPF,3MS",
+  "count": 13
+ },
+ "lex:turab": {
+  "ar": "تُرَابٌ",
+  "spec": "L:turaAb",
+  "count": 17
+ },
+ "lex:said": {
+  "ar": "سَعِيدٌ",
+  "spec": "L:saEiyd",
+  "count": 1
+ },
+ "lex:amara": {
+  "ar": "أَمَرَ",
+  "spec": "L:>amara",
+  "count": 77
+ },
+ "lex:adhina": {
+  "ar": "أَذِنَ",
+  "spec": "L:>a*ina",
+  "count": 23
+ },
+ "lex:bada_a": {
+  "ar": "بَدَأَ",
+  "spec": "L:bada>a",
+  "count": 12
+ },
+ "lex:waada": {
+  "ar": "وَعَدَ",
+  "spec": "L:waEada",
+  "count": 70
+ },
+ "lex:wasala": {
+  "ar": "وَصَلَ",
+  "spec": "L:yaSilu",
+  "count": 10
+ },
+ "lex:wadaa": {
+  "ar": "وَضَعَ",
+  "spec": "L:waDaEa",
+  "count": 21
+ },
+ "lex:waritha": {
+  "ar": "وَرِثَ",
+  "spec": "L:wariva",
+  "count": 13
+ },
+ "lex:wahaba": {
+  "ar": "وَهَبَ",
+  "spec": "L:wahaba",
+  "count": 22
+ },
+ "lex:yaqulu": {
+  "ar": "يَقُولُ",
+  "spec": "F:qaAla:IMPF,3MS,!PASS",
+  "count": 74
+ },
+ "lex:qultu": {
+  "ar": "قُلْتُ",
+  "spec": "F:qaAla:PERF,1S",
+  "count": 3
+ },
+ "lex:qama": {
+  "ar": "قَامَ",
+  "spec": "L:qaAma",
+  "count": 33
+ },
+ "lex:khafa": {
+  "ar": "خَافَ",
+  "spec": "L:xaAfa",
+  "count": 83
+ },
+ "lex:zada": {
+  "ar": "زَادَ",
+  "spec": "L:zaAda",
+  "count": 49
+ },
+ "lex:sara": {
+  "ar": "سَارَ",
+  "spec": "L:saAra",
+  "count": 16
+ },
+ "lex:tafa": {
+  "ar": "طَافَ",
+  "spec": "L:TaAfa",
+  "count": 8
+ },
+ "lex:mata": {
+  "ar": "مَاتَ",
+  "spec": "L:m~aAta",
+  "count": 39
+ },
+ "lex:daa": {
+  "ar": "دَعَا",
+  "spec": "L:daEaA",
+  "count": 170
+ },
+ "lex:rama": {
+  "ar": "رَمَى",
+  "spec": "L:ramaY`",
+  "count": 9
+ },
+ "lex:nasiya": {
+  "ar": "نَسِيَ",
+  "spec": "L:nasiYa",
+  "count": 35
+ },
+ "lex:masha": {
+  "ar": "مَشَى",
+  "spec": "L:m~a$a",
+  "count": 21
+ },
+ "lex:hada": {
+  "ar": "هَدَى",
+  "spec": "L:hadaY",
+  "count": 144
+ },
+ "lex:bana": {
+  "ar": "بَنَى",
+  "spec": "L:banaY`",
+  "count": 11
+ },
+ "lex:radiya": {
+  "ar": "رَضِيَ",
+  "spec": "L:r~aDiYa",
+  "count": 38
+ },
+ "lex:naja": {
+  "ar": "نَجَا",
+  "spec": "L:najaA",
+  "count": 2
+ },
+ "lex:hajja": {
+  "ar": "حَجَّ",
+  "spec": "L:Haj~a",
+  "count": 1
+ },
+ "lex:massa": {
+  "ar": "مَسَّ",
+  "spec": "L:mas~a",
+  "count": 56
+ },
+ "lex:radda": {
+  "ar": "رَدَّ",
+  "spec": "L:rad~a",
+  "count": 36
+ },
+ "lex:dalla": {
+  "ar": "ضَلَّ",
+  "spec": "L:Dal~a",
+  "count": 53
+ },
+ "lex:madda": {
+  "ar": "مَدَّ",
+  "spec": "L:mad~a",
+  "count": 13
+ },
+ "lex:marra": {
+  "ar": "مَرَّ",
+  "spec": "L:mar~a",
+  "count": 10
+ },
+ "lex:sadda": {
+  "ar": "صَدَّ",
+  "spec": "L:Sad~a",
+  "count": 37
+ },
+ "lex:halla": {
+  "ar": "حَلَّ",
+  "spec": "L:Halalo",
+  "count": 14
+ },
+ "lex:huma": {
+  "ar": "هُمَا",
+  "spec": "P:3D",
+  "count": 2
+ },
+ "lex:antuma": {
+  "ar": "أَنْتُمَا",
+  "spec": "P:2D",
+  "count": 1
+ },
+ "lex:qalaa_du": {
+  "ar": "قَالَا",
+  "spec": "F:qaAla:PERF,3MD",
+  "count": 3
+ },
+ "lex:qalata_du": {
+  "ar": "قَالَتَا",
+  "spec": "F:qaAla:PERF,3FD",
+  "count": 2
+ },
+ "lex:kanata_du": {
+  "ar": "كَانَتَا",
+  "spec": "F:kaAna:PERF,3FD",
+  "count": 3
+ },
+ "lex:idhhabaa": {
+  "ar": "اِذْهَبَا",
+  "spec": "F:*ahaba:IMPV,2MD",
+  "count": 3
+ },
+ "lex:yasjudan": {
+  "ar": "يَسْجُدَانِ",
+  "spec": "F:sajada:IMPF,3MD",
+  "count": 1
+ },
+ "lex:tajriyan": {
+  "ar": "تَجْرِيَانِ",
+  "spec": "F:jarayo:IMPF,2FD",
+  "count": 1
+ },
+ "lex:mubin": {
+  "ar": "مُبِينٌ",
+  "spec": "L:m~ubiyn",
+  "count": 119
+ },
+ "lex:alim_adj": {
+  "ar": "أَلِيمٌ",
+  "spec": "L:>aliym",
+  "count": 72
+ },
+ "lex:aziz": {
+  "ar": "عَزِيزٌ",
+  "spec": "L:Eaziyz",
+  "count": 101
+ },
+ "lex:rahim": {
+  "ar": "رَحِيمٌ",
+  "spec": "L:r~aHiym",
+  "count": 116
+ },
+ "lex:sami": {
+  "ar": "سَمِيعٌ",
+  "spec": "L:samiyE",
+  "count": 47
+ },
+ "lex:basir": {
+  "ar": "بَصِيرٌ",
+  "spec": "L:baSiyr",
+  "count": 51
+ },
+ "lex:qadir": {
+  "ar": "قَدِيرٌ",
+  "spec": "L:qadiyr",
+  "count": 45
+ },
+ "lex:alim_all": {
+  "ar": "عَلِيمٌ",
+  "spec": "L:Ealiym",
+  "count": 163
+ },
+ "lex:fata": {
+  "ar": "فَتًى",
+  "spec": "L:fatFY",
+  "count": 1
+ },
+ "lex:qadi": {
+  "ar": "قَاضٍ",
+  "spec": "L:qaAD",
+  "count": 1
+ },
+ "lex:dai": {
+  "ar": "دَاعٍ",
+  "spec": "L:d~aAE",
+  "count": 3
+ },
+ "lex:hadi": {
+  "ar": "هَادٍ",
+  "spec": "L:haAd",
+  "count": 7
+ },
+ "lex:asa": {
+  "ar": "عَصًا",
+  "spec": "L:EaSaA2",
+  "count": 10
+ },
+ "lex:musa": {
+  "ar": "مُوسَى",
+  "spec": "L:muwsaY`",
+  "count": 136
+ },
+ "lex:isa": {
+  "ar": "عِيسَى",
+  "spec": "L:EiysaY",
+  "count": 25
+ },
+ "lex:mustafa": {
+  "ar": "مُصْطَفًى",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:lada": {
+  "ar": "لَدَى",
+  "spec": "L:laday",
+  "count": 20
+ },
+ "lex:hayhata": {
+  "ar": "هَيْهَاتَ",
+  "spec": "L:hayohaAt",
+  "count": 2
+ },
+ "lex:amina": {
+  "ar": "آمِينَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:uffin": {
+  "ar": "أُفٍّ",
+  "spec": "L:>uf~",
+  "count": 3
+ },
+ "lex:shattana": {
+  "ar": "شَتَّانَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:fakihatun": {
+  "ar": "فَاكِهَةٌ",
+  "spec": "L:fa`kihap+fawa`kih",
+  "count": 14
+ },
+ "lex:qandil": {
+  "ar": "قِنْدِيلٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ahad": {
+  "ar": "أَحَدٌ",
+  "spec": "L:>aHad",
+  "count": 74
+ },
+ "lex:kutiba": {
+  "ar": "كُتِبَ",
+  "spec": "F:kataba:PERF,PASS,3MS",
+  "count": 13
+ },
+ "lex:khuliqa": {
+  "ar": "خُلِقَ",
+  "spec": "F:xalaqa:PERF,PASS,3MS",
+  "count": 5
+ },
+ "lex:ghuliba": {
+  "ar": "غُلِبَ",
+  "spec": "F:galabu:PERF,PASS",
+  "count": 2
+ },
+ "lex:suila": {
+  "ar": "سُئِلَ",
+  "spec": "F:sa>ala:PERF,PASS,3MS",
+  "count": 1
+ },
+ "lex:imma": {
+  "ar": "إِمَّا",
+  "spec": "L:<im~aA",
+  "count": 23
+ },
+ "lex:arabiyyun": {
+  "ar": "عَرَبِيٌّ",
+  "spec": "F:Earabiy~:MS",
+  "count": 11
+ },
+ "lex:tamr": {
+  "ar": "تَمْرٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:dars": {
+  "ar": "دَرْسٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:khaliq": {
+  "ar": "خَالِقٌ",
+  "spec": "L:xa`liq",
+  "count": 12
+ },
+ "lex:abid": {
+  "ar": "عَابِدٌ",
+  "spec": "L:EaAbid",
+  "count": 11
+ },
+ "lex:hafiz": {
+  "ar": "حَافِظٌ",
+  "spec": "L:Ha`fiZ",
+  "count": 13
+ },
+ "lex:nasir": {
+  "ar": "نَاصِرٌ",
+  "spec": "L:naASir",
+  "count": 11
+ },
+ "lex:katib": {
+  "ar": "كَاتِبٌ",
+  "spec": "L:kaAtib",
+  "count": 6
+ },
+ "lex:qaim": {
+  "ar": "قَائِمٌ",
+  "spec": "L:qaA^}im",
+  "count": 17
+ },
+ "lex:saim": {
+  "ar": "صَائِمٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:bashar": {
+  "ar": "بَشَرٌ",
+  "spec": "L:ba$ar",
+  "count": 37
+ },
+ "lex:maktub": {
+  "ar": "مَكْتُوبٌ",
+  "spec": "L:makotuwb",
+  "count": 1
+ },
+ "lex:maftuh": {
+  "ar": "مَفْتُوحٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:malum": {
+  "ar": "مَعْلُومٌ",
+  "spec": "F:m~aEoluwm:PASS",
+  "count": 11
+ },
+ "lex:mahmud": {
+  "ar": "مَحْمُودٌ",
+  "spec": "F:m~aHomuwd:PASS",
+  "count": 1
+ },
+ "lex:mansur": {
+  "ar": "مَنْصُورٌ",
+  "spec": "L:manSuwr",
+  "count": 2
+ },
+ "lex:masrur": {
+  "ar": "مَسْرُورٌ",
+  "spec": "L:masoruwr",
+  "count": 2
+ },
+ "lex:mamnu": {
+  "ar": "مَمْنُوعٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:mahrum": {
+  "ar": "مَحْرُومٌ",
+  "spec": "L:maHoruwm",
+  "count": 4
+ },
+ "lex:matla": {
+  "ar": "مَطْلَعٌ",
+  "spec": "L:maTolaE",
+  "count": 1
+ },
+ "lex:maqam": {
+  "ar": "مَقَامٌ",
+  "spec": "L:maqaAm",
+  "count": 14
+ },
+ "lex:mashriq": {
+  "ar": "مَشْرِقٌ",
+  "spec": "L:ma$oriq",
+  "count": 11
+ },
+ "lex:maghrib": {
+  "ar": "مَغْرِبٌ",
+  "spec": "L:magorib",
+  "count": 10
+ },
+ "lex:majlis": {
+  "ar": "مَجْلِسٌ",
+  "spec": "L:maja`lis",
+  "count": 1
+ },
+ "lex:mawid": {
+  "ar": "مَوْعِدٌ",
+  "spec": "L:m~awoEid",
+  "count": 12
+ },
+ "lex:madkhal": {
+  "ar": "مَدْخَلٌ",
+  "spec": "F:m~udoxal:PASS",
+  "count": 3
+ },
+ "lex:makhraj": {
+  "ar": "مَخْرَجٌ",
+  "spec": "L:maxoraj",
+  "count": 1
+ },
+ "lex:mizan": {
+  "ar": "مِيزَانٌ",
+  "spec": "L:miyzaAn",
+  "count": 16
+ },
+ "lex:misbah": {
+  "ar": "مِصْبَاحٌ",
+  "spec": "L:miSobaAH",
+  "count": 4
+ },
+ "lex:mikyal": {
+  "ar": "مِكْيَالٌ",
+  "spec": "L:mikoyaAl",
+  "count": 2
+ },
+ "lex:mirsad": {
+  "ar": "مِرْصَادٌ",
+  "spec": "L:miroSaAd",
+  "count": 2
+ },
+ "lex:minshar": {
+  "ar": "مِنْشَارٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:mistara": {
+  "ar": "مِسْطَرَةٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:miknasa": {
+  "ar": "مِكْنَسَةٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:mirah": {
+  "ar": "مِرْآةٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:alladhina": {
+  "ar": "الَّذِينَ",
+  "spec": "F:{l~a*iY:MP",
+  "count": 1080
+ },
+ "lex:allati_pl": {
+  "ar": "اللَّاتِي",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:alladhani": {
+  "ar": "اللَّذَانِ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:allatani": {
+  "ar": "اللَّتَانِ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ayyuha": {
+  "ar": "أَيُّهَا",
+  "spec": "L:>ay~uhaA",
+  "count": 153
+ },
+ "lex:ayyatuha": {
+  "ar": "أَيَّتُهَا",
+  "spec": "L:>ay~atuhaA",
+  "count": 2
+ },
+ "lex:nafs": {
+  "ar": "نَفْسٌ",
+  "spec": "L:nafos",
+  "count": 295
+ },
+ "lex:muttaqi": {
+  "ar": "مُتَّقٍ",
+  "spec": "L:mut~aqiyn",
+  "count": 49
+ },
+ "lex:kila": {
+  "ar": "كِلَا",
+  "spec": "L:kilaA",
+  "count": 1
+ },
+ "lex:kilta": {
+  "ar": "كِلْتَا",
+  "spec": "L:kilotaA",
+  "count": 1
+ },
+ "lex:ata_v": {
+  "ar": "أَتَى",
+  "spec": "L:>ataY",
+  "count": 264
+ },
+ "lex:yati": {
+  "ar": "يَأْتِي",
+  "spec": "F:>ataY:IMPF,3MS",
+  "count": 93
+ },
+ "lex:iti": {
+  "ar": "اِئْتِ",
+  "spec": "F:>ataY:IMPV,2MS",
+  "count": 13
+ },
+ "lex:adhab": {
+  "ar": "عَذَابٌ",
+  "spec": "L:Ea*aAb",
+  "count": 322
+ },
+ "lex:muallim": {
+  "ar": "مُعَلِّمٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:talib": {
+  "ar": "طَالِبٌ",
+  "spec": "L:T~aAlib",
+  "count": 1
+ },
+ "lex:sharaa": {
+  "ar": "شَرَعَ",
+  "spec": "L:$araEa",
+  "count": 2
+ },
+ "lex:tafiqa": {
+  "ar": "طَفِقَ",
+  "spec": "L:Tafiqa",
+  "count": 3
+ },
+ "lex:jumla": {
+  "ar": "جُمْلَةٌ",
+  "spec": "L:jumolap",
+  "count": 1
+ },
+ "lex:fil": {
+  "ar": "فِعْلٌ",
+  "spec": "L:fiEol",
+  "count": 1
+ },
+ "lex:harf": {
+  "ar": "حَرْفٌ",
+  "spec": "L:Harof",
+  "count": 1
+ },
+ "lex:waraq": {
+  "ar": "وَرَقٌ",
+  "spec": "L:waraq",
+  "count": 2
+ },
+ "lex:khalq": {
+  "ar": "خَلْقٌ",
+  "spec": "L:xaloq",
+  "count": 52
+ },
+ "lex:siraj": {
+  "ar": "سِرَاجٌ",
+  "spec": "L:siraAj",
+  "count": 4
+ },
+ "lex:dayf": {
+  "ar": "ضَيْفٌ",
+  "spec": "L:Dayof",
+  "count": 5
+ },
+ "lex:hadiqa": {
+  "ar": "حَدِيقَةٌ",
+  "spec": "L:HadaA^}iq",
+  "count": 3
+ },
+ "lex:haqiba": {
+  "ar": "حَقِيبَةٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:mubtada": {
+  "ar": "مُبْتَدَأٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:khabar": {
+  "ar": "خَبَرٌ",
+  "spec": "L:xabar+>axobaAr",
+  "count": 5
+ },
+ "lex:nakhl": {
+  "ar": "نَخْلٌ",
+  "spec": "L:naxol",
+  "count": 11
+ },
+ "lex:amr": {
+  "ar": "أَمْرٌ",
+  "spec": "L:>amor",
+  "count": 166
+ },
+ "lex:shajaa": {
+  "ar": "شَجَاعَةٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:sabahan": {
+  "ar": "صَبَاحًا",
+  "spec": "L:SabaAH",
+  "count": 1
+ },
+ "lex:masaan": {
+  "ar": "مَسَاءً",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:amsi": {
+  "ar": "أَمْسِ",
+  "spec": "L:>amos",
+  "count": 4
+ },
+ "lex:alana": {
+  "ar": "الْآنَ",
+  "spec": "L:_#a`n",
+  "count": 8
+ },
+ "lex:haythu": {
+  "ar": "حَيْثُ",
+  "spec": "L:Hayov",
+  "count": 29
+ },
+ "lex:fawqa": {
+  "ar": "فَوْقَ",
+  "spec": "L:fawoq",
+  "count": 41
+ },
+ "lex:bayna": {
+  "ar": "بَيْنَ",
+  "spec": "L:bayon",
+  "count": 266
+ },
+ "lex:law": {
+  "ar": "لَوْ",
+  "spec": "L:law",
+  "count": 201
+ },
+ "lex:falyamal": {
+  "ar": "فَلْيَعْمَلْ",
+  "spec": "X:Eamila:l:IMPV+",
+  "count": 2
+ },
+ "lex:takhaf": {
+  "ar": "تَخَفْ",
+  "spec": "F:xaAfa:IMPF,2MS,JUS",
+  "count": 9
+ },
+ "lex:yanjah": {
+  "ar": "يَنْجَحُ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:najaha": {
+  "ar": "نَجَحَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ijtihada": {
+  "ar": "اِجْتَهِدْ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ras": {
+  "ar": "رَأْسٌ",
+  "spec": "L:ra>os",
+  "count": 18
+ },
+ "lex:alam_pain": {
+  "ar": "أَلَمٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:salam_n": {
+  "ar": "سَلَامَةٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:idha": {
+  "ar": "إِذَا",
+  "spec": "L:<i*aA",
+  "count": 409
+ },
+ "lex:faragha": {
+  "ar": "فَرَغَ",
+  "spec": "L:farago",
+  "count": 2
+ },
+ "lex:marida": {
+  "ar": "مَرِضَ",
+  "spec": "L:mariDo",
+  "count": 1
+ },
+ "lex:shafa": {
+  "ar": "شَفَى",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:yashfi": {
+  "ar": "يَشْفِي",
+  "spec": "F:ya$ofi:IMPF,3MS",
+  "count": 2
+ },
+ "lex:shifa": {
+  "ar": "شِفَاءٌ",
+  "spec": "L:$ifaA^'",
+  "count": 4
+ },
+ "lex:sabah_n": {
+  "ar": "صَبَاحٌ",
+  "spec": "L:SabaAH",
+  "count": 1
+ },
+ "lex:matar": {
+  "ar": "مَطَرٌ",
+  "spec": "L:m~aTar",
+  "count": 7
+ },
+ "lex:in_cond": {
+  "ar": "إِنْ",
+  "spec": "L:<in",
+  "count": 697
+ },
+ "lex:mata_when": {
+  "ar": "مَتَى",
+  "spec": "L:mataY`",
+  "count": 9
+ },
+ "lex:aynama": {
+  "ar": "أَيْنَمَا",
+  "spec": "F:>ayon:COND",
+  "count": 3
+ },
+ "lex:hatta": {
+  "ar": "حَتَّى",
+  "spec": "L:Hat~aY`",
+  "count": 142
+ },
+ "lex:sharr": {
+  "ar": "شَرٌّ",
+  "spec": "F:$ar~:MS",
+  "count": 29
+ },
+ "lex:mithqal": {
+  "ar": "مِثْقَالٌ",
+  "spec": "L:mivoqaAl",
+  "count": 8
+ },
+ "lex:dharra": {
+  "ar": "ذَرَّةٌ",
+  "spec": "L:*ar~ap",
+  "count": 6
+ },
+ "lex:kutayyib": {
+  "ar": "كُتَيِّبٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:sabbaha": {
+  "ar": "سَبَّحَ",
+  "spec": "L:sab~aHa",
+  "count": 42
+ },
+ "lex:nazzala": {
+  "ar": "نَزَّلَ",
+  "spec": "L:naz~ala",
+  "count": 62
+ },
+ "lex:kadhaba2": {
+  "ar": "كَذَّبَ",
+  "spec": "L:ka*~aba",
+  "count": 176
+ },
+ "lex:bashshara": {
+  "ar": "بَشَّرَ",
+  "spec": "L:bu$~ira",
+  "count": 38
+ },
+ "lex:kallama": {
+  "ar": "كَلَّمَ",
+  "spec": "L:kal~ama",
+  "count": 20
+ },
+ "lex:talim": {
+  "ar": "تَعْلِيمٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:tasbih": {
+  "ar": "تَسْبِيحٌ",
+  "spec": "L:tasobiyH",
+  "count": 2
+ },
+ "lex:hamd": {
+  "ar": "حَمْدٌ",
+  "spec": "L:Hamod",
+  "count": 43
+ },
+ "lex:anzala": {
+  "ar": "أَنْزَلَ",
+  "spec": "L:>anzala",
+  "count": 183
+ },
+ "lex:aslama": {
+  "ar": "أَسْلَمَ",
+  "spec": "L:>asolama",
+  "count": 22
+ },
+ "lex:akrama": {
+  "ar": "أَكْرَمَ",
+  "spec": "L:>akorama",
+  "count": 4
+ },
+ "lex:ahya": {
+  "ar": "أَحْيَا",
+  "spec": "L:>aHoyaA",
+  "count": 51
+ },
+ "lex:amata": {
+  "ar": "أَمَاتَ",
+  "spec": "L:>amaAta",
+  "count": 21
+ },
+ "lex:awshaka": {
+  "ar": "أَوْشَكَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:islam": {
+  "ar": "إِسْلَامٌ",
+  "spec": "L:<isola`m",
+  "count": 8
+ },
+ "lex:ihsan": {
+  "ar": "إِحْسَانٌ",
+  "spec": "L:<iHosa`n",
+  "count": 12
+ },
+ "lex:laqad": {
+  "ar": "لَقَدْ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:amsa": {
+  "ar": "أَمْسَى",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:iyyaka": {
+  "ar": "إِيَّاكَ",
+  "spec": "F:<iy~aA:2MS",
+  "count": 2
+ },
+ "lex:kadhib_n": {
+  "ar": "كَذِبٌ",
+  "spec": "L:ka*ib",
+  "count": 33
+ },
+ "lex:kasal": {
+  "ar": "كَسَلٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:sidq": {
+  "ar": "صِدْقٌ",
+  "spec": "L:Sidoq",
+  "count": 14
+ },
+ "lex:jalasa": {
+  "ar": "جَلَسَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:insan": {
+  "ar": "إِنْسَانٌ",
+  "spec": "L:<insa`n",
+  "count": 71
+ },
+ "lex:jahada": {
+  "ar": "جَاهَدَ",
+  "spec": "L:ja`hada",
+  "count": 27
+ },
+ "lex:qatala3": {
+  "ar": "قَاتَلَ",
+  "spec": "L:qa`tala",
+  "count": 54
+ },
+ "lex:safara": {
+  "ar": "سَافَرَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:nada": {
+  "ar": "نَادَى",
+  "spec": "L:naAdaY`",
+  "count": 44
+ },
+ "lex:baraka": {
+  "ar": "بَارَكَ",
+  "spec": "L:ba`raka",
+  "count": 8
+ },
+ "lex:sabaqa": {
+  "ar": "سَابَقَ",
+  "spec": "L:saAbiqu",
+  "count": 1
+ },
+ "lex:alamun": {
+  "ar": "عَالَمُونَ",
+  "spec": "L:Ea`lamiyn",
+  "count": 73
+ },
+ "lex:ahlun": {
+  "ar": "أَهْلُونَ",
+  "spec": "W:>ahol:>aholuw|>aholiy",
+  "count": 6
+ },
+ "lex:taallama": {
+  "ar": "تَعَلَّمَ",
+  "spec": "L:yataEal~amu",
+  "count": 2
+ },
+ "lex:takallama": {
+  "ar": "تَكَلَّمَ",
+  "spec": "L:yatakal~amu",
+  "count": 4
+ },
+ "lex:tadhakkara": {
+  "ar": "تَذَكَّرَ",
+  "spec": "L:ta*ak~ara",
+  "count": 51
+ },
+ "lex:tafakkara": {
+  "ar": "تَفَكَّرَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:tawakkala": {
+  "ar": "تَوَكَّلَ",
+  "spec": "L:tawak~alo",
+  "count": 40
+ },
+ "lex:taqabbala": {
+  "ar": "تَقَبَّلَ",
+  "spec": "L:taqab~ala",
+  "count": 10
+ },
+ "lex:tanazzala": {
+  "ar": "تَنَزَّلَ",
+  "spec": "L:tanaz~alato",
+  "count": 7
+ },
+ "lex:wakil": {
+  "ar": "وَكِيلٌ",
+  "spec": "L:wakiyl",
+  "count": 24
+ },
+ "lex:taawana": {
+  "ar": "تَعَاوَنَ",
+  "spec": "L:taEaAwanu",
+  "count": 2
+ },
+ "lex:tasaala": {
+  "ar": "تَسَاءَلَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:taqabala": {
+  "ar": "تَقَابَلَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:tanazaa": {
+  "ar": "تَنَازَعَ",
+  "spec": "L:tana`zaEu",
+  "count": 7
+ },
+ "lex:rayb": {
+  "ar": "رَيْبٌ",
+  "spec": "L:rayob",
+  "count": 18
+ },
+ "lex:ilah": {
+  "ar": "إِلَهٌ",
+  "spec": "L:<ila`h",
+  "count": 147
+ },
+ "lex:nisf": {
+  "ar": "نِصْفٌ",
+  "spec": "L:niSof",
+  "count": 7
+ },
+ "lex:taawun": {
+  "ar": "تَعَاوُنٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:inshaqqa": {
+  "ar": "اِنْشَقَّ",
+  "spec": "F:{n$aq~a:PERF,3MS",
+  "count": 1
+ },
+ "lex:intalaqa": {
+  "ar": "اِنْطَلَقَ",
+  "spec": "L:{nTalaqa",
+  "count": 9
+ },
+ "lex:inqalaba": {
+  "ar": "اِنْقَلَبَ",
+  "spec": "F:{nqalaba:PERF,3MS",
+  "count": 1
+ },
+ "lex:inkasara": {
+  "ar": "اِنْكَسَرَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:infataha": {
+  "ar": "اِنْفَتَحَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:lawla": {
+  "ar": "لَوْلَا",
+  "spec": "L:lawolaA^",
+  "count": 75
+ },
+ "lex:abawani": {
+  "ar": "أَبَوَانِ",
+  "spec": "L:>abawaAn",
+  "count": 7
+ },
+ "lex:zill": {
+  "ar": "ظِلٌّ",
+  "spec": "L:Zil~",
+  "count": 14
+ },
+ "lex:iqtaraba": {
+  "ar": "اِقْتَرَبَ",
+  "spec": "L:{qotaraba",
+  "count": 5
+ },
+ "lex:ijtamaa": {
+  "ar": "اِجْتَمَعَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:istamaa": {
+  "ar": "اِسْتَمَعَ",
+  "spec": "L:{sotamaEa",
+  "count": 16
+ },
+ "lex:ihtada": {
+  "ar": "اِهْتَدَى",
+  "spec": "F:{hotadaY`:PERF,3MS",
+  "count": 7
+ },
+ "lex:ittaqa": {
+  "ar": "اِتَّقَى",
+  "spec": "L:{t~aqaY`",
+  "count": 166
+ },
+ "lex:ghaffar": {
+  "ar": "غَفَّارٌ",
+  "spec": "L:gaf~aAr",
+  "count": 5
+ },
+ "lex:razzaq": {
+  "ar": "رَزَّاقٌ",
+  "spec": "L:r~az~aAq",
+  "count": 1
+ },
+ "lex:shakur": {
+  "ar": "شَكُورٌ",
+  "spec": "L:$akuwr",
+  "count": 10
+ },
+ "lex:ibyadda": {
+  "ar": "اِبْيَضَّ",
+  "spec": "L:{boyaD~ato",
+  "count": 3
+ },
+ "lex:iswadda": {
+  "ar": "اِسْوَدَّ",
+  "spec": "L:{sowad~ato",
+  "count": 2
+ },
+ "lex:ihmarra": {
+  "ar": "اِحْمَرَّ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:isfarra": {
+  "ar": "اِصْفَرَّ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ikhdarra": {
+  "ar": "اِخْضَرَّ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:asa_v": {
+  "ar": "عَسَى",
+  "spec": "L:EasaY",
+  "count": 30
+ },
+ "lex:raa": {
+  "ar": "رَأَى",
+  "spec": "L:ra'aA",
+  "count": 271
+ },
+ "lex:wajh": {
+  "ar": "وَجْهٌ",
+  "spec": "L:wajoh",
+  "count": 72
+ },
+ "lex:istaghfara": {
+  "ar": "اِسْتَغْفَرَ",
+  "spec": "L:{sotagofara",
+  "count": 40
+ },
+ "lex:istakbara": {
+  "ar": "اِسْتَكْبَرَ",
+  "spec": "F:{sotakobara:PERF,3MS",
+  "count": 4
+ },
+ "lex:istaana": {
+  "ar": "اِسْتَعَانَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:istajaba": {
+  "ar": "اِسْتَجَابَ",
+  "spec": "L:{sotajaAba",
+  "count": 28
+ },
+ "lex:istaqbala": {
+  "ar": "اِسْتَقْبَلَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:kay": {
+  "ar": "كَيْ",
+  "spec": "L:kaY",
+  "count": 10
+ },
+ "lex:idhan": {
+  "ar": "إِذَنْ",
+  "spec": "L:<i*FA",
+  "count": 31
+ },
+ "lex:istighfar": {
+  "ar": "اِسْتِغْفَارٌ",
+  "spec": "L:{sotigofaAr",
+  "count": 1
+ },
+ "lex:tarjama": {
+  "ar": "تَرْجَمَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:zalzala": {
+  "ar": "زَلْزَلَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:waswasa": {
+  "ar": "وَسْوَسَ",
+  "spec": "L:wasowasa",
+  "count": 4
+ },
+ "lex:bathara": {
+  "ar": "بَعْثَرَ",
+  "spec": "L:buEovira",
+  "count": 2
+ },
+ "lex:itmaanna": {
+  "ar": "اِطْمَأَنَّ",
+  "spec": "F:{Toma>an~a:PERF,3MS",
+  "count": 1
+ },
+ "lex:bismala": {
+  "ar": "بَسْمَلَ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:sadr": {
+  "ar": "صَدْرٌ",
+  "spec": "L:Sador",
+  "count": 44
+ },
+ "lex:qabr": {
+  "ar": "قَبْرٌ",
+  "spec": "L:qabor",
+  "count": 6
+ },
+ "lex:iyyahu": {
+  "ar": "إِيَّاهُ",
+  "spec": "F:<iy~aA:3MS",
+  "count": 8
+ },
+ "lex:iyyaya": {
+  "ar": "إِيَّايَ",
+  "spec": "F:<iy~aA:1S",
+  "count": 5
+ },
+ "lex:iyyana": {
+  "ar": "إِيَّانَا",
+  "spec": "F:<iy~aA:1P",
+  "count": 2
+ },
+ "lex:iyyakum": {
+  "ar": "إِيَّاكُمْ",
+  "spec": "F:<iy~aA:2MP",
+  "count": 6
+ },
+ "lex:iyyahum": {
+  "ar": "إِيَّاهُمْ",
+  "spec": "F:<iy~aA:3MP",
+  "count": 1
+ },
+ "lex:ahd": {
+  "ar": "عَهْدٌ",
+  "spec": "L:Eahod",
+  "count": 29
+ },
+ "lex:damir": {
+  "ar": "ضَمِيرٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:bariz": {
+  "ar": "بَارِزٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:sabr": {
+  "ar": "صَبْرٌ",
+  "spec": "L:Sabor",
+  "count": 15
+ },
+ "lex:tartil": {
+  "ar": "تَرْتِيلٌ",
+  "spec": "L:tarotiyl",
+  "count": 2
+ },
+ "lex:hubb": {
+  "ar": "حُبٌّ",
+  "spec": "L:Hub~",
+  "count": 9
+ },
+ "lex:fahm": {
+  "ar": "فَهْمٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:shukr": {
+  "ar": "شُكْرٌ",
+  "spec": "L:$ukor",
+  "count": 1
+ },
+ "lex:afw": {
+  "ar": "عَفْوٌ",
+  "spec": "L:Eafow",
+  "count": 2
+ },
+ "lex:jiddan": {
+  "ar": "جِدًّا",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:marra_time": {
+  "ar": "مَرَّةٌ",
+  "spec": "L:mar~ap+mar~a`t",
+  "count": 20
+ },
+ "lex:ibtigha": {
+  "ar": "اِبْتِغَاءٌ",
+  "spec": "L:{botigaA^'",
+  "count": 14
+ },
+ "lex:khawf": {
+  "ar": "خَوْفٌ",
+  "spec": "L:xawof",
+  "count": 26
+ },
+ "lex:tama": {
+  "ar": "طَمَعٌ",
+  "spec": "L:TamaE",
+  "count": 4
+ },
+ "lex:khashya": {
+  "ar": "خَشْيَةٌ",
+  "spec": "L:xa$oyap",
+  "count": 8
+ },
+ "lex:ihtiram": {
+  "ar": "اِحْتِرَامٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:raghba": {
+  "ar": "رَغْبَةٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:halla_part": {
+  "ar": "هَلَّا",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ustadh": {
+  "ar": "أُسْتَاذٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:khuluq": {
+  "ar": "خُلُقٌ",
+  "spec": "L:xuluq",
+  "count": 2
+ },
+ "lex:shayb": {
+  "ar": "شَيْبٌ",
+  "spec": "L:$ayob",
+  "count": 1
+ },
+ "lex:nafar": {
+  "ar": "نَفَرٌ",
+  "spec": "L:nafar",
+  "count": 3
+ },
+ "lex:ajmal": {
+  "ar": "أَجْمَلُ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ashadd": {
+  "ar": "أَشَدُّ",
+  "spec": "L:>a$ad~",
+  "count": 31
+ },
+ "lex:kawkab": {
+  "ar": "كَوْكَبٌ",
+  "spec": "L:kawokab",
+  "count": 5
+ },
+ "lex:qintar": {
+  "ar": "قِنْطَارٌ",
+  "spec": "L:qinTaAr",
+  "count": 3
+ },
+ "lex:taajjub": {
+  "ar": "تَعَجُّبٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:mukhlis": {
+  "ar": "مُخْلِصٌ",
+  "spec": "L:muxoliS",
+  "count": 11
+ },
+ "lex:musri": {
+  "ar": "مُسْرِعٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:dahik": {
+  "ar": "ضَاحِكٌ",
+  "spec": "L:DaAHik",
+  "count": 1
+ },
+ "lex:baki": {
+  "ar": "بَاكٍ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:hasan": {
+  "ar": "حَسَنٌ",
+  "spec": "L:Hasan",
+  "count": 21
+ },
+ "lex:shuja": {
+  "ar": "شُجَاعٌ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:atshan": {
+  "ar": "عَطْشَانُ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:amin_adj": {
+  "ar": "آمِنٌ",
+  "spec": "L:'aAmin",
+  "count": 6
+ },
+ "lex:illa": {
+  "ar": "إِلَّا",
+  "spec": "L:<il~aA",
+  "count": 663
+ },
+ "lex:ghayr": {
+  "ar": "غَيْرُ",
+  "spec": "L:gayor",
+  "count": 147
+ },
+ "lex:siwa": {
+  "ar": "سِوَى",
+  "spec": "L:suwFY",
+  "count": 1
+ },
+ "lex:khala": {
+  "ar": "خَلَا",
+  "spec": "L:xalaA",
+  "count": 25
+ },
+ "lex:ada": {
+  "ar": "عَدَا",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ala_part": {
+  "ar": "أَلَا",
+  "spec": "L:>alaA^",
+  "count": 39
+ },
+ "lex:hadara": {
+  "ar": "حَضَرَ",
+  "spec": "L:HaDara",
+  "count": 7
+ },
+ "lex:musalli": {
+  "ar": "مُصَلٍّ",
+  "spec": "L:muSal~FY+muSal~iyn",
+  "count": 4
+ },
+ "lex:bal": {
+  "ar": "بَلْ",
+  "spec": "L:bal",
+  "count": 127
+ },
+ "lex:wallahi": {
+  "ar": "وَاللَّهِ",
+  "spec": "X:{ll~ah:w:P+",
+  "count": 1
+ },
+ "lex:qasam": {
+  "ar": "قَسَمٌ",
+  "spec": "L:qasam",
+  "count": 2
+ },
+ "lex:tawkid": {
+  "ar": "تَوْكِيدٌ",
+  "spec": "L:tawokiyd",
+  "count": 1
+ },
+ "lex:jahim": {
+  "ar": "جَحِيمٌ",
+  "spec": "L:jaHiym",
+  "count": 26
+ },
+ "lex:naim": {
+  "ar": "نَعِيمٌ",
+  "spec": "L:naEiym",
+  "count": 17
+ },
+ "lex:yamin": {
+  "ar": "يَمِينٌ",
+  "spec": "L:yamiyn",
+  "count": 65
+ },
+ "lex:thaqil": {
+  "ar": "ثَقِيلٌ",
+  "spec": "L:vaqiyl",
+  "count": 5
+ },
+ "lex:ishaq": {
+  "ar": "إِسْحَاقُ",
+  "spec": "L:<isoHaAq",
+  "count": 17
+ },
+ "lex:yaqub": {
+  "ar": "يَعْقُوبُ",
+  "spec": "L:yaEoquwb",
+  "count": 16
+ },
+ "lex:ahmad": {
+  "ar": "أَحْمَدُ",
+  "spec": "L:>aHomad",
+  "count": 1
+ },
+ "lex:umar": {
+  "ar": "عُمَرُ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:uthman": {
+  "ar": "عُثْمَانُ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:fatima": {
+  "ar": "فَاطِمَةُ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:sahra": {
+  "ar": "صَحْرَاءُ",
+  "spec": "0",
+  "count": 0
+ },
+ "lex:ghadban": {
+  "ar": "غَضْبَانُ",
+  "spec": "L:gaDoba`n",
+  "count": 2
+ }
+}

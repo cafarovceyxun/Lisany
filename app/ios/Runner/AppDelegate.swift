@@ -30,6 +30,7 @@ import flutter_local_notifications
 /// App Store kanalıdır: fayl endirmə/quraşdırma yoxdur, yalnız versiya və mağaza səhifəsi.
 ///  - `appInfo` — bundle id, CFBundleVersion (pubspec-dəki +N), CFBundleShortVersionString.
 ///  - `openUrl` — App Store səhifəsi (yalnız https).
+///  - `excludeFromBackup` — səs paketləri qovluğunu iCloud ehtiyatından çıxarır.
 enum UpdateBridge {
   private static var channel: FlutterMethodChannel?
 
@@ -56,6 +57,22 @@ enum UpdateBridge {
           return
         }
         UIApplication.shared.open(url) { ok in result(ok) }
+      case "excludeFromBackup":
+        // Endirilən səs paketləri (Dart: lib/data/audio_packs/audio_packs.dart) serverdən yenidən
+        // endirilə bilər — iCloud ehtiyatına düşməsin (App Store saxlama qaydası).
+        guard let p = (call.arguments as? [String: Any])?["path"] as? String else {
+          result(false)
+          return
+        }
+        var url = URL(fileURLWithPath: p, isDirectory: true)
+        var values = URLResourceValues()
+        values.isExcludedFromBackup = true
+        do {
+          try url.setResourceValues(values)
+          result(true)
+        } catch {
+          result(false)
+        }
       default:
         result(FlutterMethodNotImplemented)
       }

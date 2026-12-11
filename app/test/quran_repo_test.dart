@@ -1,9 +1,9 @@
-import 'dart:io';
-
 import 'package:lisany/data/audio.dart';
 import 'package:lisany/data/course.dart';
 import 'package:lisany/data/quran_repo.dart';
 import 'package:flutter_test/flutter_test.dart';
+
+import 'audio_source.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -227,22 +227,55 @@ void main() {
     }
   });
 
-  test('dərsdəki ayələrin qiraət və söz səsləri app-a qoşulub', () async {
-    final q = await QuranRepo.load();
-    for (final r in [for (final l in course) ...l.quranRefs]) {
-      final a = q.ayah(r.surah, r.ayah)!;
-      expect(
-        File(AppAudio.ayahAsset(r.surah, r.ayah)).existsSync(),
-        isTrue,
-        reason: r.ref,
-      );
-      for (var w = 1; w <= a.words.length; w++) {
-        expect(
-          File(AppAudio.wordAsset(r.surah, r.ayah, w)).existsSync(),
-          isTrue,
-          reason: '${r.ref}:$w',
-        );
+  test(
+    '«Quranda» girişindəki söz hər ayədə vurğulanan sözü göstərir',
+    () async {
+      // «Öyrəndiyin X Quranda da işlənir» — ikinci ayədə başqa söz vurğulananda
+      // X onu da saymalıdır: 'A / B' (2026-12-11: 42 dərsdə yalnız biri yazılmışdı).
+      final q = await QuranRepo.load();
+      String norm(String s) => s
+          .replaceAll(RegExp('[ً-ٰٟۖ-ۭـ]'), '')
+          .replaceAll(RegExp('[ٱأإآ]'), 'ا')
+          .replaceAll('ى', 'ي');
+      for (final l in course) {
+        final parts = [
+          for (final p in l.quranWord.split(' / '))
+            for (final w in p.split(' ')) norm(w),
+        ];
+        for (final r in l.quranRefs) {
+          final hw = norm(q.ayah(r.surah, r.ayah)!.words[r.highlight]);
+          expect(
+            parts.any(
+              (p) => p.isNotEmpty && (hw.contains(p) || p.contains(hw)),
+            ),
+            isTrue,
+            reason:
+                'Dərs ${l.n}: «${l.quranWord}» ${r.ref}-dəki vurğunu göstərmir',
+          );
+        }
       }
-    }
-  });
+    },
+  );
+
+  test(
+    'dərsdəki ayələrin qiraət və söz səsləri app-a və ya paketə qoşulub',
+    () async {
+      final q = await QuranRepo.load();
+      for (final r in [for (final l in course) ...l.quranRefs]) {
+        final a = q.ayah(r.surah, r.ayah)!;
+        expect(
+          audioSource(AppAudio.ayahAsset(r.surah, r.ayah)),
+          isNotNull,
+          reason: r.ref,
+        );
+        for (var w = 1; w <= a.words.length; w++) {
+          expect(
+            audioSource(AppAudio.wordAsset(r.surah, r.ayah, w)),
+            isNotNull,
+            reason: '${r.ref}:$w',
+          );
+        }
+      }
+    },
+  );
 }

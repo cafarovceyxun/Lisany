@@ -56,6 +56,8 @@ def ex(e: dict) -> str:
         out.append(f"    options: {qlist(e['options'])},")
         if kind == "order":
             out.append(f"    orderAnswer: {q(e['order_answer'])},")
+            if e.get("order_alts"):
+                out.append(f"    orderAlts: {qlist(e['order_alts'])},")
         else:
             out.append(f"    answer: {e['answer']},")
     if "hint" in e:

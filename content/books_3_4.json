@@ -133,7 +133,7 @@
       "ar": "فَتًى",
       "az": "gənc, igid",
       "root": "ف ت ي",
-      "quran_count": 6,
+      "quran_count": 1,
       "book": 3,
       "lesson_n": 55,
       "plural": "فِتْيَانٌ"
@@ -153,7 +153,7 @@
       "ar": "دَاعٍ",
       "az": "çağıran, dəvətçi",
       "root": "د ع و",
-      "quran_count": 6,
+      "quran_count": 3,
       "book": 3,
       "lesson_n": 55,
       "plural": "دُعَاةٌ"
@@ -163,7 +163,7 @@
       "ar": "هَادٍ",
       "az": "yol göstərən",
       "root": "ه د ي",
-      "quran_count": 9,
+      "quran_count": 7,
       "book": 3,
       "lesson_n": 55,
       "plural": "هُدَاةٌ"
@@ -173,7 +173,7 @@
       "ar": "عَصًا",
       "az": "əsa",
       "root": "ع ص و",
-      "quran_count": 19,
+      "quran_count": 10,
       "book": 3,
       "lesson_n": 55,
       "plural": "عِصِيٌّ"
@@ -183,7 +183,7 @@
       "ar": "مُوسَى",
       "az": "Musa (peyğəmbər)",
       "root": "—",
-      "quran_count": 112,
+      "quran_count": 136,
       "book": 3,
       "lesson_n": 55
     },
@@ -192,7 +192,7 @@
       "ar": "عِيسَى",
       "az": "İsa (peyğəmbər)",
       "root": "—",
-      "quran_count": 21,
+      "quran_count": 25,
       "book": 3,
       "lesson_n": 55
     },
@@ -210,7 +210,7 @@
       "ar": "لَدَى",
       "az": "yanında, qatında",
       "root": "—",
-      "quran_count": 23,
+      "quran_count": 20,
       "book": 3,
       "lesson_n": 56
     },
@@ -228,7 +228,7 @@
       "ar": "آمِينَ",
       "az": "qəbul et! (amin)",
       "root": "—",
-      "quran_count": 17,
+      "quran_count": 0,
       "book": 3,
       "lesson_n": 56
     },
@@ -237,7 +237,7 @@
       "ar": "أُفٍّ",
       "az": "uf! (bezginlik)",
       "root": "—",
-      "quran_count": 14,
+      "quran_count": 3,
       "book": 3,
       "lesson_n": 56
     },
@@ -275,7 +275,7 @@
       "ar": "أَحَدٌ",
       "az": "bir kəs, kimsə",
       "root": "و ح د",
-      "quran_count": 102,
+      "quran_count": 74,
       "book": 3,
       "lesson_n": 56,
       "plural": "آحَادٌ"
@@ -285,7 +285,7 @@
       "ar": "كُتِبَ",
       "az": "yazıldı, fərz edildi",
       "root": "ك ت ب",
-      "quran_count": 280,
+      "quran_count": 13,
       "book": 3,
       "lesson_n": 57
     },
@@ -294,7 +294,7 @@
       "ar": "خُلِقَ",
       "az": "yaradıldı",
       "root": "خ ل ق",
-      "quran_count": 192,
+      "quran_count": 5,
       "book": 3,
       "lesson_n": 57
     },
@@ -321,7 +321,7 @@
       "ar": "إِمَّا",
       "az": "ya, ya da",
       "root": "—",
-      "quran_count": 87,
+      "quran_count": 23,
       "book": 3,
       "lesson_n": 57
     },
@@ -339,7 +339,7 @@
       "ar": "تَمْرٌ",
       "az": "xurma (cins)",
       "root": "ت م ر",
-      "quran_count": 3,
+      "quran_count": 0,
       "book": 3,
       "lesson_n": 57,
       "plural": "تُمُورٌ"
@@ -359,7 +359,7 @@
       "ar": "خَالِقٌ",
       "az": "yaradan",
       "root": "خ ل ق",
-      "quran_count": 10,
+      "quran_count": 12,
       "book": 3,
       "lesson_n": 58,
       "plural": "خَالِقُونَ"
@@ -369,7 +369,7 @@
       "ar": "عَابِدٌ",
       "az": "ibadət edən",
       "root": "ع ب د",
-      "quran_count": 6,
+      "quran_count": 11,
       "book": 3,
       "lesson_n": 58,
       "plural": "عَابِدُونَ"
@@ -379,7 +379,7 @@
       "ar": "حَافِظٌ",
       "az": "qoruyan, mühafizə edən",
       "root": "ح ف ظ",
-      "quran_count": 8,
+      "quran_count": 13,
       "book": 3,
       "lesson_n": 58,
       "plural": "حَافِظُونَ"
@@ -389,7 +389,7 @@
       "ar": "نَاصِرٌ",
       "az": "yardım edən",
       "root": "ن ص ر",
-      "quran_count": 3,
+      "quran_count": 11,
       "book": 3,
       "lesson_n": 58,
       "plural": "نَاصِرُونَ"
@@ -399,7 +399,7 @@
       "ar": "كَاتِبٌ",
       "az": "yazan, katib",
       "root": "ك ت ب",
-      "quran_count": 256,
+      "quran_count": 6,
       "book": 3,
       "lesson_n": 58,
       "plural": "كُتَّابٌ"
@@ -409,7 +409,7 @@
       "ar": "قَائِمٌ",
       "az": "ayaq üstə duran",
       "root": "ق و م",
-      "quran_count": 9,
+      "quran_count": 17,
       "book": 3,
       "lesson_n": 58,
       "plural": "قَائِمُونَ"
@@ -429,7 +429,7 @@
       "ar": "بَشَرٌ",
       "az": "bəşər, insan",
       "root": "ب ش ر",
-      "quran_count": 74,
+      "quran_count": 37,
       "book": 3,
       "lesson_n": 58
     },
@@ -474,7 +474,7 @@
       "ar": "مَنْصُورٌ",
       "az": "yardım edilmiş, qalib",
       "root": "ن ص ر",
-      "quran_count": 1,
+      "quran_count": 2,
       "book": 3,
       "lesson_n": 59
     },
@@ -501,7 +501,7 @@
       "ar": "مَحْرُومٌ",
       "az": "məhrum edilmiş",
       "root": "ح ر م",
-      "quran_count": 2,
+      "quran_count": 4,
       "book": 3,
       "lesson_n": 59
     },
@@ -510,7 +510,7 @@
       "ar": "مَطْلَعٌ",
       "az": "doğma vaxtı/yeri",
       "root": "ط ل ع",
-      "quran_count": 2,
+      "quran_count": 1,
       "book": 3,
       "lesson_n": 60,
       "plural": "مَطَالِعُ"
@@ -520,7 +520,7 @@
       "ar": "مَقَامٌ",
       "az": "məqam, durulan yer",
       "root": "ق و م",
-      "quran_count": 17,
+      "quran_count": 14,
       "book": 3,
       "lesson_n": 60,
       "plural": "مَقَامَاتٌ"
@@ -530,7 +530,7 @@
       "ar": "مَشْرِقٌ",
       "az": "şərq, günçıxan",
       "root": "ش ر ق",
-      "quran_count": 9,
+      "quran_count": 11,
       "book": 3,
       "lesson_n": 60,
       "plural": "مَشَارِقُ"
@@ -540,7 +540,7 @@
       "ar": "مَغْرِبٌ",
       "az": "qərb, günbatan",
       "root": "غ ر ب",
-      "quran_count": 9,
+      "quran_count": 10,
       "book": 3,
       "lesson_n": 60,
       "plural": "مَغَارِبُ"
@@ -570,7 +570,7 @@
       "ar": "مَدْخَلٌ",
       "az": "giriş, daxil olma yeri",
       "root": "د خ ل",
-      "quran_count": 4,
+      "quran_count": 3,
       "book": 3,
       "lesson_n": 60,
       "plural": "مَدَاخِلُ"
@@ -580,7 +580,7 @@
       "ar": "مَخْرَجٌ",
       "az": "çıxış, qurtuluş yolu",
       "root": "خ ر ج",
-      "quran_count": 5,
+      "quran_count": 1,
       "book": 3,
       "lesson_n": 60,
       "plural": "مَخَارِجُ"
@@ -620,7 +620,7 @@
       "ar": "مِرْصَادٌ",
       "az": "gözətçi yeri, pusqu",
       "root": "ر ص د",
-      "quran_count": 1,
+      "quran_count": 2,
       "book": 3,
       "lesson_n": 61,
       "plural": "مَرَاصِيدُ"
@@ -670,7 +670,7 @@
       "ar": "الَّذِينَ",
       "az": "o kəslər ki (kişi cəm)",
       "root": "—",
-      "quran_count": 1000,
+      "quran_count": 1080,
       "book": 3,
       "lesson_n": 62
     },
@@ -706,7 +706,7 @@
       "ar": "أَيُّهَا",
       "az": "ey (kişi nida)",
       "root": "—",
-      "quran_count": 8,
+      "quran_count": 153,
       "book": 3,
       "lesson_n": 62
     },
@@ -715,7 +715,7 @@
       "ar": "أَيَّتُهَا",
       "az": "ey (qadın nida)",
       "root": "—",
-      "quran_count": 1,
+      "quran_count": 2,
       "book": 3,
       "lesson_n": 62
     },
@@ -724,7 +724,7 @@
       "ar": "نَفْسٌ",
       "az": "nəfs, can, öz",
       "root": "ن ف س",
-      "quran_count": 287,
+      "quran_count": 295,
       "book": 3,
       "lesson_n": 62,
       "plural": "أَنْفُسٌ"
@@ -734,7 +734,7 @@
       "ar": "مُتَّقٍ",
       "az": "müttəqi, Allahdan qorxan",
       "root": "و ق ي",
-      "quran_count": 6,
+      "quran_count": 49,
       "book": 3,
       "lesson_n": 62,
       "plural": "مُتَّقُونَ"
@@ -744,7 +744,7 @@
       "ar": "كِلَا",
       "az": "hər ikisi (kişi)",
       "root": "—",
-      "quran_count": 51,
+      "quran_count": 1,
       "book": 3,
       "lesson_n": 63
     },
@@ -762,7 +762,7 @@
       "ar": "أَتَى",
       "az": "gəldi",
       "root": "أ ت ي",
-      "quran_count": 44,
+      "quran_count": 264,
       "book": 3,
       "lesson_n": 63
     },
@@ -771,7 +771,7 @@
       "ar": "يَأْتِي",
       "az": "gəlir",
       "root": "أ ت ي",
-      "quran_count": 58,
+      "quran_count": 93,
       "book": 3,
       "lesson_n": 63
     },
@@ -780,7 +780,7 @@
       "ar": "اِئْتِ",
       "az": "gəl! (əmr)",
       "root": "أ ت ي",
-      "quran_count": 6,
+      "quran_count": 13,
       "book": 3,
       "lesson_n": 63
     },
@@ -789,7 +789,7 @@
       "ar": "عَذَابٌ",
       "az": "əzab",
       "root": "ع ذ ب",
-      "quran_count": 315,
+      "quran_count": 322,
       "book": 3,
       "lesson_n": 63
     },
@@ -798,7 +798,7 @@
       "ar": "مُعَلِّمٌ",
       "az": "müəllim",
       "root": "ع ل م",
-      "quran_count": 1,
+      "quran_count": 0,
       "book": 3,
       "lesson_n": 63,
       "plural": "مُعَلِّمُونَ"
@@ -836,7 +836,7 @@
       "ar": "جُمْلَةٌ",
       "az": "cümlə",
       "root": "ج م ل",
-      "quran_count": 2,
+      "quran_count": 1,
       "book": 3,
       "lesson_n": 64,
       "plural": "جُمَلٌ"
@@ -846,7 +846,7 @@
       "ar": "فِعْلٌ",
       "az": "fel, iş",
       "root": "ف ع ل",
-      "quran_count": 13,
+      "quran_count": 1,
       "book": 3,
       "lesson_n": 64,
       "plural": "أَفْعَالٌ"
@@ -866,7 +866,7 @@
       "ar": "وَرَقٌ",
       "az": "yarpaq, vərəq",
       "root": "و ر ق",
-      "quran_count": 3,
+      "quran_count": 2,
       "book": 3,
       "lesson_n": 64,
       "plural": "أَوْرَاقٌ"
@@ -876,7 +876,7 @@
       "ar": "خَلْقٌ",
       "az": "yaradılış, məxluq",
       "root": "خ ل ق",
-      "quran_count": 192,
+      "quran_count": 52,
       "book": 3,
       "lesson_n": 64
     },
@@ -934,7 +934,7 @@
       "ar": "خَبَرٌ",
       "az": "xəbər",
       "root": "خ ب ر",
-      "quran_count": 7,
+      "quran_count": 5,
       "book": 3,
       "lesson_n": 65,
       "plural": "أَخْبَارٌ"
@@ -944,7 +944,7 @@
       "ar": "نَخْلٌ",
       "az": "xurma ağacı",
       "root": "ن خ ل",
-      "quran_count": 18,
+      "quran_count": 11,
       "book": 3,
       "lesson_n": 65,
       "plural": "نَخِيلٌ"
@@ -954,7 +954,7 @@
       "ar": "أَمْرٌ",
       "az": "iş, əmr",
       "root": "أ م ر",
-      "quran_count": 187,
+      "quran_count": 166,
       "book": 3,
       "lesson_n": 65,
       "plural": "أُمُورٌ"
@@ -973,7 +973,7 @@
       "ar": "صَبَاحًا",
       "az": "səhər vaxtı",
       "root": "ص ب ح",
-      "quran_count": 0,
+      "quran_count": 1,
       "book": 3,
       "lesson_n": 66
     },
@@ -991,7 +991,7 @@
       "ar": "أَمْسِ",
       "az": "dünən",
       "root": "—",
-      "quran_count": 8,
+      "quran_count": 4,
       "book": 3,
       "lesson_n": 66
     },
@@ -1000,7 +1000,7 @@
       "ar": "الْآنَ",
       "az": "indi",
       "root": "—",
-      "quran_count": 5,
+      "quran_count": 8,
       "book": 3,
       "lesson_n": 66
     },
@@ -1009,7 +1009,7 @@
       "ar": "حَيْثُ",
       "az": "harada ki",
       "root": "—",
-      "quran_count": 31,
+      "quran_count": 29,
       "book": 3,
       "lesson_n": 66
     },
@@ -1027,7 +1027,7 @@
       "ar": "بَيْنَ",
       "az": "arasında",
       "root": "ب ي ن",
-      "quran_count": 271,
+      "quran_count": 266,
       "book": 3,
       "lesson_n": 66
     },
@@ -1036,7 +1036,7 @@
       "ar": "لَوْ",
       "az": "əgər (kaş, olsaydı)",
       "root": "—",
-      "quran_count": 213,
+      "quran_count": 201,
       "book": 3,
       "lesson_n": 66
     },
@@ -1054,7 +1054,7 @@
       "ar": "تَخَفْ",
       "az": "qorxma (məczum)",
       "root": "خ و ف",
-      "quran_count": 14,
+      "quran_count": 9,
       "book": 3,
       "lesson_n": 67
     },
@@ -1100,7 +1100,7 @@
       "ar": "أَلَمٌ",
       "az": "ağrı, acı",
       "root": "أ ل م",
-      "quran_count": 87,
+      "quran_count": 0,
       "book": 3,
       "lesson_n": 67,
       "plural": "آلَامٌ"
@@ -1119,7 +1119,7 @@
       "ar": "إِذَا",
       "az": "…anda, …dığı zaman",
       "root": "—",
-      "quran_count": 442,
+      "quran_count": 409,
       "book": 3,
       "lesson_n": 68
     },
@@ -1128,7 +1128,7 @@
       "ar": "فَرَغَ",
       "az": "bitirdi, boşaldı",
       "root": "ف ر غ",
-      "quran_count": 1,
+      "quran_count": 2,
       "book": 3,
       "lesson_n": 68
     },
@@ -1137,7 +1137,7 @@
       "ar": "مَرِضَ",
       "az": "xəstələndi",
       "root": "م ر ض",
-      "quran_count": 18,
+      "quran_count": 1,
       "book": 3,
       "lesson_n": 68
     },
@@ -1155,7 +1155,7 @@
       "ar": "يَشْفِي",
       "az": "şəfa verir",
       "root": "ش ف ي",
-      "quran_count": 0,
+      "quran_count": 2,
       "book": 3,
       "lesson_n": 68
     },
@@ -1192,7 +1192,7 @@
       "ar": "إِنْ",
       "az": "əgər (şərt)",
       "root": "—",
-      "quran_count": 3508,
+      "quran_count": 697,
       "book": 3,
       "lesson_n": 69
     },
@@ -1210,7 +1210,7 @@
       "ar": "أَيْنَمَا",
       "az": "harada olursa",
       "root": "—",
-      "quran_count": 4,
+      "quran_count": 3,
       "book": 3,
       "lesson_n": 69
     },
@@ -1228,7 +1228,7 @@
       "ar": "شَرٌّ",
       "az": "şər, pislik",
       "root": "ش ر ر",
-      "quran_count": 67,
+      "quran_count": 29,
       "book": 3,
       "lesson_n": 69,
       "plural": "شُرُورٌ"
@@ -1267,7 +1267,7 @@
       "ar": "سَبَّحَ",
       "az": "təsbih etdi, pak saydı",
       "root": "س ب ح",
-      "quran_count": 21,
+      "quran_count": 42,
       "book": 3,
       "lesson_n": 70
     },
@@ -1276,7 +1276,7 @@
       "ar": "نَزَّلَ",
       "az": "endirdi (hissə-hissə)",
       "root": "ن ز ل",
-      "quran_count": 43,
+      "quran_count": 62,
       "book": 3,
       "lesson_n": 70
     },
@@ -1285,7 +1285,7 @@
       "ar": "كَذَّبَ",
       "az": "yalanladı",
       "root": "ك ذ ب",
-      "quran_count": 70,
+      "quran_count": 176,
       "book": 3,
       "lesson_n": 70
     },
@@ -1294,7 +1294,7 @@
       "ar": "بَشَّرَ",
       "az": "müjdələdi",
       "root": "ب ش ر",
-      "quran_count": 74,
+      "quran_count": 38,
       "book": 3,
       "lesson_n": 70
     },
@@ -1303,7 +1303,7 @@
       "ar": "كَلَّمَ",
       "az": "danışdı (biri ilə)",
       "root": "ك ل م",
-      "quran_count": 26,
+      "quran_count": 20,
       "book": 3,
       "lesson_n": 70
     },
@@ -1339,7 +1339,7 @@
       "ar": "أَنْزَلَ",
       "az": "endirdi (nazil etdi)",
       "root": "ن ز ل",
-      "quran_count": 155,
+      "quran_count": 183,
       "book": 3,
       "lesson_n": 71
     },
@@ -1348,7 +1348,7 @@
       "ar": "أَسْلَمَ",
       "az": "təslim oldu, müsəlman oldu",
       "root": "س ل م",
-      "quran_count": 17,
+      "quran_count": 22,
       "book": 3,
       "lesson_n": 71
     },
@@ -1366,7 +1366,7 @@
       "ar": "أَحْيَا",
       "az": "diriltdi",
       "root": "ح ي ي",
-      "quran_count": 11,
+      "quran_count": 51,
       "book": 3,
       "lesson_n": 71
     },
@@ -1375,7 +1375,7 @@
       "ar": "أَمَاتَ",
       "az": "öldürdü",
       "root": "م و ت",
-      "quran_count": 3,
+      "quran_count": 21,
       "book": 3,
       "lesson_n": 71
     },
@@ -1411,7 +1411,7 @@
       "ar": "لَقَدْ",
       "az": "həqiqətən, and olsun ki",
       "root": "—",
-      "quran_count": 183,
+      "quran_count": 0,
       "book": 4,
       "lesson_n": 72
     },
@@ -1438,7 +1438,7 @@
       "ar": "كَذِبٌ",
       "az": "yalan",
       "root": "ك ذ ب",
-      "quran_count": 70,
+      "quran_count": 33,
       "book": 4,
       "lesson_n": 72
     },
@@ -1456,7 +1456,7 @@
       "ar": "صِدْقٌ",
       "az": "doğruluq, sədaqət",
       "root": "ص د ق",
-      "quran_count": 25,
+      "quran_count": 14,
       "book": 4,
       "lesson_n": 72
     },
@@ -1474,7 +1474,7 @@
       "ar": "إِنْسَانٌ",
       "az": "insan",
       "root": "أ ن س",
-      "quran_count": 65,
+      "quran_count": 71,
       "book": 4,
       "lesson_n": 72
     },
@@ -1483,7 +1483,7 @@
       "ar": "جَاهَدَ",
       "az": "çalışdı, cihad etdi",
       "root": "ج ه د",
-      "quran_count": 5,
+      "quran_count": 27,
       "book": 4,
       "lesson_n": 73
     },
@@ -1492,7 +1492,7 @@
       "ar": "قَاتَلَ",
       "az": "vuruşdu, döyüşdü",
       "root": "ق ت ل",
-      "quran_count": 7,
+      "quran_count": 54,
       "book": 4,
       "lesson_n": 73
     },
@@ -1510,7 +1510,7 @@
       "ar": "نَادَى",
       "az": "səslədi, nida etdi",
       "root": "ن د و",
-      "quran_count": 22,
+      "quran_count": 44,
       "book": 4,
       "lesson_n": 73
     },
@@ -1519,7 +1519,7 @@
       "ar": "بَارَكَ",
       "az": "bərəkət verdi",
       "root": "ب ر ك",
-      "quran_count": 7,
+      "quran_count": 8,
       "book": 4,
       "lesson_n": 73
     },
@@ -1528,7 +1528,7 @@
       "ar": "سَابَقَ",
       "az": "yarışdı",
       "root": "س ب ق",
-      "quran_count": 2,
+      "quran_count": 1,
       "book": 4,
       "lesson_n": 73
     },
@@ -1537,7 +1537,7 @@
       "ar": "عَالَمُونَ",
       "az": "aləmlər",
       "root": "ع ل م",
-      "quran_count": 1,
+      "quran_count": 73,
       "book": 4,
       "lesson_n": 73
     },
@@ -1546,7 +1546,7 @@
       "ar": "أَهْلُونَ",
       "az": "ailələr, əhillər",
       "root": "أ ه ل",
-      "quran_count": 1,
+      "quran_count": 6,
       "book": 4,
       "lesson_n": 73
     },
@@ -1555,7 +1555,7 @@
       "ar": "تَعَلَّمَ",
       "az": "öyrəndi",
       "root": "ع ل م",
-      "quran_count": 13,
+      "quran_count": 2,
       "book": 4,
       "lesson_n": 74
     },
@@ -1564,7 +1564,7 @@
       "ar": "تَكَلَّمَ",
       "az": "danışdı",
       "root": "ك ل م",
-      "quran_count": 6,
+      "quran_count": 4,
       "book": 4,
       "lesson_n": 74
     },
@@ -1573,7 +1573,7 @@
       "ar": "تَذَكَّرَ",
       "az": "xatırladı, ibrət aldı",
       "root": "ذ ك ر",
-      "quran_count": 3,
+      "quran_count": 51,
       "book": 4,
       "lesson_n": 74
     },
@@ -1591,7 +1591,7 @@
       "ar": "تَوَكَّلَ",
       "az": "təvəkkül etdi, güvəndi",
       "root": "و ك ل",
-      "quran_count": 13,
+      "quran_count": 40,
       "book": 4,
       "lesson_n": 74
     },
@@ -1600,7 +1600,7 @@
       "ar": "تَقَبَّلَ",
       "az": "qəbul etdi",
       "root": "ق ب ل",
-      "quran_count": 8,
+      "quran_count": 10,
       "book": 4,
       "lesson_n": 74
     },
@@ -1628,7 +1628,7 @@
       "ar": "تَعَاوَنَ",
       "az": "bir-birinə yardım etdi",
       "root": "ع و ن",
-      "quran_count": 0,
+      "quran_count": 2,
       "book": 4,
       "lesson_n": 75
     },
@@ -1655,7 +1655,7 @@
       "ar": "تَنَازَعَ",
       "az": "mübahisə etdi, çəkişdi",
       "root": "ن ز ع",
-      "quran_count": 0,
+      "quran_count": 7,
       "book": 4,
       "lesson_n": 75
     },
@@ -1673,7 +1673,7 @@
       "ar": "إِلَهٌ",
       "az": "ilah, məbud",
       "root": "أ ل ه",
-      "quran_count": 106,
+      "quran_count": 147,
       "book": 4,
       "lesson_n": 75,
       "plural": "آلِهَةٌ"
@@ -1711,7 +1711,7 @@
       "ar": "اِنْطَلَقَ",
       "az": "yola düşdü, getdi",
       "root": "ط ل ق",
-      "quran_count": 4,
+      "quran_count": 9,
       "book": 4,
       "lesson_n": 76
     },
@@ -1756,7 +1756,7 @@
       "ar": "أَبَوَانِ",
       "az": "valideynlər (ata-ana)",
       "root": "أ ب و",
-      "quran_count": 0,
+      "quran_count": 7,
       "book": 4,
       "lesson_n": 76
     },
@@ -1765,7 +1765,7 @@
       "ar": "ظِلٌّ",
       "az": "kölgə",
       "root": "ظ ل ل",
-      "quran_count": 16,
+      "quran_count": 14,
       "book": 4,
       "lesson_n": 76,
       "plural": "ظِلَالٌ"
@@ -1775,7 +1775,7 @@
       "ar": "اِقْتَرَبَ",
       "az": "yaxınlaşdı",
       "root": "ق ر ب",
-      "quran_count": 4,
+      "quran_count": 5,
       "book": 4,
       "lesson_n": 77
     },
@@ -1793,7 +1793,7 @@
       "ar": "اِسْتَمَعَ",
       "az": "diqqətlə dinlədi",
       "root": "س م ع",
-      "quran_count": 3,
+      "quran_count": 16,
       "book": 4,
       "lesson_n": 77
     },
@@ -1811,7 +1811,7 @@
       "ar": "اِتَّقَى",
       "az": "təqvalı oldu, çəkindi",
       "root": "و ق ي",
-      "quran_count": 9,
+      "quran_count": 166,
       "book": 4,
       "lesson_n": 77
     },
@@ -1838,7 +1838,7 @@
       "ar": "شَكُورٌ",
       "az": "çox şükr edən / qarşılıq verən",
       "root": "ش ك ر",
-      "quran_count": 12,
+      "quran_count": 10,
       "book": 4,
       "lesson_n": 77
     },
@@ -1847,7 +1847,7 @@
       "ar": "اِبْيَضَّ",
       "az": "ağardı",
       "root": "ب ي ض",
-      "quran_count": 1,
+      "quran_count": 3,
       "book": 4,
       "lesson_n": 78
     },
@@ -1856,7 +1856,7 @@
       "ar": "اِسْوَدَّ",
       "az": "qaraldı",
       "root": "س و د",
-      "quran_count": 1,
+      "quran_count": 2,
       "book": 4,
       "lesson_n": 78
     },
@@ -1883,7 +1883,7 @@
       "ar": "اِخْضَرَّ",
       "az": "yaşıllaşdı",
       "root": "خ ض ر",
-      "quran_count": 1,
+      "quran_count": 0,
       "book": 4,
       "lesson_n": 78
     },
@@ -1892,7 +1892,7 @@
       "ar": "عَسَى",
       "az": "ola bilsin, bəlkə (ümid)",
       "root": "ع س ي",
-      "quran_count": 28,
+      "quran_count": 30,
       "book": 4,
       "lesson_n": 78
     },
@@ -1901,7 +1901,7 @@
       "ar": "رَأَى",
       "az": "gördü / bildi",
       "root": "ر أ ي",
-      "quran_count": 4,
+      "quran_count": 271,
       "book": 4,
       "lesson_n": 78
     },
@@ -1920,7 +1920,7 @@
       "ar": "اِسْتَغْفَرَ",
       "az": "bağışlanma dilədi",
       "root": "غ ف ر",
-      "quran_count": 14,
+      "quran_count": 40,
       "book": 4,
       "lesson_n": 79
     },
@@ -1947,7 +1947,7 @@
       "ar": "اِسْتَجَابَ",
       "az": "cavab verdi, qəbul etdi",
       "root": "ج و ب",
-      "quran_count": 3,
+      "quran_count": 28,
       "book": 4,
       "lesson_n": 79
     },
@@ -1965,7 +1965,7 @@
       "ar": "كَيْ",
       "az": "üçün, ki (məqsəd)",
       "root": "—",
-      "quran_count": 6,
+      "quran_count": 10,
       "book": 4,
       "lesson_n": 79
     },
@@ -1974,7 +1974,7 @@
       "ar": "إِذَنْ",
       "az": "elə isə, onda",
       "root": "—",
-      "quran_count": 53,
+      "quran_count": 31,
       "book": 4,
       "lesson_n": 79
     },
@@ -2010,7 +2010,7 @@
       "ar": "وَسْوَسَ",
       "az": "vəsvəsə verdi",
       "root": "و س و س",
-      "quran_count": 2,
+      "quran_count": 4,
       "book": 4,
       "lesson_n": 80
     },
@@ -2019,7 +2019,7 @@
       "ar": "بَعْثَرَ",
       "az": "dağıtdı, alt-üst etdi",
       "root": "ب ع ث ر",
-      "quran_count": 1,
+      "quran_count": 2,
       "book": 4,
       "lesson_n": 80
     },
@@ -2111,7 +2111,7 @@
       "ar": "عَهْدٌ",
       "az": "əhd, vəd",
       "root": "ع ه د",
-      "quran_count": 35,
+      "quran_count": 29,
       "book": 4,
       "lesson_n": 81,
       "plural": "عُهُودٌ"
@@ -2140,7 +2140,7 @@
       "ar": "صَبْرٌ",
       "az": "səbir",
       "root": "ص ب ر",
-      "quran_count": 19,
+      "quran_count": 15,
       "book": 4,
       "lesson_n": 82
     },
@@ -2158,7 +2158,7 @@
       "ar": "حُبٌّ",
       "az": "sevgi, məhəbbət",
       "root": "ح ب ب",
-      "quran_count": 17,
+      "quran_count": 9,
       "book": 4,
       "lesson_n": 82
     },
@@ -2167,7 +2167,7 @@
       "ar": "فَهْمٌ",
       "az": "anlama, fəhm",
       "root": "ف ه م",
-      "quran_count": 42,
+      "quran_count": 0,
       "book": 4,
       "lesson_n": 82
     },
@@ -2176,7 +2176,7 @@
       "ar": "شُكْرٌ",
       "az": "şükr, təşəkkür",
       "root": "ش ك ر",
-      "quran_count": 3,
+      "quran_count": 1,
       "book": 4,
       "lesson_n": 82
     },
@@ -2185,7 +2185,7 @@
       "ar": "عَفْوٌ",
       "az": "əfv, bağışlama",
       "root": "ع ف و",
-      "quran_count": 10,
+      "quran_count": 2,
       "book": 4,
       "lesson_n": 82
     },
@@ -2203,7 +2203,7 @@
       "ar": "مَرَّةٌ",
       "az": "dəfə",
       "root": "م ر ر",
-      "quran_count": 15,
+      "quran_count": 20,
       "book": 4,
       "lesson_n": 82,
       "plural": "مَرَّاتٌ"
@@ -2213,7 +2213,7 @@
       "ar": "اِبْتِغَاءٌ",
       "az": "istəmə, axtarma",
       "root": "ب غ ي",
-      "quran_count": 13,
+      "quran_count": 14,
       "book": 4,
       "lesson_n": 83
     },
@@ -2240,7 +2240,7 @@
       "ar": "خَشْيَةٌ",
       "az": "xəşyət, dərin qorxu",
       "root": "خ ش ي",
-      "quran_count": 7,
+      "quran_count": 8,
       "book": 4,
       "lesson_n": 83
     },
@@ -2286,7 +2286,7 @@
       "ar": "خُلُقٌ",
       "az": "əxlaq, xasiyyət",
       "root": "خ ل ق",
-      "quran_count": 192,
+      "quran_count": 2,
       "book": 4,
       "lesson_n": 84,
       "plural": "أَخْلَاقٌ"
@@ -2296,7 +2296,7 @@
       "ar": "شَيْبٌ",
       "az": "ağ saç, qocalıq",
       "root": "ش ي ب",
-      "quran_count": 2,
+      "quran_count": 1,
       "book": 4,
       "lesson_n": 84
     },
@@ -2305,7 +2305,7 @@
       "ar": "نَفَرٌ",
       "az": "nəfər, dəstə",
       "root": "ن ف ر",
-      "quran_count": 4,
+      "quran_count": 3,
       "book": 4,
       "lesson_n": 84,
       "plural": "أَنْفَارٌ"
@@ -2324,7 +2324,7 @@
       "ar": "أَشَدُّ",
       "az": "daha şiddətli, daha güclü",
       "root": "ش د د",
-      "quran_count": 39,
+      "quran_count": 31,
       "book": 4,
       "lesson_n": 84
     },
@@ -2353,7 +2353,7 @@
       "ar": "تَعَجُّبٌ",
       "az": "təəccüb, heyrət",
       "root": "ع ج ب",
-      "quran_count": 4,
+      "quran_count": 0,
       "book": 4,
       "lesson_n": 84
     },
@@ -2362,7 +2362,7 @@
       "ar": "مُخْلِصٌ",
       "az": "ixlaslı, səmimi",
       "root": "خ ل ص",
-      "quran_count": 5,
+      "quran_count": 11,
       "book": 4,
       "lesson_n": 85,
       "plural": "مُخْلِصُونَ"
@@ -2402,7 +2402,7 @@
       "ar": "حَسَنٌ",
       "az": "gözəl, yaxşı",
       "root": "ح س ن",
-      "quran_count": 52,
+      "quran_count": 21,
       "book": 4,
       "lesson_n": 85,
       "plural": "حِسَانٌ"
@@ -2432,7 +2432,7 @@
       "ar": "آمِنٌ",
       "az": "əmin-amanlıqda olan",
       "root": "أ م ن",
-      "quran_count": 21,
+      "quran_count": 6,
       "book": 4,
       "lesson_n": 85,
       "plural": "آمِنُونَ"
@@ -2442,7 +2442,7 @@
       "ar": "إِلَّا",
       "az": "başqa, yalnız, istisna",
       "root": "—",
-      "quran_count": 860,
+      "quran_count": 663,
       "book": 4,
       "lesson_n": 86
     },
@@ -2451,7 +2451,7 @@
       "ar": "غَيْرُ",
       "az": "başqa, qeyri",
       "root": "غ ي ر",
-      "quran_count": 139,
+      "quran_count": 147,
       "book": 4,
       "lesson_n": 86
     },
@@ -2460,7 +2460,7 @@
       "ar": "سِوَى",
       "az": "başqa, savayı",
       "root": "س و ي",
-      "quran_count": 15,
+      "quran_count": 1,
       "book": 4,
       "lesson_n": 86
     },
@@ -2469,7 +2469,7 @@
       "ar": "خَلَا",
       "az": "başqa (istisna)",
       "root": "خ ل و",
-      "quran_count": 2,
+      "quran_count": 25,
       "book": 4,
       "lesson_n": 86
     },
@@ -2478,7 +2478,7 @@
       "ar": "عَدَا",
       "az": "başqa (istisna)",
       "root": "ع د و",
-      "quran_count": 13,
+      "quran_count": 0,
       "book": 4,
       "lesson_n": 86
     },
@@ -2487,7 +2487,7 @@
       "ar": "أَلَا",
       "az": "bilin ki! agah olun!",
       "root": "—",
-      "quran_count": 860,
+      "quran_count": 39,
       "book": 4,
       "lesson_n": 86
     },
@@ -2496,7 +2496,7 @@
       "ar": "حَضَرَ",
       "az": "iştirak etdi, gəldi",
       "root": "ح ض ر",
-      "quran_count": 5,
+      "quran_count": 7,
       "book": 4,
       "lesson_n": 86
     },
@@ -2505,7 +2505,7 @@
       "ar": "مُصَلٍّ",
       "az": "namaz qılan",
       "root": "ص ل و",
-      "quran_count": 1,
+      "quran_count": 4,
       "book": 4,
       "lesson_n": 86,
       "plural": "مُصَلُّونَ"
@@ -2515,7 +2515,7 @@
       "ar": "بَلْ",
       "az": "əksinə, xeyr hətta",
       "root": "—",
-      "quran_count": 149,
+      "quran_count": 127,
       "book": 4,
       "lesson_n": 87
     },
@@ -2524,7 +2524,7 @@
       "ar": "وَاللَّهِ",
       "az": "Allaha and olsun",
       "root": "—",
-      "quran_count": 240,
+      "quran_count": 1,
       "book": 4,
       "lesson_n": 87
     },
@@ -2533,7 +2533,7 @@
       "ar": "قَسَمٌ",
       "az": "and",
       "root": "ق س م",
-      "quran_count": 3,
+      "quran_count": 2,
       "book": 4,
       "lesson_n": 87,
       "plural": "أَقْسَامٌ"
@@ -2570,7 +2570,7 @@
       "ar": "يَمِينٌ",
       "az": "and / sağ tərəf",
       "root": "ي م ن",
-      "quran_count": 108,
+      "quran_count": 65,
       "book": 4,
       "lesson_n": 87,
       "plural": "أَيْمَانٌ"
@@ -2617,7 +2617,7 @@
       "ar": "عُمَرُ",
       "az": "Ömər (ad)",
       "root": "ع م ر",
-      "quran_count": 8,
+      "quran_count": 0,
       "book": 4,
       "lesson_n": 88
     },
@@ -2791,7 +2791,7 @@
         },
         {
           "type": "quran",
-          "word": "ٱلدَّاعِ",
+          "word": "ٱلدَّاعِ / لَلْهُدَىٰ",
           "note_az": "54:6-da ٱلدَّاعِ («carçı») — manqus isimdir (əsli الدَّاعِي) və يَدْعُ felinin failidir; təqdiri dammə ilə mərfudur, Quranda təxfif üçün sondakı ي düşmüşdür. 92:12-də لَلْهُدَىٰ («hidayət») — maqsur isimdir (الْهُدَى), إِنَّ-nin təxir olunmuş ismidir və təqdiri fəthə ilə mənsubdur (əvvəlində təkid لَـ var).",
           "refs": [
             {
@@ -3062,6 +3062,9 @@
                 "سَأَلَ",
                 "عَنْ",
                 "كِتَابٌ"
+              ],
+              "order_alts": [
+                "سَأَلْتُ عَنِ الْكِتَابِ الْفَتَى"
               ]
             },
             {
@@ -3173,6 +3176,9 @@
                 "سَأَلَ",
                 "فِي",
                 "مَسْجِدٌ"
+              ],
+              "order_alts": [
+                "سَأَلْتُ فِي الْمَسْجِدِ قَاضِيًا"
               ]
             },
             {
@@ -3329,6 +3335,9 @@
                 "سَمِعَ",
                 "نَاسٌ",
                 "مَدِينَةٌ"
+              ],
+              "order_alts": [
+                "سَمِعَ النَّاسُ فِي الْمَدِينَةِ الْقَاضِيَ"
               ]
             },
             {
@@ -3445,6 +3454,9 @@
                 "وَجَدَ",
                 "فِي",
                 "طَرِيقٌ"
+              ],
+              "order_alts": [
+                "وَجَدْتُ فِي الطَّرِيقِ هَادِيًا"
               ]
             },
             {
@@ -3806,6 +3818,9 @@
                 "سَمِعَ",
                 "دَاعٍ",
                 "مَسْجِدٌ"
+              ],
+              "order_alts": [
+                "سَمِعْتُ فِي الْمَسْجِدِ الدَّاعِيَ"
               ]
             },
             {
@@ -3826,6 +3841,9 @@
                 "قَرَأَ",
                 "كِتَابٌ",
                 "قَاضٍ"
+              ],
+              "order_alts": [
+                "قَرَأْتُ فِي الْمَسْجِدِ كِتَابَ الْقَاضِي"
               ]
             },
             {
@@ -4320,7 +4338,7 @@
         },
         {
           "type": "quran",
-          "word": "وَهُمْ",
+          "word": "وَهُمْ / هَيْهَاتَ",
           "note_az": "68:23-də وَهُمْ («və onlar») — başdakı وَ hal vavıdır (وَاوُ الْحَالِ); ondan sonra gələn هُمْ mübtədası və xəbər feli birlikdə hal cümləsi təşkil edir («pıçıldaşaraq getdilər»). 23:36-da هَيْهَاتَ («nə uzaqdır!») — mazi mənalı (بَعُدَ) mürtəcəl feli isimdir, fəthə üzərində məbnidir və təkid üçün təkrarlanıb.",
           "refs": [
             {
@@ -4598,6 +4616,9 @@
                 "هُمْ",
                 "خَرَجَ",
                 "وَلَدٌ"
+              ],
+              "order_alts": [
+                "خَرَجَ مِنَ الْبَيْتِ الْأَوْلَادُ وَهُمْ يَضْحَكُونَ"
               ]
             },
             {
@@ -5868,7 +5889,7 @@
         },
         {
           "type": "quran",
-          "word": "غُلِبَتِ",
+          "word": "غُلِبَتِ / سُئِلَتْ",
           "note_az": "30:2-də غُلِبَتِ («məğlub edildi») — غَلَبَ felinin məchul mazisidir (غُلِبَ); ondan sonra gələn الرُّومُ mərfu naib faildir (qadın cinsli topluluq kimi qəbul olunduğundan تْ artırılıb, vəsl üçün تِ oxunur). 81:8-də سُئِلَتْ («soruşuldu») — سَأَلَ felinin məchul mazisidir; kəsrəyə uyğun həmzə ئ üzərində yazılmışdır.",
           "refs": [
             {
@@ -6412,6 +6433,9 @@
                 "دَرْسٌ",
                 "ـَانِ",
                 "مَسْجِدٌ"
+              ],
+              "order_alts": [
+                "يُقْرَأُ فِي الْمَسْجِدِ دَرْسَانِ"
               ]
             },
             {
@@ -6903,6 +6927,10 @@
                 "بَعْدَ",
                 "صَلَاةٌ",
                 "فَجْرٌ"
+              ],
+              "order_alts": [
+                "فُتِحَ بَعْدَ صَلَاةِ الْفَجْرِ سُوقُ الْمَدِينَةِ",
+                "بَعْدَ صَلَاةِ الْفَجْرِ فُتِحَ سُوقُ الْمَدِينَةِ"
               ]
             },
             {
@@ -7206,6 +7234,11 @@
                 "مَسْجِدٌ",
                 "كُلُّ",
                 "يَوْمٌ"
+              ],
+              "order_alts": [
+                "يُقْرَأُ الدَّرْسُ كُلَّ يَوْمٍ فِي هَذَا الْمَسْجِدِ",
+                "يُقْرَأُ فِي هَذَا الْمَسْجِدِ الدَّرْسُ كُلَّ يَوْمٍ",
+                "كُلَّ يَوْمٍ يُقْرَأُ الدَّرْسُ فِي هَذَا الْمَسْجِدِ"
               ]
             },
             {
@@ -7414,7 +7447,7 @@
         },
         {
           "type": "quran",
-          "word": "عَابِدٌ",
+          "word": "عَابِدٌ / حَافِظٌ",
           "note_az": "Kafirun surəsi 109:4-də «عَابِدٌ» — عَبَدَ felindən فَاعِلٌ vəznində düzəlmiş ismu faildir («ibadət edən»), mərfu xəbər mövqeyində tənvin damma ilə işlənmişdir. Tariq surəsi 86:4-də «حَافِظٌ» — حَفِظَ felindən eyni vəzndə ismu faildir («qoruyan, mühafizə edən»), gecikmiş mübtəda olaraq mərfudur.",
           "refs": [
             {
@@ -7997,7 +8030,8 @@
               "focus": [
                 "مَا",
                 "كَاذِبٌ",
-                "هَؤُلَاءِ"
+                "هَؤُلَاءِ",
+                "ـِينَ"
               ],
               "tr": "Bunlar yalançı deyillər."
             },
@@ -8530,7 +8564,8 @@
                 "مَا",
                 "شَاكِرٌ",
                 "غَافِلٌ",
-                "مُؤْمِنٌ"
+                "مُؤْمِنٌ",
+                "ـِينَ"
               ],
               "tr": "Həqiqətən, möminlər Allaha şükür edənlərdir və onlar dinlərindən qafil deyillər."
             },
@@ -8608,7 +8643,8 @@
                 "كَانَ",
                 "غَافِلٌ",
                 "مُسْلِمٌ",
-                "دِينٌ"
+                "دِينٌ",
+                "ـِينَ"
               ],
               "tr": "Müsəlmanlar dinlərindən qafil deyildilər."
             },
@@ -8945,7 +8981,7 @@
         },
         {
           "type": "quran",
-          "word": "مَصْفُوفَةٌ",
+          "word": "مَصْفُوفَةٌ / مَقْطُوعَةٍ",
           "note_az": "Ğaşiyə surəsi 88:15-də «مَصْفُوفَةٌ» — صَفَّ felindən مَفْعُولَةٌ vəznində qadın cinsli ismu məfuldur («yan-yana düzülmüş»), əvvəlki ismin sifəti olaraq mərfudur. Vaqiə surəsi 56:33-də «مَقْطُوعَةٍ» — قَطَعَ felindən ismu məfuldur («kəsilmiş, ardı kəsilən») və məcrur mövqedə kəsrə tənvinlə gəlmişdir.",
           "refs": [
             {
@@ -9568,7 +9604,8 @@
               "focus": [
                 "أَصْبَحَ",
                 "مَسْرُورٌ",
-                "دَرْسٌ"
+                "دَرْسٌ",
+                "ـِينَ"
               ],
               "tr": "Uşaqlar dərsə görə sevincli oldular."
             },
@@ -10481,7 +10518,7 @@
         },
         {
           "type": "quran",
-          "word": "مَطْلَعِ",
+          "word": "مَطْلَعِ / مَقَامٍ",
           "note_az": "Qədr surəsi 97:5-də «مَطْلَعِ» — طَلَعَ (يَطْلُعُ) felindən مَفْعَلٌ vəznində düzəlmiş zaman ismidir («doğma, çıxma vaxtı»); حَتَّى-dan sonra kəsrə ilə məcrur, الْفَجْرِ sözünə izafə olunmuşdur. Duxan surəsi 44:51-də «مَقَامٍ» — قَامَ (يَقُومُ) əcvəf felindən məkan ismidir («durulan yer, məqam») və فِي ön qoşmasından sonra kəsrə tənvinlə məcrurdur.",
           "refs": [
             {
@@ -12011,7 +12048,7 @@
         },
         {
           "type": "quran",
-          "word": "ٱلْمِيزَانَ",
+          "word": "ٱلْمِيزَانَ / ٱلْمِكْيَالَ",
           "note_az": "Rəhman surəsi 55:7-də «ٱلْمِيزَانَ» — وَزَنَ felindən مِفْعَالٌ vəznində düzəlmiş alət ismidir («tərəzi, ölçü»; əsli مِوْزَانٌ olub, kəsrədən sonra و hərfi ي-yə çevrilmişdir) və وَضَعَ felinin məfulu olaraq fəthə ilə mənsubdur. Hud surəsi 11:85-də «ٱلْمِكْيَالَ» — كَالَ felindən مِفْعَالٌ vəznində alət ismidir («ölçü qabı, çəki») və mənsub məful mövqeyindədir.",
           "refs": [
             {
@@ -12281,6 +12318,9 @@
                 "فَتَحَ",
                 "بَابٌ",
                 "جَدِيدٌ"
+              ],
+              "order_alts": [
+                "فَتَحْتُ بِالْمِفْتَاحِ الْجَدِيدِ الْبَابَ"
               ]
             },
             {
@@ -12526,6 +12566,9 @@
                 "قَلَمٌ",
                 "كَتَبَ",
                 "دَرْسٌ"
+              ],
+              "order_alts": [
+                "كَتَبْتُ بِالْقَلَمِ وَالْمِسْطَرَةِ الدَّرْسَ"
               ]
             },
             {
@@ -12792,6 +12835,9 @@
                 "يَنْظُرُ",
                 "مِنْ",
                 "إِنَّ"
+              ],
+              "order_alts": [
+                "إِنَّ الْحَارِسَ مِنَ الْمِرْصَادِ يَنْظُرُ"
               ]
             },
             {
@@ -13021,6 +13067,9 @@
                 "مِنْشَارٌ",
                 "غُرْفَةٌ",
                 "مِنْ"
+              ],
+              "order_alts": [
+                "أَخَذَ الرَّجُلُ مِنَ الْغُرْفَةِ الْمِنْشَارَ"
               ]
             },
             {
@@ -13304,6 +13353,9 @@
                 "جَدِيدٌ",
                 "سُوقٌ",
                 "ـًا"
+              ],
+              "order_alts": [
+                "اشْتَرَى التَّاجِرُ لِلسُّوقِ مِيزَانًا جَدِيدًا"
               ]
             },
             {
@@ -13347,6 +13399,9 @@
                 "مِنْشَارٌ",
                 "أَخٌ",
                 "تَحْتَ"
+              ],
+              "order_alts": [
+                "وَضَعَ الْأَخُ تَحْتَ الْمَكْتَبِ الْمِنْشَارَ وَالْمِبْرَدَ"
               ]
             },
             {
@@ -13540,7 +13595,7 @@
         },
         {
           "type": "quran",
-          "word": "ٱلَّذِينَ",
+          "word": "ٱلَّذِينَ / يَٰٓأَيَّتُهَا",
           "note_az": "Yunus 10:63-də vurğulanan «الَّذِينَ» kişi cəmi üçün mövsul (nisbi) əvəzlikdir, məarifənin 4-cü növünə aiddir və daim fəthə üzərində məbnidir; ardınca gələn «آمَنُوا» feli onun siləsidir. Fəcr 89:27-dəki «يَا أَيَّتُهَا» qadın cinsli الـ-li ismə («النَّفْسُ») yönələn nida vasitəsidir; məqsud nida məarifənin 7-ci növünü əks etdirir və ardınca gələn «النَّفْسُ» ismi mərfu (damma ilə) oxunur.",
           "refs": [
             {
@@ -14114,7 +14169,8 @@
               "focus": [
                 "اللَّذَانِ",
                 "رَجُلَيْنِ",
-                "سَأَلَ"
+                "سَأَلَ",
+                "ـَيْنِ"
               ],
               "tr": "Məscidə daxil olan iki kişidən soruşdum."
             },
@@ -14133,7 +14189,8 @@
               "focus": [
                 "اللَّتَانِ",
                 "جَنَّةٌ",
-                "قَرْيَةٌ"
+                "قَرْيَةٌ",
+                "ـَيْنِ"
               ],
               "tr": "Kənddə olan iki bağa baxdım."
             },
@@ -14692,7 +14749,8 @@
               "hint": "الْبِنْتَيْنِ nəsb halındadır və qadın təsniyədir, mövsul da eyni olmalıdır: اللَّتَيْنِ.",
               "focus": [
                 "اللَّتَانِ",
-                "بِنْتٌ"
+                "بِنْتٌ",
+                "ـَيْنِ"
               ],
               "tr": "Evdən çıxan iki qızı gördüm."
             },
@@ -15024,7 +15082,7 @@
         },
         {
           "type": "quran",
-          "word": "كَاشِفُوا۟",
+          "word": "كَاشِفُوا۟ / كِلْتَا",
           "note_az": "Duxan 44:15-də vurğulanan «كَاشِفُوا۟» sözü «كَاشِفُونَ» düzgün kişi cəminin «الْعَذَابِ» isminə izafə olunması nəticəsində sondakı «ن» hərfinin düşmüş halıdır (Osmani yazısında sonda oxunmayan əlif yazılır). Kəhf 18:33-də isə «كِلْتَا» qadın cinsi üçün «hər ikisi» mənasını verir; açıq təsniyə ismə («الْجَنَّتَيْنِ») izafə olunduğu üçün əlif üzərində təqdiri damma ilə mərfudur və forması dəyişmir.",
           "refs": [
             {
@@ -15147,7 +15205,8 @@
               "hint": "كِلَا və كِلْتَا-dan sonra gələn isim həmişə təsniyə məcrur (ـَيْنِ) olur.",
               "focus": [
                 "كِلَا",
-                "طَالِبٌ"
+                "طَالِبٌ",
+                "ـَيْنِ"
               ],
               "tr": "Hər iki tələbə doğru danışandır."
             },
@@ -15954,7 +16013,8 @@
               "hint": "كِلَا-dan sonra gələn isim təsniyə cər halındadır: الْبَابَيْنِ (tək isim yox).",
               "focus": [
                 "كِلَا",
-                "بَابٌ"
+                "بَابٌ",
+                "ـَيْنِ"
               ],
               "tr": "Hər iki qapı böyükdür."
             },
@@ -16059,6 +16119,9 @@
               "focus": [
                 "يَدٌ",
                 "ـِي"
+              ],
+              "order_alts": [
+                "مَدَدْتُ إِلَى السَّمَاءِ يَدَيَّ وَدَعَوْتُ رَبِّي"
               ]
             },
             {
@@ -16505,7 +16568,7 @@
         },
         {
           "type": "quran",
-          "word": "فَطَفِقَ",
+          "word": "فَطَفِقَ / وَطَفِقَا",
           "note_az": "Taha 20:121-də vurğulanan «وَطَفِقَا» başlanğıc feli («طَفِقَ») təsniyə əlifi (ismi) ilə işlənib və xəbəri «أَنْ» olmadan gələn «يَخْصِفَانِ» muzari felidir («örtməyə başladılar»). Sad 38:33-dəki «فَطَفِقَ» də eyni başlanğıc felidir; burada muzari xəbər («يَمْسَحُ») məzmundan aydın olduğu üçün ixtisar edilib və onun yerində məfuli-mütləq («مَسْحًا») saxlanılıb.",
           "refs": [
             {
@@ -18014,7 +18077,7 @@
         },
         {
           "type": "quran",
-          "word": "لَكُمْ",
+          "word": "لَكُمْ / فِيهَا",
           "note_az": "109:6-da لَكُمْ (sizin üçündür) önə keçmiş şibhu cümlə xəbərdir, sonrakı دِينُكُمْ (dininiz) isə müəxxər mübtədadır — burada xəbərin önə keçməsi ayırma və vurğu mənasını gücləndirir. 55:11-də فِيهَا (orada) cər-məcrur şibhu cümlə xəbərdir; ardınca gələn mübtəda فَاكِهَةٌ (meyvə) nəkira olduğu üçün xəbərin önə keçməsi qrammatik baxımdan vacibdir.",
           "refs": [
             {
@@ -19520,7 +19583,7 @@
         },
         {
           "type": "quran",
-          "word": "بُكْرَةً",
+          "word": "بُكْرَةً / وَلَوْ",
           "note_az": "33:42-də بُكْرَةً (səhər vaxtı) işin baş verdiyi zamanı bildirən mənsub məful fihidir (zaman zərfi); ardındakı أَصِيلًا (axşam vaxtı) da ona bağlanmış (ətf olunmuş) zaman zərfidir. 75:15-də وَلَوْ ifadəsindəki لَوْ şərt ədatıdır və burada «hətta ... olsa belə» mənası ilə şərt çaları yaradır.",
           "refs": [
             {
@@ -19642,6 +19705,10 @@
                 "قَرَأَ",
                 "دَرْسٌ",
                 "صَبَاحًا"
+              ],
+              "order_alts": [
+                "صَبَاحًا قَرَأْتُ الدَّرْسَ",
+                "قَرَأْتُ صَبَاحًا الدَّرْسَ"
               ]
             },
             {
@@ -20006,6 +20073,10 @@
                 "وَصَلَ",
                 "ضَيْفٌ",
                 "أَمْسِ"
+              ],
+              "order_alts": [
+                "وَصَلَ أَمْسِ الضُّيُوفُ",
+                "أَمْسِ وَصَلَ الضُّيُوفُ"
               ]
             },
             {
@@ -21038,7 +21109,7 @@
         },
         {
           "type": "quran",
-          "word": "فَلْيَعْمَلِ",
+          "word": "فَلْيَعْمَلِ / تَخَفْ",
           "note_az": "37:61-də فَلْيَعْمَلِ (elə qoy əməl etsin) felində لَامُ الْأَمْرِ (əmr lamı) فَـ bağlayıcısından sonra gəldiyi üçün sükunla (فَلْـ) oxunub və muzarini cəzm edib; ardındakı الْعَامِلُونَ sözünün sükunu ilə toqquşduğu üçün oxunuşda kəsrələnib. 20:68-də لَا تَخَفْ (qorxma!) ifadəsində لَا النَّاهِيَةُ əcvəf تَخَافُ felini cəzm edib və iki sakin toqquşmasın deyə ortadakı əlif düşüb.",
           "refs": [
             {
@@ -21086,7 +21157,8 @@
               "focus": [
                 "لَمْ",
                 "يَرْجِعُ",
-                "أَمْسِ"
+                "أَمْسِ",
+                "ـْ"
               ],
               "tr": "Qardaşım dünən qayıtmadı."
             },
@@ -21105,7 +21177,8 @@
               "focus": [
                 "لَا",
                 "تَحْزَنْ",
-                "وَلَدٌ"
+                "وَلَدٌ",
+                "ـْ"
               ],
               "tr": "Ey oğlan, qüssələnmə."
             },
@@ -21140,7 +21213,8 @@
               "focus": [
                 "لِـ",
                 "يَكْتُبُ",
-                "طَالِبٌ"
+                "طَالِبٌ",
+                "ـْ"
               ],
               "tr": "Qoy hər tələbə dərsini yazsın."
             },
@@ -21177,7 +21251,8 @@
               "focus": [
                 "لَمَّا",
                 "يَرْجِعُ",
-                "أَخٌ"
+                "أَخٌ",
+                "ـْ"
               ],
               "tr": "Bazara getdim, qardaşım isə hələ qayıtmayıb."
             },
@@ -21353,7 +21428,8 @@
               "focus": [
                 "فَلْيَعْمَلْ",
                 "مُسْلِمٌ",
-                "خَيْرٌ"
+                "خَيْرٌ",
+                "ـْ"
               ],
               "tr": "Qoy hər müsəlman xeyirli iş görsün."
             },
@@ -21372,7 +21448,8 @@
               "focus": [
                 "اِجْتَهِدْ",
                 "يَنْجَحُ",
-                "دَرْسٌ"
+                "دَرْسٌ",
+                "ـْ"
               ],
               "tr": "Dərsində çalış ki, uğur qazanasan."
             },
@@ -21406,7 +21483,8 @@
               "hint": "Qadağanın (لَا تَكْذِبْ) müsbət cavabı cəzm olunur: تَسْلَمْ.",
               "focus": [
                 "لَا",
-                "سَلَامَةٌ"
+                "سَلَامَةٌ",
+                "ـْ"
               ],
               "tr": "Yalan danışma ki, salamat qalasan."
             },
@@ -21444,7 +21522,8 @@
               "focus": [
                 "اِقْرَأْ",
                 "كَثِيرٌ",
-                "عِلْمٌ"
+                "عِلْمٌ",
+                "ـْ"
               ],
               "tr": "Çox oxu ki, elm tapasan."
             },
@@ -21546,7 +21625,8 @@
               "focus": [
                 "أَخٌ",
                 "مَرِيضٌ",
-                "غُرْفَةٌ"
+                "غُرْفَةٌ",
+                "ـْ"
               ],
               "tr": "Qardaşım xəstədir, qoy otaqda otursun."
             },
@@ -21959,7 +22039,8 @@
               "focus": [
                 "اُنْظُرْ",
                 "حَدِيقَةٌ",
-                "وَجَدَ"
+                "وَجَدَ",
+                "ـْ"
               ],
               "tr": "Bağçaya bax, çoxlu ağac tapacaqsan."
             },
@@ -22544,7 +22625,7 @@
             },
             {
               "id": "ex68_10",
-              "ar": "إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا نَسِيَ نِعْمَتَهُ.",
+              "ar": "إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا يَنْسَى نِعْمَتَهُ.",
               "az": "Allah xəstəyə şəfa verəndə o, Onun nemətini unutmaz.",
               "voice": "f"
             }
@@ -22552,7 +22633,7 @@
         },
         {
           "type": "quran",
-          "word": "فَإِذَا",
+          "word": "فَإِذَا / وَإِذَا",
           "note_az": "94:7-də فَإِذَا — şərt bildirən إِذَا zərfi فَرَغْتَ mazi feli ilə gəlib; cavabı olan فَانْصَبْ əmr (tələb) olduğu üçün başına rabitə فَـ qoşulması vacib olub. 26:80-də وَإِذَا — yenə إِذَا mazi مَرِضْتُ feli ilə işlənib; cavabı ismi cümlə (فَهُوَ يَشْفِينِ) olduğu üçün فَـ ilə bağlanıb.",
           "refs": [
             {
@@ -22867,7 +22948,8 @@
               "focus": [
                 "إِذَا",
                 "مَطَرٌ",
-                "بَيْتٌ"
+                "بَيْتٌ",
+                "ـْ"
               ],
               "tr": "Yağış yağanda evdən çıxma."
             },
@@ -23008,7 +23090,8 @@
               "focus": [
                 "إِذَا",
                 "مَرِضَ",
-                "بَابٌ"
+                "بَابٌ",
+                "ـْ"
               ],
               "tr": "Xəstələnsən, qapıda oturma."
             },
@@ -23225,12 +23308,12 @@
               "label": "İnkar مَا cavabı",
               "prompt_az": "Allah xəstəyə şəfa verəndə o, Onun nemətini unutmaz.",
               "options": [
-                "إِذَا شَفَى اللَّهُ الْمَرِيضَ مَا نَسِيَ نِعْمَتَهُ.",
-                "إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا نَسِيَ نِعْمَتَهُ.",
-                "إِذَا شَفَى اللَّهُ الْمَرِيضَ فَنَسِيَ نِعْمَتَهُ."
+                "إِذَا شَفَى اللَّهُ الْمَرِيضَ مَا يَنْسَى نِعْمَتَهُ.",
+                "إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا يَنْسَى نِعْمَتَهُ.",
+                "إِذَا شَفَى اللَّهُ الْمَرِيضَ فَيَنْسَى نِعْمَتَهُ."
               ],
               "answer": 1,
-              "hint": "İnkar مَا ilə başlayan cavabda فَـ vacibdir: فَمَا نَسِيَ.",
+              "hint": "İnkar مَا ilə başlayan cavabda فَـ vacibdir: فَمَا يَنْسَى.",
               "focus": [
                 "إِذَا",
                 "شَفَى",
@@ -23384,7 +23467,7 @@
             {
               "id": "q68_45",
               "kind": "listen",
-              "prompt_ar": "إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا نَسِيَ نِعْمَتَهُ.",
+              "prompt_ar": "إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا يَنْسَى نِعْمَتَهُ.",
               "options": [
                 "Allah xəstəyə şəfa verəndə o, Onun nemətini unudar.",
                 "Xəstə dua edəndə Allah onu eşidər.",
@@ -24053,7 +24136,7 @@
         },
         {
           "type": "quran",
-          "word": "فَمَن",
+          "word": "فَمَن / إِن",
           "note_az": "99:7-də فَمَن — canlılar üçün iki feli cəzm edən مَنْ şərt ədatıdır: şərt feli يَعْمَلْ sukunla məczum, cavab feli يَرَهُ (يَرَى naqis felindən) sonuncu əlifin düşməsi ilə məczumdur. 47:7-də إِن — şərt ədatıdır: تَنْصُرُوا beş fel olduğu üçün ن düşməsi ilə, يَنْصُرْكُمْ isə sukunla məczumdur.",
           "refs": [
             {
@@ -24120,7 +24203,8 @@
               "focus": [
                 "إِنْ",
                 "طَالِبٌ",
-                "يَنْجَحُ"
+                "يَنْجَحُ",
+                "ـْ"
               ],
               "tr": "Elm tələbəsi çalışsa, uğur qazanar."
             },
@@ -24240,7 +24324,8 @@
               "focus": [
                 "مَتَى",
                 "يَدْخُلُ",
-                "سَلَامٌ"
+                "سَلَامٌ",
+                "ـْ"
               ],
               "tr": "Bu evə nə vaxt girsən, əmin-amanlıq taparsan."
             },
@@ -24778,7 +24863,8 @@
               "focus": [
                 "إِنْ",
                 "يَعْمَلُ",
-                "رَحْمَةٌ"
+                "رَحْمَةٌ",
+                "ـْ"
               ],
               "tr": "Saleh əməl etsən, Allahın mərhəmətini tapacaqsan."
             },
@@ -24956,7 +25042,8 @@
               "hint": "Şərt ədatı إِنْ cavab felini də cəzm edir: تَجِدْ (sukun).",
               "focus": [
                 "إِنْ",
-                "وَجَدَ"
+                "وَجَدَ",
+                "ـْ"
               ],
               "tr": "Quran oxusan, xeyir taparsan.",
               "id": "q69_49"
@@ -25541,7 +25628,7 @@
         },
         {
           "type": "quran",
-          "word": "عَلَّمَ",
+          "word": "عَلَّمَ / فَسَبِّحْ",
           "note_az": "55:2-də عَلَّمَ — II bab (فَعَّلَ) mazi felidir; üçköklü mücərrəd عَلِمَ (bildi) felinin orta hərfi şəddələnərək təsirli 'öyrətdi' mənasını alıb. 110:3-də فَسَبِّحْ — سَبَّحَ (II bab) felinin əmr formasıdır (فَعِّلْ → سَبِّحْ); həmzəsiz düzəlib və başına فَـ qoşulub, بِحَمْدِ ifadəsi isə 'həmd ilə' deməkdir.",
           "refs": [
             {
@@ -25890,7 +25977,8 @@
               "focus": [
                 "بَشَّرَ",
                 "أَخٌ",
-                "خَيْرٌ"
+                "خَيْرٌ",
+                "ـْ"
               ],
               "tr": "Ey atam, qardaşımı xeyirlə müjdələ."
             },
@@ -26158,7 +26246,8 @@
                 "لَمْ",
                 "كَذَّبَ",
                 "مُسْلِمٌ",
-                "آيَةٌ"
+                "آيَةٌ",
+                "ـْ"
               ],
               "tr": "Müsəlman Allahın ayələrini yalanlamadı."
             },
@@ -26198,6 +26287,9 @@
                 "حَمْدٌ",
                 "كُلُّ",
                 "يَوْمٌ"
+              ],
+              "order_alts": [
+                "كُلَّ يَوْمٍ سَبِّحْ بِحَمْدِ رَبِّكَ"
               ]
             },
             {
@@ -26580,7 +26672,10 @@
                 "سَبَّحَ",
                 "مَسَاءً"
               ],
-              "id": "q70_57"
+              "id": "q70_57",
+              "order_alts": [
+                "صَبَاحًا وَمَسَاءً سَبِّحْ رَبَّكَ"
+              ]
             },
             {
               "kind": "match",
@@ -27022,7 +27117,7 @@
         },
         {
           "type": "quran",
-          "word": "أَخْرَجَ",
+          "word": "أَخْرَجَ / أَمَاتَ",
           "note_az": "87:4-də أَخْرَجَ — IV bab (أَفْعَلَ) mazi felidir; təsirsiz خَرَجَ (çıxdı) felinin əvvəlinə həmzə artırılaraq təsirli 'çıxardı' mənasına çevrilib. 53:44-də أَمَاتَ — eyni IV babın əcvəf nümunəsidir (مَاتَ → أَمَاتَ — öldürdü), yanındakı أَحْيَا (diriltdi) isə IV babın sonu illətli (ləfif) nümunəsidir.",
           "refs": [
             {
@@ -27248,6 +27343,9 @@
                 "أَنْزَلَ",
                 "مَاءٌ",
                 "سَمَاءٌ"
+              ],
+              "order_alts": [
+                "أَنْزَلَ اللَّهُ مِنَ السَّمَاءِ الْمَاءَ"
               ]
             },
             {
@@ -27748,7 +27846,8 @@
               "focus": [
                 "لَمْ",
                 "أَسْلَمَ",
-                "مُؤْمِنٌ"
+                "مُؤْمِنٌ",
+                "ـْ"
               ],
               "tr": "Mömin yalnız Allaha təslim olmuşdur."
             },
@@ -28202,7 +28301,8 @@
               "hint": "Məful cəm müzəkkər salimdirsə, mənsub halda ـِينَ ilə bitir: الْمُحْسِنِينَ.",
               "focus": [
                 "يُحِبُّ",
-                "مُحْسِنٌ"
+                "مُحْسِنٌ",
+                "ـِينَ"
               ],
               "tr": "Allah yaxşılıq edənləri sevir.",
               "id": "q71_65"
@@ -28518,7 +28618,7 @@
         },
         {
           "type": "quran",
-          "word": "لَقَدْ",
+          "word": "لَقَدْ / تُمْسُونَ",
           "note_az": "Tin surəsi 95:4-də vurğulanan لَقَدْ (and lamı لَـ + təhqiq ədatı قَدْ) mazi feli olan خَلَقْنَا-nın əvvəlinə gələrək insanın ən gözəl biçimdə yaradıldığını güclü təkidlə («and olsun ki, həqiqətən») ifadə edir. Rum surəsi 30:17-də vurğulanan تُمْسُونَ isə أَمْسَى – يُمْسِي felinin cəm müxatəb muzari forması olub tam fel mənasında (حِينَ ilə «axşamladığınız vaxt») işlənir.",
           "refs": [
             {
@@ -28657,6 +28757,9 @@
                 "جَلَسَ",
                 "طَالِبٌ",
                 "مَسْجِدٌ"
+              ],
+              "order_alts": [
+                "جَلَسَ فِي الْمَسْجِدِ الطُّلَّابُ"
               ]
             },
             {
@@ -28916,6 +29019,9 @@
                 "ذَهَبَ",
                 "بِـ",
                 "كِتَابٌ"
+              ],
+              "order_alts": [
+                "ذَهَبَ بِالْكِتَابِ الْمُعَلِّمُونَ"
               ]
             },
             {
@@ -29278,7 +29384,8 @@
               "focus": [
                 "أَمْسَى",
                 "طَالِبٌ",
-                "مَسْرُورٌ"
+                "مَسْرُورٌ",
+                "ـِينَ"
               ],
               "tr": "Tələbələr uğura sevinərək axşamladılar."
             },
@@ -29412,7 +29519,10 @@
                 "ضَيْفٌ",
                 "مَجْلِسٌ"
               ],
-              "id": "q72_49"
+              "id": "q72_49",
+              "order_alts": [
+                "أَجْلَسَ الْمُعَلِّمُ فِي الْمَجْلِسِ الضَّيْفَ"
+              ]
             },
             {
               "kind": "choice",
@@ -29553,7 +29663,11 @@
                 "بِـ",
                 "مَسْجِدٌ"
               ],
-              "id": "q72_57"
+              "id": "q72_57",
+              "order_alts": [
+                "لَقَدْ ذَهَبَ الطُّلَّابُ إِلَى الْمَسْجِدِ بِالْكِتَابِ",
+                "لَقَدْ ذَهَبَ بِالْكِتَابِ الطُّلَّابُ إِلَى الْمَسْجِدِ"
+              ]
             },
             {
               "kind": "listen",
@@ -29763,7 +29877,8 @@
               "focus": [
                 "نَحْنُ",
                 "أَمْسَى",
-                "مَسْرُورٌ"
+                "مَسْرُورٌ",
+                "ـْنَا"
               ],
               "label": "Əvəzliyə uyğun fel",
               "id": "q72_69"
@@ -29807,7 +29922,10 @@
                 "قَلَمٌ",
                 "دَرْسٌ"
               ],
-              "id": "q72_71"
+              "id": "q72_71",
+              "order_alts": [
+                "أَخْرَجَ الْمُعَلِّمُ مِنَ الْحَقِيبَةِ الْقَلَمَ ثُمَّ كَتَبَ الدَّرْسَ"
+              ]
             },
             {
               "kind": "pick",
@@ -30029,7 +30147,7 @@
         },
         {
           "type": "quran",
-          "word": "نَادَىٰ",
+          "word": "نَادَىٰ / يُجَٰهِدُ",
           "note_az": "Məryəm surəsi 19:3-də vurğulanan نَادَىٰ feli ن د و kökündən III bab (فَاعَلَ) naqis mazi felidir («səslədi, dua etdi»); eyni ayədə onun فِعَالٌ qəlibli məsdəri olan نِدَاءً sözü də işlənib. Ənkəbut surəsi 29:6-da vurğulanan يُجَاهِدُ feli جَاهَدَ (III bab) felinin muzarisidir (يُفَاعِلُ); bu ayənin davamında həm sürüşmüş təkid lamı (لَغَنِيٌّ), həm də düzgün kişi cəminə ilhaq edilən الْعَالَمِينَ sözü cər halında yer alır.",
           "refs": [
             {
@@ -30184,7 +30302,8 @@
               "focus": [
                 "عَالَمُونَ",
                 "حَمْدٌ",
-                "رَبٌّ"
+                "رَبٌّ",
+                "ـِينَ"
               ],
               "tr": "Həmd aləmlərin Rəbbi Allaha məxsusdur."
             },
@@ -30525,7 +30644,8 @@
               "focus": [
                 "أَكْرَمَ",
                 "مَلِكٌ",
-                "أَهْلُونَ"
+                "أَهْلُونَ",
+                "ـِينَ"
               ],
               "tr": "Padşah ailəni hörmətləndirdi."
             },
@@ -30943,7 +31063,10 @@
                 "أَمَامَ",
                 "بَابٌ"
               ],
-              "id": "q73_50"
+              "id": "q73_50",
+              "order_alts": [
+                "نَادَى الْمُعَلِّمُ مِنْ أَمَامِ الْبَابِ الطَّالِبَ"
+              ]
             },
             {
               "kind": "choice",
@@ -31064,7 +31187,10 @@
                 "سَافَرَ",
                 "مَدِينَةٌ"
               ],
-              "id": "q73_57"
+              "id": "q73_57",
+              "order_alts": [
+                "قَدْ سَافَرَ إِلَى الْمَدِينَةِ الْمُعَلِّمُ"
+              ]
             },
             {
               "kind": "choice",
@@ -31246,7 +31372,8 @@
               "focus": [
                 "جَاهَدَ",
                 "سَنَةٌ",
-                "ـَ"
+                "ـَ",
+                "ـِينَ"
               ],
               "id": "q73_67"
             },
@@ -31372,7 +31499,8 @@
               "focus": [
                 "قَاتَلَ",
                 "ظَالِمٌ",
-                "ـَ"
+                "ـَ",
+                "ـِينَ"
               ],
               "id": "q73_74"
             },
@@ -31540,7 +31668,7 @@
         },
         {
           "type": "quran",
-          "word": "وَتَوَكَّلْ",
+          "word": "وَتَوَكَّلْ / يَتَذَكَّرُ",
           "note_az": "Əhzab surəsi 33:3-də vurğulanan وَتَوَكَّلْ feli تَوَكَّلَ (V bab — تَفَعَّلَ) felinin tək kişi əmr formasıdır (تَفَعَّلْ: «və təvəkkül et!»); ayənin sonunda eyni و ك ل kökündən وَكِيلًا («vəkil, himayədar») ismi işlənmişdir. Naziat surəsi 79:35-də vurğulanan يَتَذَكَّرُ feli isə تَذَكَّرَ (V bab) felinin mərfu muzarisidir (يَتَفَعَّلُ: «xatırlayacaq»).",
           "refs": [
             {
@@ -31606,7 +31734,8 @@
               "focus": [
                 "نَحْنُ",
                 "مُسْلِمٌ",
-                "يَعْبُدُ"
+                "يَعْبُدُ",
+                "ـِينَ"
               ],
               "tr": "Biz müsəlmanlar Allaha ibadət edirik."
             },
@@ -31679,6 +31808,9 @@
                 "تَكَلَّمَ",
                 "طَالِبٌ",
                 "عَرَبِيٌّ"
+              ],
+              "order_alts": [
+                "تَكَلَّمَ بِالْعَرَبِيَّةِ الطُّلَّابُ"
               ]
             },
             {
@@ -31960,7 +32092,8 @@
               "focus": [
                 "نَحْنُ",
                 "مُعَلِّمٌ",
-                "عَلَّمَ"
+                "عَلَّمَ",
+                "ـِينَ"
               ],
               "tr": "Biz müəllimlər insanlara xeyir öyrədirik."
             },
@@ -32229,7 +32362,8 @@
               "focus": [
                 "إِنَّ",
                 "يُحِبُّ",
-                "تَوَكَّلَ"
+                "تَوَكَّلَ",
+                "ـِينَ"
               ],
               "tr": "Allah təvəkkül edənləri sevir."
             },
@@ -32310,7 +32444,8 @@
               "focus": [
                 "عَلَى",
                 "ـنَا",
-                "مُؤْمِنٌ"
+                "مُؤْمِنٌ",
+                "ـِينَ"
               ],
               "tr": "Biz möminlərin elmdə çalışmağımız lazımdır."
             },
@@ -32568,7 +32703,10 @@
                 "تَذَكَّرَ",
                 "صَلَاةٌ"
               ],
-              "id": "q74_56"
+              "id": "q74_56",
+              "order_alts": [
+                "لَمَّا فَرَغَ مِنَ الصَّلَاةِ الرَّجُلُ تَذَكَّرَ اللَّهَ"
+              ]
             },
             {
               "kind": "choice",
@@ -32813,7 +32951,10 @@
                 "أَصْبَحَ",
                 "صَادِقٌ"
               ],
-              "id": "q74_69"
+              "id": "q74_69",
+              "order_alts": [
+                "لَمَّا تَعَلَّمَ الْمُؤْمِنُونَ مِنَ النَّبِيِّ الصِّدْقَ أَصْبَحُوا صَادِقِينَ"
+              ]
             },
             {
               "kind": "order",
@@ -33062,7 +33203,7 @@
         },
         {
           "type": "quran",
-          "word": "لَا",
+          "word": "يَتَسَآءَلُونَ / لَا",
           "note_az": "Muddəssir 74:40 ayəsində vurğulanan «يَتَسَاءَلُونَ» feili VI babın (تَفَاعَلَ → تَسَاءَلَ) muzari kişi cəmi formasıdır və «bir-birindən soruşurlar» kimi qarşılıqlı hərəkəti bildirir. Bəqərə 2:2 ayəsindəki «لَا» isə cinsin inkarı (لَا النَّافِيَةُ لِلْجِنْسِ) ədatıdır; ondan sonra gələn müfrəd nəkira isim (رَيْبَ) tənvin almadan fəthə üzərində məbni olmuş, «onda heç bir şəkk-şübhə yoxdur» mənasını qəti şəkildə vurğulamışdır.",
           "refs": [
             {
@@ -33314,6 +33455,9 @@
                 "تَعَاوَنَ",
                 "طَالِبٌ",
                 "خَيْرٌ"
+              ],
+              "order_alts": [
+                "تَعَاوَنَ عَلَى الْخَيْرِ الطُّلَّابُ"
               ]
             },
             {
@@ -33701,7 +33845,8 @@
                 "أَخَذَ",
                 "وَرَقٌ",
                 "بَيْضَاءُ",
-                "حَقِيبَةٌ"
+                "حَقِيبَةٌ",
+                "ـَيْنِ"
               ],
               "tr": "Çantadan iki ağ vərəq götürdüm."
             },
@@ -33742,6 +33887,9 @@
                 "نَاسٌ",
                 "طَرِيقٌ",
                 "حَقٌّ"
+              ],
+              "order_alts": [
+                "يَتَعَاوَنُ فِي طَرِيقِ الْحَقِّ النَّاسُ"
               ]
             },
             {
@@ -33805,7 +33953,8 @@
               "focus": [
                 "يَا",
                 "تَعَاوَنَ",
-                "تَنَازَعَ"
+                "تَنَازَعَ",
+                "ـُوا"
               ],
               "tr": "Ey tələbələr, xeyir işdə bir-birinizə yardım edin və mübahisə etməyin!"
             },
@@ -33846,6 +33995,9 @@
                 "أَخٌ",
                 "عَنْ",
                 "عِلْمٌ"
+              ],
+              "order_alts": [
+                "تَسَاءَلَ عَنِ الْعِلْمِ الْأَخَوَانِ"
               ]
             },
             {
@@ -34536,7 +34688,7 @@
         },
         {
           "type": "quran",
-          "word": "ٱنشَقَّتِ",
+          "word": "ٱنشَقَّتِ / ٱنطَلِقُوٓا۟",
           "note_az": "Rəhman 55:37 ayəsində vurğulanan «ٱنشَقَّتِ» feili VII babın (اِنْفَعَلَ → اِنْشَقَّ, «ش ق ق» kökündən) mazi qadın tək formasıdır; təsirsiz (lazım) feil olub səmanın yarılmasını ifadə edir və sonrakı sözlə birləşməyə görə kəsrə ilə oxunur. Mursəlat 77:29 ayəsindəki «ٱنطَلِقُوا» isə VII bab «اِنْطَلَقَ» feilinin kişi cəmi əmr formasıdır (nun düşməsi üzərində məbni) və «gedin, yola düşün» mənasını verir.",
           "refs": [
             {
@@ -35133,7 +35285,8 @@
               "focus": [
                 "اِنْقَلَبَ",
                 "مُؤْمِنٌ",
-                "مَسْرُورٌ"
+                "مَسْرُورٌ",
+                "ـِينَ"
               ],
               "tr": "Möminlər sevinclə ailələrinin yanına döndülər."
             },
@@ -35541,6 +35694,9 @@
               "focus": [
                 "اِنْقَلَبَ",
                 "أُمٌّ"
+              ],
+              "order_alts": [
+                "اِنْقَلَبَ إِلَى بَيْتِ أُمِّهِ الْوَلَدُ"
               ]
             },
             {
@@ -35695,7 +35851,8 @@
               "hint": "Hal mənsub olur; sağlam kişi cəmində mənsub şəkil -ِينَ-dir: شَاكِرِينَ.",
               "focus": [
                 "اِنْقَلَبَ",
-                "شَاكِرٌ"
+                "شَاكِرٌ",
+                "ـِينَ"
               ],
               "tr": "Qövm şükür edərək evlərinə döndü."
             },
@@ -35817,6 +35974,10 @@
               "focus": [
                 "اِنْفَتَحَ",
                 "صَلَاةٌ"
+              ],
+              "order_alts": [
+                "اِنْفَتَحَ بَعْدَ صَلَاةِ الْفَجْرِ بَابُ الْمَسْجِدِ",
+                "بَعْدَ صَلَاةِ الْفَجْرِ اِنْفَتَحَ بَابُ الْمَسْجِدِ"
               ]
             },
             {
@@ -36027,7 +36188,7 @@
         },
         {
           "type": "quran",
-          "word": "وَٱقْتَرِب",
+          "word": "وَٱقْتَرِب / ٱلرَّزَّاقُ",
           "note_az": "Ələq 96:19 ayəsində vurğulanan «وَٱقْتَرِب» feili VIII babın (اِفْتَعَلَ → اِقْتَرَبَ – يَقْتَرِبُ) kişi tək əmr formasıdır (sükun üzərində məbni); «وَ» bağlayıcısından sonra vəsl həmzəsi tələffüzdə düşür və «və yaxınlaş» mənasını verir. Zariyat 51:58 ayəsindəki «ٱلرَّزَّاقُ» ismi isə «ر ز ق» kökündən «فَعَّالٌ» mübaliğə vəznində düzəlmişdir; sonsuz və davamlı ruzi verməyi ifadə edir və cümlədə «إِنَّ»-nin mərfu xəbəridir.",
           "refs": [
             {
@@ -36185,6 +36346,9 @@
                 "اِجْتَمَعَ",
                 "طَالِبٌ",
                 "مَسْجِدٌ"
+              ],
+              "order_alts": [
+                "اِجْتَمَعَ فِي الْمَسْجِدِ الطُّلَّابُ"
               ]
             },
             {
@@ -36810,7 +36974,8 @@
                 "عَبْدٌ",
                 "اِتَّقَى",
                 "كُنْ",
-                "صَادِقٌ"
+                "صَادِقٌ",
+                "ـِينَ"
               ],
               "tr": "Ey bəndələrim, Allahdan qorxun və doğru danışanlar olun!"
             },
@@ -37039,6 +37204,9 @@
               "focus": [
                 "اِسْتَمَعَ",
                 "مُعَلِّمٌ"
+              ],
+              "order_alts": [
+                "اِسْتَمَعَ إِلَى الْمُعَلِّمِ الطُّلَّابُ"
               ]
             },
             {
@@ -37521,7 +37689,7 @@
         },
         {
           "type": "quran",
-          "word": "ٱبْيَضَّتْ",
+          "word": "ٱبْيَضَّتْ / عَسَىٰ",
           "note_az": "Ali-İmran 3:107 ayəsində vurğulanan «ٱبْيَضَّتْ» IX bab (اِفْعَلَّ) keçmiş zaman felidir («ağardı»); faili olan «وُجُوهُهُمْ» qeyri-aqil sınıq cəm olduğu üçün fel müənnəs tək gəlmişdir. Qələm 68:32 ayəsində vurğulanan «عَسَىٰ» isə ümid bildirən naqis feldir; mərfu ismi «رَبُّنَا», xəbəri isə أَنْ + mənsub muzari («أَنْ يُبْدِلَنَا») şəklindədir.",
           "refs": [
             {
@@ -38143,7 +38311,8 @@
               "focus": [
                 "رَأَى",
                 "مُعَلِّمٌ",
-                "مُحْسِنٌ"
+                "مُحْسِنٌ",
+                "ـِينَ"
               ],
               "tr": "Müəllimləri yaxşılıq edən hesab etdim."
             },
@@ -38541,6 +38710,9 @@
                 "رَأَى",
                 "ظُلْمَةٌ",
                 "غُرْفَةٌ"
+              ],
+              "order_alts": [
+                "رَأَى الْوَلَدُ فِي الْغُرْفَةِ الظُّلْمَةَ"
               ]
             },
             {
@@ -38803,6 +38975,10 @@
                 "شَجَرَةٌ",
                 "بَعْدَ",
                 "مَطَرٌ"
+              ],
+              "order_alts": [
+                "اِخْضَرَّ بَعْدَ الْمَطَرِ وَرَقُ الشَّجَرَةِ",
+                "بَعْدَ الْمَطَرِ اِخْضَرَّ وَرَقُ الشَّجَرَةِ"
               ]
             },
             {
@@ -39030,7 +39206,7 @@
         },
         {
           "type": "quran",
-          "word": "يَسْتَغْفِرُونَ",
+          "word": "يَسْتَغْفِرُونَ / كَىْ",
           "note_az": "Zariyat 51:18 ayəsində vurğulanan «يَسْتَغْفِرُونَ» X bab (اِسْتَفْعَلَ) indiki zaman felidir (kök: غ ف ر — «bağışlanma diləyərdilər»); beş feldən olduğu üçün ن-in sabit qalması ilə mərfudur. Taha 20:33 ayəsində vurğulanan «كَىْ» isə məqsəd və nasb ədatıdır; ardınca gələn «نُسَبِّحَكَ» muzari felini fəthə ilə mənsub etmişdir.",
           "refs": [
             {
@@ -40534,7 +40710,7 @@
         },
         {
           "type": "quran",
-          "word": "يُوَسْوِسُ",
+          "word": "يُوَسْوِسُ / بُعْثِرَ",
           "note_az": "Nas 114:5 ayəsində vurğulanan «يُوَسْوِسُ» rubai mücərrəd (فَعْلَلَ – يُفَعْلِلُ, kök: و س و س) indiki zaman felidir («vəsvəsə verir»); muzari ön şəkilçisi dammalı (يُـ), sondan əvvəlki hərfi kəsrəlidir (وِ). Adiyat 100:9 ayəsində vurğulanan «بُعْثِرَ» isə «بَعْثَرَ» rubai mücərrəd felinin məchul keçmiş zamanıdır (فُعْلِلَ — «çıxarılıb atılacağı»).",
           "refs": [
             {
@@ -41587,6 +41763,9 @@
                 "حَجَرٌ",
                 "نَهَرٌ",
                 "إِلَى"
+              ],
+              "order_alts": [
+                "تَدَحْرَجَ إِلَى النَّهَرِ الْحَجَرُ"
               ]
             },
             {
@@ -41650,7 +41829,8 @@
               "focus": [
                 "يَا",
                 "مَا",
-                "اِسْتَغْفَرَ"
+                "اِسْتَغْفَرَ",
+                "ـْتَ"
               ],
               "tr": "Ey Zeyd, diri olduğun müddətcə Rəbbindən bağışlanma dilə."
             },
@@ -41689,7 +41869,8 @@
               "focus": [
                 "مَا",
                 "يَشْكُرُ",
-                "مُسْلِمٌ"
+                "مُسْلِمٌ",
+                "ـْنَا"
               ],
               "tr": "Müsəlman olduğumuz müddətcə Allaha şükür edəcəyik."
             },
@@ -42042,8 +42223,8 @@
             },
             {
               "id": "ex81_09",
-              "ar": "الضَّمِيرُ فِي نَكْتُبُ مُسْتَتِرٌ وُجُوبًا.",
-              "az": "نَكْتُبُ felindəki əvəzlik məcburi gizlidir.",
+              "ar": "نَكْتُبُ الدَّرْسَ كُلَّ يَوْمٍ.",
+              "az": "(Biz) hər gün dərsi yazırıq.",
               "voice": "m"
             },
             {
@@ -42056,7 +42237,7 @@
         },
         {
           "type": "quran",
-          "word": "إِيَّاهُ",
+          "word": "إِيَّاهُ / وَإِيَّٰىَ",
           "note_az": "6:41-də إِيَّاهُ munfəsil nasb damiridir; تَدْعُونَ felindən əvvələ çəkilmiş məful olub həsr («yalnız Ona») mənası yaradır. 2:40-da وَإِيَّايَ isə 1-ci şəxs munfəsil nasb damiridir: eyni ayədəki بِعَهْدِي sözündə ـِي muttəsil cərr damiri olduğu halda, إِيَّايَ qorxunun yalnız Allaha yönəlməsini vurğulayan önə çəkilmiş məfuldur.",
           "refs": [
             {
@@ -42217,7 +42398,8 @@
               "focus": [
                 "كَتَبَ",
                 "دَرْسٌ",
-                "ضَمِيرٌ"
+                "ضَمِيرٌ",
+                "ـْتُ"
               ],
               "tr": "Dərsi dəftərdə yazdım."
             },
@@ -42488,7 +42670,8 @@
                 "نَحْنُ",
                 "نَصَرَ",
                 "فَقِيرٌ",
-                "مَالٌ"
+                "مَالٌ",
+                "ـْنَا"
               ],
               "tr": "Biz kasıba mal ilə kömək etdik."
             },
@@ -42580,7 +42763,8 @@
               "focus": [
                 "كَتَبَ",
                 "دَرْسٌ",
-                "ضَمِيرٌ"
+                "ضَمِيرٌ",
+                "ـْنَ"
               ],
               "tr": "Tələbə qızlar dərsi diqqətlə yazdılar."
             },
@@ -42652,7 +42836,8 @@
               "focus": [
                 "طَالِبٌ",
                 "كَتَبَ",
-                "بَارِزٌ"
+                "بَارِزٌ",
+                "ـَا"
               ],
               "tr": "İki tələbə tapşırığı yazdı."
             },
@@ -42777,16 +42962,18 @@
             {
               "id": "q81_40",
               "kind": "listen",
-              "prompt_ar": "الضَّمِيرُ فِي نَكْتُبُ مُسْتَتِرٌ وُجُوبًا.",
+              "prompt_ar": "نَكْتُبُ الدَّرْسَ كُلَّ يَوْمٍ.",
               "options": [
-                "نَكْتُبُ felindəki əvəzlik görünəndir (barizdir).",
-                "نَكْتُبُ felindəki əvəzlik caiz gizlidir.",
-                "نَكْتُبُ felindəki əvəzlik məcburi gizlidir."
+                "(Biz) hər gün dərsi oxuyuruq.",
+                "(O) hər gün dərsi yazır.",
+                "(Biz) hər gün dərsi yazırıq."
               ],
               "answer": 2,
               "focus": [
-                "ضَمِيرٌ",
-                "يَكْتُبُ"
+                "يَكْتُبُ",
+                "دَرْسٌ",
+                "كُلُّ",
+                "يَوْمٌ"
               ]
             },
             {
@@ -42976,7 +43163,8 @@
                 "أَنْتَ",
                 "قَرَأَ",
                 "كِتَابٌ",
-                "أَخٌ"
+                "أَخٌ",
+                "ـْتَ"
               ],
               "tr": "Ey qardaşım, sən kitabı oxudun."
             },
@@ -43209,7 +43397,8 @@
                 "هُمْ",
                 "ذَهَبَ",
                 "مَسْجِدٌ",
-                "سُوقٌ"
+                "سُوقٌ",
+                "ـُوا"
               ],
               "tr": "Biz məscidə getdik, onlar isə bazara getdilər."
             },
@@ -43575,7 +43764,7 @@
         },
         {
           "type": "quran",
-          "word": "تَرْتِيلًا",
+          "word": "تَرْتِيلًا / صَبْرًا",
           "note_az": "73:4-də تَرْتِيلًا sözü رَتِّلِ felindən törəyən mənsub məsdərdir və təkid məqsədli məful mutlaqdır (fəthə tənvinlə mənsub olub). 70:5-də صَبْرًا sözü اِصْبِرْ əmr felinin məful mutlaqıdır; ardınca gələn جَمِيلًا sifəti səbrin keyfiyyətini açaraq onun növ bildirən məful mutlaq olmasını göstərir.",
           "refs": [
             {
@@ -44006,7 +44195,8 @@
               "focus": [
                 "ضَرَبَ",
                 "رَجُلٌ",
-                "بَابٌ"
+                "بَابٌ",
+                "ـَيْنِ"
               ],
               "tr": "Kişi qapını iki dəfə vurdu."
             },
@@ -44795,7 +44985,8 @@
               "focus": [
                 "ضَرَبَ",
                 "وَلَدٌ",
-                "حِمَارٌ"
+                "حِمَارٌ",
+                "ـَيْنِ"
               ],
               "tr": "Oğlan eşşəyi iki dəfə vurdu."
             },
@@ -45106,7 +45297,7 @@
         },
         {
           "type": "quran",
-          "word": "ٱبْتِغَآءَ",
+          "word": "ٱبْتِغَآءَ / خَوْفًا",
           "note_az": "92:20-də ٱبْتِغَآءَ sözü izafət tərkibində (وَجْهِ sözünə muzaf) işlənən mənsub məful li-əclihidir: insanın mal xərcləmə səbəbini («yalnız Rəbbinin razılığını istəyərək») bildirir. 13:12-də خَوْفًا (və ona bağlanan طَمَعًا) nəkira qəlbi məsdər olaraq məful li-əclihidir və şimşəyin göstərilmə məqsədini ifadə edir.",
           "refs": [
             {
@@ -45676,6 +45867,9 @@
                 "عَبْدٌ",
                 "خَشْيَةٌ",
                 "مِنْ"
+              ],
+              "order_alts": [
+                "بَكَى خَشْيَةً مِنَ اللَّهِ الْعَبْدُ"
               ]
             }
           ],
@@ -45899,6 +46093,9 @@
                 "كَتَبَ",
                 "دَرْسٌ",
                 "أَمْسِ"
+              ],
+              "order_alts": [
+                "هَلَّا كَتَبْتَ أَمْسِ الدَّرْسَ"
               ]
             },
             {
@@ -46147,6 +46344,10 @@
                 "يَسْجُدُ",
                 "خَشْيَةٌ",
                 "مُؤْمِنٌ"
+              ],
+              "order_alts": [
+                "يَسْجُدُ لِلَّهِ الْمُؤْمِنُ خَشْيَةً",
+                "يَسْجُدُ الْمُؤْمِنُ خَشْيَةً لِلَّهِ"
               ]
             },
             {
@@ -46188,6 +46389,9 @@
                 "هَلَّا",
                 "دَعَا",
                 "فَجْرٌ"
+              ],
+              "order_alts": [
+                "هَلَّا تَدْعُو فِي الْفَجْرِ اللَّهَ"
               ]
             },
             {
@@ -46453,6 +46657,9 @@
                 "رَغْبَةٌ",
                 "عِلْمٌ",
                 "دَرْسٌ"
+              ],
+              "order_alts": [
+                "اِسْتَمَعَ إِلَى الدَّرْسِ الطَّالِبُ رَغْبَةً فِي الْعِلْمِ"
               ]
             },
             {
@@ -46474,6 +46681,9 @@
                 "اِحْتِرَامٌ",
                 "مَجْلِسٌ",
                 "مُعَلِّمٌ"
+              ],
+              "order_alts": [
+                "قُمْنَا احْتِرَامًا لِلْمُعَلِّمِ فِي الْمَجْلِسِ"
               ]
             },
             {
@@ -46670,7 +46880,7 @@
         },
         {
           "type": "quran",
-          "word": "مَالًا",
+          "word": "مَالًا / أَكْفَرَهُۥ",
           "note_az": "18:34-də مَالًا (və ardındakı نَفَرًا) أَكْثَرُ təfzil ismindən sonra gələn təmyiz nisbədir: üstünlüyün hansı baxımdan («mal və adam baxımından») olduğunu aydınlaşdırdığı üçün nəkira və mənsubdur. 80:17-də مَا أَكْفَرَهُ birinci təəccüb qəlibidir (مَا أَفْعَلَهُ): مَا təəccüb bildirir, أَكْفَرَ təəccüb felidir, ـهُ isə təəccüb olunan məfuldur.",
           "refs": [
             {
@@ -47031,6 +47241,9 @@
                 "أَحَدَ عَشَرَ",
                 "كَوْكَبٌ",
                 "سَمَاءٌ"
+              ],
+              "order_alts": [
+                "رَأَيْتُ فِي السَّمَاءِ أَحَدَ عَشَرَ كَوْكَبًا"
               ]
             },
             {
@@ -48207,7 +48420,7 @@
         },
         {
           "type": "quran",
-          "word": "خَآئِفًا",
+          "word": "خَآئِفًا / مُخْلِصِينَ",
           "note_az": "Qəsəs 28:21-də خَائِفًا sözü «çıxdı» felinin gizli failinin vəziyyətini bildirən müfrəd haldır — nəkirədir və fəthə ilə mənsubdur (ardınca gələn يَتَرَقَّبُ feli də ikinci haldır). Ğafir 40:14-də مُخْلِصِينَ sözü əmr felinin cəm kişi failindən haldır; cəm müzəkkər salim olduğu üçün nasb əlaməti ي hərfidir.",
           "refs": [
             {
@@ -48501,7 +48714,8 @@
               "hint": "Cəm müzəkkər salim hal olduqda ي ilə mənsub olur: مُسْرِعِينَ.",
               "focus": [
                 "مُسْرِعٌ",
-                "طَالِبٌ"
+                "طَالِبٌ",
+                "ـِينَ"
               ],
               "tr": "Tələbələr tələsərək gəldilər."
             },
@@ -48518,7 +48732,8 @@
               "hint": "Fail cəm olduğu üçün hal da cəm və mənsub (مُخْلِصِينَ) olmalıdır.",
               "focus": [
                 "مُخْلِصٌ",
-                "دِينٌ"
+                "دِينٌ",
+                "ـِينَ"
               ],
               "tr": "Dini Ona xalis edərək Allaha dua edin."
             },
@@ -48663,7 +48878,8 @@
               "hint": "İkilik isim hal (mənsub) olduqda ـَيْنِ şəkilçisi alır: مُسْرِعَيْنِ.",
               "focus": [
                 "مُسْرِعٌ",
-                "رَجُلَيْنِ"
+                "رَجُلَيْنِ",
+                "ـَيْنِ"
               ],
               "tr": "İki kişi tələsərək gəldi."
             },
@@ -48766,7 +48982,8 @@
               "hint": "الضُّيُوفُ cəmdir; بَاكٍ sözünün cəm nasb halı بَاكِينَ olur.",
               "focus": [
                 "بَاكٍ",
-                "ضَيْفٌ"
+                "ضَيْفٌ",
+                "ـِينَ"
               ],
               "tr": "Qonaqlar ağlayaraq gəldilər."
             },
@@ -48948,7 +49165,8 @@
               "hint": "Əmr felinin faili cəm (و) olduğu üçün müfrəd hal da cəm mənsubdur: آمِنِينَ.",
               "focus": [
                 "آمِنٌ",
-                "مَدِينَةٌ"
+                "مَدِينَةٌ",
+                "ـِينَ"
               ],
               "tr": "Şəhərə əmin-amanlıqla daxil olun."
             },
@@ -49086,7 +49304,8 @@
               "hint": "Hal cəm kişi sahibul-hala uyğundur və mənsubdur: ي ilə مُخْلِصِينَ. مُخْلِصَيْنِ tək-iki (müsənna) forma deməkdir.",
               "focus": [
                 "مُخْلِصٌ",
-                "مَسْجِدٌ"
+                "مَسْجِدٌ",
+                "ـِينَ"
               ],
               "tr": "Namaz qılanlar məscidə səmimi şəkildə daxil oldular."
             },
@@ -49103,7 +49322,8 @@
               "hint": "Hal sahibul-halın sayına uyğunlaşır: iki qız üçün müsənna mənsub (ـَيْنِ): ضَاحِكَتَيْنِ. ضَاحِكَاتٍ cəm formadır.",
               "focus": [
                 "ضَاحِكٌ",
-                "بِنْتٌ"
+                "بِنْتٌ",
+                "ـَيْنِ"
               ],
               "tr": "İki qız gülərək gəldi."
             },
@@ -49269,7 +49489,8 @@
               "hint": "Sahibul-hal الطُّلَّابَ cəm kişi məfuldur; hal da cəm kişi mənsub olmalıdır: مُخْلِصِينَ. مُخْلِصَاتٍ qadın cəmidir.",
               "focus": [
                 "مُخْلِصٌ",
-                "طَالِبٌ"
+                "طَالِبٌ",
+                "ـِينَ"
               ],
               "tr": "Tələbələri məsciddə Allah üçün səmimi halda gördüm."
             },
@@ -49321,7 +49542,8 @@
               "hint": "Əmr cəm kişiyədir, hal da cəm kişi mənsub olur: آمِنِينَ (ي ilə).",
               "focus": [
                 "آمِنٌ",
-                "مَسْجِدٌ"
+                "مَسْجِدٌ",
+                "ـِينَ"
               ],
               "tr": "Məscidə əmin-amanlıqla daxil olun və Allaha səcdə edin."
             },
@@ -50293,7 +50515,8 @@
               "hint": "Mufərrağ cümlədə məful mövqeyindədir; ikilik ismin nasb əlaməti ي-dir: رَجُلَيْنِ.",
               "focus": [
                 "إِلَّا",
-                "رَجُلَيْنِ"
+                "رَجُلَيْنِ",
+                "ـَيْنِ"
               ],
               "tr": "Bağçada yalnız iki kişi gördüm."
             },
@@ -51080,7 +51303,7 @@
         },
         {
           "type": "quran",
-          "word": "لَتَرَوُنَّ",
+          "word": "لَتَرَوُنَّ / لَنَسْفَعًۢا",
           "note_az": "Təkasür 102:6-da لَتَرَوُنَّ feli təqdiri andın cavabında gələn and lamı (لَـ), cəm kişi muzari (تَرَوْنَ) və ağır təkid nunundan (نَّ) ibarətdir; iki sükun yanaşı düşməsin deyə cəm vavı dammələnib (وُ). Ələq 96:15-də لَنَسْفَعًا feli isə yüngül təkid nunu (نْ) ilə təkidlənmişdir və Quran imlasında fəthə tənvini kimi yazılır (fel fəthə üzərində məbnidir).",
           "refs": [
             {
@@ -51556,6 +51779,9 @@
               "focus": [
                 "وَاللَّهِ",
                 "الْآنَ"
+              ],
+              "order_alts": [
+                "وَاللَّهِ لَأَقْرَأُ الْآنَ الدَّرْسَ"
               ]
             },
             {
@@ -52517,7 +52743,7 @@
         },
         {
           "type": "quran",
-          "word": "بِمَصَٰبِيحَ",
+          "word": "بِمَصَٰبِيحَ / بِإِسْحَٰقَ",
           "note_az": "Mülk 67:5-də بِمَصَابِيحَ sözü بِـ cərr hərfi ilə məcrurdur, lakin son cəm (مَفَاعِيلُ — 1 illət) üzrə qeyri-münsərif olduğu üçün cərr əlaməti fəthədir (حَ). Hud 11:71-də بِإِسْحَاقَ sözü də بِـ ilə məcrurdur və 2 illət (ələm + əcəmi) səbəbindən fəthə (قَ) ilə cərr olunmuşdur (eyni ayədə مِنْ وَرَاءِ إِسْحَاقَ tərkibində də müzafun ileyh kimi fəthə alır).",
           "refs": [
             {
@@ -53474,6 +53700,9 @@
                 "مِصْرُ",
                 "أَحْمَدُ",
                 "سَافَرَ"
+              ],
+              "order_alts": [
+                "سَافَرَ إِلَى مِصْرَ أَحْمَدُ"
               ]
             },
             {
@@ -53755,6 +53984,9 @@
                 "أَحْمَدُ",
                 "عُمَرُ",
                 "مَسْجِدٌ"
+              ],
+              "order_alts": [
+                "ذَهَبَ إِلَى مَسَاجِدِ الْمَدِينَةِ أَحْمَدُ وَعُمَرُ"
               ]
             },
             {

@@ -1,0 +1,92 @@
+# CI: Dart analizi + testlər + məzmun yoxlamaları. Sirr lazım deyil (secrets işlətmir).
+#
+# Flutter versiyası app/ios/ci_scripts/ci_post_clone.sh-dakı FLUTTER_VERSION ilə eynidir (bir mənbə):
+# o dəyişəndə bu fayl da özü götürür.
+#
+# Testlər yalnız izlənən faylları oxuyur (app/assets, app/audio_packs, content/quran_counts.json,
+# content/books_3_4.json). content/audio/ (3.8 GB, .gitignore) heç bir işləyən testdə yoxdur —
+# yalnız heç yerdən import olunmayan test/support/b2_check.dart ona baxır. Yeni test ../content/audio
+# oxuyarsa CI-da yıxılar: onu `File(...).existsSync()` şərti ilə skip et.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    name: Flutter analyze + test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Flutter versiyasını oxu
+        id: ver
+        run: |
+          v="$(sed -n 's/^FLUTTER_VERSION="\([^"]*\)".*/\1/p' app/ios/ci_scripts/ci_post_clone.sh)"
+          test -n "$v" || { echo "FLUTTER_VERSION tapılmadı"; exit 1; }
+          echo "flutter=$v" >> "$GITHUB_OUTPUT"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ steps.ver.outputs.flutter }}
+          channel: stable
+          cache: true
+
+      - name: Asılılıqlar
+        working-directory: app
+        run: flutter pub get
+
+      - name: Analiz
+        working-directory: app
+        run: flutter analyze
+
+      - name: Testlər
+        working-directory: app
+        run: flutter test --reporter expanded
+
+  content:
+    name: Məzmun yoxlamaları
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Quran say rəqəmləri Corpus ilə uyğundur
+        run: python3 -I content/tools/quran_corpus_counts.py
+
+      # Kitab 3–4 Dart faylları books_3_4.json-dan yaranır; əl ilə dəyişmə burada tutulur.
+      # `dart format` nəticəsi Dart versiyasından asılıdır — app job-u ilə eyni Flutter lazımdır.
+      - name: Flutter versiyasını oxu
+        id: ver
+        run: |
+          v="$(sed -n 's/^FLUTTER_VERSION="\([^"]*\)".*/\1/p' app/ios/ci_scripts/ci_post_clone.sh)"
+          test -n "$v" || { echo "FLUTTER_VERSION tapılmadı"; exit 1; }
+          echo "flutter=$v" >> "$GITHUB_OUTPUT"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ steps.ver.outputs.flutter }}
+          channel: stable
+          cache: true
+
+      - name: Kitab 3–4 faylları JSON-la eynidir
+        run: |
+          python3 -I content/tools/build_books_3_4.py
+          (cd app && dart format lib/data/lessons/b3_*.dart lib/data/lessons/b4_*.dart \
+            lib/data/levels/levels_b3_*.dart lib/data/levels/levels_b4_*.dart)
+          git diff --exit-code -- 'app/lib/data/lessons/b[34]_*.dart' 'app/lib/data/levels/levels_b[34]_*.dart' \
+            || { echo "::error::books_3_4.json ilə yaradılmış fayllar uyğun deyil — build_books_3_4.py + dart format işlət"; exit 1; }

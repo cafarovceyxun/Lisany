@@ -51,6 +51,22 @@ void main() {
     expect(u.label, 'Kitab 3 · Bölmə 1');
   });
 
+  test('təkrar/Quran düyünü: şagirdə bitmiş dərslər, müəllimə hamısı', () {
+    final u = unitOfLesson(55)!; // Kitab 3 · Bölmə 1 = 55–57
+    bool isDone(int n) => n == 56;
+    expect(unitPracticeLessons(u, teacher: false, isDone: isDone), [56]);
+    expect(unitPracticeLessons(u, teacher: true, isDone: isDone), u.lessons);
+    expect(unitPracticeLessons(u, teacher: false, isDone: (_) => false), []);
+    // Müəllimə heç bir dərs keçilməmiş də bütün dərslərin məzmunu düşür.
+    for (final n in unitPracticeLessons(
+      u,
+      teacher: true,
+      isDone: (_) => false,
+    )) {
+      expect(lessonByN(n), isNotNull, reason: 'dərs $n');
+    }
+  });
+
   testWidgets(
     'bayram ekranı: Maşallah, bölmə adı, «Davam» növbəti ekranı açır',
     (t) async {

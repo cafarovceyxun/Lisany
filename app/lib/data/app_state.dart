@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart'
+    show AppLifecycleState, WidgetsBindingObserver;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'activity.dart';
@@ -24,8 +26,29 @@ class Mistake {
 
   String get key => mistakeKey(lesson, exId);
 
-  String encode() => '$lesson|$exId|${words.join(',')}|$at';
+  /// JSON sətri (2026-12-11-dən). Köhnə `dərs|id|söz,söz|vaxt` formatı da oxunur ([decode]),
+  /// amma sözdə `,` və ya id-də `|` olanda səhvi itirirdi.
+  String encode() => jsonEncode({
+    'l': lesson,
+    'e': exId,
+    'w': words,
+    if (at.isNotEmpty) 't': at,
+  });
+
   static Mistake? decode(String s) {
+    if (s.startsWith('{')) {
+      try {
+        final m = jsonDecode(s);
+        if (m is! Map || m['l'] is! int || m['e'] is! String) return null;
+        return Mistake(m['l'] as int, m['e'] as String, [
+          if (m['w'] is List)
+            for (final w in m['w'] as List)
+              if (w is String) w,
+        ], at: m['t'] is String ? m['t'] as String : '');
+      } on FormatException {
+        return null;
+      }
+    }
     final p = s.split('|');
     if (p.length != 3 && p.length != 4) return null;
     final l = int.tryParse(p[0]);
@@ -42,9 +65,15 @@ class Mistake {
 /// Səhvin açarı (silinmə qeydləri bu açarla saxlanır).
 String mistakeKey(int lesson, String exId) => '$lesson|$exId';
 
+/// `açar|dəyər` sətrini son `|`-dən bölür (açarın özündə `|` ola bilər, dəyərdə yox).
+(String, String)? _splitLast(String s) {
+  final i = s.lastIndexOf('|');
+  return i <= 0 ? null : (s.substring(0, i), s.substring(i + 1));
+}
+
 /// Prototip üçün qlobal vəziyyət, cihazda yadda saxlanır (shared_preferences).
 /// Real app-da Riverpod + drift olacaq.
-class AppState extends ChangeNotifier {
+class AppState extends ChangeNotifier with WidgetsBindingObserver {
   AppState({DateTime Function()? clock}) : _clock = clock ?? DateTime.now;
 
   final DateTime Function() _clock;
@@ -65,7 +94,17 @@ class AppState extends ChangeNotifier {
 
   /// Görünüş: true = oyunvari (yol xəritəsi, 3D düymələr, XP, ürəklər), false = minimal.
   bool playful = true;
-  int xp = 0;
+
+  /// XP-nin bazası: cihaz üzrə sayğacdan əvvəlki tək ədəd (köhnə versiyalar, başqa cihazların
+  /// köhnə XP-si). Sinxronda maksimumla birləşir (`progress_sync.dart`).
+  int xpBase = 0;
+
+  /// Cihaz id → o cihazda qazanılan XP (bu cihaz yalnız öz sətrini artırır).
+  final Map<String, int> xpBy = {};
+
+  /// Ümumi XP.
+  int get xp => xpBy.values.fold(xpBase, (s, v) => s + v);
+
   int hearts = maxHearts;
 
   /// Səhvlər (ən köhnədən yeniyə). "Səhvləri düzəlt" məşqi bunlardan qurulur.
@@ -74,6 +113,9 @@ class AppState extends ChangeNotifier {
   /// Düzəldilən səhvlər: açar ([mistakeKey]) → silinmə vaxtı (UTC ISO). Sinxron
   /// birləşmədir — bu qeyd olmasa, silinən səhv o biri cihazdan/serverdən geri gəlirdi.
   final Map<String, String> clearedMistakes = {};
+
+  /// Bu vaxta qədərki silinmə qeydləri atılıb (`progress_sync.dart` → `mistakesClearedFloor`).
+  String? clearedMistakesFloor;
 
   /// Təkrar hissələri: hissə id → son tamamlanma günü ('yyyy-mm-dd').
   final Map<String, String> reviewDone = {};
@@ -140,7 +182,21 @@ class AppState extends ChangeNotifier {
       lessonLevels.putIfAbsent(n, () => 1);
     }
     playful = p.getBool('playful') ?? true;
-    xp = p.getInt('xp') ?? 0;
+    // 'xp' açarı əvvəl ümumi XP idi — indi baza; bu cihazın sonrakı qazancı `xpBy`-dadır.
+    xpBase = p.getInt('xp') ?? 0;
+    xpBy.clear();
+    try {
+      final by = jsonDecode(p.getString('xpBy') ?? '{}');
+      if (by is Map) {
+        for (final e in by.entries) {
+          if (e.key is String && e.value is int && (e.value as int) > 0) {
+            xpBy[e.key as String] = e.value as int;
+          }
+        }
+      }
+    } on FormatException {
+      // pozulmuş dəyər — sayğac sıfırdan
+    }
     hearts = p.getInt('hearts') ?? maxHearts;
     final from = p.getInt('regenFrom');
     _regenFrom = from == null
@@ -157,17 +213,19 @@ class AppState extends ChangeNotifier {
       ..clear()
       ..addEntries(
         (p.getStringList('clearedMistakes') ?? const [])
-            .map((e) => e.split('|'))
-            .where((e) => e.length == 3)
-            .map((e) => MapEntry('${e[0]}|${e[1]}', e[2])),
+            .map(_splitLast)
+            .whereType<(String, String)>()
+            .where((e) => e.$1.contains('|'))
+            .map((e) => MapEntry(e.$1, e.$2)),
       );
+    clearedMistakesFloor = p.getString('clearedMistakesFloor');
     reviewDone
       ..clear()
       ..addEntries(
         (p.getStringList('reviewDone') ?? const [])
-            .map((e) => e.split('|'))
-            .where((e) => e.length == 2)
-            .map((e) => MapEntry(e[0], e[1])),
+            .map(_splitLast)
+            .whereType<(String, String)>()
+            .map((e) => MapEntry(e.$1, e.$2)),
       );
     resetAt = p.getString('resetAt');
     deviceId = p.getString('deviceId') ?? _newDeviceId();
@@ -182,50 +240,109 @@ class AppState extends ChangeNotifier {
     onboarded =
         p.getBool('onboarded') ??
         (lessonScores.isNotEmpty || xp > 0 || mistakes.isNotEmpty);
+    _written.clear();
     _checkStreak();
     _regen();
     _save();
-    _ticker?.cancel();
-    _ticker = Timer.periodic(const Duration(seconds: 20), (_) {
-      if (_regen()) {
-        _save();
-        notifyListeners();
-      }
-    });
+    _syncTicker();
   }
+
+  /// Saxlanan dəyərlər (null = açar silinir).
+  Map<String, Object?> _snapshot() => {
+    'streak': streak,
+    'lastStudyDay': lastStudyDay,
+    'lessonScores': [
+      for (final e in lessonScores.entries) '${e.key}|${e.value}',
+    ],
+    'lessonLevels': [
+      for (final e in lessonLevels.entries) '${e.key}|${e.value}',
+    ],
+    'playful': playful,
+    'xp': xpBase,
+    'xpBy': jsonEncode(xpBy),
+    'hearts': hearts,
+    'mistakes': [for (final m in mistakes) m.encode()],
+    'clearedMistakes': [
+      for (final e in clearedMistakes.entries) '${e.key}|${e.value}',
+    ],
+    'clearedMistakesFloor': clearedMistakesFloor,
+    'reviewDone': [for (final e in reviewDone.entries) '${e.key}|${e.value}'],
+    'regenFrom': _regenFrom?.millisecondsSinceEpoch,
+    'resetAt': resetAt,
+    'deviceId': deviceId,
+    'activity': jsonEncode(activityToJson(activity)),
+    'onboarded': onboarded,
+    'teacherMode': teacherMode,
+    'isTeacher': isTeacher,
+  };
+
+  /// Son yazılan dəyərlər — [_save] yalnız dəyişən açarları yazır (əvvəl hər cavabda
+  /// bütün açarlar yenidən yazılırdı; indi adətən 1–3 açar).
+  final Map<String, Object?> _written = {};
 
   void _save() {
     final p = _prefs;
     if (p == null) return;
-    p.setInt('streak', streak);
-    lastStudyDay == null
-        ? p.remove('lastStudyDay')
-        : p.setString('lastStudyDay', lastStudyDay!);
-    p.setStringList('lessonScores', [
-      for (final e in lessonScores.entries) '${e.key}|${e.value}',
-    ]);
-    p.setStringList('lessonLevels', [
-      for (final e in lessonLevels.entries) '${e.key}|${e.value}',
-    ]);
-    p.setBool('playful', playful);
-    p.setInt('xp', xp);
-    p.setInt('hearts', hearts);
-    p.setStringList('mistakes', [for (final m in mistakes) m.encode()]);
-    p.setStringList('clearedMistakes', [
-      for (final e in clearedMistakes.entries) '${e.key}|${e.value}',
-    ]);
-    p.setStringList('reviewDone', [
-      for (final e in reviewDone.entries) '${e.key}|${e.value}',
-    ]);
-    _regenFrom == null
-        ? p.remove('regenFrom')
-        : p.setInt('regenFrom', _regenFrom!.millisecondsSinceEpoch);
-    resetAt == null ? p.remove('resetAt') : p.setString('resetAt', resetAt!);
-    p.setString('deviceId', deviceId);
-    p.setString('activity', jsonEncode(activityToJson(activity)));
-    p.setBool('onboarded', onboarded);
-    p.setBool('teacherMode', teacherMode);
-    p.setBool('isTeacher', isTeacher);
+    for (final MapEntry(:key, :value) in _snapshot().entries) {
+      final old = _written.containsKey(key) ? _written[key] : p.get(key);
+      _written[key] = value;
+      if (old is List && value is List
+          ? listEquals(old, value)
+          : old == value) {
+        continue;
+      }
+      switch (value) {
+        case null:
+          p.remove(key);
+        case int v:
+          p.setInt(key, v);
+        case bool v:
+          p.setBool(key, v);
+        case String v:
+          p.setString(key, v);
+        case List<String> v:
+          p.setStringList(key, v);
+      }
+    }
+  }
+
+  /// Ürək bərpası sayğacı yalnız ürək əskik olanda işləyir (əvvəl dolu ürəkdə də
+  /// 20 saniyədən bir oyanırdı). Yüklənməmiş vəziyyətdə (widget testləri) qurulmur.
+  void _syncTicker() {
+    final need = _prefs != null && !_disposed && hearts < maxHearts;
+    if (!need) {
+      _ticker?.cancel();
+      _ticker = null;
+    } else {
+      _ticker ??= Timer.periodic(const Duration(seconds: 20), (_) {
+        if (_regen()) {
+          _save();
+          notifyListeners();
+        }
+        _syncTicker();
+      });
+    }
+  }
+
+  bool _disposed = false;
+
+  /// Ürək bərpası sayğacı işləyirmi (testlər üçün).
+  @visibleForTesting
+  bool get tickerActive => _ticker?.isActive ?? false;
+
+  /// App ön plana qayıdanda: gün dəyişibsə seriyanı yoxla, ürəkləri bərpa et.
+  /// Fona keçəndə yazılmamış heç nə qalmır — [_save] hər dəyişiklikdə dərhal yazır.
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed || _prefs == null) return;
+    final before = (streak, hearts);
+    _checkStreak();
+    _regen();
+    if (before != (streak, hearts)) {
+      _changed();
+    } else {
+      _syncTicker();
+    }
   }
 
   static String _newDeviceId() {
@@ -236,7 +353,15 @@ class AppState extends ChangeNotifier {
 
   void _changed() {
     _save();
+    _syncTicker();
     notifyListeners();
+  }
+
+  /// Bu cihazın XP sayğacına əlavə.
+  void _addXp(int n) {
+    if (n <= 0) return;
+    if (deviceId.isEmpty) deviceId = _newDeviceId();
+    xpBy[deviceId] = (xpBy[deviceId] ?? 0) + n;
   }
 
   Future<void> reset() async {
@@ -244,11 +369,13 @@ class AppState extends ChangeNotifier {
     lastStudyDay = null;
     lessonScores.clear();
     lessonLevels.clear();
-    xp = 0;
+    xpBase = 0;
+    xpBy.clear();
     hearts = maxHearts;
     _regenFrom = null;
     mistakes.clear();
     clearedMistakes.clear();
+    clearedMistakesFloor = null;
     reviewDone.clear();
     activity = {};
     resetAt = _clock().toUtc().toIso8601String();
@@ -263,7 +390,8 @@ class AppState extends ChangeNotifier {
     'resetAt': ?resetAt,
     'lessonScores': {for (final e in lessonScores.entries) '${e.key}': e.value},
     'lessonLevels': {for (final e in lessonLevels.entries) '${e.key}': e.value},
-    'xp': xp,
+    'xp': xpBase,
+    'xpBy': {...xpBy},
     'streak': streak,
     'lastStudyDay': ?lastStudyDay,
     'reviewDone': {...reviewDone},
@@ -277,6 +405,7 @@ class AppState extends ChangeNotifier {
         },
     ],
     'mistakesCleared': {...clearedMistakes},
+    'mistakesClearedFloor': ?clearedMistakesFloor,
     'activity': activityToJson(activity),
   };
 
@@ -301,7 +430,14 @@ class AppState extends ChangeNotifier {
     for (final n in lessonScores.keys) {
       lessonLevels.putIfAbsent(n, () => 1);
     }
-    xp = p['xp'] is int ? p['xp'] as int : 0;
+    xpBase = p['xp'] is int ? p['xp'] as int : 0;
+    xpBy
+      ..clear()
+      ..addAll({
+        for (final e in map(p['xpBy']).entries)
+          if (e.key.isNotEmpty && e.value is int && (e.value as int) > 0)
+            e.key: e.value as int,
+      });
     streak = p['streak'] is int ? p['streak'] as int : 0;
     lastStudyDay = p['lastStudyDay'] is String
         ? p['lastStudyDay'] as String
@@ -331,6 +467,9 @@ class AppState extends ChangeNotifier {
         for (final e in map(p['mistakesCleared']).entries)
           if (e.value is String) e.key: e.value as String,
       });
+    clearedMistakesFloor = p['mistakesClearedFloor'] is String
+        ? p['mistakesClearedFloor'] as String
+        : null;
     activity = parseActivity(p['activity']);
     _checkStreak();
     _changed();
@@ -345,6 +484,7 @@ class AppState extends ChangeNotifier {
 
   /// Bu cihazın bugünkü sətrini dəyişir (saxlamır — çağıran `_changed` edir).
   void _bump(DayActivity Function(DayActivity) f) {
+    if (deviceId.isEmpty) deviceId = _newDeviceId();
     final days = activity.putIfAbsent(deviceId, () => {});
     days[_today] = f(days[_today] ?? DayActivity.zero);
     activity = pruneActivity(activity);
@@ -380,7 +520,13 @@ class AppState extends ChangeNotifier {
       '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
 
   String get _today => _day(_clock());
-  String get _yesterday => _day(_clock().subtract(const Duration(days: 1)));
+
+  /// Təqvim günü ilə (24 saat çıxmaq yay vaxtına keçid günü səhv gün verir: 23 saatlıq
+  /// gündən sonra 00:00–01:00 arası «dünən» srağagün olurdu və seriya qırılırdı).
+  String get _yesterday {
+    final n = _clock();
+    return _day(DateTime(n.year, n.month, n.day - 1));
+  }
 
   bool get studiedToday => lastStudyDay == _today;
 
@@ -500,7 +646,7 @@ class AppState extends ChangeNotifier {
   /// oyunvari rejimdə itirilən ürək qaytarılır. Ürək verildisə true.
   bool fixMistake(int lesson, String exId) {
     _dropMistake(lesson, exId);
-    xp += 2;
+    _addXp(2);
     _bump((d) => d.copyWith(fixed: d.fixed + 1));
     _markStudied();
     _regen();
@@ -586,7 +732,7 @@ class AppState extends ChangeNotifier {
   /// [level] səviyyəsi bitdi. 1-ci səviyyə dərsi bitmiş sayır (nəticə
   /// [lessonScores]-ə yazılır və növbəti dərs açılır); 2–5 yalnız səviyyəni artırır.
   void completeLesson(int n, int score, {int earnedXp = 0, int level = 1}) {
-    xp += earnedXp;
+    _addXp(earnedXp);
     if (level == 1 || !isDone(n)) {
       final old = lessonScores[n];
       lessonScores[n] = old != null && old > score ? old : score;
@@ -607,7 +753,7 @@ class AppState extends ChangeNotifier {
     int total,
   ) {
     final earned = 5 + correct;
-    xp += earned;
+    _addXp(earned);
     _bump((d) => d.copyWith(reviews: d.reviews + 1));
     _markStudied();
     reviewDone[part] = _today;
@@ -623,6 +769,7 @@ class AppState extends ChangeNotifier {
 
   @override
   void dispose() {
+    _disposed = true;
     _ticker?.cancel();
     super.dispose();
   }

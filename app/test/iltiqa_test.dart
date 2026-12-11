@@ -29,6 +29,7 @@ Iterable<String> _sentences(Ex ex) sync* {
       yield b.toString();
     case ExKind.order when ex.orderAnswer != null:
       yield ex.orderAnswer!;
+      yield* ex.orderAlts;
     case ExKind.listen when ex.promptAr != null:
       yield ex.promptAr!;
     default:

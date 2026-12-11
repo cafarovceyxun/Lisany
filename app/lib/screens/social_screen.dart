@@ -280,7 +280,16 @@ class _FriendsTabState extends State<_FriendsTab> {
     final u = _name.text.trim().toLowerCase().replaceFirst(RegExp('^@'), '');
     if (u.isEmpty) return;
     await _act(() async {
-      final friends = await accountService.addFriend(u);
+      final bool friends;
+      try {
+        friends = await accountService.addFriend(u);
+      } on AccountException catch (e) {
+        // Gizli profil ad ilə tapılmır (server «yoxdur» ilə eyni cavab verir) — yolu izah et.
+        if (e.code == 'not_found') {
+          throw const AccountException('friend_not_found');
+        }
+        rethrow;
+      }
       _name.clear();
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
@@ -369,7 +378,8 @@ class _FriendsTabState extends State<_FriendsTab> {
             ),
             const SizedBox(height: 6),
             Text(
-              'Sənin adın: @${a.profile.username}. Dostlar bir-birini əlavə edəndə irəliləyişi görür.',
+              'Sənin adın: @${a.profile.username}. Dostlar bir-birini əlavə edəndə irəliləyişi görür.'
+              '${a.profile.shareProgress ? '' : ' İrəliləyişin gizlidir: başqaları səni ad ilə tapa bilmir — sən onları əlavə et.'}',
               style: ui(12, color: C.muted, height: 1.4),
             ),
             if (f.incoming.isNotEmpty) ...[

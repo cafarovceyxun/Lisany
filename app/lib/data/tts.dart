@@ -13,13 +13,15 @@ const ttsVoiceNote = 'müvəqqəti sintetik səs';
 String ttsAsset(String ar) => 'assets/audio/tts/${_fnv1a(ar)}.m4a';
 
 /// Səsi olmalı olan bütün dərs mətnləri.
-Set<String> ttsTexts() => {
-  for (final l in course) ...[
-    for (final e in l.examples) e.ar,
-    for (final v in l.vocab) v.ar,
-    for (final ex in l.allExercises)
-      if (ex.kind == ExKind.listen && ex.promptAr != null) ex.promptAr!,
-  ],
+Set<String> ttsTexts() => {for (final l in course) ...ttsTextsOf(l)};
+
+/// Bir dərsin səsi olmalı olan mətnləri: nümunələr, sözlər, dinləmə sualları.
+/// Səs paketlərinin kitab bölgüsü də bunu işlədir (`audio_packs/pack_plan.dart`).
+Set<String> ttsTextsOf(Lesson l) => {
+  for (final e in l.examples) e.ar,
+  for (final v in l.vocab) v.ar,
+  for (final ex in l.allExercises)
+    if (ex.kind == ExKind.listen && ex.promptAr != null) ex.promptAr!,
 };
 
 /// FNV-1a 32-bit (UTF-8) — sabit, asılılıqsız fayl adı.

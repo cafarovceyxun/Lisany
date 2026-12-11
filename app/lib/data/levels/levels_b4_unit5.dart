@@ -15,7 +15,7 @@ const lesson85Level2 = <Ex>[
     options: ['مُسْرِعُونَ', 'مُسْرِعِينَ', 'مُسْرِعًا'],
     answer: 1,
     hint: 'Cəm müzəkkər salim hal olduqda ي ilə mənsub olur: مُسْرِعِينَ.',
-    focus: ['مُسْرِعٌ', 'طَالِبٌ'],
+    focus: ['مُسْرِعٌ', 'طَالِبٌ', 'ـِينَ'],
   ),
   Ex(
     'q85_17',
@@ -25,7 +25,7 @@ const lesson85Level2 = <Ex>[
     options: ['مُخْلِصُونَ', 'مُخْلِصًا', 'مُخْلِصِينَ'],
     answer: 2,
     hint: 'Fail cəm olduğu üçün hal da cəm və mənsub (مُخْلِصِينَ) olmalıdır.',
-    focus: ['مُخْلِصٌ', 'دِينٌ'],
+    focus: ['مُخْلِصٌ', 'دِينٌ', 'ـِينَ'],
   ),
   Ex(
     'q85_18',
@@ -135,7 +135,7 @@ const lesson85Level2 = <Ex>[
     answer: 2,
     hint:
         'İkilik isim hal (mənsub) olduqda ـَيْنِ şəkilçisi alır: مُسْرِعَيْنِ.',
-    focus: ['مُسْرِعٌ', 'رَجُلَيْنِ'],
+    focus: ['مُسْرِعٌ', 'رَجُلَيْنِ', 'ـَيْنِ'],
   ),
   Ex(
     'q85_27',
@@ -204,7 +204,7 @@ const lesson85Level3 = <Ex>[
     options: ['بَاكُونَ', 'بَاكِيًا', 'بَاكِينَ'],
     answer: 2,
     hint: 'الضُّيُوفُ cəmdir; بَاكٍ sözünün cəm nasb halı بَاكِينَ olur.',
-    focus: ['بَاكٍ', 'ضَيْفٌ'],
+    focus: ['بَاكٍ', 'ضَيْفٌ', 'ـِينَ'],
   ),
   Ex(
     'q85_33',
@@ -337,7 +337,7 @@ const lesson85Level3 = <Ex>[
     options: ['آمِنِينَ', 'آمِنُونَ', 'آمِنًا'],
     answer: 0,
     hint: 'Əmr felinin faili cəm (و) olduğu üçün müfrəd hal da cəm mənsubdur: آمِنِينَ.',
-    focus: ['آمِنٌ', 'مَدِينَةٌ'],
+    focus: ['آمِنٌ', 'مَدِينَةٌ', 'ـِينَ'],
   ),
   Ex(
     'q85_44',
@@ -427,7 +427,7 @@ const lesson85Level4 = <Ex>[
     options: ['مُخْلِصُونَ', 'مُخْلِصَيْنِ', 'مُخْلِصِينَ'],
     answer: 2,
     hint: 'Hal cəm kişi sahibul-hala uyğundur və mənsubdur: ي ilə مُخْلِصِينَ. مُخْلِصَيْنِ tək-iki (müsənna) forma deməkdir.',
-    focus: ['مُخْلِصٌ', 'مَسْجِدٌ'],
+    focus: ['مُخْلِصٌ', 'مَسْجِدٌ', 'ـِينَ'],
   ),
   Ex(
     'q85_52',
@@ -437,7 +437,7 @@ const lesson85Level4 = <Ex>[
     options: ['ضَاحِكَتَيْنِ', 'ضَاحِكَتَانِ', 'ضَاحِكَاتٍ'],
     answer: 0,
     hint: 'Hal sahibul-halın sayına uyğunlaşır: iki qız üçün müsənna mənsub (ـَيْنِ): ضَاحِكَتَيْنِ. ضَاحِكَاتٍ cəm formadır.',
-    focus: ['ضَاحِكٌ', 'بِنْتٌ'],
+    focus: ['ضَاحِكٌ', 'بِنْتٌ', 'ـَيْنِ'],
   ),
   Ex(
     'q85_53',
@@ -556,7 +556,7 @@ const lesson85Level5 = <Ex>[
     options: ['مُخْلِصِينَ', 'مُخْلِصُونَ', 'مُخْلِصَاتٍ'],
     answer: 0,
     hint: 'Sahibul-hal الطُّلَّابَ cəm kişi məfuldur; hal da cəm kişi mənsub olmalıdır: مُخْلِصِينَ. مُخْلِصَاتٍ qadın cəmidir.',
-    focus: ['مُخْلِصٌ', 'طَالِبٌ'],
+    focus: ['مُخْلِصٌ', 'طَالِبٌ', 'ـِينَ'],
   ),
   Ex(
     'q85_63',
@@ -590,7 +590,7 @@ const lesson85Level5 = <Ex>[
     options: ['آمِنِينَ', 'آمِنُونَ', 'آمَنَيْنِ'],
     answer: 0,
     hint: 'Əmr cəm kişiyədir, hal da cəm kişi mənsub olur: آمِنِينَ (ي ilə).',
-    focus: ['آمِنٌ', 'مَسْجِدٌ'],
+    focus: ['آمِنٌ', 'مَسْجِدٌ', 'ـِينَ'],
   ),
   Ex(
     'q85_66',
@@ -975,7 +975,7 @@ const lesson86Level3 = <Ex>[
     options: ['رَجُلَانِ', 'رَجُلَيْنِ', 'رَجُلٌ'],
     answer: 1,
     hint: 'Mufərrağ cümlədə məful mövqeyindədir; ikilik ismin nasb əlaməti ي-dir: رَجُلَيْنِ.',
-    focus: ['إِلَّا', 'رَجُلَيْنِ'],
+    focus: ['إِلَّا', 'رَجُلَيْنِ', 'ـَيْنِ'],
   ),
   Ex(
     'q86_39',
@@ -1558,6 +1558,7 @@ const lesson87Level2 = <Ex>[
       'لَأَقْرَأَنَّ',
     ],
     orderAnswer: 'وَاللَّهِ لَأَقْرَأُ الدَّرْسَ الْآنَ',
+    orderAlts: ['وَاللَّهِ لَأَقْرَأُ الْآنَ الدَّرْسَ'],
     hint: 'الْآنَ indiki zamanı bildirir, ona görə təkid nunu qadağandır (لَأَقْرَأُ).',
     focus: ['وَاللَّهِ', 'الْآنَ'],
   ),
@@ -2557,6 +2558,7 @@ const lesson88Level4 = <Ex>[
     promptAz: 'Əhməd Misirə səfər etdi.',
     options: ['سَافَرَ', 'أَحْمَدُ', 'إِلَى', 'مِصْرَ', 'مِصْرِ'],
     orderAnswer: 'سَافَرَ أَحْمَدُ إِلَى مِصْرَ',
+    orderAlts: ['سَافَرَ إِلَى مِصْرَ أَحْمَدُ'],
     hint: 'مِصْرُ qeyri-münsərifdir: cərrdə kəsrə yox, fəthə alır — إِلَى مِصْرَ.',
     focus: ['مِصْرُ', 'أَحْمَدُ', 'سَافَرَ'],
   ),
@@ -2749,6 +2751,7 @@ const lesson88Level5 = <Ex>[
       'مَسَاجِدَ',
     ],
     orderAnswer: 'ذَهَبَ أَحْمَدُ وَعُمَرُ إِلَى مَسَاجِدِ الْمَدِينَةِ',
+    orderAlts: ['ذَهَبَ إِلَى مَسَاجِدِ الْمَدِينَةِ أَحْمَدُ وَعُمَرُ'],
     hint: 'أَحْمَدُ وَعُمَرُ fail kimi mərfu və tənvinsizdir; مَسَاجِدُ müzaf olduğundan kəsrə ilə cərr olunur: مَسَاجِدِ.',
     focus: ['أَحْمَدُ', 'عُمَرُ', 'مَسْجِدٌ'],
   ),

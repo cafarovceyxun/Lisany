@@ -130,25 +130,29 @@ begin
   assert r->>'error' = 'not_found', r::text;
   r := lisany_friend_add('smoke_a');
   assert r->>'error' = 'need_username', r::text;
-  perform lisany_update_profile('smoke_b', false, true);
-  r := lisany_friend_add('smoke_a');
-  assert r->>'status' = 'requested', r::text;
+  perform lisany_update_profile('smoke_b', true, true);   -- B paylaşır
+  r := lisany_friend_add('smoke_a');                      -- A gizlidir: ad ilə tapılmır (20261211150000)
+  assert r->>'error' = 'not_found', r::text;
 end $$;
 
 select set_config('request.jwt.claims', json_build_object('sub', (select a from t_ids), 'role', 'authenticated')::text, true);
 do $$
 declare r jsonb;
 begin
-  r := lisany_friends();
-  assert r->'incoming' = '["smoke_b"]', r::text;
   r := lisany_friend_add('smoke_b');
-  assert r->>'status' = 'friends', r::text;
+  assert r->>'status' = 'requested', r::text;
+  r := lisany_friends();
+  assert r->'outgoing' = '["smoke_b"]', r::text;
 end $$;
 
 select set_config('request.jwt.claims', json_build_object('sub', (select b from t_ids), 'role', 'authenticated')::text, true);
 do $$
 declare r jsonb;
 begin
+  r := lisany_friends();
+  assert r->'incoming' = '["smoke_a"]', r::text;
+  r := lisany_friend_add('smoke_a');                      -- A məni əlavə edib — indi tapılır
+  assert r->>'status' = 'friends', r::text;
   r := lisany_profile('smoke_a');                         -- dost görür
   assert (r->>'is_friend')::boolean and (r->>'lessons_done')::int = 2 and r->'lesson_levels'->>'1' = '3', r::text;
   r := lisany_delete_account('sehv');

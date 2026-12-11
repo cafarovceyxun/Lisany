@@ -259,6 +259,13 @@ void main() {
           for (final w in e.orderAnswer!.split(' ')) {
             expect(e.options, contains(w), reason: e.id);
           }
+          // Alternativ sıra — eyni sözlər, başqa düzülüş (təkrarsız).
+          final words = e.orderAnswer!.split(' ')..sort();
+          final seen = {e.orderAnswer};
+          for (final alt in e.orderAlts) {
+            expect(seen.add(alt), isTrue, reason: '${e.id}: təkrar alternativ');
+            expect(alt.split(' ')..sort(), words, reason: '${e.id}: $alt');
+          }
         } else if (e.kind != ExKind.match) {
           expect(e.answer, lessThan(e.options.length), reason: e.id);
           expect(e.focus, isNotEmpty, reason: e.id);

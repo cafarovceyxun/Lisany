@@ -42,6 +42,9 @@ __pycache__/
 .idea/
 *.iml
 .vscode/
+# Kökdəki IntelliJ/Android Studio iş sahəsi faylı (lokal yollar, açıq fayllar) — 2026-12-11.
+# Artıq izlənirdisə: git rm --cached workspace.xml
+/workspace.xml
 
 # ---- macOS ----
 .DS_Store
@@ -64,3 +67,8 @@ Lisany-agentler/
 
 # Audit hesabatları — açıq boşluqların siyahısı var, açıq repoya düşməsin
 audit/
+
+# Kitab 2–4 səs paketi: mənbə fayllar app/audio_packs/-dadır və İZLƏNİR (assets-dən köçürülüb, git blobları eynidir —
+# repo ölçüsü artmır). Serverə yüklənən qurulmuş paket app/build/audio_packs/-dadır (app/.gitignore-dakı /build/ onu tutur),
+# bu sətir yalnız açıq yazmaq üçündür. Bax: backend/oracle/audio-packs.md
+app/build/audio_packs/

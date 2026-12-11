@@ -190,7 +190,7 @@ const lesson37Level3 = <Ex>[
     options: ['اُسْجُدُوا', 'اُسْجُدْ', 'اُسْجُدِي', 'اُسْجُدْنَ'],
     answer: 0,
     hint: 'قَوْمٌ — kişilər cəmi: ـُوا.',
-    focus: ['اُسْجُدْ', 'قَوْمٌ', 'لِـ'],
+    focus: ['اُسْجُدْ', 'قَوْمٌ', 'لِـ', 'ـُوا'],
   ),
   Ex(
     'q37_34',
@@ -389,7 +389,7 @@ const lesson38Level2 = <Ex>[
     options: ['يَذْهَبْ', 'يَذْهَبُ', 'يَذْهَبَ'],
     answer: 0,
     hint: 'لَمْ-dən sonra cəzm — sukun.',
-    focus: ['لَمْ', 'وَلَدٌ', 'ذَهَبَ'],
+    focus: ['لَمْ', 'وَلَدٌ', 'ذَهَبَ', 'ـْ'],
   ),
   Ex(
     'q38_22',
@@ -1336,7 +1336,7 @@ const lesson37Level4 = <Ex>[
     options: ['اِذْهَبْ', 'اِذْهَبِي', 'اِذْهَبْنَ', 'اِذْهَبُوا'],
     answer: 3,
     hint: 'قَوْمٌ kişilərdən ibarət cəmdir, ona görə əmrə ـُوا artırılır: اِذْهَبُوا.',
-    focus: ['قَوْمٌ', 'ذَهَبَ'],
+    focus: ['قَوْمٌ', 'ذَهَبَ', 'ـُوا'],
   ),
   Ex(
     'q37_50',
@@ -1356,7 +1356,7 @@ const lesson37Level4 = <Ex>[
     options: ['اِفْتَحْ', 'اِفْتَحُوا', 'اِفْتَحْنَ'],
     answer: 2,
     hint: 'Qadın cəmində əmr ـْنَ ilə bitir: اِفْتَحْنَ; ـُوا yalnız kişi cəmi üçündür.',
-    focus: ['فَتَحَ', 'بَابٌ'],
+    focus: ['فَتَحَ', 'بَابٌ', 'ـْنَ'],
   ),
   Ex(
     'q37_52',
@@ -1496,7 +1496,7 @@ const lesson37Level5 = <Ex>[
     options: ['اُكْتُبْ', 'اُكْتُبُوا', 'اُكْتُبْنَ', 'اُكْتُبِي'],
     answer: 2,
     hint: 'بَنَاتٌ qadın cəmidir; əmr ـْنَ ilə bitir (اُكْتُبْنَ). Digər variantlar təkə və ya kişi cəminə uyğundur.',
-    focus: ['كَلِمَةٌ', 'كَتَبَ'],
+    focus: ['كَلِمَةٌ', 'كَتَبَ', 'ـْنَ'],
   ),
   Ex(
     'q37_64',
@@ -1660,7 +1660,7 @@ const lesson38Level4 = <Ex>[
     options: ['تَذْهَبْ', 'تَذْهَبُ', 'تَذْهَبَ'],
     answer: 0,
     hint: 'لَا النَّاهِيَة felin sonunu cəzm edir: لَا تَذْهَبْ. تَذْهَبُ isə «getmirsən» mənasını verərdi.',
-    focus: ['لَا', 'ذَهَبَ'],
+    focus: ['لَا', 'ذَهَبَ', 'ـْ'],
   ),
   Ex(
     'q38_47',
@@ -1703,7 +1703,7 @@ const lesson38Level4 = <Ex>[
     options: ['تَرْجِعُ', 'تَرْجِعْ', 'تَرْجِعَ'],
     answer: 1,
     hint: 'لَمْ felə cəzm verir, sonu sukun qalır: لَمْ تَرْجِعْ. Fəthə لَنْ-ə, damma isə inkarsız muzariyə aiddir.',
-    focus: ['لَمْ', 'رَجَعَ'],
+    focus: ['لَمْ', 'رَجَعَ', 'ـْ'],
   ),
   Ex(
     'q38_51',
@@ -1866,7 +1866,7 @@ const lesson38Level5 = <Ex>[
     options: ['تُشْرِكْ', 'تُشْرِكُ', 'تُشْرِكَ'],
     answer: 0,
     hint: 'لَا النَّاهِيَة ilə fel sukunlu olur: لَا تُشْرِكْ. Damma xəbər («şərik qoşursan»), fəthə isə لَنْ-ə aiddir.',
-    focus: ['لَا', 'تُشْرِكْ'],
+    focus: ['لَا', 'تُشْرِكْ', 'ـْ'],
   ),
   Ex(
     'q38_65',

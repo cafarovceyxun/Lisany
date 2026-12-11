@@ -22,6 +22,12 @@ class Ex {
   final List<String> options;
   final int answer;
   final String? orderAnswer;
+
+  /// Cümlə qurmada [orderAnswer]-dən başqa qəbul olunan düzülüşlər — eyni
+  /// sözlər, başqa düzgün sıra (məs. ön qoşmalı ifadə feldən əvvəl də gələ
+  /// bilər). Yoxlama dəqiq sətir müqayisəsidir, alternativ burada olmasa
+  /// səhv sayılır.
+  final List<String> orderAlts;
   final Map<String, String>? pairs; // ar → az
 
   /// Bu təmrinin yoxladığı söz/qaydalar (səhv olanda yadda saxlanır və
@@ -40,9 +46,14 @@ class Ex {
     this.options = const [],
     this.answer = 0,
     this.orderAnswer,
+    this.orderAlts = const [],
     this.pairs,
     this.focus = const [],
   });
+
+  /// Seçilmiş sözlərdən qurulan cümlə düzgündürmü (cümlə qurma).
+  bool acceptsOrder(String built) =>
+      built == orderAnswer || orderAlts.contains(built);
 
   String get title =>
       label ??
@@ -73,6 +84,7 @@ class Ex {
       options: [for (final i in idx) options[i]],
       answer: idx.indexOf(answer),
       orderAnswer: orderAnswer,
+      orderAlts: orderAlts,
       pairs: pairs,
       focus: focus,
     );
@@ -130,6 +142,7 @@ Ex withMoreOptions(Ex e, List<(String, String)> pool, Random r) {
     options: [...e.options, ...extra],
     answer: e.answer,
     orderAnswer: e.orderAnswer,
+    orderAlts: e.orderAlts,
     pairs: e.pairs,
     focus: e.focus,
   );
@@ -296,6 +309,69 @@ const _grammarGloss = <String, (String, String)>{
   ),
   'ـُونَ': ('kişi cəmi', 'Düzgün kişi cəmi (mərfu): مُؤْمِنُونَ.'),
   'ـَاتٌ': ('qadın cəmi', 'Düzgün qadın cəmi (mərfu): صَالِحَاتٌ.'),
+  'ـَيْنِ': (
+    'ikili sonluq (mənsub / məcrur)',
+    'Müsənna mənsub və məcrur halda ـَانِ yox, ـَيْنِ alır: رَأَيْتُ رَجُلَيْنِ، فِي الْبَيْتَيْنِ.',
+  ),
+  'ـِينَ': (
+    'kişi cəmi (mənsub / məcrur)',
+    'Düzgün kişi cəmi mənsub və məcrur halda ـُونَ yox, ـِينَ alır: إِنَّ الْمُسْلِمِينَ، مِنَ الْمُسْلِمِينَ. '
+        'عِشْرُونَ–تِسْعُونَ də belə hallanır: عِشْرِينَ.',
+  ),
+  'ـْ': (
+    'sükun (cəzm)',
+    'Əmr və cəzm olunan muzari (لَمْ، لَا النَّاهِيَة، şərt) sonda ـُ yox, sükun alır: '
+        'اُكْتُبْ، لَمْ يَذْهَبْ، لَا تَذْهَبْ.',
+  ),
+  'ـنِي': (
+    'məni',
+    'Felə «mən» obyekti qoşulanda araya nun əl-viqayə girir: عَلَّمَنِي — məni öyrətdi (عَلَّمِي yox).',
+  ),
+  'ـْتُ': (
+    'mən (keçmiş zaman)',
+    'Keçmiş zaman, 1-ci şəxs tək: ذَهَبْتُ — getdim.',
+  ),
+  'ـْتَ': (
+    'sən, kişi (keçmiş zaman)',
+    'Keçmiş zaman, 2-ci şəxs tək kişi: ذَهَبْتَ — (sən) getdin.',
+  ),
+  'ـْتِ': (
+    'sən, qadın (keçmiş zaman)',
+    'Keçmiş zaman, 2-ci şəxs tək qadın: ذَهَبْتِ — (sən) getdin.',
+  ),
+  'ـَتْ': (
+    'o, qadın (keçmiş zaman)',
+    'Keçmiş zaman, 3-cü şəxs tək qadın: ذَهَبَتْ — (o) getdi. '
+        'Vəsl həmzəsindən əvvəl kəsrə alır: ذَهَبَتِ الْبِنْتُ.',
+  ),
+  'ـْنَا': (
+    'biz (keçmiş zaman)',
+    'Keçmiş zaman, 1-ci şəxs cəm: ذَهَبْنَا — getdik.',
+  ),
+  'ـْتُمْ': (
+    'siz, kişi (keçmiş zaman)',
+    'Keçmiş zaman, 2-ci şəxs cəm kişi: ذَهَبْتُمْ — (siz) getdiniz.',
+  ),
+  'ـْتُنَّ': (
+    'siz, qadın (keçmiş zaman)',
+    'Keçmiş zaman, 2-ci şəxs cəm qadın: ذَهَبْتُنَّ — (siz) getdiniz.',
+  ),
+  'ـْتُمَا': (
+    'siz ikiniz (keçmiş zaman)',
+    'Keçmiş zaman, 2-ci şəxs ikili: ذَهَبْتُمَا — (siz ikiniz) getdiniz.',
+  ),
+  'ـُوا': (
+    'onlar / siz (kişi cəmi feli)',
+    'Kişi cəmi fel sonluğu: ذَهَبُوا (keçmiş), اِذْهَبُوا (əmr), لَمْ يَذْهَبُوا / لَنْ يَذْهَبُوا. Sondakı əlif oxunmur.',
+  ),
+  'ـْنَ': (
+    'onlar / siz (qadın cəmi feli)',
+    'Qadın cəmi fel sonluğu — bütün zamanlarda eyni qalır: ذَهَبْنَ، يَذْهَبْنَ، لَمْ يَذْهَبْنَ، اِذْهَبْنَ.',
+  ),
+  'ـَا': (
+    'o ikisi / siz ikiniz (ikili feli)',
+    'İkili fel sonluğu: ذَهَبَا (keçmiş), اِذْهَبَا (əmr), لَمْ يَذْهَبَا. Qadında keçmiş zaman ذَهَبَتَا.',
+  ),
 };
 
 /// Səhv cavabdan sonra göstərilən izah. Müəllif izahı ([Ex.hint]) varsa o;

@@ -131,6 +131,10 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   başqa *düzgün* cümlə qurmağa imkan verməsin (məs. `ذَهَبَتِ الْبَنَاتُ` cavabında `ذَهَبْنَ`
   distraktoru `الْبَنَاتُ ذَهَبْنَ…` düzgün variantını açır; `لِي`-nin yanında `عِنْدِي` də belədir).
   Cəm qırıq (`الرِّجَالُ`) qadın feli ilə də işlənə bilər — onu "səhv" variant kimi vermə.
+  **(2026-12-11) Başqa düzgün sıra varsa `orderAlts`-a yaz** (Kitab 3–4: JSON `order_alts`) — `acceptsOrder` onları da qəbul edir,
+  test alternativin cavabla eyni sözlərdən qurulduğunu və iltiqanı yoxlayır. Qəbul olunan: feli cümlədə ön qoşmalı ifadənin/zərfin
+  fail və ya məfuldan əvvələ keçməsi, zaman zərfinin cümlə əvvəlinə keçməsi. Qəbul olunmayan (işarələnmiş): ifadəni felin özündən
+  qabağa çəkmək (həsr), müəyyən mübtəda ilə xəbərin yerini dəyişmək. İltiqa kəsrəsi (`خَرَجَتِ`) qonşunu onsuz da bağlayır.
 - **Təmrində peyğəmbərlər haqqında uydurma fakt yazma** (neçə övladı var, harada neçə il qalıb) —
   belə cümlələrdə ümumi isim işlət (`الرَّجُلُ`). Elmi cəhətdən yanlış cümlə də yox («ay ulduzdan böyükdür»).
 - **Səviyyələr (2026-12-10-dan 5):** hər dərsin `exercises` (1-ci), `level2`…`level5` siyahısı var — hər biri 15 təmrin,
@@ -210,7 +214,17 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
 - **(2026-12-09) Simulyatorda irəliləyiş qurmaq:** `simctl spawn booted defaults write com.cafarovceyxun.lisany …` app-ın
   konteynerinə yazmır. Konteyner plist-inin tam yolunu ver (`simctl get_app_container … data`/Library/Preferences/
   com.cafarovceyxun.lisany), app söndürülmüş halda; açar `flutter.lessonScores` = `["n|bal", …]`. Yenidən quraşdırma
-  konteyner yolunu dəyişə bilər.
+  konteyner yolunu dəyişə bilər. (2026-12-11) Yazmağı `xcrun simctl spawn <udid> defaults write <tam yol> …` ilə et: Mac-in öz `defaults`-u və ya plist faylını
+  birbaşa dəyişmək işləmir — simulyatorun cfprefsd-si keşdəki köhnə dəyəri app-a verir və faylın üstünə yazır.
+- **(2026-12-11) Qrammatika açarları** (`_grammarGloss`, `exercises.dart`: `ـْ`, `ـَيْنِ`, `ـِينَ`, `ـنِي`, `ـْتُ`…) focus-a yalnız sonluq
+  fərqləndirici olanda qoşulur — distraktor eyni kökün başqa sonluqlu formasıdır (`رَجُلَيْنِ`/`رَجُلَانِ`). Sadə sonluq uyğunluğu
+  səhv tutur: `الْبَيْتَ` «ـْتَ» deyil, `تَكْتُبِينَ` kişi cəmi deyil, `دَعَا` ikili deyil.
+- **(2026-12-11) «Quranda N×» rəqəmini əl ilə yazma** — `content/quran_counts.json`-a qayda (`spec`) yaz, `quran_corpus_counts.py --update`
+  sonra `--apply` (Corpus: `content/raw/quranic-corpus-morphology-0.4.zip`). Corpus lemma adları Buckwalter-dir və gözlənilməzdir
+  (أَحَبَّ fel lemması `>aHobabo`, غُلِبَ — `galabu`, مَا زَالَ — `zaAlat`, أَيْنَ/أَيْنَمَا eyni `>ayon`, teq INTG/COND) — `--update` sıfır
+  tapan qaydanı «XƏTA» kimi göstərir. Corpus kökü bəzən lüğətdəkindən fərqlidir (سِتَّة — `stt`, نَاس — `nws`). Önünə ل/ب gələn əvəzlik
+  Corpus-da STEM-dir (لَهُمْ) — müstəqil əvəzlik sayında `P:` onları atır. Python-da ərəb hərəkəsini müqayisədən əvvəl NFC et
+  (şəddə + fəthə sırası faylda fərqlidir).
 - **Choice (`ExKind.choice`) `promptAz`-ı göstərmir** — mənaya görə seçim (لَعَلَّ / لَيْتَ) lazımdırsa
   mənanı `label`-ə yaz və ya `pick` işlət.
 - **(2026-12-08) Yazma təmrini (`ExKind.type`)** app-ın öz klaviaturası ilədir (`widgets/arabic_keyboard.dart`),
@@ -245,6 +259,10 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   gedir — şifrəli nüsxəni ora qatma. Razılıq mətni `classmatesSee`/`classmatesNote`-dadır (qoşulma ekranı da onu göstərir).
   SQL testində «bu gün» `lisany_today()`-dir (Bakı) — testdə `(now() at time zone 'Asia/Baku')::date` yaz, `current_date`
   (UTC) gecə yarısı ətrafında fərqlənir.
+- **(2026-12-11) «Tapşırıq» sözü app-da təmrin deməkdir** («Bu gün: 5 tapşırıq»). Müəllimin verdiyi iş — **«Ev tapşırığı»**
+  (`ClassAssignment`, `widgets/homework.dart`, `lisany_class_assign`). Bitib-bitmədiyi `levelsDone(n) >= level`-dir: müəllimdə
+  şifrəli nüsxədən (`ClassStudent.levelsDone`), şagirddə `appState`-dən; serverə «bitirdim» yazılmır. Şagirdin siyahısı
+  `accountService.joinedClasses`-dədir (sinxronla ≤ 30 dəqiqədən bir, qoşulanda dərhal yenilənir).
 - **(2026-12-09) Paylaşmanı geri götürmək** (istifadəçinin qərarı): razılıq verən şagird adlı siyahını avtomatik almır —
   «Sıralamaya bax» (`board(names: true)`, `p_names`) deməlidir. Baxmayıbsa (səhvən açıb) dərhal bağlaya bilir; baxıbsa
   (siyahıda özündən başqası vardı → `peeked_at`) 1 gün `share_locked`. Bu qapını app-da avtomatik `names: true` ilə keçmə —
@@ -269,6 +287,30 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
 - **(2026-12-11) Admin paneli CDN işlətmir:** supabase-js `admin/vendor/`-dadır (versiya, SHA-256: `admin/vendor/README.md`),
   Caddyfile `/admin/`-ə CSP qoyur (`script-src 'self'`, `connect-src 'self'`). Panelə xarici skript/sorğu əlavə etsən CSP-ni,
   vendor faylını yeniləyəndə `backend/README.md`-dəki scp əmrini də dəyiş.
+- **(2026-12-11) Admin panelini köçürəndə yalnız dəyişən faylları yox, README-dəki tam dəsti köçür** (`index.html`, `app.js`,
+  `apk.js`, `passkey.js`, `vendor/`): serverdə repodan geri qalmış versiya ola bilər. Yalnız `index.html`+`app.js` köçürüləndə panel
+  sındı (`vendor/` serverdə yox idi, Caddy `try_files` onun yerinə HTML qaytarırdı). Köçürmədən sonra paneli brauzerdə aç, konsola bax.
+
+- **(2026-12-11) Kitab 2–4 səsi APK-da deyil, serverdən endirilir.** Mənbə `app/audio_packs/{tts,ayah,wbw}/` (izlənir, assets-ə daxil deyil),
+  Kitab 1 səsi `app/assets/audio/`-da; bölgü `lib/data/audio_packs/pack_plan.dart` (səs ən kiçik kitaba aiddir). Yeni TTS/Quran səsindən sonra
+  `cd app && dart run tool/build_audio_packs.dart split` — `audio_layout_test` yerində olmayanı tutur. Serverə: `… build`, sonra
+  `backend/oracle/audio-packs.md` (əvvəl fayllar, manifest ən sonda). Səs düyməsini həmişə `AppAudio.hasAsset`-dən asılı et (endirilənləri də sayır);
+  endirilən fayl `setFilePath` ilə çalınır. Yoxlama sha256 + ölçüdür, status kodu deyil. Təklif yalnız backend olanda (`AUDIO_PACKS_URL` və ya
+  `UPDATE_API_URL`+`audio/`); «İndi yox» → `audioPacksOfferDismissed`. Widget testində `audioPacks`-ı saxta alt siniflə əvəzlə.
+- **(2026-12-11) XP cihaz üzrə sayğacdır:** `AppState.xp` = `xpBase` + `xpBy` cəmi, artırma yalnız `_addXp`. Blob-dakı `xp` **baza**dır (1.5.0-ın tək
+  ədədi, max ilə birləşir) — ona `xpBy`-ı qatma, köhnə app ikiqat sayar. Açıq xülasədə XP tək ədəddir.
+- **(2026-12-11) `mistakesCleared` 90 gündən sonra təmizlənir**, atılanların ən yenisi `mistakesClearedFloor`-dur; floor-dan əvvəlki səhv birləşmədə atılır.
+  Silinmə qeydini başqa yolla təmizləmə. `Mistake.encode()` JSON-dur (köhnə `l|id|w|t` oxunur). `_save()` yalnız dəyişən açarları yazır (`_written`).
+  «Dünən» təqvim günüdür (`DateTime(y, m, d-1)`), `subtract(Duration(days: 1))` yox (yay vaxtı).
+- **(2026-12-11) Server sərtləşdirməsi** (`20261211150000_lisany_hardening.sql`): `lisany_leaderboard` `volatile`-dir (keş yazır) — GET yox, POST.
+  Kurs böyüyəndə `lisany_lesson_count()`-u (88) da artır, yoxsa yeni dərslər reytinqdə kəsilir. Yazı limiti (~2 s, `rate_limited`) eyni tranzaksiyadakı
+  təkrarı saymır — SQL testində `progress_saved_at`-ı geri çək. Sinif üzvü adı silə bilmir (`in_class`); gizli hesab ad ilə dost əlavə olunmur.
+  `caddy:2`-də rate_limit modulu yoxdur; Caddyfile-da `/index.html` fallback-ı götürülüb (olmayan yol 404).
+- **(2026-12-11) DB yedəyi** (`backend/oracle/backup/`): `age` ilə şifrələnir, serverdə yalnız public açar; private açar itərsə bütün yedəklər açılmaz.
+  PAR URL sirdir (token), repoya/loga yazma. PAR silə bilmir — buluddakı saxlamanı bucket lifecycle edir (IAM siyasəti olmadan yaranmır); PAR-ın son tarixi var.
+- **(2026-12-11) CI** (`.github/workflows/ci.yml`): Flutter versiyası `ci_post_clone.sh`-dakı `FLUTTER_VERSION`-dan. Testlər yalnız izlənən faylları oxumalıdır
+  (`content/audio/` izlənmir). Kitab 3–4 faylını əl ilə dəyişsən CI `git diff --exit-code` ilə tutur.
+- **(2026-12-11) Cümlə dəyişəndə TTS adı da dəyişir** (mətnin hash-i): köhnə faylı manifestdən və diskdən sil, yalnız yenisini yarat, sonra `build_audio_packs.dart split`.
 
 ## APK yeniləmə (2026-12-08)
 

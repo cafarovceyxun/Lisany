@@ -185,7 +185,7 @@ const lesson62Level3 = <Ex>[
     options: ['اللَّذَانِ', 'اللَّذَيْنِ', 'اللَّتَيْنِ'],
     answer: 1,
     hint: 'الرَّجُلَيْنِ mənsubdur (məful); təsniyə kişi mövsulunun nəsb forması اللَّذَيْنِ-dir.',
-    focus: ['اللَّذَانِ', 'رَجُلَيْنِ', 'سَأَلَ'],
+    focus: ['اللَّذَانِ', 'رَجُلَيْنِ', 'سَأَلَ', 'ـَيْنِ'],
   ),
   Ex(
     'q62_32',
@@ -196,7 +196,7 @@ const lesson62Level3 = <Ex>[
     options: ['اللَّتَانِ', 'اللَّذَيْنِ', 'اللَّتَيْنِ'],
     answer: 2,
     hint: 'الْجَنَّتَيْنِ qadın təsniyə və məcrurdur; uyğun mövsul اللَّتَيْنِ olur.',
-    focus: ['اللَّتَانِ', 'جَنَّةٌ', 'قَرْيَةٌ'],
+    focus: ['اللَّتَانِ', 'جَنَّةٌ', 'قَرْيَةٌ', 'ـَيْنِ'],
   ),
   Ex(
     'q62_33',
@@ -599,7 +599,7 @@ const lesson62Level5 = <Ex>[
     options: ['اللَّتَيْنِ', 'اللَّتَانِ', 'اللَّذَيْنِ'],
     answer: 0,
     hint: 'الْبِنْتَيْنِ nəsb halındadır və qadın təsniyədir, mövsul da eyni olmalıdır: اللَّتَيْنِ.',
-    focus: ['اللَّتَانِ', 'بِنْتٌ'],
+    focus: ['اللَّتَانِ', 'بِنْتٌ', 'ـَيْنِ'],
   ),
   Ex(
     'q62_65',
@@ -1163,7 +1163,7 @@ const lesson63Level4 = <Ex>[
     options: ['الْبَابَيْنِ', 'الْبَابَانِ', 'الْبَابِ'],
     answer: 0,
     hint: 'كِلَا-dan sonra gələn isim təsniyə cər halındadır: الْبَابَيْنِ (tək isim yox).',
-    focus: ['كِلَا', 'بَابٌ'],
+    focus: ['كِلَا', 'بَابٌ', 'ـَيْنِ'],
   ),
   Ex(
     'q63_52',
@@ -1239,6 +1239,7 @@ const lesson63Level4 = <Ex>[
       'يَدَايَ',
     ],
     orderAnswer: 'مَدَدْتُ يَدَيَّ إِلَى السَّمَاءِ وَدَعَوْتُ رَبِّي',
+    orderAlts: ['مَدَدْتُ إِلَى السَّمَاءِ يَدَيَّ وَدَعَوْتُ رَبِّي'],
     hint: 'Nəsb halında təsniyə + ـِي: يَدَيَّ. يَدَايَ yalnız rəf halında işlənir.',
     focus: ['يَدٌ', 'ـِي'],
   ),

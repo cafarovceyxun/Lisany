@@ -9,6 +9,10 @@
 /// adlı sıralama qarşılıqlıdır — yalnız özü razılıq vermiş şagird ([Classroom.showMe]) orada
 /// görünür və yalnız o başqalarını görür. Lövhədə yalnız açıq xülasə var, şifrəli nüsxə yox.
 ///
+/// Ev tapşırığı ([Classroom.assign]): müəllim sinfə dərs + səviyyə (+ son tarix) verir, üzvlər görür.
+/// Kimin bitirdiyini server bilmir — müəllimin app-ı şagirdin şifrəli nüsxəsindən hesablayır
+/// ([ClassStudent.levelsDone]), şagird öz irəliləyişindən.
+///
 /// Uçdan-uca şifrə: müəllimə görünən nüsxəni ([teacherView]) şagirdin app-ı müəllimin açıq
 /// açarı ilə şifrələyir ([sealFor]); server onu oxuya bilmir, müəllimin app-ı açır ([openSealed]).
 library;
@@ -58,6 +62,33 @@ Map<String, Object?> teacherView(Map<String, Object?> progress) => {
       e.key: e.value.toJson(),
   },
 };
+
+/// Ev tapşırığı: [lesson] dərsini [level]-ci səviyyəyə qədər bitir, istəsə [due] gününə qədər.
+class ClassAssignment {
+  final int lesson, level;
+
+  /// Son gün (yerli tarix, saatsız); null = tarixsiz.
+  final DateTime? due;
+  const ClassAssignment(this.lesson, this.level, {this.due});
+
+  factory ClassAssignment.fromJson(Map<String, Object?> j) => ClassAssignment(
+    _i(j['lesson']),
+    _i(j['level']).clamp(1, 5),
+    due: j['due'] is String ? DateTime.tryParse(j['due'] as String) : null,
+  );
+
+  /// [levelsDone] — dərsdə bitirilmiş səviyyə sayı.
+  bool doneBy(int Function(int n) levelsDone) => levelsDone(lesson) >= level;
+
+  /// Son gün keçib (bu gün hələ keçməyib).
+  bool overdue(DateTime now) =>
+      due != null && DateTime(now.year, now.month, now.day).isAfter(due!);
+}
+
+List<ClassAssignment> _assignments(Object? v) => [
+  for (final a in _l(v))
+    if (_i(a['lesson']) > 0) ClassAssignment.fromJson(a),
+];
 
 /// Müəllimin gördüyü şagird: açıq xülasə + şifrəsi açılmış nüsxə.
 class ClassStudent {
@@ -146,6 +177,10 @@ class ClassStudent {
 
   List<String> mistakeWords(int lesson) =>
       {for (final m in mistakesFor(lesson)) ...m.words}.toList();
+
+  /// Dərsdə bitirilmiş səviyyə sayı (`AppState.levelsDone` kimi).
+  int levelsDone(int n) =>
+      lessonLevels[n] ?? (lessonScores.containsKey(n) ? 1 : 0);
 }
 
 class TeacherClass {
@@ -155,6 +190,9 @@ class TeacherClass {
 
   /// Sinif lövhəsi şagirdlərə açıqdır.
   final bool board;
+
+  /// Ev tapşırıqları (son tarixi yaxın olan əvvəl, tarixsizlər sonda).
+  final List<ClassAssignment> assignments;
   const TeacherClass({
     required this.id,
     required this.name,
@@ -162,6 +200,7 @@ class TeacherClass {
     this.createdAt,
     this.students = const [],
     this.board = false,
+    this.assignments = const [],
   });
 }
 
@@ -205,6 +244,9 @@ class JoinedClass {
 
   /// Adımı lövhədə göstərirəm (və başqalarını görürəm).
   final bool showName;
+
+  /// Müəllimin verdiyi ev tapşırıqları.
+  final List<ClassAssignment> assignments;
   const JoinedClass(
     this.id,
     this.name,
@@ -213,6 +255,7 @@ class JoinedClass {
     this.joinedAt,
     this.board = false,
     this.showName = false,
+    this.assignments = const [],
   });
 
   factory JoinedClass.fromJson(Map<String, Object?> j) => JoinedClass(
@@ -223,6 +266,7 @@ class JoinedClass {
     joinedAt: _t(j['joined_at']),
     board: j['board'] == true,
     showName: j['show_name'] == true,
+    assignments: _assignments(j['assignments']),
   );
 }
 
@@ -346,6 +390,7 @@ class Classroom {
         createdAt: _t(j['created_at']),
         students: [for (final s in _l(j['students'])) await _student(s, k)],
         board: j['board'] == true,
+        assignments: _assignments(j['assignments']),
       );
 
   Future<TeacherClass> _one(Map<String, Object?> r) async => r['class'] is Map
@@ -392,6 +437,25 @@ class Classroom {
   /// Sinif lövhəsini şagirdlərə aç/bağla.
   Future<TeacherClass> setBoard(String id, bool on) async =>
       _one(await _rpc('lisany_class_set_board', {'p_class': id, 'p_on': on}));
+
+  /// Ev tapşırığı ver (eyni dərs artıq verilibsə səviyyə/tarix yenilənir).
+  Future<TeacherClass> assign(
+    String id,
+    int lesson,
+    int level, {
+    DateTime? due,
+  }) async => _one(
+    await _rpc('lisany_class_assign', {
+      'p_class': id,
+      'p_lesson': lesson,
+      'p_level': level,
+      'p_due': due == null ? null : dayKey(due),
+    }),
+  );
+
+  Future<TeacherClass> unassign(String id, int lesson) async => _one(
+    await _rpc('lisany_class_unassign', {'p_class': id, 'p_lesson': lesson}),
+  );
 
   // ---------------------------------------------------------------- lövhə
 
@@ -463,6 +527,11 @@ String classroomErrorText(Object e, String Function(Object) fallback) {
         return 'Sinif sayı həddə çatıb.';
       case 'self':
         return 'Bu sənin öz sinfindir.';
+      case 'bad_due':
+        return 'Son tarix bu gündən sonra, bir il ərzində olmalıdır.';
+      case 'bad_lesson':
+      case 'bad_level':
+        return 'Dərsi və səviyyəni yenidən seç.';
       case 'board_off':
         return 'Müəllim sinif lövhəsini hələ açmayıb.';
       case 'share_locked':

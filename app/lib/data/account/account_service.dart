@@ -66,6 +66,11 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
   List<JoinedClass>? _joined;
   DateTime? _joinedAt;
 
+  /// Qoşulduğum siniflər — son yükləmədən (ev tapşırıqlarını göstərmək üçün). Sinxronla
+  /// yenilənir ([_pushToTeachers], ən çox 30 dəqiqədən bir); boşdur = sinif yoxdur / hələ yüklənməyib.
+  List<JoinedClass> get joinedClasses => _joined ?? _lastJoined;
+  List<JoinedClass> _lastJoined = const [];
+
   static const _kActive = 'account.active';
   static const _kRev = 'account.rev';
   static const _kSynced = 'account.synced';
@@ -74,7 +79,11 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
   SharedPreferences? _prefs;
   Timer? _timer;
   StreamSubscription<void>? _lostSub;
-  bool _syncing = false;
+
+  /// Gedən sinxron / açma / giriş bölməsi ([_exclusive]) — biri bitmədən o biri başlamır.
+  Future<void>? _busy;
+
+  /// Sinxron gedərkən yenisi istəndi: bitəndən sonra bir dəfə də işləyir.
   bool _again = false;
   String? _syncedKey; // son sinxronlanan irəliləyişin [progressKey]-i
   int _rev = 0;
@@ -195,13 +204,11 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
       profile = snap.profile;
       _rev = snap.rev;
       await _persist();
-      _syncing = true;
-      try {
+      await _exclusive(() async {
         snap = await _ensureKeys(snap, password);
         if (_keys != null) await _syncWith(snap);
-      } finally {
-        _syncing = false;
-      }
+      });
+      unawaited(_drainAgain());
     } on AccountException catch (e) {
       if (e.code == 'no_account') {
         // Bu Auth istifadəçisi app hesabı deyil (məs. admin e-poçtu).
@@ -226,6 +233,7 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
     _keys = null;
     _pushed.clear();
     _joined = null;
+    _lastJoined = const [];
     try {
       await forgetKeys(_keyStore);
     } catch (_) {}
@@ -307,7 +315,7 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
     final key = p.teacherKey;
     if (key == null) throw const AccountException('teacher_no_key');
     await classroom.join(code, key, _state.exportProgress());
-    _joined = null; // siyahı yenilənsin
+    await refreshClasses();
     if (!showName) return true;
     try {
       await classroom.showMe(p.id, true);
@@ -317,10 +325,26 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
     }
   }
 
+  /// Qoşulduğum sinifləri (və ev tapşırıqlarını) indi yenidən yüklə. Alınmasa növbəti sinxron edir.
+  Future<void> refreshClasses() async {
+    try {
+      _joined = _lastJoined = await classroom.myClasses();
+      _joinedAt = _clock();
+      notifyListeners();
+    } catch (_) {
+      _joined = null;
+    }
+  }
+
   Future<void> leaveClass(String id) async {
     await classroom.leave(id);
     _pushed.remove(id);
     _joined = null;
+    _lastJoined = [
+      for (final c in _lastJoined)
+        if (c.id != id) c,
+    ];
+    notifyListeners();
   }
 
   /// Sinxrondan sonra: qoşulduğum siniflərin müəllimlərinə yenilənmiş nüsxə (dəyişibsə).
@@ -330,8 +354,9 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
       if (_joined == null ||
           _joinedAt == null ||
           now.difference(_joinedAt!) > const Duration(minutes: 30)) {
-        _joined = await classroom.myClasses();
+        _joined = _lastJoined = await classroom.myClasses();
         _joinedAt = now;
+        notifyListeners();
       }
       final view = teacherView(progress);
       final k = viewKey(view);
@@ -402,16 +427,20 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
   }
 
   /// Yeni telefonda: parolla şifrələmə açarını açır və sinxronu başladır.
+  ///
+  /// Gedən sinxronu gözləyir ([_exclusive]): əvvəl bayrağı yoxlamadan öz sinxronunu başladırdı və
+  /// iki sinxron eyni anda gedirdi — birinin `finally`-si kilidi o biri bitmədən açırdı (audit 1.3).
   Future<void> unlock(String password) async {
-    final snap = await _ensureKeys(await _a.me(), password);
-    if (_keys == null) throw const AccountException('bad_password');
-    status = SyncStatus.idle;
-    notifyListeners();
-    _syncing = true;
     try {
-      await _syncWith(snap);
+      await _exclusive(() async {
+        final snap = await _ensureKeys(await _a.me(), password);
+        if (_keys == null) throw const AccountException('bad_password');
+        status = SyncStatus.idle;
+        notifyListeners();
+        await _syncWith(snap);
+      });
     } finally {
-      _syncing = false;
+      unawaited(_drainAgain());
     }
   }
 
@@ -450,29 +479,48 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
     }
   }
 
-  /// Serverlə birləşdirir. Xətalar [status]-a yazılır, atılmır.
+  /// Serverlə birləşdirir. Xətalar [status]-a yazılır, atılmır. Başqa sinxron/açma gedirsə, o
+  /// bitəndən sonra bir dəfə də işləyir.
   Future<void> sync() async {
     if (!signedIn) return;
-    if (_syncing) {
+    if (_busy != null) {
       _again = true;
       return;
     }
-    _syncing = true;
     _timer?.cancel();
+    await _exclusive(() async {
+      try {
+        var snap = await _a.me();
+        profile = snap.profile;
+        snap = await _ensureKeys(snap, null);
+        if (_keys != null) await _syncWith(snap);
+      } on AccountException catch (e) {
+        await _fail(e);
+      }
+    });
+    await _drainAgain();
+  }
+
+  /// [body]-ni tək işlədir: gedən bölmə ([_busy]) bitənə qədər gözləyir.
+  Future<T> _exclusive<T>(Future<T> Function() body) async {
+    for (var running = _busy; running != null; running = _busy) {
+      await running;
+    }
+    final done = Completer<void>();
+    _busy = done.future;
     try {
-      var snap = await _a.me();
-      profile = snap.profile;
-      snap = await _ensureKeys(snap, null);
-      if (_keys != null) await _syncWith(snap);
-    } on AccountException catch (e) {
-      await _fail(e);
+      return await body();
     } finally {
-      _syncing = false;
+      _busy = null;
+      done.complete();
     }
-    if (_again) {
-      _again = false;
-      await sync();
-    }
+  }
+
+  /// Bölmə gedərkən istənmiş sinxron.
+  Future<void> _drainAgain() async {
+    if (!_again) return;
+    _again = false;
+    await sync();
   }
 
   Future<void> _syncWith(AccountSnapshot snap) async {
@@ -509,6 +557,15 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
             legacy = c.progress;
             serverRev = c.rev;
             continue;
+          } on AccountException catch (e) {
+            if (e.code != 'rate_limited') rethrow;
+            // Server istifadəçi üzrə ~2 s-də bir yazı qəbul edir (başqa cihaz indicə yazıb). Xəta deyil:
+            // birləşmə artıq telefondadır, yazı [debounce]-dan sonra təkrarlanır.
+            status = SyncStatus.idle;
+            notifyListeners();
+            _timer?.cancel();
+            _timer = Timer(debounce, () => unawaited(sync()));
+            return;
           }
         }
         unawaited(_pushToTeachers(merged));
@@ -583,6 +640,12 @@ String accountErrorText(Object e) {
     'rate_limited' => 'Çox cəhd oldu. Bir az sonra yenidən yoxla.',
     'need_username' => 'Dost əlavə etmək üçün əvvəl özünə ad seç.',
     'not_found' => 'Belə istifadəçi tapılmadı və ya irəliləyişini gizlədib.',
+    'friend_not_found' =>
+      'Belə istifadəçi tapılmadı və ya irəliləyişini gizlədib. Gizli profili ad ilə əlavə etmək '
+          'olmur: qoy o səni əlavə etsin, sorğunu burada qəbul edərsən.',
+    'in_class' =>
+      'Sinifdə ad lazımdır: müəllim şagirdini, şagird müəllimini adla tanıyır, ona görə adı silmək '
+          'olmur. Adı dəyişə bilərsən; silmək üçün əvvəl sinifdən ayrıl (müəllimsənsə, siniflərini sil).',
     'self' => 'Özünü dost kimi əlavə edə bilməzsən.',
     'limit' => 'Dost sayı həddə çatıb (200).',
     'signup_closed' => 'Qeydiyyat hazırda bağlıdır.',

@@ -53,6 +53,18 @@ PathUnit? unitFinishedBy(
   return u;
 }
 
+/// Bölmənin təkrar və Quran düyünlərinə düşən dərslər: şagirddə yalnız
+/// bitmişlər, müəllim baxışında ([teacher]) bölmənin bütün dərsləri —
+/// müəllim şagirdin görəcəyi təkrarı/ayələri dərsləri keçmədən görə bilsin.
+List<int> unitPracticeLessons(
+  PathUnit u, {
+  required bool teacher,
+  required bool Function(int n) isDone,
+}) => [
+  for (final n in u.lessons)
+    if (teacher || isDone(n)) n,
+];
+
 const _l = PathNodeKind.lesson;
 const _r = PathNode(PathNodeKind.review);
 const _q = PathNode(PathNodeKind.quran);

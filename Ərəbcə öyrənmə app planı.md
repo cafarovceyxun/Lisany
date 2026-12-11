@@ -569,14 +569,15 @@ bitəndən sonra açılır. Fayllar: `lessons/b2_unitN.dart`, `levels/levels_b2_
 - [x] Bölmə 9 (n 50–52): Dərs 27 əcvəf, 28 naqis, 29 muzaaf fellər
 - [x] Bölmə 10 (n 53–54): Dərs 30 fellərin təsniyəsi, 31 sifət uzlaşması
 - [x] Kitab 2-nin TTS səsi — 657 fayl, `content/tts_cloud_b2/` (Gemini sessiyası hazırlayıb), app-a köçürüldü; bütün 1215 dərs mətninin səsi var (2026-12-08)
-- [ ] Ərəbşünas yoxlaması: Bölmə 2–10-u Sonnet agentləri yazıb (analiz + struktur testi keçib, qrammatika əl ilə yoxlanmayıb). Agentlərin qeyd etdiyi risklər: bəzi `order` cümlələrində nadir alternativ söz sırası; qəsdən səhv distraktor formalar (يَرْمُو، يَرْدُدُ); Quran sayları təxminidir.
-- [ ] Qrammatika izahı açarları (agent təklifi): `ـْ` (cəzm), `ـَيْنِ`, `ـِينَ`, `ـنِي`, keçmiş zaman sonluqları (`ـْتُ`, `ـَتْ`…) — qoşulsa təmrinlərin focus-u zənginləşər.
+- [ ] Ərəbşünas yoxlaması: Bölmə 2–10-u Sonnet agentləri yazıb (analiz + struktur testi keçib, qrammatika əl ilə yoxlanmayıb). Agentlərin qeyd etdiyi risklər: bəzi `order` cümlələrində nadir alternativ söz sırası; qəsdən səhv distraktor formalar (يَرْمُو، يَرْدُدُ). ~~Quran sayları təxminidir~~ — həll olundu, aşağıya bax.
+- [x] Lüğətdəki «Quranda N×» rəqəmləri Quranic Arabic Corpus ilə əvəz olundu (2026-12-11): 704 sözün hər birinin say qaydası `content/quran_counts.json`-da, `quran_corpus_counts.py` + `quran_counts_test`. 446 rəqəm dəyişdi, 190-ı xeyli (məs. أُمٌّ 248→35, فِيهِ 374→128, كَأَنَّ, لَكِنَّ, قُرْآن düzəldi). Ərəbşünas üçün: təsrif formalarının (كُنْتُ = yalnız 1-ci şəxs) qaydası `spec`-də görünür
+- [x] Qrammatika izahı açarları (2026-12-11): `ـْ` (cəzm), `ـَيْنِ`, `ـِينَ`, `ـنِي`, keçmiş zaman sonluqları (`ـْتُ`…`ـْتُمَا`), `ـُوا`/`ـْنَ`/`ـَا` (`_grammarGloss`, 15 açar) — 252 ending/choice təmrininin focus-una qoşuldu: yalnız distraktor eyni kökün başqa sonluqlu forması olanda
 - [x] Quran məşqi yeni başlayana yüngül (2026-12-08): Kitab 1-də yalnız keçilmiş sözü ayədə tanımaq (yazılışı göstərilən sözü tap → mənası verilən sözü tap → işarələnmiş sözün mənası), 8 sual; qarinin səsindən söz/ayə tapmaq və ayə tərcüməsi Kitab 2-dən qoşulur
 - [x] Yazma təmrini (2026-12-08): app-ın öz ərəb klaviaturası, «Ərəbcə yaz» (məna → söz, hərəkəsiz yoxlama); Təkrar → «Yazma» hissəsi, «Qarışıq»da da; dərsin 2-ci səviyyəsinə 2, 3-cü səviyyəsinə 3 yazma sualı
 - [x] Yolda təkrar ayrıca (2026-12-08): dərs xəttində deyil, yanında kiçik narıncı yan düyün; açılanda bölmənin öz təkrarı (bitmiş dərsləri, qarışıq), təkrar ekranının narıncı zolağı və fonu var
 - [x] 5 səviyyə (2026-12-11): 88 dərsin hamısına 4–5-ci səviyyə (2640 yeni sual, Sonnet agentləri; id `q{n}_46–75`), bütün choice/ending suallarına tərcümə (`tr`), səhvdə izah (`explainOf`); yazma sualları 2–5-ci səviyyəyə paylanır (hər söz 3 dəfə); boşluq xətti `WidgetSpan`, söz bankında seçilən söz boz yer tutur. Agent iş qovluğu (`Lisany-agentler/`) 2026-12-11-də silindi — məzmunun mənbəyi Dart faylları və `content/books_3_4.json`-dur
-- [ ] 4–5-ci səviyyənin yeni dinləmə cümlələrinə TTS səsi (Chirp3-HD, pullu) — hələ yaradılmayıb, app «Cümləni oxu» rejiminə düşür
-- [ ] Ərəbşünas yoxlaması: 4–5-ci səviyyə — agentlərin qeyd etdiyi risk: bəzi `order` cümlələrində ön qoşmalı ifadə/zərf başqa yerə də keçə bilər (dəqiq müqayisə səhv sayır)
+- [x] 4–5-ci səviyyənin dinləmə cümlələrinə TTS səsi (Chirp3-HD) — 493 fayl `ba2ba0a` commit-indədir; 2026-12-11 yoxlandı: 2519 mətnin hamısının faylı var, yenilərin heç biri səssiz deyil (ən zəif pik 11992)
+- [x] `order` alternativ sıraları (2026-12-11): `Ex.orderAlts` / JSON `order_alts` — 497 ön qoşmalı/zərfli cümlə nəzərdən keçirildi, 107-sinə düzgün alternativ əlavə olundu (feli cümlədə ifadə fail/məfuldan əvvəl, zaman zərfi cümlə əvvəlində). Həsr üçün feldən qabağa keçirmə və müəyyən mübtəda–xəbər yerdəyişməsi qəbul edilmir. Ərəbşünas ümumi yoxlaması ayrıca bənddə qalır
 
 ### Kitab 3–4 və bölmə sonu (2026-12-09)
 
@@ -595,9 +596,11 @@ Yol B, orijinal cümlələr). App-da ümumi nömrə ilə davam edir: Kitab 3 = n
   `content/tts_cloud_b34/`, app-a köçürüldü; bütün 2026 dərs mətninin səsi var (2026-12-09)
 - [x] Kitab 1-in səsi də Google Cloud Erinome ilə yeniləndi (558 fayl, `content/tts_cloud_b1/`) — bütün kurs tək səsdə (2026-12-09)
 - [ ] Kitab 1 Google səsini dinləyib yoxla: son hərəkə/tənvin eşidilirmi (Asmaa skriptində `أَيْضًا` hiyləsi vardı, Google skriptində yoxdur)
-- [ ] Ərəbşünas yoxlaması: hamısı `status: draft`. `order` təmrinlərində `إِنَّ` ilə başlayan 8 cümlə
-  (q55_44, q61_43, q73_13, q75_28, q77_28, q80_41, q86_27, q86_35) — alternativ söz sırası var? Dərs 75-in
-  `quranWord`-u (لَا) yalnız ikinci ayəyə (2:2) aiddir.
+- [ ] Ərəbşünas yoxlaması: hamısı `status: draft`.
+- [x] «Quranda» girişindəki söz (2026-12-11): Dərs 75 tək deyildi — 42 dərsdə (Kitab 3–4-də 33, Kitab 1–2-də 9) ikinci ayədə vurğulanan söz
+  girişdə yox idi. İndi `quranWord` hər vurğunu sayır (`A / B`, Tanzil yazılışı), `quran_repo_test` yoxlayır
+- [x] `إِنَّ` ilə başlayan 8 `order` cümləsi yoxlandı (2026-12-11): yalnız q61_43-də alternativ var
+  (`إِنَّ الْحَارِسَ مِنَ الْمِرْصَادِ يَنْظُرُ`) — `order_alts`-a yazıldı; qalanlarında sıranı qrammatika və ya prompt təyin edir
 
 ### APK yeniləmə sistemi (2026-12-08)
 
@@ -633,7 +636,11 @@ Lisany-nin öz Supabase stack-ı (Oracle, `/opt/lisany`) + ayrı domen, `backend
 - [x] App: giriş açarı ilə daxil olma, qeydiyyat (parol + ad → bərpa kodu → giriş açarı), bərpa (kod + parol →
   yeni açar), giriş açarlarının siyahısı/silinməsi, bərpa kodu/parol yeniləmə, silmə; 24 hesab testi
 - [x] İrəliləyiş sinxronu (birləşmə, ziddiyyət, sıfırlama), reytinq, dostlar, profil ekranları
-- [ ] Admin panelində istifadəçi moderasiyası (`hidden`) — hələlik SQL ilə
+- [x] Admin panelində istifadəçi moderasiyası (2026-12-11): «İstifadəçilər · moderasiya» — ad ilə axtarış, gizlət/göstər, 50-lik səhifələmə; SQL testi genişləndi
+- [x] Admin paneli serverdədir (2026-12-11): bütün fayllar + `vendor/supabase-2.119.2.js` (SHA-256 README ilə eyni); serverdə köhnə CDN-li versiya idi.
+  5 SQL test paketi serverdə keçdi (moderasiya yoxlamaları da)
+- [ ] Ceyhun: canlı paneldə giriş açarı ilə gir, «İstifadəçilər · moderasiya» bölməsinə bax
+- [x] `/admin/` CSP canlıdır (2026-12-11): repodakı Caddyfile serverə köçürüldü (`caddy validate` keçdi, ehtiyat `Caddyfile.bak-20261211024557`); sayt, /privacy, /support, AASA, API yoxlandı
 - [x] Release açarının SHA-256-sı → `WEBAUTHN_RP_ORIGINS` + `assetlinks.json` (2026-12-09, serverdə; Google DAL `linked: true`)
 - [x] iOS: Associated Domains (`webcredentials:lisany.cafarovceyxun.com`, `Runner.entitlements`) + AASA faylı (repoda)
 - [x] AASA + `/support` + yeni Caddyfile serverdədir (2026-12-09)
@@ -650,7 +657,13 @@ Lisany-nin öz Supabase stack-ı (Oracle, `/opt/lisany`) + ayrı domen, `backend
 - [x] Müəllim modu (v3-dən qabağa çəkildi): sinif kodu, şagird razılığı (qoşulmaq = razılıq, ayrılmaq = geri götürmək),
   müəllim şagirdin səhvlərini, gündəlik tapşırıq/təkrar sayını görür; nüsxə müəllimin açarı ilə şifrəli
 - [x] Server: `…185000_lisany_e2e.sql` + `…190000_lisany_teachers.sql` tətbiq olundu, SQL testləri keçdi
-- [ ] Müəllim: dərs tapşırmaq (plan v3) — hələ yoxdur
+- [x] Müəllim: ev tapşırığı (2026-12-11) — sinif ekranında «Ev tapşırığı ver»: dərs + səviyyə (1–5) + son tarix
+  (tarixsiz / sabah / 3 gün / 1–2 həftə). Şagird onu yolun başında görür («Ev tapşırığı» paneli, vaxtı keçən qırmızı),
+  toxunanda dərs açılır. Müəllim kim bitirib / kim yox görür (şifrəli nüsxədən, server bilmir). Server:
+  `20261211120000_lisany_class_assignments.sql` + SQL testi (serverdə geri qaytarılan tranzaksiyada keçdi)
+- [x] Ev tapşırığı miqrasiyası Oracle-dadır (2026-12-11): bir tranzaksiyada tətbiq olundu, 6 SQL test paketi canlı sxemdə keçdi,
+  PostgREST yeni RPC-ni görür (anon → permission denied)
+- [ ] Telefonda: müəllim ev tapşırığı verir → şagird yolun başında görür → bitirir → müəllimdə «bitirib»
 - [ ] Telefonda: iki hesabla (müəllim + şagird) uçdan-uca sınaq
 
 ### İlk açılış və müəllim baxışı (2026-12-09)
@@ -672,7 +685,26 @@ Lisany-nin öz Supabase stack-ı (Oracle, `/opt/lisany`) + ayrı domen, `backend
 - [x] Sinif lövhəsi miqrasiyasını Oracle-a tətbiq et (2026-12-09, paylaşma kilidi ilə; 3 SQL test paketi serverdə keçdi)
 - [ ] Lövhə və qoşulma razılığını real hesabla (2 telefon / müəllim + şagird) uçdan-uca yoxla
 - [ ] «Açıq mənbəli» bəndi qalır (istifadəçinin qərarı, 2026-12-09: repo açıq olacaq) — App Store-a göndərməzdən əvvəl repo public olmalıdır, yoxsa iddia yanlış sayılır
-- [ ] Müəllim baxışında bölmə təkrarı və Quran düyünləri hələ bitmiş dərslərə bağlıdır
+- [x] Müəllim baxışında bölmə təkrarı və Quran düyünləri dərs keçilmədən açıqdır, bölmənin bütün dərsləri ilə (`unitPracticeLessons`, 2026-12-11; iOS simulyatorda yoxlandı)
+
+### Audit qalığı (2026-12-11, `audit/SEHER_HESABAT.md`)
+
+- [x] SQL sərtləşdirməsi (`20261211150000_lisany_hardening.sql` + SQL testi): reytinq keşi (60 s), irəliləyiş hədləri və yazı limiti
+  (`rate_limited`), sinif üzvü adı silə bilmir (`in_class`), gizli hesab dostluqda `not_found`, IP-siz qeydiyyat qovası; `unlock`/`sync` növbəsi
+- [x] Caddyfile: olmayan yol 404, `/media/*` və demo şəkil/səsinə keş
+- [x] XP cihaz üzrə sayğac (`xpBy`, oflayn iki cihazda XP itmir; 1.5.0 ilə uyğunluq testi), `mistakesCleared` 90 günlük təmizləmə,
+  Mistake JSON formatı, ürək taymeri yalnız ürək əskik olanda, `_save` yalnız dəyişəni yazır
+- [x] Kitab 2–4 səs paketləri: APK 205 → 108 MB, səslər serverdən sha256 yoxlaması ilə endirilir, təklif Dərs 23 sonunda
+- [x] DB yedəyi skripti (`backend/oracle/backup/`: pg_dump → age → Oracle Object Storage, systemd timer, bərpa təlimatı)
+- [x] CI: GitHub Actions (analyze, test, Corpus say yoxlaması, Kitab 3–4 generator uyğunluğu)
+- [x] Dil auditi: `ex68_10` (`فَمَا يَنْسَى`), `ex81_09` real cümlə, yeni səsləri ilə
+- [ ] Serverə: hardening miqrasiyası + SQL testi, Caddyfile (`backend/README.md` → «Sərtləşdirmə»)
+- [ ] Serverə: səs paketləri (`backend/oracle/audio-packs.md`; əvvəl fayllar, manifest ən sonda) — yoxsa Kitab 2–4 səssizdir
+- [ ] Backup: OCI bucket + lifecycle + PAR, `age-keygen`, serverdə `install.sh`, ilk bərpa sınağı
+- [ ] `git rm --cached workspace.xml`, commit; repo public olanda CI-ın ilk işləməsinə bax
+- [ ] Caddy səviyyəsində IP limiti (rate_limit modullu obraz və ya Cloudflare)
+- [ ] APK < 60 MB: yalnız arm64 və ya ABI bölgüsü (`release_android.sh` qərarı)
+- [ ] Qalan audit: R8, çökmə hesabatı, lüğətdə təsrif formaları (`يَلِدْ`, `تَتَّقُوا`), vəsl həmzəsi vahidliyi, Kitab 3–4 mövzu sıxlığı
 
 ---
 

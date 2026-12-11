@@ -11,6 +11,7 @@ import '../data/tts.dart';
 import '../theme.dart';
 import 'path_units.dart';
 import '../widgets/arabic_keyboard.dart';
+import '../widgets/audio_pack_ui.dart';
 import '../widgets/common.dart';
 import '../widgets/level_sheet.dart';
 import '../widgets/hearts_sheet.dart';
@@ -185,8 +186,9 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
   void _check() {
     final ex = _ex;
     final right = switch (ex.kind) {
-      ExKind.order =>
-        _picked.map((i) => ex.options[i]).join(' ') == ex.orderAnswer,
+      ExKind.order => ex.acceptsOrder(
+        _picked.map((i) => ex.options[i]).join(' '),
+      ),
       ExKind.type => typedNorm(_typed) == typedNorm(ex.options[ex.answer]),
       _ => _selected == ex.answer,
     };
@@ -1432,7 +1434,11 @@ class ResultScreen extends StatelessWidget {
                 ),
               ),
             ],
-            const ReminderOffer(),
+            // Kitab 1-in son dərsi: Kitab 2–4 səslərini yükləmə təklifi (xatırlatma təklifinin yerində).
+            if (AudioPackOffer.wants(lesson))
+              const AudioPackOffer()
+            else
+              const ReminderOffer(),
             const Spacer(flex: 2),
             if (appState.mistakesFor(lesson).isNotEmpty) ...[
               PrimaryButton(

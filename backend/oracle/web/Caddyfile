@@ -20,6 +20,17 @@
 
 	# Yalnız app-ın və admin panelinin işlətdiyi yollar. Studio, /pg, /graphql, realtime, functions bağlıdır.
 	# APK ~130 MB-dır: Caddy-nin defolt bədən həddi və timeout-u yoxdur; envoy-un storage marşrutu 3600s-dir.
+	#
+	# IP limiti (audit 2.4) BURADA YOXDUR: `caddy:2` obrazında rate_limit modulu yoxdur (mholt/caddy-ratelimit
+	# üçüncü tərəf modulu, xcaddy ilə ayrıca obraz qurmaq lazımdır). Limitlər SQL-dədir: reytinq
+	# (/rest/v1/rpc/lisany_leaderboard) 60 s-lik keşdən verilir, qeydiyyat hook-u IP üzrə 5/saat, parol
+	# RPC-ləri 10/saat, dostluq 50/gün, irəliləyiş yazısı istifadəçi üzrə ~2 s-də bir
+	# (20261211150000_lisany_hardening.sql). Modul əlavə olunsa, nümunə (yoxlanmayıb):
+	#   rate_limit {
+	#   	zone board { match { path /rest/v1/rpc/lisany_leaderboard } key {remote_host} events 30 window 1m }
+	#   	zone auth  { match { path /auth/v1/* } key {remote_host} events 60 window 1m }
+	#   }
+	# {remote_host} trusted_proxies sayəsində X-Forwarded-For-dakı müştəri IP-sidir.
 	@api path /auth/v1/* /rest/v1/* /storage/v1/*
 	handle @api {
 		reverse_proxy api-gw:8000
@@ -41,11 +52,30 @@
 	# Admin paneli /admin/-dədir (fayllar /srv/admin/). Slashsız ünvan da açılsın.
 	redir /admin /admin/ 308
 
+	# Olmayan yol 404-dür (əvvəl hər ünvan 200 + index.html qaytarırdı — səhv link «işləyirdi», AASA itəndə
+	# iOS HTML alırdı). `/` → index.html, `/admin/` → admin/index.html, `/privacy` → privacy.html.
 	handle {
 		root * /srv
-		try_files {path} {path}/index.html {path}.html /index.html
-		header Cache-Control "no-cache"
+		try_files {path} {path}/index.html {path}.html
+		# Sayt şəkilləri nadir dəyişir; demo şəkli/səsi app-dan yenidən yarananda adı eyni qala bilər
+		# (səs adı mətnin hash-idir, səs dəyişsə də) — ona görə bir gün. HTML/JSON/JS (config.js, admin) — no-cache.
+		@media path /media/*
+		header @media Cache-Control "public, max-age=604800"
+		@demoAsset path /demo/img/* /demo/audio/*
+		header @demoAsset Cache-Control "public, max-age=86400"
+		@fresh not path /media/* /demo/img/* /demo/audio/*
+		header @fresh Cache-Control "no-cache"
 		file_server
+	}
+
+	# file_server-in 404-ü (API cavabları xəta deyil, buraya düşmür). Başqa xətalar Caddy-nin defoltudur.
+	handle_errors {
+		@notFound expression {err.status_code} == 404
+		handle @notFound {
+			header Content-Type "text/plain; charset=utf-8"
+			header Cache-Control "no-cache"
+			respond "404 — belə səhifə yoxdur. Lisany: https://lisany.cafarovceyxun.com/" 404
+		}
 	}
 
 	# Admin paneli: yalnız öz domenindən skript (supabase-js admin/vendor/-dadır, CDN yox) və sorğu.

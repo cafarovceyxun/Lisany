@@ -5,10 +5,12 @@ import 'package:lisany/data/account/classroom.dart';
 import 'package:lisany/data/account/vault.dart';
 import 'package:lisany/data/activity.dart';
 import 'package:lisany/data/app_state.dart';
+import 'package:lisany/data/course.dart' show Lesson;
 import 'package:lisany/screens/class_board_screen.dart';
 import 'package:lisany/screens/class_join_screen.dart';
 import 'package:lisany/screens/teacher_screen.dart';
 import 'package:lisany/theme.dart';
+import 'package:lisany/widgets/homework.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -174,6 +176,64 @@ void main() {
         isA<AccountException>().having((e) => e.code, 'code', 'board_off'),
       ),
     );
+  });
+
+  test('ev tapşırığı: oxunuş, bitmə, son tarix mətni, RPC', () async {
+    final a = ClassAssignment.fromJson({
+      'lesson': 5,
+      'level': 3,
+      'due': '2026-12-18',
+    });
+    expect((a.lesson, a.level, a.due), (5, 3, DateTime(2026, 12, 18)));
+    expect(a.doneBy((n) => n == 5 ? 3 : 0), isTrue);
+    expect(a.doneBy((n) => n == 5 ? 2 : 5), isFalse);
+    expect(
+      a.overdue(DateTime(2026, 12, 18, 23)),
+      isFalse,
+    ); // son gün hələ keçməyib
+    expect(a.overdue(DateTime(2026, 12, 19)), isTrue);
+    expect(ClassAssignment.fromJson({'lesson': 2, 'level': 9}).level, 5);
+
+    final now = DateTime(2026, 12, 11, 10);
+    expect(assignmentLine(a, now), '3-cü səviyyəyə qədər · 18 dekabra qədər');
+    expect(
+      assignmentLine(ClassAssignment(4, 1, due: DateTime(2027, 4, 2)), now),
+      'Dərsi bitir · 2 aprelə qədər',
+    );
+    expect(
+      assignmentLine(ClassAssignment(4, 2, due: DateTime(2026, 12, 12)), now),
+      '2-ci səviyyəyə qədər · sabah son gündür',
+    );
+    expect(
+      assignmentLine(ClassAssignment(4, 1, due: DateTime(2026, 12, 9)), now),
+      'Dərsi bitir · vaxtı keçib (9 dekabr)',
+    );
+    expect(assignmentLine(const ClassAssignment(4, 1), now), 'Dərsi bitir');
+
+    final teacher = await newAccountKeys();
+    final api = FakeApi();
+    api.rpcs['lisany_class_assign'] = (_) => {
+      'class': {
+        'id': 'c1',
+        'name': '7-A',
+        'code': 'ABCD-EFGH',
+        'assignments': [
+          {'lesson': 5, 'level': 3, 'due': '2026-12-18'},
+          {'lesson': 0, 'level': 1}, // zədəli sətir atılır
+        ],
+      },
+    };
+    final c = await Classroom(
+      api.rpc,
+      () => teacher,
+    ).assign('c1', 5, 3, due: DateTime(2026, 12, 18));
+    expect(api.rpcCalls.last.$2, {
+      'p_class': 'c1',
+      'p_lesson': 5,
+      'p_level': 3,
+      'p_due': '2026-12-18',
+    });
+    expect(c.assignments.map((a) => a.lesson), [5]);
   });
 
   group('ekranlar', () {
@@ -376,7 +436,12 @@ void main() {
       await t.pumpAndSettle();
       expect(find.text('ABCD-EFGH'), findsOneWidget);
       expect(find.text('1/2'), findsOneWidget); // bu gün oxuyan
-      // Az oxuyan yuxarıda: veli ali-dən əvvəl.
+      // Az oxuyan yuxarıda: veli ali-dən əvvəl (ev tapşırıqları bölməsinin altında).
+      await t.scrollUntilVisible(
+        find.text('@ali'),
+        200,
+        scrollable: find.byType(Scrollable).last,
+      );
       final veliY = t.getTopLeft(find.text('@veli')).dy;
       final aliY = t.getTopLeft(find.text('@ali')).dy;
       expect(veliY, lessThan(aliY));
@@ -612,6 +677,130 @@ void main() {
       expect(t.widget<Text>(status).data, contains('sabah'));
       await t.runAsync(() => Future.delayed(const Duration(milliseconds: 500)));
       await t.pumpAndSettle();
+    });
+
+    testWidgets('müəllim ev tapşırığı verir, kim bitirdiyini görür, silir', (
+      t,
+    ) async {
+      late Map<String, Object?> ali, veli;
+      var hw = <Map<String, Object?>>[];
+      Map<String, Object?> cls() => {
+        'id': 'c1',
+        'name': '7-A',
+        'code': 'ABCD-EFGH',
+        'assignments': hw,
+        'students': [ali, veli],
+      };
+      api.rpcs['lisany_teacher_classes'] = (_) => {
+        'classes': [cls()],
+      };
+      Map<String, Object?>? sent;
+      api.rpcs['lisany_class_assign'] = (a) {
+        sent = a;
+        hw = [
+          {'lesson': 1, 'level': a['p_level'], 'due': a['p_due']},
+        ];
+        return {'class': cls()};
+      };
+      api.rpcs['lisany_class_unassign'] = (a) {
+        hw = [];
+        return {'class': cls()};
+      };
+      await open(t, const SizedBox());
+      final key = accountService.keys!.publicKeyB64;
+      final other = (await t.runAsync(newAccountKeys))!;
+      // ali: Dərs 1 — 3 səviyyə; veli-nin nüsxəsi başqa açarla → naməlum.
+      ali = (await t.runAsync(() => row(key, 'ali')))!;
+      veli = (await t.runAsync(() => row(other.publicKeyB64, 'veli')))!;
+      await t.pumpWidget(
+        MaterialApp(theme: buildTheme(), home: const TeacherScreen()),
+      );
+      await settle(t);
+      await t.tap(find.text('7-A'));
+      await t.pumpAndSettle();
+      expect(find.textContaining('yolun başında görəcək'), findsOneWidget);
+
+      await t.tap(find.byKey(const Key('homework-add')));
+      await t.pumpAndSettle();
+      expect(find.text('Hansı səviyyəyə qədər'), findsOneWidget);
+      await t.tap(find.byKey(const Key('homework-level-3')));
+      await t.pump();
+      await t.tap(find.text('1 həftə'));
+      await t.pump();
+      await t.tap(find.byKey(const Key('homework-save')));
+      await settle(t);
+      final now = DateTime.now();
+      expect(sent, {
+        'p_class': 'c1',
+        'p_lesson': 2, // şagirdlərin ortancı 1 dərs bitirib → növbəti
+        'p_level': 3,
+        'p_due': dayKey(DateTime(now.year, now.month, now.day + 7)),
+      });
+      // Fake server Dərs 1 qaytarır: ali 3 səviyyəni bitirib, veli naməlum.
+      expect(
+        t.widget<Text>(find.byKey(const Key('homework-count-1'))).data,
+        '1/2',
+      );
+
+      await t.tap(find.textContaining('3-cü səviyyəyə qədər'));
+      await t.pumpAndSettle();
+      expect(find.text('Bitirib (1)'), findsOneWidget);
+      expect(find.text('@ali'), findsWidgets);
+      expect(find.text('Məlumatı açılmadı (1)'), findsOneWidget);
+      await t.tap(find.text('Sil'));
+      await t.pumpAndSettle();
+      expect(find.text('Ev tapşırığı silinsin?'), findsOneWidget);
+      await t.tap(find.text('Sil').last);
+      await settle(t);
+      expect(api.rpcCalls.last.$1, 'lisany_class_unassign');
+      expect(find.byKey(const Key('homework-count-1')), findsNothing);
+    });
+
+    testWidgets('şagird ev tapşırığını yolun başında görür', (t) async {
+      final due = DateTime.now().add(const Duration(days: 3));
+      api.rpcs['lisany_my_classes'] = (_) => {
+        'classes': [
+          {
+            'id': 'c1',
+            'name': '7-A',
+            'teacher': 'muellim',
+            'assignments': [
+              {'lesson': 1, 'level': 2, 'due': dayKey(due)},
+              {'lesson': 3, 'level': 1},
+              {'lesson': 2, 'level': 1},
+            ],
+          },
+        ],
+      };
+      Lesson? opened;
+      await open(t, Scaffold(body: HomeworkPanel(onOpen: (l) => opened = l)));
+      // Qeydiyyatdan sonrakı sinxron siyahını artıq yükləyib; burada yenidən.
+      await t.runAsync(accountService.refreshClasses);
+      appState
+        ..lessonScores.clear()
+        ..lessonLevels.clear()
+        ..completeLesson(2, 90); // Dərs 2 bitib → o tapşırıq hazırdır
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('homework-panel')), findsOneWidget);
+      expect(find.text('1/3 hazırdır'), findsOneWidget);
+      // Son tarixi olan əvvəldir; bitmiş Dərs 2 siyahıda yoxdur.
+      final first = t.getTopLeft(find.textContaining('Dərs 1 ·')).dy;
+      final third = t.getTopLeft(find.textContaining('Dərs 3 ·')).dy;
+      expect(first, lessThan(third));
+      expect(find.textContaining('Dərs 2 ·'), findsNothing);
+      expect(find.text('0/2'), findsOneWidget);
+      await t.tap(find.textContaining('Dərs 3 ·'));
+      expect(opened?.n, 3);
+
+      appState
+        ..completeLesson(1, 90)
+        ..completeLesson(1, 90, level: 2)
+        ..completeLesson(3, 90);
+      await t.pumpAndSettle();
+      expect(find.text('Hamısını bitirmisən. Afərin!'), findsOneWidget);
+      appState
+        ..lessonScores.clear()
+        ..lessonLevels.clear();
     });
   });
 }

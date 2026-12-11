@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Dərs sözlərinin Quranda neçə dəfə işləndiyini təxmini sayır (Tanzil mətni).
+"""KÖHNƏ — app rəqəmləri artıq quran_corpus_counts.py-dandır (Quranic Arabic Corpus).
+
+Dərs sözlərinin Quranda neçə dəfə işləndiyini təxmini sayır (Tanzil mətni).
 
 Üsul: hərəkələr silinir, Osmanlı yazısı (dagger alif, ٱ) adi yazıya
 yaxınlaşdırılır; hər tokenin önündən و/ف + ب/ك/ل + ال, sonundan şəxs şəkilçisi

@@ -211,6 +211,33 @@
       </div>
       <div id="policy-msg"></div>
     </section>
+    <section id="users">
+      <div class="row" style="justify-content:space-between">
+        <h2 style="margin:0">İstifadəçilər · moderasiya</h2>
+        <button class="ghost" id="users-refresh">Yenilə</button>
+      </div>
+      <p class="muted small">
+        Pis ad üçün: <b>Gizlət</b> hesabı ümumi reytinqdən, açıq profildən (ad ilə baxış) və sinif lövhəsinin adlı
+        siyahısından çıxarır. Dostları onu görməyə davam edir, ad ilə dostluq istəyi göndərmək mümkün qalır; hesab və
+        irəliləyiş silinmir. Burada yalnız açıq xülasə görünür — şifrəli irəliləyiş serverdə də oxunmur.
+      </p>
+      <div class="row">
+        <input id="users-q" style="flex:1;min-width:180px" maxlength="20" placeholder="Ad ilə axtar (məs. ali)"
+          autocomplete="off" spellcheck="false" />
+        <label class="row small" style="margin:0;gap:6px;color:var(--muted)">
+          <input id="users-hidden" type="checkbox" style="width:auto" /> yalnız gizlədilənlər
+        </label>
+      </div>
+      <div class="table-wrap" style="margin-top:12px"><table style="min-width:640px">
+        <thead><tr><th>Ad</th><th>Dərs</th><th>Tac</th><th>XP</th><th>Paylaşır</th><th>Qeydiyyat</th><th></th></tr></thead>
+        <tbody id="users-list"></tbody>
+      </table></div>
+      <div class="row" style="margin-top:12px">
+        <button class="ghost hidden" id="users-more">Daha çox</button>
+        <span class="muted small" id="users-count"></span>
+      </div>
+      <div id="users-msg"></div>
+    </section>
   </div>
   <section id="passkeys" class="hidden">
     <div class="row" style="justify-content:space-between">

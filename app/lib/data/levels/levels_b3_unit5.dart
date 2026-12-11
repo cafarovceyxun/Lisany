@@ -15,7 +15,7 @@ const lesson68Level2 = <Ex>[
     options: ['لَا تَخْرُجْ', 'فَلَا تَخْرُجْ', 'فَلَا تَخْرُجُ'],
     answer: 1,
     hint: 'Nəhy tələb cümləsidir — فَـ vacibdir və لَا nəhy feli cəzm edir: فَلَا تَخْرُجْ.',
-    focus: ['إِذَا', 'مَطَرٌ', 'بَيْتٌ'],
+    focus: ['إِذَا', 'مَطَرٌ', 'بَيْتٌ', 'ـْ'],
   ),
   Ex(
     'q68_17',
@@ -105,7 +105,7 @@ const lesson68Level2 = <Ex>[
     options: ['تَجْلِسُ', 'تَجْلِسَ', 'تَجْلِسْ'],
     answer: 2,
     hint: 'لَا nəhy muzari feli cəzm edir: تَجْلِسْ (sukun).',
-    focus: ['إِذَا', 'مَرِضَ', 'بَابٌ'],
+    focus: ['إِذَا', 'مَرِضَ', 'بَابٌ', 'ـْ'],
   ),
   Ex(
     'q68_25',
@@ -239,12 +239,12 @@ const lesson68Level3 = <Ex>[
     label: 'İnkar مَا cavabı',
     promptAz: 'Allah xəstəyə şəfa verəndə o, Onun nemətini unutmaz.',
     options: [
-      'إِذَا شَفَى اللَّهُ الْمَرِيضَ مَا نَسِيَ نِعْمَتَهُ.',
-      'إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا نَسِيَ نِعْمَتَهُ.',
-      'إِذَا شَفَى اللَّهُ الْمَرِيضَ فَنَسِيَ نِعْمَتَهُ.',
+      'إِذَا شَفَى اللَّهُ الْمَرِيضَ مَا يَنْسَى نِعْمَتَهُ.',
+      'إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا يَنْسَى نِعْمَتَهُ.',
+      'إِذَا شَفَى اللَّهُ الْمَرِيضَ فَيَنْسَى نِعْمَتَهُ.',
     ],
     answer: 1,
-    hint: 'İnkar مَا ilə başlayan cavabda فَـ vacibdir: فَمَا نَسِيَ.',
+    hint: 'İnkar مَا ilə başlayan cavabda فَـ vacibdir: فَمَا يَنْسَى.',
     focus: ['إِذَا', 'شَفَى', 'نَسِيَ', 'نِعْمَةٌ'],
   ),
   Ex(
@@ -347,7 +347,7 @@ const lesson68Level3 = <Ex>[
   Ex(
     'q68_45',
     ExKind.listen,
-    promptAr: 'إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا نَسِيَ نِعْمَتَهُ.',
+    promptAr: 'إِذَا شَفَى اللَّهُ الْمَرِيضَ فَمَا يَنْسَى نِعْمَتَهُ.',
     options: [
       'Allah xəstəyə şəfa verəndə o, Onun nemətini unudar.',
       'Xəstə dua edəndə Allah onu eşidər.',
@@ -994,7 +994,7 @@ const lesson69Level3 = <Ex>[
     options: ['تَجِدُ', 'تَجِدَ', 'تَجِدْ'],
     answer: 2,
     hint: 'إِنْ cazimdir — həm تَعْمَلْ, həm də cavab تَجِدْ məczum olur.',
-    focus: ['إِنْ', 'يَعْمَلُ', 'رَحْمَةٌ'],
+    focus: ['إِنْ', 'يَعْمَلُ', 'رَحْمَةٌ', 'ـْ'],
   ),
   Ex(
     'q69_40',
@@ -1107,7 +1107,7 @@ const lesson69Level4 = <Ex>[
     options: ['تَجِدْ', 'تَجِدُ', 'تَجِدَ'],
     answer: 0,
     hint: 'Şərt ədatı إِنْ cavab felini də cəzm edir: تَجِدْ (sukun).',
-    focus: ['إِنْ', 'وَجَدَ'],
+    focus: ['إِنْ', 'وَجَدَ', 'ـْ'],
   ),
   Ex(
     'q69_50',
@@ -1446,7 +1446,7 @@ const lesson70Level2 = <Ex>[
     options: ['بَشِّرُ', 'بَشِّرْ', 'بَشِّرَ'],
     answer: 1,
     hint: 'II bab əmri həmzəsiz və sukunla məbnidir: بَشِّرْ.',
-    focus: ['بَشَّرَ', 'أَخٌ', 'خَيْرٌ'],
+    focus: ['بَشَّرَ', 'أَخٌ', 'خَيْرٌ', 'ـْ'],
   ),
   Ex(
     'q70_19',
@@ -1615,7 +1615,7 @@ const lesson70Level3 = <Ex>[
     options: ['يُكَذِّبُ', 'يُكَذِّبَ', 'يُكَذِّبْ'],
     answer: 2,
     hint: 'لَمْ muzari feli cəzm edir: لَمْ يُكَذِّبْ (sukun).',
-    focus: ['لَمْ', 'كَذَّبَ', 'مُسْلِمٌ', 'آيَةٌ'],
+    focus: ['لَمْ', 'كَذَّبَ', 'مُسْلِمٌ', 'آيَةٌ', 'ـْ'],
   ),
   Ex(
     'q70_34',
@@ -1635,6 +1635,7 @@ const lesson70Level3 = <Ex>[
     promptAz: 'Hər gün Rəbbini həmd ilə təsbih et.',
     options: ['سَبِّحْ', 'بِحَمْدِ', 'رَبِّكَ', 'كُلَّ', 'يَوْمٍ', 'سَبَّحَ'],
     orderAnswer: 'سَبِّحْ بِحَمْدِ رَبِّكَ كُلَّ يَوْمٍ',
+    orderAlts: ['كُلَّ يَوْمٍ سَبِّحْ بِحَمْدِ رَبِّكَ'],
     hint: 'II bab əmri سَبِّحْ + بِحَمْدِ رَبِّكَ + zaman zərfi كُلَّ يَوْمٍ.',
     focus: ['سَبَّحَ', 'حَمْدٌ', 'كُلُّ', 'يَوْمٌ'],
   ),
@@ -1885,6 +1886,7 @@ const lesson70Level4 = <Ex>[
     promptAz: 'Rəbbini səhər və axşam təsbih et!',
     options: ['سَبِّحْ', 'رَبَّكَ', 'صَبَاحًا', 'وَمَسَاءً', 'سَبَّحَ'],
     orderAnswer: 'سَبِّحْ رَبَّكَ صَبَاحًا وَمَسَاءً',
+    orderAlts: ['صَبَاحًا وَمَسَاءً سَبِّحْ رَبَّكَ'],
     hint: 'Əmr feli سَبِّحْ cümləni başlayır (II bab, həmzəsiz).',
     focus: ['سَبَّحَ', 'مَسَاءً'],
   ),
@@ -2368,7 +2370,7 @@ const lesson71Level3 = <Ex>[
     options: ['يُسْلِمُ', 'يُسْلِمَ', 'يُسْلِمْ'],
     answer: 2,
     hint: 'لَمْ muzari feli cəzm edir: لَمْ يُسْلِمْ (sukun).',
-    focus: ['لَمْ', 'أَسْلَمَ', 'مُؤْمِنٌ'],
+    focus: ['لَمْ', 'أَسْلَمَ', 'مُؤْمِنٌ', 'ـْ'],
   ),
   Ex(
     'q71_40',
@@ -2676,7 +2678,7 @@ const lesson71Level5 = <Ex>[
     options: ['الْمُحْسِنِينَ', 'الْمُحْسِنُونَ', 'الْمُحْسِنَانِ'],
     answer: 0,
     hint: 'Məful cəm müzəkkər salimdirsə, mənsub halda ـِينَ ilə bitir: الْمُحْسِنِينَ.',
-    focus: ['يُحِبُّ', 'مُحْسِنٌ'],
+    focus: ['يُحِبُّ', 'مُحْسِنٌ', 'ـِينَ'],
   ),
   Ex(
     'q71_66',

@@ -10,6 +10,7 @@ import '../widgets/activity_chart.dart';
 import '../widgets/common.dart';
 import '../widgets/mistake_words.dart';
 import '../widgets/reminder_ui.dart';
+import '../widgets/audio_pack_ui.dart';
 import '../widgets/update_ui.dart';
 import 'account_screen.dart';
 import 'exercise_screen.dart';
@@ -283,6 +284,7 @@ class ProgressScreen extends StatelessWidget {
               const ReminderTile(),
               const SizedBox(height: 10),
               const UpdateTile(),
+              const AudioPackTile(),
               Panel(
                 onTap: () => _showAbout(context),
                 child: Row(
@@ -376,7 +378,10 @@ class ProgressScreen extends StatelessWidget {
       ('Quran mətni', 'Tanzil.net — CC BY 3.0, dəyişdirilmədən'),
       ('Quran tərcüməsi', 'Mürşüd Yusifoğlu (AnaMuslim)'),
       ('Sözbəsöz məna', 'AnaMuslim — azərbaycanca sözbəsöz'),
-      ('Morfologiya', 'Quranic Arabic Corpus — GPL'),
+      (
+        'Morfologiya, söz sayları',
+        'Quranic Arabic Corpus (corpus.quran.com) — GPL',
+      ),
       ('Ayə qiraəti', 'Abdullah Basfar — EveryAyah.com'),
       ('Söz-söz səs', 'Quran.com'),
       ('Dərs audiosu', 'Google Cloud Text-to-Speech — sintetik səs'),

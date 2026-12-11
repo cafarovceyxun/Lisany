@@ -844,6 +844,7 @@ const lesson66Level2 = <Ex>[
     promptAz: 'Qonaqlar dünən çatdılar.',
     options: ['وَصَلَ', 'الضُّيُوفُ', 'أَمْسِ', 'أَمْسَ'],
     orderAnswer: 'وَصَلَ الضُّيُوفُ أَمْسِ',
+    orderAlts: ['وَصَلَ أَمْسِ الضُّيُوفُ', 'أَمْسِ وَصَلَ الضُّيُوفُ'],
     hint: 'أَمْسِ kəsrə üzərində məbnidir (أَمْسَ səhvdir); cəm faildən əvvəl fel təkdə qalır (وَصَلَ الضُّيُوفُ).',
     focus: ['وَصَلَ', 'ضَيْفٌ', 'أَمْسِ'],
   ),
@@ -1458,7 +1459,7 @@ const lesson67Level2 = <Ex>[
     options: ['فَلَيَعْمَلْ', 'فَلْيَعْمَلْ', 'فَلْيَعْمَلُ'],
     answer: 1,
     hint: 'فَـ bağlayıcısından sonra əmr lamı sükunlu olur və muzarini cəzm edir: فَلْيَعْمَلْ.',
-    focus: ['فَلْيَعْمَلْ', 'مُسْلِمٌ', 'خَيْرٌ'],
+    focus: ['فَلْيَعْمَلْ', 'مُسْلِمٌ', 'خَيْرٌ', 'ـْ'],
   ),
   Ex(
     'q67_17',
@@ -1469,7 +1470,7 @@ const lesson67Level2 = <Ex>[
     options: ['تَنْجَحْ', 'تَنْجَحُ', 'تَنْجَحَ'],
     answer: 0,
     hint: 'Əmr felinin (اِجْتَهِدْ) nəticəsi kimi gələn muzari cəzm olunur: تَنْجَحْ.',
-    focus: ['اِجْتَهِدْ', 'يَنْجَحُ', 'دَرْسٌ'],
+    focus: ['اِجْتَهِدْ', 'يَنْجَحُ', 'دَرْسٌ', 'ـْ'],
   ),
   Ex(
     'q67_18',
@@ -1492,7 +1493,7 @@ const lesson67Level2 = <Ex>[
     options: ['تَسْلَمْ', 'تَسْلَمُ', 'تَسْلَمَ'],
     answer: 0,
     hint: 'Qadağanın (لَا تَكْذِبْ) müsbət cavabı cəzm olunur: تَسْلَمْ.',
-    focus: ['لَا', 'سَلَامَةٌ'],
+    focus: ['لَا', 'سَلَامَةٌ', 'ـْ'],
   ),
   Ex(
     'q67_20',
@@ -1512,7 +1513,7 @@ const lesson67Level2 = <Ex>[
     options: ['تَجِدُ', 'تَجِدْ', 'تَجِدَ'],
     answer: 1,
     hint: 'اِقْرَأْ əmr felinin cavabında muzari cəzm olunur: تَجِدْ.',
-    focus: ['اِقْرَأْ', 'كَثِيرٌ', 'عِلْمٌ'],
+    focus: ['اِقْرَأْ', 'كَثِيرٌ', 'عِلْمٌ', 'ـْ'],
   ),
   Ex(
     'q67_22',
@@ -1587,7 +1588,7 @@ const lesson67Level2 = <Ex>[
     options: ['يَجْلِسْ', 'يَجْلِسُ', 'يَجْلِسَ'],
     answer: 0,
     hint: 'وَ-dən sonra sükunlu لْـ əmr lamıdır və muzarini cəzm edir: وَلْيَجْلِسْ.',
-    focus: ['أَخٌ', 'مَرِيضٌ', 'غُرْفَةٌ'],
+    focus: ['أَخٌ', 'مَرِيضٌ', 'غُرْفَةٌ', 'ـْ'],
   ),
   Ex(
     'q67_28',
@@ -1865,7 +1866,7 @@ const lesson67Level4 = <Ex>[
     options: ['تَجِدْ', 'تَجِدُ', 'تَجِدَ'],
     answer: 0,
     hint: 'Əmr felinin (اُنْظُرْ) nəticəsi kimi gələn muzari cəzm olunur: تَجِدْ.',
-    focus: ['اُنْظُرْ', 'حَدِيقَةٌ', 'وَجَدَ'],
+    focus: ['اُنْظُرْ', 'حَدِيقَةٌ', 'وَجَدَ', 'ـْ'],
   ),
   Ex(
     'q67_51',

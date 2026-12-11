@@ -89,7 +89,7 @@ const lesson58 = Lesson(
       'f',
     ),
   ],
-  quranWord: 'عَابِدٌ',
+  quranWord: 'عَابِدٌ / حَافِظٌ',
   quranNote: 'Kafirun surəsi 109:4-də «عَابِدٌ» — عَبَدَ felindən فَاعِلٌ vəznində düzəlmiş ismu faildir («ibadət edən»), mərfu xəbər mövqeyində tənvin damma ilə işlənmişdir. Tariq surəsi 86:4-də «حَافِظٌ» — حَفِظَ felindən eyni vəzndə ismu faildir («qoruyan, mühafizə edən»), gecikmiş mübtəda olaraq mərfudur.',
   quranRefs: [QuranRef(109, 4, 'Kafirun', 2), QuranRef(86, 4, 'Tariq', 5)],
   vocab: [
@@ -98,7 +98,7 @@ const lesson58 = Lesson(
       'خَالِقٌ',
       'yaradan',
       'خ ل ق',
-      10,
+      12,
       plural: 'خَالِقُونَ',
     ),
     Vocab(
@@ -106,7 +106,7 @@ const lesson58 = Lesson(
       'عَابِدٌ',
       'ibadət edən',
       'ع ب د',
-      6,
+      11,
       plural: 'عَابِدُونَ',
     ),
     Vocab(
@@ -114,7 +114,7 @@ const lesson58 = Lesson(
       'حَافِظٌ',
       'qoruyan, mühafizə edən',
       'ح ف ظ',
-      8,
+      13,
       plural: 'حَافِظُونَ',
     ),
     Vocab(
@@ -122,7 +122,7 @@ const lesson58 = Lesson(
       'نَاصِرٌ',
       'yardım edən',
       'ن ص ر',
-      3,
+      11,
       plural: 'نَاصِرُونَ',
     ),
     Vocab(
@@ -130,7 +130,7 @@ const lesson58 = Lesson(
       'كَاتِبٌ',
       'yazan, katib',
       'ك ت ب',
-      256,
+      6,
       plural: 'كُتَّابٌ',
     ),
     Vocab(
@@ -138,7 +138,7 @@ const lesson58 = Lesson(
       'قَائِمٌ',
       'ayaq üstə duran',
       'ق و م',
-      9,
+      17,
       plural: 'قَائِمُونَ',
     ),
     Vocab(
@@ -149,7 +149,7 @@ const lesson58 = Lesson(
       0,
       plural: 'صَائِمُونَ',
     ),
-    Vocab('lex:bashar', 'بَشَرٌ', 'bəşər, insan', 'ب ش ر', 74),
+    Vocab('lex:bashar', 'بَشَرٌ', 'bəşər, insan', 'ب ش ر', 37),
   ],
   exercises: lesson58Exercises,
   level2: lesson58Level2,
@@ -410,7 +410,7 @@ const lesson59 = Lesson(
       'f',
     ),
   ],
-  quranWord: 'مَصْفُوفَةٌ',
+  quranWord: 'مَصْفُوفَةٌ / مَقْطُوعَةٍ',
   quranNote: 'Ğaşiyə surəsi 88:15-də «مَصْفُوفَةٌ» — صَفَّ felindən مَفْعُولَةٌ vəznində qadın cinsli ismu məfuldur («yan-yana düzülmüş»), əvvəlki ismin sifəti olaraq mərfudur. Vaqiə surəsi 56:33-də «مَقْطُوعَةٍ» — قَطَعَ felindən ismu məfuldur («kəsilmiş, ardı kəsilən») və məcrur mövqedə kəsrə tənvinlə gəlmişdir.',
   quranRefs: [QuranRef(88, 15, 'Ğaşiyə', 1), QuranRef(56, 33, 'Vaqiə', 1)],
   vocab: [
@@ -418,10 +418,10 @@ const lesson59 = Lesson(
     Vocab('lex:maftuh', 'مَفْتُوحٌ', 'açılmış, açıq', 'ف ت ح', 0),
     Vocab('lex:malum', 'مَعْلُومٌ', 'məlum, bilinən', 'ع ل م', 11),
     Vocab('lex:mahmud', 'مَحْمُودٌ', 'təriflənmiş', 'ح م د', 1),
-    Vocab('lex:mansur', 'مَنْصُورٌ', 'yardım edilmiş, qalib', 'ن ص ر', 1),
+    Vocab('lex:mansur', 'مَنْصُورٌ', 'yardım edilmiş, qalib', 'ن ص ر', 2),
     Vocab('lex:masrur', 'مَسْرُورٌ', 'sevincli, şad', 'س ر ر', 2),
     Vocab('lex:mamnu', 'مَمْنُوعٌ', 'qadağan edilmiş', 'م ن ع', 0),
-    Vocab('lex:mahrum', 'مَحْرُومٌ', 'məhrum edilmiş', 'ح ر م', 2),
+    Vocab('lex:mahrum', 'مَحْرُومٌ', 'məhrum edilmiş', 'ح ر م', 4),
   ],
   exercises: lesson59Exercises,
   level2: lesson59Level2,
@@ -692,7 +692,7 @@ const lesson60 = Lesson(
       'f',
     ),
   ],
-  quranWord: 'مَطْلَعِ',
+  quranWord: 'مَطْلَعِ / مَقَامٍ',
   quranNote: 'Qədr surəsi 97:5-də «مَطْلَعِ» — طَلَعَ (يَطْلُعُ) felindən مَفْعَلٌ vəznində düzəlmiş zaman ismidir («doğma, çıxma vaxtı»); حَتَّى-dan sonra kəsrə ilə məcrur, الْفَجْرِ sözünə izafə olunmuşdur. Duxan surəsi 44:51-də «مَقَامٍ» — قَامَ (يَقُومُ) əcvəf felindən məkan ismidir («durulan yer, məqam») və فِي ön qoşmasından sonra kəsrə tənvinlə məcrurdur.',
   quranRefs: [QuranRef(97, 5, 'Qədr', 3), QuranRef(44, 51, 'Duxan', 3)],
   vocab: [
@@ -701,7 +701,7 @@ const lesson60 = Lesson(
       'مَطْلَعٌ',
       'doğma vaxtı/yeri',
       'ط ل ع',
-      2,
+      1,
       plural: 'مَطَالِعُ',
     ),
     Vocab(
@@ -709,7 +709,7 @@ const lesson60 = Lesson(
       'مَقَامٌ',
       'məqam, durulan yer',
       'ق و م',
-      17,
+      14,
       plural: 'مَقَامَاتٌ',
     ),
     Vocab(
@@ -717,7 +717,7 @@ const lesson60 = Lesson(
       'مَشْرِقٌ',
       'şərq, günçıxan',
       'ش ر ق',
-      9,
+      11,
       plural: 'مَشَارِقُ',
     ),
     Vocab(
@@ -725,7 +725,7 @@ const lesson60 = Lesson(
       'مَغْرِبٌ',
       'qərb, günbatan',
       'غ ر ب',
-      9,
+      10,
       plural: 'مَغَارِبُ',
     ),
     Vocab(
@@ -749,7 +749,7 @@ const lesson60 = Lesson(
       'مَدْخَلٌ',
       'giriş, daxil olma yeri',
       'د خ ل',
-      4,
+      3,
       plural: 'مَدَاخِلُ',
     ),
     Vocab(
@@ -757,7 +757,7 @@ const lesson60 = Lesson(
       'مَخْرَجٌ',
       'çıxış, qurtuluş yolu',
       'خ ر ج',
-      5,
+      1,
       plural: 'مَخَارِجُ',
     ),
   ],
@@ -1027,7 +1027,7 @@ const lesson61 = Lesson(
       'f',
     ),
   ],
-  quranWord: 'ٱلْمِيزَانَ',
+  quranWord: 'ٱلْمِيزَانَ / ٱلْمِكْيَالَ',
   quranNote: 'Rəhman surəsi 55:7-də «ٱلْمِيزَانَ» — وَزَنَ felindən مِفْعَالٌ vəznində düzəlmiş alət ismidir («tərəzi, ölçü»; əsli مِوْزَانٌ olub, kəsrədən sonra و hərfi ي-yə çevrilmişdir) və وَضَعَ felinin məfulu olaraq fəthə ilə mənsubdur. Hud surəsi 11:85-də «ٱلْمِكْيَالَ» — كَالَ felindən مِفْعَالٌ vəznində alət ismidir («ölçü qabı, çəki») və mənsub məful mövqeyindədir.',
   quranRefs: [QuranRef(55, 7, 'Rəhman', 3), QuranRef(11, 85, 'Hud', 2)],
   vocab: [
@@ -1060,7 +1060,7 @@ const lesson61 = Lesson(
       'مِرْصَادٌ',
       'gözətçi yeri, pusqu',
       'ر ص د',
-      1,
+      2,
       plural: 'مَرَاصِيدُ',
     ),
     Vocab(
@@ -1246,6 +1246,7 @@ const lesson61Exercises = <Ex>[
       'الْجَدِيدُ',
     ],
     orderAnswer: 'فَتَحْتُ الْبَابَ بِالْمِفْتَاحِ الْجَدِيدِ',
+    orderAlts: ['فَتَحْتُ بِالْمِفْتَاحِ الْجَدِيدِ الْبَابَ'],
     hint: 'بِالْمِفْتَاحِ məcrur olduğuna görə sifəti də kəsrə ilə gəlir: الْجَدِيدِ.',
     focus: ['مِفْتَاحٌ', 'فَتَحَ', 'بَابٌ', 'جَدِيدٌ'],
   ),

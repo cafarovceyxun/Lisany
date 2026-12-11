@@ -578,7 +578,8 @@ void main() {
         expect(acc.needsUnlock, isFalse);
         expect(state.lessonScores, {1: 90, 2: 85, 3: 70});
         expect(state.levelsDone(1), 3);
-        expect(state.xp, 200);
+        // Serverin bazası + bu cihazda qazanılan 10 XP (əvvəl maksimum idi — 10 itirdi).
+        expect(state.xp, 210);
         expect(
           ((await serverProgress(api, acc))['lessonScores'] as Map)['3'],
           70,

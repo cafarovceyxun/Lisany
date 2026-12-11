@@ -58,33 +58,61 @@ void main() {
     await close(t);
   });
 
-  testWidgets('cümlə qurmada seçilən söz yerində boz qalır, qonşular tərpənmir', (
+  testWidgets(
+    'cümlə qurmada seçilən söz yerində boz qalır, qonşular tərpənmir',
+    (t) async {
+      const q = Ex(
+        'o1',
+        ExKind.order,
+        promptAz: 'Bu daşdır, o isə qapıdır.',
+        options: ['وَذَلِكَ', 'بَابٌ', 'هَذَا', 'حَجَرٌ'],
+        orderAnswer: 'هَذَا حَجَرٌ وَذَلِكَ بَابٌ',
+        focus: ['وَ', 'حَجَرٌ', 'بَابٌ'],
+      );
+      await open(t, [q]);
+      await t.pump(const Duration(seconds: 2)); // giriş animasiyaları bitsin
+      final before = {for (final w in q.options) w: t.getTopLeft(find.text(w))};
+      await t.tap(find.text('هَذَا'));
+      await t.pump(const Duration(seconds: 2));
+      expect(find.byKey(const ValueKey('used-chip')), findsOneWidget);
+      for (final w in ['وَذَلِكَ', 'بَابٌ', 'حَجَرٌ']) {
+        expect(t.getTopLeft(find.text(w)), before[w], reason: w);
+      }
+      // Boz yer toxunuşa cavab vermir — söz ikinci dəfə əlavə olunmur.
+      await t.tap(find.text('حَجَرٌ'));
+      await t.pump(const Duration(seconds: 2));
+      expect(find.byKey(const ValueKey('used-chip')), findsNWidgets(2));
+      expect(t.getTopLeft(find.text('بَابٌ')), before['بَابٌ']);
+      await close(t);
+    },
+  );
+
+  testWidgets('cümlə qurmada alternativ düzgün sıra da qəbul olunur', (
     t,
   ) async {
     const q = Ex(
-      'o1',
+      'o2',
       ExKind.order,
-      promptAz: 'Bu daşdır, o isə qapıdır.',
-      options: ['وَذَلِكَ', 'بَابٌ', 'هَذَا', 'حَجَرٌ'],
-      orderAnswer: 'هَذَا حَجَرٌ وَذَلِكَ بَابٌ',
-      focus: ['وَ', 'حَجَرٌ', 'بَابٌ'],
+      promptAz: 'Tələbələr məsciddə oturdular.',
+      options: ['جَلَسَ', 'الطُّلَّابُ', 'فِي', 'الْمَسْجِدِ'],
+      orderAnswer: 'جَلَسَ الطُّلَّابُ فِي الْمَسْجِدِ',
+      orderAlts: ['جَلَسَ فِي الْمَسْجِدِ الطُّلَّابُ'],
+      focus: ['جَلَسَ'],
     );
+    expect(q.acceptsOrder('جَلَسَ الطُّلَّابُ فِي الْمَسْجِدِ'), isTrue);
+    expect(q.acceptsOrder('فِي الْمَسْجِدِ جَلَسَ الطُّلَّابُ'), isFalse);
+    final results = <bool>[];
+    AppAudio.instance.onFeedback = results.add;
+    addTearDown(() => AppAudio.instance.onFeedback = null);
     await open(t, [q]);
-    await t.pump(const Duration(seconds: 2)); // giriş animasiyaları bitsin
-    final before = {
-      for (final w in q.options) w: t.getTopLeft(find.text(w)),
-    };
-    await t.tap(find.text('هَذَا'));
     await t.pump(const Duration(seconds: 2));
-    expect(find.byKey(const ValueKey('used-chip')), findsOneWidget);
-    for (final w in ['وَذَلِكَ', 'بَابٌ', 'حَجَرٌ']) {
-      expect(t.getTopLeft(find.text(w)), before[w], reason: w);
+    for (final w in ['جَلَسَ', 'فِي', 'الْمَسْجِدِ', 'الطُّلَّابُ']) {
+      await t.tap(find.text(w).last);
+      await t.pump(const Duration(milliseconds: 300));
     }
-    // Boz yer toxunuşa cavab vermir — söz ikinci dəfə əlavə olunmur.
-    await t.tap(find.text('حَجَرٌ'));
-    await t.pump(const Duration(seconds: 2));
-    expect(find.byKey(const ValueKey('used-chip')), findsNWidgets(2));
-    expect(t.getTopLeft(find.text('بَابٌ')), before['بَابٌ']);
+    await t.tap(find.text('YOXLA'));
+    await t.pump(const Duration(milliseconds: 400));
+    expect(results, [true]);
     await close(t);
   });
 

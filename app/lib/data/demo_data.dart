@@ -9,7 +9,8 @@ class Vocab {
   final String id, ar, az, root;
   final String? plural;
 
-  /// Quranda təxmini işlənmə sayı (content/tools/quran_counts.py).
+  /// Quranda işlənmə sayı — Quranic Arabic Corpus-dan (content/quran_counts.json,
+  /// content/tools/quran_corpus_counts.py). Əl ilə dəyişmə.
   final int quranCount;
   const Vocab(
     this.id,

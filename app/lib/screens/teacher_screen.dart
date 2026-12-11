@@ -8,7 +8,7 @@ import '../data/account/account_service.dart';
 import '../data/account/classroom.dart';
 import '../data/activity.dart';
 import '../data/app_state.dart' show Mistake, appState;
-import '../data/course.dart' show Lesson;
+import '../data/course.dart' show Lesson, course, lessonByN;
 import '../data/demo_data.dart';
 import '../data/exercises.dart';
 import '../data/review_bank.dart';
@@ -16,6 +16,8 @@ import '../theme.dart';
 import '../widgets/activity_chart.dart';
 import '../widgets/class_demo.dart';
 import '../widgets/common.dart';
+import '../widgets/homework.dart';
+import '../widgets/level_sheet.dart' show levelName, levelOrdinal;
 import '../widgets/mistake_words.dart';
 import 'account_screen.dart' show promptUnlock;
 import 'class_board_screen.dart';
@@ -312,6 +314,66 @@ class _ClassScreenState extends State<_ClassScreen> {
     }
   }
 
+  /// Təklif olunan dərs: şagirdlərin ortancının növbəti dərsi.
+  int get _suggestLesson {
+    final done = [for (final s in _c.students) s.lessonsDone]..sort();
+    final n = done.isEmpty ? 1 : done[done.length ~/ 2] + 1;
+    return lessonByN(n) == null ? 1 : n;
+  }
+
+  Future<void> _editHomework(ClassAssignment? old) async {
+    final r = await showDialog<ClassAssignment>(
+      context: context,
+      builder: (_) => _HomeworkDialog(
+        old: old,
+        suggest: _suggestLesson,
+        given: {for (final a in _c.assignments) a.lesson},
+      ),
+    );
+    if (r == null || !mounted) return;
+    try {
+      final c = await _room.assign(_c.id, r.lesson, r.level, due: r.due);
+      if (mounted) setState(() => _c = c);
+    } on AccountException catch (e) {
+      if (!mounted) return;
+      _snack(
+        context,
+        e.code == 'limit'
+            ? 'Bir sinifdə ən çox 30 ev tapşırığı ola bilər — köhnələrini sil.'
+            : _err(e),
+      );
+    } catch (e) {
+      if (mounted) _snack(context, _err(e));
+    }
+  }
+
+  Future<void> _openHomework(ClassAssignment a) async {
+    final act = await showModalBottomSheet<String>(
+      context: context,
+      backgroundColor: C.surface,
+      isScrollControlled: true,
+      builder: (_) => _HomeworkSheet(cls: _c, a: a),
+    );
+    if (!mounted || act == null) return;
+    if (act == 'edit') return _editHomework(a);
+    final l = lessonByN(a.lesson);
+    final ok = await _confirm(
+      context,
+      'Ev tapşırığı silinsin?',
+      '${l?.label ?? 'Dərs ${a.lesson}'} şagirdlərin siyahısından çıxacaq. '
+          'Onların irəliləyişi dəyişmir.',
+      'Sil',
+      danger: true,
+    );
+    if (!ok) return;
+    try {
+      final c = await _room.unassign(_c.id, a.lesson);
+      if (mounted) setState(() => _c = c);
+    } catch (e) {
+      if (mounted) _snack(context, _err(e));
+    }
+  }
+
   List<ClassStudent> get _sorted {
     final today = DateTime.now();
     final l = [..._c.students];
@@ -425,6 +487,12 @@ class _ClassScreenState extends State<_ClassScreen> {
                 name: _c.name,
                 teacher: true,
               ),
+            ),
+            const SizedBox(height: 24),
+            _HomeworkSection(
+              cls: _c,
+              onAdd: () => _editHomework(null),
+              onOpen: _openHomework,
             ),
             if (studs.isNotEmpty) ...[
               const SizedBox(height: 12),
@@ -584,6 +652,429 @@ class _BoardPanel extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+/// Şagirdlərdən neçəsi bitirib (nüsxəsi açılmayanlar naməlumdur).
+({int done, int unknown}) _homeworkCount(TeacherClass c, ClassAssignment a) {
+  var done = 0, unknown = 0;
+  for (final s in c.students) {
+    if (s.unreadable) {
+      unknown++;
+    } else if (a.doneBy(s.levelsDone)) {
+      done++;
+    }
+  }
+  return (done: done, unknown: unknown);
+}
+
+/// Sinif ekranında: verilmiş ev tapşırıqları və «Ver» düyməsi.
+class _HomeworkSection extends StatelessWidget {
+  final TeacherClass cls;
+  final VoidCallback onAdd;
+  final ValueChanged<ClassAssignment> onOpen;
+  const _HomeworkSection({
+    required this.cls,
+    required this.onAdd,
+    required this.onOpen,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final now = DateTime.now();
+    final total = cls.students.length;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          children: [
+            const Expanded(child: SectionLabel('Ev tapşırıqları')),
+            TextButton.icon(
+              key: const Key('homework-add'),
+              onPressed: onAdd,
+              style: TextButton.styleFrom(
+                padding: const EdgeInsets.only(bottom: 10),
+              ),
+              icon: const Icon(Icons.add_rounded, size: 18, color: C.accent),
+              label: Text(
+                'Ev tapşırığı ver',
+                style: ui(13, color: C.accent, weight: FontWeight.w700),
+              ),
+            ),
+          ],
+        ),
+        if (cls.assignments.isEmpty)
+          Text(
+            'Dərs və səviyyə seç — şagirdlər onu ana səhifədə, yolun başında görəcək. '
+            'Kimin bitirdiyini burada görəcəksən.',
+            style: ui(13, color: C.muted, height: 1.4),
+          ),
+        for (final a in cls.assignments)
+          if (lessonByN(a.lesson) case final l?)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: Panel(
+                onTap: () => onOpen(a),
+                padding: const EdgeInsets.fromLTRB(16, 12, 10, 12),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            '${l.label} · ${l.az}',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: ui(14, weight: FontWeight.w600),
+                          ),
+                          const SizedBox(height: 2),
+                          Text(
+                            assignmentLine(a, now),
+                            style: ui(
+                              12,
+                              color: a.overdue(now) ? C.danger : C.muted,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    if (total > 0) ...[
+                      const SizedBox(width: 8),
+                      Builder(
+                        builder: (_) {
+                          final n = _homeworkCount(cls, a);
+                          return Text(
+                            '${n.done}/$total',
+                            key: Key('homework-count-${a.lesson}'),
+                            style: ui(
+                              14,
+                              weight: FontWeight.w700,
+                              color: n.done == total ? C.accent : C.gold,
+                            ),
+                          );
+                        },
+                      ),
+                    ],
+                    const Icon(Icons.chevron_right_rounded, color: C.faint),
+                  ],
+                ),
+              ),
+            ),
+      ],
+    );
+  }
+}
+
+/// Bir ev tapşırığı: kim bitirib, kim yox; dəyiş / sil.
+class _HomeworkSheet extends StatelessWidget {
+  final TeacherClass cls;
+  final ClassAssignment a;
+  const _HomeworkSheet({required this.cls, required this.a});
+
+  @override
+  Widget build(BuildContext context) {
+    final l = lessonByN(a.lesson);
+    final done = <ClassStudent>[], left = <ClassStudent>[];
+    final unknown = <ClassStudent>[];
+    for (final s in cls.students) {
+      (s.unreadable
+              ? unknown
+              : a.doneBy(s.levelsDone)
+              ? done
+              : left)
+          .add(s);
+    }
+    Widget group(String title, List<ClassStudent> l, Color color, bool prog) =>
+        l.isEmpty
+        ? const SizedBox.shrink()
+        : Padding(
+            padding: const EdgeInsets.only(top: 14),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  '$title (${l.length})',
+                  style: ui(13, color: color, weight: FontWeight.w700),
+                ),
+                const SizedBox(height: 6),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 6,
+                  children: [
+                    for (final s in l)
+                      Chip(
+                        backgroundColor: C.bg,
+                        side: BorderSide(color: color.withValues(alpha: 0.4)),
+                        label: Text(
+                          prog && a.level > 1
+                              ? '@${s.username} · ${s.levelsDone(a.lesson)}/${a.level}'
+                              : '@${s.username}',
+                          style: ui(12),
+                        ),
+                      ),
+                  ],
+                ),
+              ],
+            ),
+          );
+    return SafeArea(
+      child: ConstrainedBox(
+        constraints: BoxConstraints(
+          maxHeight: MediaQuery.of(context).size.height * 0.8,
+        ),
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(20, 20, 20, 12),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                '${l?.label ?? 'Dərs ${a.lesson}'} · ${l?.az ?? ''}',
+                style: ui(17, weight: FontWeight.w700),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                assignmentLine(a, DateTime.now()),
+                style: ui(13, color: C.muted),
+              ),
+              if (cls.students.isEmpty)
+                Padding(
+                  padding: const EdgeInsets.only(top: 14),
+                  child: Text(
+                    'Sinifdə hələ şagird yoxdur.',
+                    style: ui(13, color: C.muted),
+                  ),
+                ),
+              group('Bitirib', done, C.accent, false),
+              group('Hələ bitirməyib', left, C.gold, true),
+              group('Məlumatı açılmadı', unknown, C.faint, false),
+              const SizedBox(height: 16),
+              Row(
+                children: [
+                  TextButton.icon(
+                    onPressed: () => Navigator.pop(context, 'delete'),
+                    icon: const Icon(
+                      Icons.delete_outline_rounded,
+                      color: C.danger,
+                      size: 18,
+                    ),
+                    label: Text('Sil', style: ui(14, color: C.danger)),
+                  ),
+                  const Spacer(),
+                  TextButton.icon(
+                    key: const Key('homework-edit'),
+                    onPressed: () => Navigator.pop(context, 'edit'),
+                    icon: const Icon(
+                      Icons.edit_rounded,
+                      color: C.accent,
+                      size: 18,
+                    ),
+                    label: Text(
+                      'Dəyiş',
+                      style: ui(14, color: C.accent, weight: FontWeight.w700),
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Ev tapşırığı ver / dəyiş: kitab → dərs, səviyyə, son tarix.
+class _HomeworkDialog extends StatefulWidget {
+  final ClassAssignment? old;
+  final int suggest;
+
+  /// Artıq verilmiş dərslər (yenisini verəndə xəbərdarlıq üçün).
+  final Set<int> given;
+  const _HomeworkDialog({
+    required this.old,
+    required this.suggest,
+    required this.given,
+  });
+
+  @override
+  State<_HomeworkDialog> createState() => _HomeworkDialogState();
+}
+
+/// Son tarix seçimi: gün sayı (null = tarixsiz).
+const _dueChoices = <(String, int?)>[
+  ('Tarixsiz', null),
+  ('Sabah', 1),
+  ('3 gün', 3),
+  ('1 həftə', 7),
+  ('2 həftə', 14),
+];
+
+class _HomeworkDialogState extends State<_HomeworkDialog> {
+  late int _lesson = widget.old?.lesson ?? widget.suggest;
+  late int _level = widget.old?.level ?? 1;
+  int? _days;
+
+  @override
+  void initState() {
+    super.initState();
+    _days = _initialDays(); // _keptDue-ni də qoyur — build-dən əvvəl
+  }
+
+  // Köhnə tarix seçimlərdən birinə düşmürsə onu saxla.
+  DateTime? _keptDue;
+
+  int? _initialDays() {
+    final d = widget.old?.due;
+    if (d == null) return null;
+    final now = DateTime.now();
+    final n = d.difference(DateTime(now.year, now.month, now.day)).inDays;
+    if (_dueChoices.any((c) => c.$2 == n)) return n;
+    _keptDue = d;
+    return -1;
+  }
+
+  DateTime? get _due {
+    if (_days == -1) return _keptDue;
+    final d = _days;
+    if (d == null) return null;
+    final now = DateTime.now();
+    return DateTime(now.year, now.month, now.day + d);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final editing = widget.old != null;
+    final book = bookOf(_lesson);
+    final inBook = [
+      for (final l in course)
+        if (bookOf(l.n) == book) l,
+    ];
+    final now = DateTime.now();
+    Widget chip(String label, bool on, VoidCallback tap, {Key? key}) =>
+        ChoiceChip(
+          key: key,
+          label: Text(label, style: ui(13, color: on ? C.onAccent : C.text)),
+          selected: on,
+          showCheckmark: false,
+          selectedColor: C.accent,
+          backgroundColor: C.bg,
+          onSelected: (_) => setState(tap),
+        );
+    return AlertDialog(
+      backgroundColor: C.surface,
+      title: Text(
+        editing ? 'Ev tapşırığını dəyiş' : 'Ev tapşırığı ver',
+        style: ui(18, weight: FontWeight.w700),
+      ),
+      content: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (!editing) ...[
+              Text('Kitab', style: ui(12, color: C.muted)),
+              const SizedBox(height: 6),
+              Wrap(
+                spacing: 8,
+                children: [
+                  for (var b = 1; b <= bookFirstLesson.length; b++)
+                    chip(
+                      '$b',
+                      b == book,
+                      () => _lesson = bookFirstLesson[b - 1],
+                      key: Key('homework-book-$b'),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 12),
+              Text('Dərs', style: ui(12, color: C.muted)),
+              DropdownButton<int>(
+                key: const Key('homework-lesson'),
+                value: _lesson,
+                isExpanded: true,
+                dropdownColor: C.surface,
+                items: [
+                  for (final l in inBook)
+                    DropdownMenuItem(
+                      value: l.n,
+                      child: Text(
+                        'Dərs ${lessonInBook(l.n)} · ${l.az}',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: ui(14),
+                      ),
+                    ),
+                ],
+                onChanged: (v) => setState(() => _lesson = v ?? _lesson),
+              ),
+              if (widget.given.contains(_lesson))
+                Text(
+                  'Bu dərs artıq verilib — səviyyə və tarix yenilənəcək.',
+                  style: ui(12, color: C.gold),
+                ),
+            ] else
+              Text(
+                lessonByN(_lesson)?.label ?? 'Dərs $_lesson',
+                style: ui(15, weight: FontWeight.w600),
+              ),
+            const SizedBox(height: 14),
+            Text('Hansı səviyyəyə qədər', style: ui(12, color: C.muted)),
+            const SizedBox(height: 6),
+            Wrap(
+              spacing: 8,
+              runSpacing: 6,
+              children: [
+                for (var lv = 1; lv <= Lesson.levelCount; lv++)
+                  chip(
+                    '$lv',
+                    lv == _level,
+                    () => _level = lv,
+                    key: Key('homework-level-$lv'),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 4),
+            Text(
+              _level == 1
+                  ? 'Dərsi bitirmək (${levelName(1)})'
+                  : '${levelOrdinal(_level)} — ${levelName(_level)}',
+              style: ui(12, color: C.muted),
+            ),
+            const SizedBox(height: 14),
+            Text('Son tarix', style: ui(12, color: C.muted)),
+            const SizedBox(height: 6),
+            Wrap(
+              spacing: 8,
+              runSpacing: 6,
+              children: [
+                if (_keptDue != null)
+                  chip(dueText(_keptDue!, now), _days == -1, () => _days = -1),
+                for (final (label, d) in _dueChoices)
+                  chip(label, _days == d, () => _days = d),
+              ],
+            ),
+          ],
+        ),
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: Text('Ləğv et', style: ui(14, color: C.muted)),
+        ),
+        TextButton(
+          key: const Key('homework-save'),
+          onPressed: () => Navigator.pop(
+            context,
+            ClassAssignment(_lesson, _level, due: _due),
+          ),
+          child: Text(
+            editing ? 'Saxla' : 'Ver',
+            style: ui(14, color: C.accent, weight: FontWeight.w700),
+          ),
+        ),
+      ],
     );
   }
 }

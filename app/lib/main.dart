@@ -33,6 +33,8 @@ Future<void> main() async {
   });
   await AppAudio.instance.init();
   await appState.load();
+  // Ön plana qayıdanda seriya/ürəklər yenilənir (gün dəyişə bilər).
+  WidgetsBinding.instance.addObserver(appState);
   // Gündəlik xatırlatma: bildirişləri bu günün vəziyyətinə görə yenidən planlayır (arxada).
   await dailyReminder.init();
   // Hesab istəyə bağlıdır; backend URL-i yoxdursa söndürülüb. Sinxron arxada gedir, açılışı gözlətmir.

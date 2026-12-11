@@ -3,10 +3,12 @@ import 'package:material_ui/material_ui.dart';
 import '../data/course.dart';
 import '../data/demo_data.dart';
 import '../data/audio.dart';
+import '../data/audio_packs/audio_packs.dart';
 import '../data/quran_repo.dart';
 import '../data/tts.dart';
 import '../theme.dart';
 import '../data/vocab_images.dart';
+import '../widgets/audio_pack_ui.dart';
 import '../widgets/common.dart';
 import '../widgets/vocab_image.dart';
 import 'exercise_screen.dart';
@@ -338,8 +340,14 @@ class _ExamplesPage extends StatelessWidget {
     required this.onSpeed,
   });
 
+  // Kitab 2–4 səsi endiriləndə düymələr dərhal çıxsın.
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: audioPacks,
+    builder: (context, _) => _body(),
+  );
+
+  Widget _body() {
     final anyAudio = examples.any(
       (e) => AppAudio.instance.hasAsset(ttsAsset(e.ar)),
     );
@@ -361,6 +369,8 @@ class _ExamplesPage extends StatelessWidget {
             ],
           ),
         ),
+        // Kitab 2–4-ün səsi app-da deyil (paket) — yüklənməyibsə səbəbi və «Yüklə».
+        if (!anyAudio && bookOf(lessonN) > 1) const AudioPackLessonRow(),
         Expanded(
           child: ListView.builder(
             padding: const EdgeInsets.fromLTRB(20, 8, 20, 20),
@@ -657,11 +667,14 @@ class _QuranPageState extends State<_QuranPage> {
             children: [
               Pill('${q.surahAz} · ${q.ref}', color: C.gold),
               const Spacer(),
-              PlayButton(
-                size: 32,
-                color: C.gold,
-                asset: AppAudio.ayahAsset(q.surah, q.ayah),
-              ),
+              if (AppAudio.instance.hasAsset(
+                AppAudio.ayahAsset(q.surah, q.ayah),
+              ))
+                PlayButton(
+                  size: 32,
+                  color: C.gold,
+                  asset: AppAudio.ayahAsset(q.surah, q.ayah),
+                ),
             ],
           ),
           const SizedBox(height: 10),
@@ -678,10 +691,11 @@ class _QuranPageState extends State<_QuranPage> {
                       setState(() => _sel = on ? '${q.ref}#$i' : null);
                       // Söz səsi yalnız söz bölgüsü Quran.com ilə uyğun
                       // gələndə (wbw != null) — əks halda nömrələr sürüşür.
-                      if (on && ayah.wbw != null) {
-                        AppAudio.instance.toggle(
-                          AppAudio.wordAsset(q.surah, q.ayah, i + 1),
-                        );
+                      final word = AppAudio.wordAsset(q.surah, q.ayah, i + 1);
+                      if (on &&
+                          ayah.wbw != null &&
+                          AppAudio.instance.hasAsset(word)) {
+                        AppAudio.instance.toggle(word);
                       }
                     },
                     child: AnimatedContainer(
@@ -716,7 +730,11 @@ class _QuranPageState extends State<_QuranPage> {
                     word: ayah.words[selIdx],
                     meaning: ayah.wbw?[selIdx],
                     position: '${q.ref}:${selIdx + 1}',
-                    audio: ayah.wbw == null
+                    audio:
+                        ayah.wbw == null ||
+                            !AppAudio.instance.hasAsset(
+                              AppAudio.wordAsset(q.surah, q.ayah, selIdx + 1),
+                            )
                         ? null
                         : AppAudio.wordAsset(q.surah, q.ayah, selIdx + 1),
                   ),

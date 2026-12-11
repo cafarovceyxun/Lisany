@@ -171,7 +171,8 @@ ssh lisany 'sudo install -m 644 /tmp/privacy.html /tmp/support.html /opt/lisany/
   sudo docker restart lisany-web'   # Caddyfile-da `admin off` — `caddy reload` işləmir
 curl -sI https://lisany.cafarovceyxun.com/.well-known/apple-app-site-association   # 200, application/json
 ```
-AASA faylı olmasa `try_files` `/index.html`-i (HTML) qaytarır və iOS-da giriş açarı «domen təsdiqi» xətası verir.
+AASA faylı olmasa 404 qaytarılır (2026-12-11-dən əvvəl `try_files` `/index.html`-i — HTML — qaytarırdı) və iOS-da giriş
+açarı «domen təsdiqi» xətası verir. Olmayan hər yol 404-dür; `/media/*` 7 gün, `/demo/img|audio/*` 1 gün keşlənir.
 App ID: `G442RZYG7Y.com.cafarovceyxun.lisany` (Team ID + bundle id) — Team dəyişsə faylı da dəyiş.
 
 Hüquq serverdə (RLS) yoxlanır, admin səhifəsi heç nəyi qorumur.
@@ -263,7 +264,8 @@ Miqrasiyalar: `20261208150000_lisany_accounts.sql` (köməkçilər, `lisany_rate
   yoxsa release APK-da giriş açarı "domen təsdiqi" xətası verir. Debug açarı da qalsın (sınaq üçün).
 - `ENABLE_EMAIL_AUTOCONFIRM=true` (gizli e-poçta məktub getmir), `DISABLE_SIGNUP=false`, amma
   `before_user_created` hook-u (`lisany_before_user_created`) yalnız app e-poçtunu buraxır
-  (IP üzrə 5/saat, ümumi 300/saat); başqa e-poçt `lisany_admin_emails`-də deyilsə 403 `signup_closed`.
+  (IP üzrə 5/saat, ümumi 300/saat; GoTrue IP ötürməsə ayrıca `signup:noip` qovası 30/saat + Postgres log-unda
+  `WARNING … ip_address boşdur`); başqa e-poçt `lisany_admin_emails`-də deyilsə 403 `signup_closed`.
   Studio-da admin yaradanda əvvəl e-poçtu ora yaz.
 
 RPC-lər (JWT ilə; xəta `{"error": kod}` kimi qayıdır, atılmır):
@@ -272,10 +274,10 @@ RPC-lər (JWT ilə; xəta `{"error": kod}` kimi qayıdır, atılmır):
 |---|---|
 | `lisany_me()` | hesab + irəliləyiş + `rev` (sətri ilk dəfə yaradır; app e-poçtu deyilsə `no_account`) |
 | `lisany_set_keys(p_password, p_key_wrap, p_public_key, p_private_enc)` | şifrə açarlarını bir dəfə qoyur (parol yoxlanır; varsa `keys_exist`) |
-| `lisany_save_progress(p_progress_enc, p_summary, p_base_rev)` | şifrəli irəliləyiş + açıq xülasə; `rev` uyğun deyilsə `conflict` + serverdəki `progress_enc` |
-| `lisany_update_profile(p_username, p_share, p_leaderboard)` | ad və paylaşma |
+| `lisany_save_progress(p_progress_enc, p_summary, p_base_rev)` | şifrəli irəliləyiş + açıq xülasə; `rev` uyğun deyilsə `conflict` + serverdəki `progress_enc`. İstifadəçi üzrə ~2 s-də bir yazı (`rate_limited` — app səssiz təkrarlayır). Xülasə hədləri: dərs/tac ≤ `lisany_lesson_count()` (88), seriya ≤ qeydiyyatdan keçən gün + 1, XP bir yazışda ən çox +`lisany_xp_step()` (2000; azalma sərbəst) |
+| `lisany_update_profile(p_username, p_share, p_leaderboard)` | ad və paylaşma; sinif üzvü / sinfi olan müəllim adı silə bilmir (`in_class`) |
 | `lisany_change_password(p_old, p_new, p_key_wrap)` / `lisany_new_recovery_code` / `lisany_delete_account` | parol tələb edir (10/saat); parol dəyişəndə açar yeni parolla yenidən bağlanır |
-| `lisany_profile` / `lisany_leaderboard` (anon da) / `lisany_friends` / `lisany_friend_add` / `lisany_friend_remove` | paylaşma |
+| `lisany_profile` / `lisany_leaderboard` (anon da) / `lisany_friends` / `lisany_friend_add` / `lisany_friend_remove` | paylaşma. Reytinqdə yer `lisany_board_cache`-dən (≤ 60 s köhnə; ad/rəqəm/gizlilik canlı). Gizli hesab (paylaşmır və ya `hidden`) ad ilə tapılmır — `friend_add`/`friend_remove` `not_found`, aramızda sorğu/dostluq yoxdursa |
 
 Giriş açarlarının siyahısı/silinməsi GoTrue-nun öz `/auth/v1/passkeys` API-sidir.
 
@@ -309,20 +311,68 @@ server və admin onu oxuya bilmir.
 | `lisany_class_push(p_class, p_payload)` / `lisany_my_classes()` / `lisany_class_leave(p_class)` | şagird | nüsxəni yeniləyir / siyahı / razılığı geri götürür |
 | `lisany_class_set_board(p_class, p_on)` | müəllim | sinif lövhəsini şagirdlərə açır/bağlayır (`20261209120000_lisany_class_board.sql`) |
 | `lisany_class_board(p_class, p_names)` | müəllim / üzv | ümumi rəqəmlər (hamıya, adsız) + adlı sıralama — yalnız müəllimə və özü razılıq vermiş şagirdə, yalnız razılıq verənlər; bağlıdırsa `board_off`. Şagird siyahını ilk dəfə `p_names = true` ilə alır (`names_hidden`); siyahıda başqası varsa `peeked_at` yazılır, `locked_until` = +1 gün |
+| `lisany_class_assign(p_class, p_lesson, p_level, p_due)` / `lisany_class_unassign(p_class, p_lesson)` | müəllim | ev tapşırığı: dərs `n` + səviyyə 1–5 + son tarix (bu gündən ≤ 366 gün, və ya null); bir dərsə bir tapşırıq (təkrar = yeniləmə), 30/sinif. Siyahı `lisany_class_json` və `lisany_my_classes`-də `assignments`-dir. Kim bitirib — server bilmir, müəllimin app-ı şifrəli nüsxədən hesablayır (`20261211120000_lisany_class_assignments.sql`) |
 | `lisany_class_show_me(p_class, p_on)` | şagird | lövhədə adımı göstər — qarşılıqlı: razılıq verməyən başqalarını da görmür. Bağlamaq: sıralamaya baxmayıbsa dərhal, baxıbsa baxışdan 1 gün sonra (yoxsa `share_locked`). Təkrar «aç» baxış qeydini sıfırlamır |
 
 SQL testi (tranzaksiya içində, geri qaytarılır):
 ```bash
-cd backend/supabase && for t in lisany_accounts lisany_teachers lisany_class_board; do (echo 'begin;'; cat tests/${t}_test.sql; echo 'rollback;') \
+cd backend/supabase && for t in lisany_accounts lisany_teachers lisany_class_board lisany_class_assignments lisany_hardening; do (echo 'begin;'; cat tests/${t}_test.sql; echo 'rollback;') \
   | ssh lisany 'sudo docker exec -i lisany-db psql -U supabase_admin -d postgres -v ON_ERROR_STOP=1 -q'; done
 ```
 (Hər fayl ayrı tranzaksiyadadır — ikisi də `t_ids` yaradır.)
 Uçdan-uca (GoTrue qeydiyyatı, bərpa, passkey seçimləri, hook, IP limiti): `smoke_test.py` (yuxarıda).
 Telefonda giriş açarının özü yalnız real cihazda yoxlanır (Android 9+, Bitwarden üçün 14+).
 
-**Moderasiya** (pis ad): hələlik SQL ilə —
-`update public.lisany_accounts set hidden = true where username = '<ad>';` (reytinqdən və axtarışdan
-çıxır, dostları görməyə davam edir).
+**Moderasiya** (pis ad): admin panelində «İstifadəçilər · moderasiya» bölməsi (`admin/app.js` → `loadUsers`):
+ad ilə axtarış, «Gizlət» / «Göstər». `hidden` hesabı reytinqdən, açıq profildən (`lisany_profile`) və sinif lövhəsinin
+adlı siyahısından çıxarır; dostları görməyə davam edir. Ad ilə onu dost əlavə etmək olmur (`not_found`), amma o
+özü sorğu göndərə bilər — sorğu göndərdiyi hesab onu tapıb qəbul edir. Admin yalnız açıq
+sütunları oxuyur və yalnız `hidden`-i dəyişə bilir (sütun GRANT-ı + `lisany_accounts_admin_*` RLS;
+`tests/lisany_admin_passkey_only_test.sql` yoxlayır). Ehtiyat yol — SQL:
+`update public.lisany_accounts set hidden = true where username = '<ad>';`
+
+DB yedəyi: `oracle/backup/README.md`. Kitab 2–4 səs paketləri: `oracle/audio-packs.md`.
+
+### Sərtləşdirmə (2026-12-11) — tətbiq etmək
+
+`supabase/migrations/20261211150000_lisany_hardening.sql` (reytinq keşi, irəliləyiş hədləri, `in_class`, gizli hesabın
+dostluqda tapılmaması, IP-siz qeydiyyat qovası) + `oracle/web/Caddyfile` (olmayan yol 404, şəkil/səs keşi).
+Miqrasiya adını silmiş sinif üzvlərinin üzvlüyünü **bir dəfə silir** (müəllim onları görmür, çıxara da bilmirdi).
+Köhnə app (bu buraxılışdan əvvəlki) `rate_limited`-i sinxron xətası kimi göstərər və növbəti sinxronda yazar — zərər yoxdur.
+
+1. Əvvəl testlər — hər biri ayrıca tranzaksiyada, miqrasiya ilə birlikdə, sonda geri qaytarılır (server dəyişmir;
+   testlər ayrı olmalıdır — hamısı `t_ids` yaradır):
+   ```bash
+   cd backend/supabase && for t in lisany_hardening lisany_accounts lisany_teachers lisany_class_board lisany_class_assignments; do
+     (echo 'begin;'; cat migrations/20261211150000_lisany_hardening.sql tests/${t}_test.sql; echo 'rollback;') \
+     | ssh lisany 'sudo docker exec -i lisany-db psql -U supabase_admin -d postgres -v ON_ERROR_STOP=1 -q'; done
+   ```
+   Gözlənilən: hər faylın `HAMISI KEÇDİ` sətri, xəta yox. (`lisany_accounts_test` dəyişib: gizli hesab artıq ad ilə dost
+   əlavə olunmur.)
+2. Miqrasiya (yuxarıdakı «Miqrasiya» əmri): `scp` + `psql -v ON_ERROR_STOP=1 < /tmp/20261211150000_lisany_hardening.sql`.
+3. Smoke test (`smoke_test.py`, yuxarıda «Yoxlama»): paylaşan istifadəçi reytinqdə dərhal görünməlidir.
+4. Caddyfile — əvvəl ayrıca konteynerdə yoxla, sonra köçür (`admin off` — reload yox, restart):
+   ```bash
+   scp backend/oracle/web/Caddyfile lisany:/tmp/Caddyfile.lisany
+   ssh lisany 'sudo docker run --rm -v /tmp/Caddyfile.lisany:/etc/caddy/Caddyfile:ro caddy:2 \
+     caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile'
+   ssh lisany 'sudo cp -a /opt/lisany/volumes/web/Caddyfile /opt/lisany/volumes/web/Caddyfile.bak-$(date +%F) && \
+     sudo install -m 644 /tmp/Caddyfile.lisany /opt/lisany/volumes/web/Caddyfile && sudo docker restart lisany-web'
+   ```
+5. Yoxla (hamısı gözlənilən statusu verməlidir):
+   ```bash
+   B=https://lisany.cafarovceyxun.com
+   for u in / /admin/ /privacy /support /config.js /demo/lesson1.json \
+            /.well-known/apple-app-site-association /.well-known/assetlinks.json; do
+     printf '%s %s\n' "$(curl -s -o /dev/null -w '%{http_code} %{content_type}' $B$u)" "$u"; done   # hamısı 200
+   curl -s -o /dev/null -w '%{http_code}\n' $B/yoxdur          # 404
+   curl -sI $B/media/icon-192.png | grep -i cache-control      # public, max-age=604800
+   curl -sI $B/admin/ | grep -i content-security-policy        # CSP yerində
+   ```
+   AASA `application/json` olmalıdır. Sonra admin panelini brauzerdə aç, konsola bax; app-da reytinq və dostlar ekranını aç.
+
+Caddy-də IP limiti yoxdur: `caddy:2` obrazında `rate_limit` modulu yoxdur (xcaddy ilə `mholt/caddy-ratelimit`-li
+obraz qurmaq lazımdır; nümunə Caddyfile-da şərhdədir). Limitlər SQL-dədir.
 
 ## Hər buraxılış
 

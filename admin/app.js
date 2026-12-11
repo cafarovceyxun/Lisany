@@ -1,4 +1,4 @@
-// Admin paneli: lisany_releases / lisany_update_policy / lisany-apk bucket-i.
+// Admin paneli: lisany_releases / lisany_update_policy / lisany-apk bucket-i, istifadəçi moderasiyası (hidden).
 // Kanallar: android_apk (APK faylı bucket-ə yüklənir, app özü quraşdırır), android_play və ios
 // (faylı mağaza verir — yalnız versiya qeyd olunur, app mağaza səhifəsini açır).
 // Admin yoxlaması serverdədir (RLS); burada yalnız UI-ı uyğunlaşdırırıq.
@@ -130,7 +130,7 @@ async function afterLogin(session) {
     return;
   }
   show('app');
-  await selectPlatform(platform);
+  await Promise.all([selectPlatform(platform), loadUsers()]);
 }
 
 // ---------------------------------------------------------------- giriş açarları
@@ -526,5 +526,97 @@ $('save-policy').addEventListener('click', async () => {
   msg('policy-msg', 'Yadda saxlandı.', 'ok');
   await loadPolicy();
 });
+
+// ---------------------------------------------------------------- istifadəçilər (moderasiya)
+// Admin lisany_accounts-dan yalnız açıq sütunları oxuya bilir (sütun GRANT-ı) və yalnız `hidden`-i dəyişir —
+// select('*') icazə xətası verir, ona görə sütunlar adla sadalanır. PostgREST 1000 sətirdə səssizcə kəsir:
+// siyahı USERS_PAGE-lik səhifələrlədir.
+
+const USERS_PAGE = 50;
+const USER_COLS = 'user_id, username, share_progress, in_leaderboard, hidden, lessons_done, crowns, xp, created_at';
+let users = [];
+let usersQuery = 0; // köhnə sorğunun cavabı yenisinin üstünə yazılmasın
+
+/** Axtarış mətni → ilike nümunəsi. Ad yalnız [a-z0-9_.]-dır; `_` ilike-da joker olduğu üçün qaçırılır. */
+function userPattern(q) {
+  const clean = q.toLowerCase().replace(/[^a-z0-9_.]/g, '');
+  return clean ? `%${clean.replace(/_/g, '\\_')}%` : null;
+}
+
+async function loadUsers(more = false) {
+  msg('users-msg', '');
+  const id = ++usersQuery;
+  const from = more ? users.length : 0;
+  let q = sb.from('lisany_accounts').select(USER_COLS).not('username', 'is', null);
+  const pattern = userPattern($('users-q').value);
+  if (pattern) q = q.ilike('username', pattern);
+  if ($('users-hidden').checked) q = q.eq('hidden', true);
+  const { data, error } = await q
+    .order('created_at', { ascending: false })
+    .order('user_id')
+    .range(from, from + USERS_PAGE - 1);
+  if (id !== usersQuery) return;
+  if (error) return msg('users-msg', `Siyahı yüklənmədi: ${error.message}`);
+  users = more ? [...users, ...data] : data;
+  show('users-more', data.length === USERS_PAGE);
+  $('users-count').textContent = users.length ? `${users.length} hesab göstərilir` : '';
+  renderUsers();
+}
+
+function renderUsers() {
+  const tb = $('users-list');
+  tb.replaceChildren();
+  if (!users.length) {
+    tb.append(el('tr', {}, el('td', { colSpan: 7, className: 'muted', textContent: 'Heç kim tapılmadı.' })));
+    return;
+  }
+  for (const u of users) {
+    const btn = u.hidden
+      ? el('button', { className: 'ghost', textContent: 'Göstər' })
+      : el('button', { className: 'danger', textContent: 'Gizlət' });
+    btn.onclick = () => setHidden(u, !u.hidden, btn);
+    const shares = !u.share_progress ? 'yox' : u.in_leaderboard ? 'profil + reytinq' : 'yalnız profil';
+    tb.append(
+      el('tr', {},
+        el('td', {}, el('b', { textContent: `@${u.username}` }),
+          u.hidden ? el('span', { className: 'badge halted', style: 'margin-left:8px', textContent: 'gizli' }) : null),
+        el('td', { textContent: u.lessons_done }),
+        el('td', { textContent: u.crowns }),
+        el('td', { textContent: u.xp }),
+        el('td', { className: 'small muted', textContent: shares }),
+        el('td', { className: 'small', textContent: date(u.created_at) }),
+        el('td', {}, btn),
+      ),
+    );
+  }
+}
+
+async function setHidden(u, hidden, btn) {
+  const question = hidden
+    ? `@${u.username} reytinqdən, açıq profildən və sinif lövhəsindən gizlədilsin?`
+    : `@${u.username} yenidən görünsün?`;
+  if (!confirm(question)) return;
+  btn.disabled = true;
+  msg('users-msg', '');
+  const { data, error } = await sb.from('lisany_accounts')
+    .update({ hidden })
+    .eq('user_id', u.user_id)
+    .select('user_id, hidden');
+  btn.disabled = false;
+  if (error) return msg('users-msg', `Alınmadı: ${error.message}`);
+  if (!data?.length) return msg('users-msg', 'Server heç nə dəyişmədi (RLS — admin deyilsən?)');
+  u.hidden = data[0].hidden;
+  renderUsers();
+  msg('users-msg', hidden ? `@${u.username} gizlədildi.` : `@${u.username} yenidən görünür.`, 'ok');
+}
+
+let usersTimer;
+$('users-q').addEventListener('input', () => {
+  clearTimeout(usersTimer);
+  usersTimer = setTimeout(() => loadUsers(), 300);
+});
+$('users-hidden').addEventListener('change', () => loadUsers());
+$('users-refresh').addEventListener('click', () => loadUsers());
+$('users-more').addEventListener('click', () => loadUsers(true));
 
 start();

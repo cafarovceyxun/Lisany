@@ -7,9 +7,13 @@ import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import 'package:just_audio/just_audio.dart';
 import 'package:path_provider/path_provider.dart';
 
+import 'audio_packs/audio_packs.dart';
+import 'audio_packs/pack_plan.dart';
+
 /// App səs oxuyucusu.
 /// Quran: yalnız real qiraət (content/tools/fetch_audio.py → assets/audio/ayah, wbw).
 /// Dərs cümlələri: assets/audio/tts (bax: tts.dart) — Quran üçün TTS yoxdur.
+/// Kitab 2–4-ün dərs və Quran səsləri app-da deyil, endirilən paketdədir (audio_packs/).
 /// Cavab effektləri: assets/audio/sfx (tool/gen_sfx.dart) — düz/səhv səslərinin
 /// bir neçə variantı, ardıcıl düz cavablar üçün kombo, cütləşdirmə notları, final.
 class AppAudio {
@@ -55,6 +59,8 @@ class AppAudio {
   /// boş düymə göstərilməsin.
   Future<void> init() async {
     await _clearAssetCache();
+    // Kitab 2–4 səsləri app-da yoxdur — endirilibsə sənəd qovluğundan oxunur (audio_packs.dart).
+    await audioPacks.init();
     try {
       final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
       _bundledAssets = manifest.listAssets().toSet();
@@ -78,8 +84,11 @@ class AppAudio {
     }
   }
 
-  /// Bu səs faylı app paketinə daxildirmi?
-  bool hasAsset(String asset) => _bundledAssets?.contains(asset) ?? false;
+  /// Bu səs çalına bilərmi: app paketindədir və ya (Kitab 2–4) endirilib yoxlanıb.
+  /// False olanda UI düyməni göstərmir — səssiz düymə olmasın.
+  bool hasAsset(String asset) => _isBundled(asset) || audioPacks.has(asset);
+
+  bool _isBundled(String asset) => _bundledAssets?.contains(asset) ?? false;
 
   /// Testlərdə cavab səslərini platforma kanalsız yoxlamaq üçün.
   @visibleForTesting
@@ -88,14 +97,10 @@ class AppAudio {
   /// Hazırda oxunan asset yolu (UI vəziyyəti üçün), yoxdursa null.
   final playing = ValueNotifier<String?>(null);
 
-  static String ayahAsset(int s, int a) =>
-      'assets/audio/ayah/${_p(s)}${_p(a)}.mp3';
+  static String ayahAsset(int s, int a) => ayahAudioPath(s, a);
 
   /// [word] 1-dən başlayır (Quran.com nömrələməsi).
-  static String wordAsset(int s, int a, int word) =>
-      'assets/audio/wbw/${_p(s)}_${_p(a)}_${_p(word)}.mp3';
-
-  static String _p(int n) => n.toString().padLeft(3, '0');
+  static String wordAsset(int s, int a, int word) => wordAudioPath(s, a, word);
 
   AudioPlayer _ensure() {
     if (_player case final p?) return p;
@@ -230,7 +235,14 @@ class AppAudio {
     }
     playing.value = asset;
     try {
-      await p.setAsset(asset);
+      // Əvvəl app-ın içi, sonra endirilmiş fayl. Endirilən fayl just_audio-nun asset keşinə
+      // düşmür (setFilePath birbaşa oxuyur), yenilənəndə köhnə səs çalınmır.
+      final local = _isBundled(asset) ? null : audioPacks.localPath(asset);
+      if (local != null) {
+        await p.setFilePath(local);
+      } else {
+        await p.setAsset(asset);
+      }
       await p.setSpeed(speed);
       await p.play();
     } catch (e) {
