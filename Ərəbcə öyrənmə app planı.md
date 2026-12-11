@@ -698,8 +698,8 @@ Lisany-nin öz Supabase stack-ı (Oracle, `/opt/lisany`) + ayrı domen, `backend
 - [x] DB yedəyi skripti (`backend/oracle/backup/`: pg_dump → age → Oracle Object Storage, systemd timer, bərpa təlimatı)
 - [x] CI: GitHub Actions (analyze, test, Corpus say yoxlaması, Kitab 3–4 generator uyğunluğu)
 - [x] Dil auditi: `ex68_10` (`فَمَا يَنْسَى`), `ex81_09` real cümlə, yeni səsləri ilə
-- [ ] Serverə: hardening miqrasiyası + SQL testi, Caddyfile (`backend/README.md` → «Sərtləşdirmə»)
-- [ ] Serverə: səs paketləri (`backend/oracle/audio-packs.md`; əvvəl fayllar, manifest ən sonda) — yoxsa Kitab 2–4 səssizdir
+- [x] Serverə: hardening miqrasiyası (5 SQL test paketi əvvəl rollback-da keçdi), Caddyfile (404, keş; ehtiyat `Caddyfile.bak-2026-12-11`), `smoke_test.py` — HAMISI KEÇDİ (2026-12-11). Smoke test reytinq keşindəki WHERE-siz `DELETE`-i tutdu (`pg_safeupdate`), düzəldilib; smoke test admin JWT-sinə `amr: passkey` əlavə olundu
+- [x] Serverə: səs paketləri `/audio/` (3 paket, 2795 fayl; 25 təsadüfi fayl HTTPS ilə sha256 yoxlandı, 2026-12-11)
 - [ ] Backup: OCI bucket + lifecycle + PAR, `age-keygen`, serverdə `install.sh`, ilk bərpa sınağı
 - [ ] `git rm --cached workspace.xml`, commit; repo public olanda CI-ın ilk işləməsinə bax
 - [ ] Caddy səviyyəsində IP limiti (rate_limit modullu obraz və ya Cloudflare)

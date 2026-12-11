@@ -55,11 +55,14 @@ def b64(b):
     return base64.urlsafe_b64encode(b).rstrip(b"=").decode()
 
 
-def jwt(sub, email):
+def jwt(sub, email, passkey=False):
     now = int(time.time())
     head = b64(json.dumps({"alg": "HS256", "typ": "JWT"}).encode())
-    body = b64(json.dumps({"sub": sub, "email": email, "role": "authenticated", "aud": "authenticated",
-                           "iat": now, "exp": now + 3600}).encode())
+    claims = {"sub": sub, "email": email, "role": "authenticated", "aud": "authenticated",
+              "iat": now, "exp": now + 3600}
+    if passkey:  # is_lisany_admin() admin sessiyasında amr-da passkey tələb edir (2026-12-09)
+        claims["amr"] = [{"method": "passkey", "timestamp": now}]
+    body = b64(json.dumps(claims).encode())
     sig = b64(hmac.new(SECRET.encode(), f"{head}.{body}".encode(), hashlib.sha256).digest())
     return f"{head}.{body}.{sig}"
 
@@ -120,7 +123,7 @@ sql(f"""insert into auth.users (instance_id, id, aud, role, email, created_at, u
         values ('{inst}', '{ADMIN}', 'authenticated', 'authenticated', 'smoke-admin-{CODE}@lisany.invalid', now(), now()),
                ('{inst}', '{USER}', 'authenticated', 'authenticated', 'smoke-user-{CODE}@lisany.invalid', now(), now());
         insert into public.lisany_admins (user_id) values ('{ADMIN}');""")
-TA, TU = jwt(ADMIN, "a"), jwt(USER, "u")
+TA, TU = jwt(ADMIN, "a", passkey=True), jwt(USER, "u")
 print(f"ünvan: {BASE} · test versionCode {CODE}", flush=True)
 
 try:

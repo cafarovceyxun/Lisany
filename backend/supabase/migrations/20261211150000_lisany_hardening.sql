@@ -72,7 +72,7 @@ begin
   -- Kilidi gözləyərkən başqası qurub bitiribsə, yenidən qurma.
   update lisany_board_meta set refreshed_at = now() where refreshed_at <= now() - interval '60 seconds';
   if not found then return; end if;
-  delete from lisany_board_cache;
+  delete from lisany_board_cache where true;  -- pg_safeupdate: WHERE-siz DELETE PostgREST-də rədd olunur
   insert into lisany_board_cache (user_id, place)
   select a.user_id, rank() over (order by a.lessons_done desc, a.crowns desc, a.xp desc)
   from lisany_accounts a

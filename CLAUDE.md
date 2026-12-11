@@ -306,6 +306,9 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   Kurs böyüyəndə `lisany_lesson_count()`-u (88) da artır, yoxsa yeni dərslər reytinqdə kəsilir. Yazı limiti (~2 s, `rate_limited`) eyni tranzaksiyadakı
   təkrarı saymır — SQL testində `progress_saved_at`-ı geri çək. Sinif üzvü adı silə bilmir (`in_class`); gizli hesab ad ilə dost əlavə olunmur.
   `caddy:2`-də rate_limit modulu yoxdur; Caddyfile-da `/index.html` fallback-ı götürülüb (olmayan yol 404).
+- **(2026-12-11) PostgREST-də WHERE-siz `DELETE`/`UPDATE` rədd olunur** (`pg_safeupdate`, kod 21000) — funksiyanın içində də, çünki
+  `authenticator` sessiyasında yüklənir. SQL testi `supabase_admin` kimi işlədiyi üçün tutmur (reytinq keşi serverdə belə sındı, `smoke_test.py`
+  tutdu). Bütün cədvəli silmək üçün `where true`. Miqrasiyadan sonra həmişə `smoke_test.py` işlət.
 - **(2026-12-11) DB yedəyi** (`backend/oracle/backup/`): `age` ilə şifrələnir, serverdə yalnız public açar; private açar itərsə bütün yedəklər açılmaz.
   PAR URL sirdir (token), repoya/loga yazma. PAR silə bilmir — buluddakı saxlamanı bucket lifecycle edir (IAM siyasəti olmadan yaranmır); PAR-ın son tarixi var.
 - **(2026-12-11) CI** (`.github/workflows/ci.yml`): Flutter versiyası `ci_post_clone.sh`-dakı `FLUTTER_VERSION`-dan. Testlər yalnız izlənən faylları oxumalıdır
