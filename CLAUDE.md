@@ -349,6 +349,10 @@ buraxılış `app/tool/release_android.sh`, server `backend/oracle/`.
   `build.gradle.kts` ünvansız release build-i dayandırır; bilərəkdən backend-siz: `--android-project-arg=lisany.noBackend=true`.
   Release açarı `~/Desktop/key.jks` (alias `key0`, SHA-256 `28:04:8A:…:AD:CB`) — `release_android.sh` onu
   `android/key.properties` vasitəsilə işlədir.
+- **(2026-12-11) Release APK yalnız arm64-dür** (`release_android.sh` → `--target-platform android-arm64`, 108 → 58 MB; istifadəçinin qərarı):
+  32-bit telefon quraşdıra bilmir. Plugin-lərin (dartjni, datastore) başqa ABI `.so`-ları `build.gradle.kts`-da `packaging.jniLibs.excludes` ilə
+  çıxarılır — `ndk.abiFilters` işləmir (Flutter plugin-i onu silib öz siyahısını yazır). Onlar qalsaydı APK 32-bit telefona quraşdırılıb açılmazdı
+  (libflutter yoxdur). Yoxla: `aapt2 dump badging … | grep native-code` → yalnız `'arm64-v8a'`.
 - **versionCode (`pubspec.yaml`-da `+N`) hər buraxılışda artmalıdır.** Cihaz yalnız böyük nömrəni görür,
   Android geri endirmir. "Dayandır" artıq yeniləmiş cihazları geri qaytarmır, düzəliş yeni nömrə ilə gedir.
 - **Google Play buraxılışında** `REQUEST_INSTALL_PACKAGES` icazəsi və APK yükləmə olmamalıdır,

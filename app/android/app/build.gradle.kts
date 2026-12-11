@@ -65,6 +65,19 @@ android {
         versionName = flutter.versionName
     }
 
+    // `--target-platform android-arm64` yalnız Flutter-in öz .so-larını süzür; plugin-lər (dartjni, datastore)
+    // armeabi-v7a/x86_64 fayllarını yenə qoyur və APK 32-bit telefona quraşdırılıb açılmazdı (libflutter yoxdur).
+    // `ndk.abiFilters` işləmir — Flutter plugin-i onu silib öz siyahısını yazır. Ona görə qablaşdırmada çıxarırıq (2026-12-11).
+    val abiOf = mapOf("android-arm64" to "arm64-v8a", "android-arm" to "armeabi-v7a", "android-x64" to "x86_64")
+    val onlyAbi = abiOf[project.findProperty("target-platform")?.toString()]
+    if (onlyAbi != null) {
+        packaging {
+            jniLibs {
+                excludes += (abiOf.values + "x86" - onlyAbi).map { "lib/$it/**" }
+            }
+        }
+    }
+
     signingConfigs {
         if (hasReleaseKey) {
             create("release") {

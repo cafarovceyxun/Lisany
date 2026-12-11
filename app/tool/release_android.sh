@@ -58,7 +58,8 @@ if [[ ! -f "$APP/android/key.properties" && $ALLOW_DEBUG -eq 0 ]]; then
 fi
 
 cd "$APP"
-flutter build apk --release \
+# Yalnız arm64 (2026-12-11, istifadəçinin qərarı): 3 ABI ~108 MB, arm64 ~58 MB. 32-bit (armeabi-v7a) telefon quraşdıra bilmir.
+flutter build apk --release --target-platform android-arm64 \
   --dart-define=UPDATE_API_URL="$UPDATE_API_URL" \
   --dart-define=UPDATE_API_KEY="$UPDATE_API_KEY"
 OUT="$APP/build/app/outputs/flutter-apk/app-release.apk"
