@@ -114,4 +114,40 @@ void main() {
       }
     }
   });
+
+  test('səhv sözü yalnız ayrıca söz kimi tanınır (substring yox)', () {
+    expect(hasWord('الْمَاءُ قَرِيبٌ.', 'مَا'), isFalse);
+    expect(hasWord('لَا، ذَلِكَ حِمَارٌ.', 'مَا'), isFalse);
+    expect(hasWord('عِنْدِي ثَلَاثُونَ قَلَمًا.', 'لَا'), isFalse);
+    expect(hasWord('مَنْ أَنْتُمْ يَا إِخْوَتِي؟', 'أَنْ'), isFalse);
+    expect(hasWord('جَلَسْتُ فِي الْبَيْتِ.', 'لَسْتُ'), isFalse);
+    // Bitişik ədat və 3+ hərfli sözün sonluğu qəbul olunur.
+    expect(hasWord('أَهَذَا بَابٌ؟', 'هَذَا'), isTrue);
+    expect(hasWord('ذَلِكَ رَجُلٌ، وَهَذَا مَسْجِدٌ.', 'هَذَا'), isTrue);
+    expect(hasWord('مَا هَذَا؟', 'مَا'), isTrue);
+    expect(hasWord('لَا، ذَلِكَ حِمَارٌ.', 'لَا'), isTrue);
+    expect(hasWord('دَخَلَتِ الْبَنَاتُ الْبَيْتَ.', 'دَخَلَ'), isTrue);
+    expect(hasWord('سَيَقْرَأُ الْوَلَدُ الْكِتَابَ.', 'يَقْرَأُ'), isTrue);
+  });
+
+  test('«ərəbcəsini seç» sualında eyni mənalı ikinci variant yoxdur', () {
+    final all = [for (final l in course) l];
+    for (var seed = 0; seed < 5; seed++) {
+      final qs = reviewParts
+          .firstWhere((p) => p.id == 'words')
+          .build(Random(seed), all);
+      for (final q in [
+        for (final v in allVocab)
+          questionById(course.last.n, 'r:${v.ar}', Random(seed)),
+        ...qs,
+      ]) {
+        if (q == null || !q.id.startsWith('r:')) continue;
+        final right = gloss(q.options[q.answer])!.$1;
+        for (var i = 0; i < q.options.length; i++) {
+          if (i == q.answer) continue;
+          expect(gloss(q.options[i])?.$1, isNot(right), reason: q.id);
+        }
+      }
+    }
+  });
 }

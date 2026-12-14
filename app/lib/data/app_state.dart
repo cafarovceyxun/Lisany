@@ -89,7 +89,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   final Map<int, int> lessonScores = {};
 
   /// Keçilmiş səviyyə sayı (0..[Lesson.levelCount]): dərs nömrəsi → səviyyə.
-  /// 1-ci səviyyə = dərsin özü (növbəti dərsi açır), 2–3 möhkəmləndirmədir.
+  /// 1-ci səviyyə = dərsin özü; növbəti dərs [unlockLevel]-də açılır.
   final Map<int, int> lessonLevels = {};
 
   /// Görünüş: true = oyunvari (yol xəritəsi, 3D düymələr, XP, ürəklər), false = minimal.
@@ -705,12 +705,47 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
 
   double get coverage => learnedQuranOccurrences / quranTotalWords;
 
-  /// Bitmiş dərs → done; məzmunu hazır olan və əvvəlki bitmiş → current;
-  /// müəllim baxışında məzmunu hazır olan qalan dərslər → open.
+  /// Növbəti dərsin açılması üçün keçilməli səviyyə (3 = «Çətin»).
+  /// 2026-12-14-dək 1-ci səviyyə kifayət idi; istifadəçi materialı tam
+  /// öyrənmədən irəli gedirdi.
+  static const unlockLevel = 3;
+
+  /// Səviyyə yalnız səhvsiz bitəndə keçilmiş sayılır (istifadəçinin qərarı).
+  static bool levelPassed(int correct, int total) =>
+      total > 0 && correct >= total;
+
+  /// [n]-dən sonrakı dərsi açmaq üçün lazım olan səviyyə sayı: [unlockLevel],
+  /// amma məzmunu hələ olmayan («TEZLİKLƏ») səviyyə tələb olunmur — ardıcıl
+  /// hazır səviyyələr qədər (ən azı 1).
+  int requiredLevels(int n) {
+    final l = lessonByN(n);
+    if (l == null) return unlockLevel;
+    var k = 0;
+    while (k < unlockLevel && l.hasLevel(k + 1)) {
+      k++;
+    }
+    return max(k, 1);
+  }
+
+  /// [n] dərsi növbəti dərsi açıb (lazımi səviyyələr keçilib).
+  bool unlocksNext(int n) => isDone(n) && levelsDone(n) >= requiredLevels(n);
+
+  /// Ən böyük nömrəli bitmiş dərs (0 = heç biri).
+  int get _lastDone => lessonScores.keys.fold(0, max);
+
+  /// Bitmiş dərs → done, amma növbəti dərsi hələ açmayan ən son bitmiş dərs
+  /// → current (yolda «DAVAM ET»: səviyyələri keçmək lazımdır). Məzmunu hazır
+  /// olan və əvvəlki dərsi [unlocksNext] olan → current; müəllim baxışında
+  /// məzmunu hazır olan qalan dərslər → open. Köhnə istifadəçinin bitmiş
+  /// dərsləri açıq qalır, başlanmamış növbəti dərs isə yeni qaydaya tabedir.
   LessonStatus statusOf(int n) {
-    if (isDone(n)) return LessonStatus.done;
+    if (isDone(n)) {
+      return !unlocksNext(n) && n == _lastDone
+          ? LessonStatus.current
+          : LessonStatus.done;
+    }
     if (lessonByN(n) == null) return LessonStatus.locked;
-    if (n == 1 || isDone(n - 1)) return LessonStatus.current;
+    if (n == 1 || unlocksNext(n - 1)) return LessonStatus.current;
     return teacherMode ? LessonStatus.open : LessonStatus.locked;
   }
 
@@ -729,8 +764,18 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     return l == null || l.hasLevel(d + 1) ? d + 1 : null;
   }
 
-  /// [level] səviyyəsi bitdi. 1-ci səviyyə dərsi bitmiş sayır (nəticə
-  /// [lessonScores]-ə yazılır və növbəti dərs açılır); 2–5 yalnız səviyyəni artırır.
+  /// Səviyyə səhvlə bitdi ([levelPassed] deyil): XP və günün fəallığı
+  /// yazılır, irəliləyiş (səviyyə, dərs nəticəsi) dəyişmir.
+  void recordLevelAttempt({int earnedXp = 0}) {
+    _addXp(earnedXp);
+    _bump((d) => d.copyWith(lessons: d.lessons + 1));
+    _markStudied();
+    _changed();
+  }
+
+  /// [level] səviyyəsi keçildi ([levelPassed]). 1-ci səviyyə dərsi bitmiş sayır
+  /// (nəticə [lessonScores]-ə yazılır); 2–5 yalnız səviyyəni artırır. Növbəti
+  /// dərs [requiredLevels] keçiləndə açılır ([unlocksNext]).
   void completeLesson(int n, int score, {int earnedXp = 0, int level = 1}) {
     _addXp(earnedXp);
     if (level == 1 || !isDone(n)) {

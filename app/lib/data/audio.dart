@@ -2,6 +2,7 @@ import 'dart:async' show unawaited;
 import 'dart:io' show Directory, Platform;
 import 'dart:math' show Random, min;
 
+import 'package:audio_session/audio_session.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import 'package:just_audio/just_audio.dart';
@@ -111,27 +112,34 @@ class AppAudio {
     return p;
   }
 
-  Future<AudioPlayer?> _loadSfx(String asset) => _sfx.putIfAbsent(
-    asset,
-    () async {
-      try {
-        final p = AudioPlayer();
-        await p.setAsset(asset);
-        // Bitən kimi başa qaytar ki, növbəti çalınma tək play() olsun:
-        // çalma anında pause+seek gecikmə verirdi, bitmiş oxuyucuda seek
-        // (Android) faylı yenidən hazırlayır — səs gec və ya yarımçıq gəlirdi.
-        p.processingStateStream.listen((s) {
-          if (s == ProcessingState.completed) unawaited(_rewind(p));
-        });
-        _readySfx[asset] = p;
-        return p;
-      } catch (e) {
-        debugPrint('sfx: $asset — $e');
-        _sfx.remove(asset);
-        return null;
-      }
-    },
-  );
+  Future<AudioPlayer?> _loadSfx(
+    String asset,
+  ) => _sfx.putIfAbsent(asset, () async {
+    try {
+      // Sessiya aktivləşdirməsi söndürülüb: just_audio onu HƏR play()-dən əvvəl
+      // edir (Android — audio focus sorğusu, iOS — setActive), bu platforma
+      // gedib-gəlməsidir və cavab «Yoxla»-dan sonrakı kadr qurulana qədər
+      // gözləyir — səs ekrandan gecikirdi. Sessiya bir dəfə [_configureSession]-də
+      // qurulur. Effekt həm də başqa app-ın musiqisini dayandırmır (focus yoxdur).
+      final p = AudioPlayer(
+        handleAudioSessionActivation: false,
+        handleInterruptions: false,
+      );
+      await p.setAsset(asset);
+      // Bitən kimi başa qaytar ki, növbəti çalınma tək play() olsun:
+      // çalma anında pause+seek gecikmə verirdi, bitmiş oxuyucuda seek
+      // (Android) faylı yenidən hazırlayır — səs gec və ya yarımçıq gəlirdi.
+      p.processingStateStream.listen((s) {
+        if (s == ProcessingState.completed) unawaited(_rewind(p));
+      });
+      _readySfx[asset] = p;
+      return p;
+    } catch (e) {
+      debugPrint('sfx: $asset — $e');
+      _sfx.remove(asset);
+      return null;
+    }
+  });
 
   static bool get _isFlutterTest =>
       !kIsWeb && Platform.environment.containsKey('FLUTTER_TEST');
@@ -139,7 +147,22 @@ class AppAudio {
   /// Effektləri əvvəlcədən yükləyir ki, ilk toxunuşda gecikmə olmasın.
   Future<void> warmUpSfx() async {
     if (onFeedback != null || _isFlutterTest) return;
+    await _configureSession();
     await Future.wait(allSfx.map(_loadSfx));
+  }
+
+  /// Effekt oxuyucuları sessiyanı özləri aktivləşdirmir — kateqoriyanı bir dəfə
+  /// qururuq ki, iOS-da əvvəlki kimi (just_audio-nun default-u: music) çalsın.
+  /// iOS sessiyanı çalma başlayanda özü aktivləşdirir.
+  Future<void> _configureSession() async {
+    try {
+      final s = await AudioSession.instance;
+      if (!s.isConfigured) {
+        await s.configure(const AudioSessionConfiguration.music());
+      }
+    } catch (e) {
+      debugPrint('audio session: $e');
+    }
   }
 
   /// Siyahıdan təsadüfi variant, sonuncunu təkrarlamadan.

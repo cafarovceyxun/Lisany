@@ -201,7 +201,13 @@ void main() {
     addTearDown(t.view.reset);
     audioPacks = _FakePacks(mf: _mf, gotMissing: 93 << 20);
     Widget result(int n) => MaterialApp(
-      home: ResultScreen(correct: 9, total: 10, coverageBefore: 0, lesson: n),
+      home: ResultScreen(
+        correct: 10,
+        total: 10,
+        coverageBefore: 0,
+        lesson: n,
+        passed: true,
+      ),
     );
     await t.pumpWidget(result(23));
     await fonts(t);

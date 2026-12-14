@@ -117,94 +117,37 @@
       <feGaussianBlur stdDeviation="28"/>
     </filter>
   
-    <linearGradient id="rayUp" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#FCE4A6" stop-opacity="0.85"/>
-    </linearGradient>
   </defs>
 
   <rect width="1024" height="1024" fill="#16181B"/>
 
-  <circle cx="512" cy="400" r="420" fill="url(#bgGlowGold)"/>
-
-  <!-- Gentle upward golden light rays rising beneath the elevated pavilion -->
-  <g opacity="0.22">
-    <polygon points="360,860 442,616 488,616 430,860" fill="url(#rayUp)"/>
-    <polygon points="484,860 500,616 524,616 540,860" fill="url(#rayUp)"/>
-    <polygon points="594,860 536,616 582,616 664,860" fill="url(#rayUp)"/>
-  </g>
-
+  <circle cx="512" cy="480" r="420" fill="url(#bgGlowGold)"/>
+  <ellipse cx="512" cy="842" rx="330" ry="26" fill="#23272D"/>
+  <path d="M 230 842 Q 512 826 794 842" fill="none" stroke="#3A404A" stroke-width="4" stroke-linecap="round"/>
   <g filter="url(#subtleShadow)">
-    <!-- Back soft layered clouds -->
-    <path d="M 152 698 Q 160 644 218 640 Q 254 588 326 604 Q 378 582 434 622 L 434 714 L 152 714 Z" fill="#2A3039"/>
-    <path d="M 590 714 L 590 622 Q 646 582 698 604 Q 770 588 806 640 Q 864 644 872 698 L 872 714 Z" fill="#2A3039"/>
-
-    <!-- Elevated Marble-and-Gold Pavilion -->
-    <!-- Spire finial atop golden dome -->
-    <line x1="512" y1="158" x2="512" y2="236" stroke="url(#goldWarm)" stroke-width="8" stroke-linecap="round"/>
-    <circle cx="512" cy="186" r="14" fill="url(#goldWarm)"/>
-    <circle cx="512" cy="214" r="9" fill="url(#emeraldMain)"/>
-
-    <!-- Graceful pointed golden cupola / dome -->
-    <path d="M 358 364 C 358 274, 444 232, 512 206 C 580 232, 666 274, 666 364 Z" fill="url(#goldWarm)"/>
-    <!-- Dome right-side shaded curvature & ribs -->
-    <path d="M 512 206 C 580 232, 666 274, 666 364 L 512 364 Z" fill="#B08434" opacity="0.34"/>
-    <path d="M 512 206 C 474 252, 456 308, 456 364" fill="none" stroke="#FFF2CC" stroke-width="4" opacity="0.55"/>
-    <path d="M 512 206 C 550 252, 568 308, 568 364" fill="none" stroke="#9E7E3C" stroke-width="4" opacity="0.45"/>
-
-    <!-- Marble cornice & frieze beam -->
-    <rect x="318" y="362" width="388" height="28" rx="8" fill="url(#creamSoft)"/>
-    <rect x="334" y="388" width="356" height="16" rx="4" fill="url(#goldMain)"/>
-
-    <!-- Dark interior behind pavilion arches -->
-    <rect x="352" y="404" width="320" height="166" fill="#22272F"/>
-    <!-- Soft warm inner lantern glow -->
-    <ellipse cx="512" cy="492" rx="92" ry="64" fill="#F2D794" opacity="0.22" filter="url(#bigBlur)"/>
-
-    <!-- Three graceful pointed marble arches & slender columns -->
-    <path d="
-      M 340 404 L 684 404 L 684 468 L 664 468
-      Q 664 426 626 420 Q 588 426 588 468 L 568 468
-      Q 568 416 512 408 Q 456 416 456 468 L 436 468
-      Q 436 426 398 420 Q 360 426 360 468 L 340 468 Z" fill="url(#creamSoft)"/>
-    <!-- Four slender marble columns with golden capitals -->
-    <rect x="342" y="404" width="22" height="168" fill="url(#creamSoft)"/>
-    <rect x="438" y="404" width="22" height="168" fill="url(#creamSoft)"/>
-    <rect x="564" y="404" width="22" height="168" fill="url(#creamSoft)"/>
-    <rect x="660" y="404" width="22" height="168" fill="url(#creamSoft)"/>
-    <!-- Golden capitals -->
-    <rect x="336" y="404" width="34" height="12" rx="4" fill="url(#goldWarm)"/>
-    <rect x="432" y="404" width="34" height="12" rx="4" fill="url(#goldWarm)"/>
-    <rect x="558" y="404" width="34" height="12" rx="4" fill="url(#goldWarm)"/>
-    <rect x="654" y="404" width="34" height="12" rx="4" fill="url(#goldWarm)"/>
-
-    <!-- Tiered marble & gold pavilion plinth -->
-    <rect x="298" y="570" width="428" height="24" rx="6" fill="url(#creamSoft)"/>
-    <rect x="272" y="594" width="480" height="24" rx="8" fill="url(#goldWarm)"/>
-    <rect x="298" y="618" width="428" height="20" rx="6" fill="url(#slateLight)"/>
-
-    <!-- Soft foreground layered clouds cradling the lofty pavilion -->
-    <path d="
-      M 164 748
-      Q 162 692 222 686
-      Q 254 630 332 644
-      Q 388 614 452 654
-      Q 512 622 574 654
-      Q 638 614 694 644
-      Q 772 630 804 686
-      Q 862 692 860 748
-      Q 858 776 822 776
-      L 202 776
-      Q 166 776 164 748 Z" fill="url(#slateMid)"/>
-    <!-- Luminous silver-gold top rim on clouds -->
-    <path d="M 222 686 Q 254 630 332 644 Q 388 614 452 654 Q 512 622 574 654 Q 638 614 694 644 Q 772 630 804 686" fill="none" stroke="#E5DFD0" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
-
-    <!-- Lower secondary cloud wisps -->
-    <path d="M 232 824 Q 240 784 290 784 Q 330 756 382 780 Q 422 786 426 824 Z" fill="url(#slateDark)"/>
-    <path d="M 594 828 Q 604 788 654 786 Q 696 756 746 784 Q 786 790 792 828 Z" fill="url(#slateDark)"/>
+    <!-- pilləkən -->
+    <rect x="236" y="762" width="200" height="80" rx="6" fill="#3A404A"/>
+    <rect x="284" y="682" width="152" height="80" rx="6" fill="#444B56"/>
+    <rect x="332" y="602" width="104" height="80" rx="6" fill="#4E5662"/>
+    <rect x="380" y="522" width="56" height="80" rx="6" fill="#59616E"/>
+    <!-- hündür kürsü -->
+    <path d="M 430 470 L 770 470 L 770 842 L 430 842 Z" fill="url(#slateMid)"/>
+    <rect x="410" y="452" width="380" height="36" rx="10" fill="url(#goldDark)"/>
+    <rect x="460" y="540" width="16" height="270" rx="8" fill="#2A2F36" opacity="0.6"/>
+    <rect x="724" y="540" width="16" height="270" rx="8" fill="#2A2F36" opacity="0.6"/>
+    <!-- taxt (sərir) -->
+    <rect x="470" y="300" width="36" height="160" rx="12" fill="url(#goldMain)"/>
+    <rect x="694" y="300" width="36" height="160" rx="12" fill="url(#goldMain)"/>
+    <path d="M 480 300 Q 600 230 720 300 L 720 340 L 480 340 Z" fill="url(#goldWarm)"/>
+    <rect x="474" y="392" width="252" height="52" rx="16" fill="url(#emeraldMain)"/>
+    <rect x="514" y="338" width="170" height="60" rx="22" fill="#52B57B"/>
+    <rect x="454" y="436" width="292" height="24" rx="8" fill="url(#goldMain)"/>
+    <ellipse cx="560" cy="356" rx="40" ry="10" fill="#FFFFFF" opacity="0.25"/>
   </g>
-
-  <polygon points="274.0,270.0 278.8,285.2 294.0,290.0 278.8,294.8 274.0,310.0 269.2,294.8 254.0,290.0 269.2,285.2" fill="#FCE4A6" opacity="0.78"/>
-  <polygon points="752.0,264.0 757.3,280.7 774.0,286.0 757.3,291.3 752.0,308.0 746.7,291.3 730.0,286.0 746.7,280.7" fill="#FFF2CC" opacity="0.82"/>
-
+  <!-- hündürlük işarəsi -->
+  <g stroke="#F2D794" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M 850 826 L 850 470" stroke-dasharray="4,18"/>
+    <path d="M 826 496 L 850 466 L 874 496"/>
+    <path d="M 826 842 L 874 842"/>
+  </g>
 </svg>

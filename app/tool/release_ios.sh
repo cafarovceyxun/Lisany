@@ -56,7 +56,7 @@ IPA="$(ls -t "$APP"/build/ios/ipa/*.ipa 2>/dev/null | head -1)"
 [[ -n "$IPA" ]] || { print -u2 "✗ .ipa yaranmadı (imza? Xcode-da Runner → Signing & Capabilities-ə bax)"; exit 1; }
 
 # Giriş açarı üçün Associated Domains imzaya düşməlidir — yoxsa iOS-da passkey «domen təsdiqi» xətası verir.
-ENT="$(codesign -d --entitlements :- "$APP/build/ios/archive/Runner.xcarchive/Products/Applications/Runner.app" 2>/dev/null || true)"
+ENT="$(codesign -d --entitlements :- "$APP/build/ios/archive/Runner.xcarchive/Products/Applications/Lisany.app" 2>/dev/null || true)"
 if [[ "$ENT" != *"webcredentials:lisany.cafarovceyxun.com"* ]]; then
   print -u2 "✗ İmzada Associated Domains (webcredentials:lisany.cafarovceyxun.com) yoxdur."
   print -u2 "  Xcode → Runner → Signing & Capabilities → + Associated Domains (App ID-də capability açılmalıdır)."

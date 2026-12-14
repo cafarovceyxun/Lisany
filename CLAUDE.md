@@ -97,6 +97,15 @@ Repo 2026-12-07-də yaradıldı (`git init -b main`, `~/Desktop/Arabic` kökü).
 
 Yeni tələ tapanda **bura yaz**, tarixi ilə.
 
+- **(2026-12-14) Şəkildə canlı varlıq — üzsüz** (istifadəçinin qərarı): insan/heyvan göstərilə bilər, amma göz, burun, ağız
+  olmur. Bədən üzvü (burun, qulaq, göz, üz) yalnız həmin sözün kartında, ayrıca, tək hissə kimi. AI/Blender promptuna və
+  `scenes.json`-a bunu yaz. Blender şəkil planı: `content/blender/PLAN.md` (skriptlə render, `.blend` saxlanmır).
+  Render: `blender -b -P content/blender/render.py -- --only <slug>` → `content/vocab_images/3d/` (izlənmir), manifestdə
+  `file: "3d/<slug>.png"`, sonra `build_vocab_images.py`. Eevee-də shadow catcher yoxdur — döşəmə Shader to RGB ilədir,
+  işığı dəyişsən `--calibrate` ilə `LIT_LEVEL`-i yenidən ölç. **İstifadəçi köhnə AI/SVG şəkillərini Blender renderlərindən üstün tutdu və yeni şəkillər üçün də köhnə üsulu seçdi** (2026-12-14) —
+  Blender işlətmə; yeni lüğət şəkli = `svg/<slug>.svg` (mövcud `defs` başlığı ilə) + Inkscape PNG, `content/SOURCES.md` → «Lüğət şəkilləri».
+  Fel şəkli mövcud əşya şəklindən fərqlənməlidir (yazdı ≠ qələm, açdı ≠ qapı) — əvvəl oxşar şəkillərə bax.
+
 - **Material import:** `package:flutter/material.dart` yox, `package:material_ui/material_ui.dart`
   (Flutter 3.50-də Material ayrıca paketdir; `google_fonts` 9 onu işlədir, qarışdırsan TextTheme
   tipləri toqquşur).
@@ -116,7 +125,7 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   üstünə yazılıb; Gemini onu `flutter create` + söhbət jurnallarından bərpa edib (iOS/Android
   qovluqları təzə şablondur). Dərs: build/agent işləyərkən layihə qovluğunu köçürmə, və **ilk
   commit-i gecikdirmə**. Bərpa üçün faydalı mənbə: debug build-in `kernel_blob.bin`-i (məs.
-  simulyatordakı `Runner.app/Frameworks/App.framework/flutter_assets/`) bütün `lib/` mənbəyini
+  simulyatordakı `Lisany.app/Frameworks/App.framework/flutter_assets/`) bütün `lib/` mənbəyini
   saxlayır.
 - **Sual həmzəsi + الـ = آلْ** (`آلْبَابُ جَدِيدٌ؟`), `أَالْبَابُ` yazma (Şəkərov, qrammatika 1-2, s. 122).
 - **Fel cəm fail-dən əvvəl gələndə təkdə qalır:** `ذَهَبَتِ الْبَنَاتُ`, `ذَهَبْنَ الْبَنَاتُ` yox.
@@ -141,6 +150,11 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   id-lər `q{n}_16–30`, `31–45`, `46–60`, `61–75`, fayllar `app/lib/data/levels/levels_unitN.dart`. Adlar `levelNames`
   (`level_sheet.dart`): Tanışlıq, Məşq, Çətin, Möhkəmləndirmə, Ustalıq. Boş səviyyə vərəqdə «TEZLİKLƏ» görünür
   (`Lesson.hasLevel`, `nextLevel`). Tac (`crowns`, `isMastered`) = bütün 5 səviyyə; server tacı müştərinin xülasəsindən götürür.
+  **(2026-12-14) Növbəti dərs əvvəlkinin 3-cü səviyyəsində açılır** (`AppState.unlockLevel`, `unlocksNext`, `requiredLevels` — boş
+  səviyyə tələb olunmur), səviyyə yalnız **səhvsiz** keçilir (`levelPassed`; səhvli cəhd `recordLevelAttempt` — yalnız XP). `isDone(n)`
+  hələ də «1-ci səviyyə keçilib» deməkdir (öyrənilən sözlər, təkrar, `lessonsDone` ona bağlıdır) — açılma üçün `isDone(n-1)` yazma,
+  `unlocksNext(n-1)` yaz. Bitmiş, amma növbətini açmayan ən son dərs `LessonStatus.current`-dir («DAVAM ET») — ona toxunanda
+  izah yox, səviyyə vərəqi açılır (`isDone` yoxla, `st == done` yox). Bağlı düyün səbəbini `lockedReason` ilə deyir.
 - **(2026-12-10) Choice/ending sualında `tr`** — düzgün doldurulmuş cümlənin tərcüməsi, «Yoxla»dan sonra
   `QuizFooter.translation` göstərir (`translationOf`). Yeni choice/ending sualı `tr`-siz yazma (test yoxlayır).
   Səhvdə izah `explainOf`: müəllif `hint`-i, yoxdursa `focus` sözlərinin mənası (`gloss`); match-də qarışdırılan sözlər.
@@ -166,6 +180,9 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
 - **(2026-12-09) Effekt səsi (`_playSfx`) çalma anında yalnız `play()` olmalıdır:** əvvəl hər dəfə `pause` → `seek(0)` → `play`
   ardıcıl gözlənilirdi, bitmiş oxuyucuda `seek` Android-də yenidən hazırlanma deməkdir — səs gec, yarımçıq çalırdı. İndi
   oxuyucu bitən kimi `_rewind` ilə başa qayıdır. just_audio-da bitəndən sonra `playing` true qalır, `play()` isə heç nə etmir.
+  **(2026-12-14)** Effekt oxuyucuları `handleAudioSessionActivation: false` ilədir: just_audio hər `play()`-dən əvvəl sessiyanı
+  aktivləşdirirdi (Android — audio focus, iOS — `setActive`), bu platforma gedib-gəlməsi «Yoxla»-dan sonrakı kadrı gözləyirdi və
+  səs ekrandan gecikirdi. Sessiya bir dəfə `warmUpSfx` → `_configureSession`-də qurulur (music) — bu bayrağı geri qaytarma.
 - **(2026-12-08) Böyük hərf üçün `toUpperCase()` yox, `azUpper()`** (`theme.dart`): Dart dildən
   asılı deyil, `i`-ni `I` edir — düymələrdə "SƏHVLƏRI DÜZƏLT", "DINLƏMƏ" çıxırdı.
 - **(2026-12-08) Animasiyalar `widgets/motion.dart`-dadır** (FadeSlideIn, Shake, Pop, PopIn, Breathe,
@@ -225,6 +242,9 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   tapan qaydanı «XƏTA» kimi göstərir. Corpus kökü bəzən lüğətdəkindən fərqlidir (سِتَّة — `stt`, نَاس — `nws`). Önünə ل/ب gələn əvəzlik
   Corpus-da STEM-dir (لَهُمْ) — müstəqil əvəzlik sayında `P:` onları atır. Python-da ərəb hərəkəsini müqayisədən əvvəl NFC et
   (şəddə + fəthə sırası faylda fərqlidir).
+- **(2026-12-14) Cümlədə sözü `String.contains` ilə axtarma** — `مَا` الْمَاءُ-da, `لَا` ثَلَاثُونَ-da, `لَسْتُ` جَلَسْتُ-də tapılırdı
+  (Təkrar dinləmə sualının səhv sözləri). `hasWord` (`review_bank.dart`) işlət: bitişik ədat icazəlidir, sonluq yalnız 3+ hərfli sözə.
+  Distraktor seçəndə eyni mənalı sözü (جَاءَ/أَتَى) də at — lüğətdə 4 belə cüt var.
 - **Choice (`ExKind.choice`) `promptAz`-ı göstərmir** — mənaya görə seçim (لَعَلَّ / لَيْتَ) lazımdırsa
   mənanı `label`-ə yaz və ya `pick` işlət.
 - **(2026-12-08) Yazma təmrini (`ExKind.type`)** app-ın öz klaviaturası ilədir (`widgets/arabic_keyboard.dart`),
@@ -233,6 +253,9 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   (`typeable`). Klaviaturaya hərf əlavə/çıxaranda `typing_test` bütün lüğət hərflərini yoxlayır. Səhv yazılış
   ürək aparmır. Yazma sualları **işləmə anında** qoşulur (id `t:söz`), data fayllarında yoxdur: `typingFor` dərsin hər
   yazıla bilən sözünü 2–5-ci səviyyələr boyu düz 3 dəfə verir (bir səviyyədə təkrarsız, səviyyələr bərabər) — 2026-12-10.
+- **(2026-12-14) Yol açılışda cari dərsə sürüşür** (`_PathHomeState._focusLesson` → son `current`, yoxdursa son `done`, `ensureVisible`).
+  ListView ekrandan uzaq düyünü qurmur, `GlobalKey`-in konteksti null olur — ona görə ilk kadrda `scrollCacheExtent` böyükdür, sürüşdükdən
+  sonra default-a qayıdır. Bunu götürsən yenə ən yuxarıdan açılar.
 - **(2026-12-08) Yolda təkrar yan düyündür:** `_NodeKind.review` öz sırasında çəkilmir — əvvəlki düyünün
   sırasında, qarşı kənarda (`_row`/`_SideReview`, `path_home.dart`), zikzak ofsetini də tutmur. Açılanda bölmənin
   öz təkrarı (`unitReview`, günlük qeyd `unit_u<id>`), ümumi Təkrar sekmesinə keçmir.
@@ -372,6 +395,9 @@ buraxılış `app/tool/release_android.sh`, server `backend/oracle/`.
   (UserID, OtherUsageData) və API səbəblərini (UserDefaults, fayl tarixi) bəyan edir — yeni toplanan məlumat və ya
   «required reason» API-li paket əlavə edəndə onu da, App Store Connect-dəki məxfilik cavablarını da yenilə.
   `Runner.entitlements`-dəki `webcredentials:` + serverdəki AASA olmadan iOS-da giriş açarı işləmir.
+- **(2026-12-14) iOS bundle adı `Lisany`-dir** (`PRODUCT_NAME = Lisany`, Runner target-i): `$(TARGET_NAME)` ilə app `Runner.app`
+  idi və `CFBundleDisplayName = Lisany` olsa da iPhone-da yüklənəndə «Runner» görünürdü. Target/sxem adı `Runner` qalır (Flutter onu gözləyir),
+  arxiv də `build/ios/archive/Runner.xcarchive`-dir, içindəki app isə `Lisany.app`; Swift modulu `Lisany` (`$(PRODUCT_MODULE_NAME).SceneDelegate`).
 - **(2026-12-09) App Store Connect tələləri:** app id `6844906320`, əsas dil Turkish. Əsas ekran görüntüsü ölçüsü indi 6.1"/6.3"-dür
   (1206 × 2622), 6.9" faylı qəbul etmir — `store/screenshots/iphone-6.3/`. Yaş reytinqində «Contests» ≠ None olanda Apple app-ı
   Əfqanıstan və Mərakeşdə satmır. App Review bölməsi əlaqə məlumatı olmadan saxlanmır (PATCH 409), «Sign-in required» isə default

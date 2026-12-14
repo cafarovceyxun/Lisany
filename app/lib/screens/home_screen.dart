@@ -21,13 +21,7 @@ class HomeScreen extends StatelessWidget {
         SnackBar(content: Text('${lessonLabel(info.n)} məzmunu hazırlanır.')),
       );
     } else if (appState.statusOf(info.n) == LessonStatus.locked) {
-      m.showSnackBar(
-        SnackBar(
-          content: Text(
-            '${lessonLabel(info.n)} əvvəlki dərsi bitirəndən sonra açılır.',
-          ),
-        ),
-      );
+      m.showSnackBar(SnackBar(content: Text(lockedReason(info.n))));
     } else if (appState.isDone(info.n) || appState.teacherMode) {
       // Bitmiş dərs (və ya müəllim baxışı): səviyyə seçimi, təkrar və ya izah.
       openLevelSheet(context, lesson);

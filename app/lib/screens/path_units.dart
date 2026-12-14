@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../widgets/common.dart';
 
 /// Yolun düyün növləri. Təkrar əvvəlki düyünün yanında yan düyün kimi çəkilir
-/// (bax: `PathHome._row`).
+/// (bax: `_PathHomeState._row`, path_home.dart).
 enum PathNodeKind { lesson, review, quran }
 
 class PathNode {

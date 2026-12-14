@@ -540,7 +540,11 @@ class DailyReminder extends ChangeNotifier with WidgetsBindingObserver {
       ]);
       if (!enabled) return;
       final now = _clock();
-      final y = now.subtract(const Duration(days: 1));
+      final y = DateTime(
+        now.year,
+        now.month,
+        now.day - 1,
+      ); // təqvim günü (yay vaxtı)
       final yesterday =
           '${y.year}-${y.month.toString().padLeft(2, '0')}-${y.day.toString().padLeft(2, '0')}';
       for (final r in planReminders(

@@ -1,0 +1,23 @@
+[
+  {"id": "lex:kitab", "slug": "kitab", "template": "book", "glow": "gold", "camera": {"azimuth": 22, "elevation": 34, "fill": 0.86}},
+  {"id": "lex:rajul", "slug": "rajul", "template": "person", "params": {"kind": "man"}, "glow": "gold", "camera": {"azimuth": 14, "elevation": 8, "fill": 0.8}},
+  {"id": "lex:imraah", "slug": "imraah", "template": "person", "params": {"kind": "woman"}, "glow": "gold", "camera": {"azimuth": 14, "elevation": 8, "fill": 0.8}},
+  {"id": "lex:walad", "slug": "walad", "template": "person", "params": {"kind": "boy"}, "glow": "gold", "camera": {"azimuth": 14, "elevation": 8, "fill": 0.8}},
+  {"id": "lex:bint", "slug": "bint", "template": "person", "params": {"kind": "girl"}, "glow": "gold", "camera": {"azimuth": 14, "elevation": 8, "fill": 0.8}},
+  {"id": "lex:ab", "slug": "ab", "template": "family", "params": {"people": [{"kind": "man", "highlight": true}, {"kind": "boy", "highlight": false}]}, "glow": "gold", "camera": {"azimuth": 0, "elevation": 8, "fill": 0.86}},
+  {"id": "lex:ibn", "slug": "ibn", "template": "family", "params": {"people": [{"kind": "man", "highlight": false}, {"kind": "boy", "highlight": true}]}, "glow": "gold", "camera": {"azimuth": 0, "elevation": 8, "fill": 0.86}},
+  {"id": "lex:umm", "slug": "umm", "template": "family", "params": {"people": [{"kind": "woman", "highlight": true}, {"kind": "girl", "highlight": false}]}, "glow": "gold", "camera": {"azimuth": 0, "elevation": 8, "fill": 0.86}},
+  {"id": "lex:akh", "slug": "akh", "template": "family", "params": {"people": [{"kind": "boy", "highlight": true}, {"kind": "girl", "highlight": false}]}, "glow": "gold", "camera": {"azimuth": 0, "elevation": 8, "fill": 0.86}},
+  {"id": "lex:ukht", "slug": "ukht", "template": "family", "params": {"people": [{"kind": "boy", "highlight": false}, {"kind": "girl", "highlight": true}]}, "glow": "gold", "camera": {"azimuth": 0, "elevation": 8, "fill": 0.86}},
+  {"id": "lex:qawm", "slug": "qawm", "template": "crowd", "params": {"rows": [["man", "woman", "man", "woman", "man"], ["woman", "man", "woman", "man"]], "houses": true}, "glow": "gold", "camera": {"azimuth": 0, "elevation": 16, "fill": 0.95}},
+  {"id": "lex:nas", "slug": "nas", "template": "crowd", "params": {"rows": [["boy", "woman", "man", "girl"], ["man", "woman", "man", "woman", "man"]]}, "glow": "gold", "camera": {"azimuth": 0, "elevation": 14, "fill": 0.92}},
+  {"id": "lex:jamal", "slug": "jamal", "template": "camel", "params": {"saddle": true}, "glow": "gold", "camera": {"azimuth": 10, "elevation": 8, "fill": 0.86}},
+  {"id": "lex:naqah", "slug": "naqah", "template": "camel", "params": {"saddle": false, "calf": true}, "glow": "gold", "camera": {"azimuth": 10, "elevation": 8, "fill": 0.86}},
+  {"id": "lex:himar", "slug": "himar", "template": "donkey", "glow": "gold", "camera": {"azimuth": 10, "elevation": 8, "fill": 0.86}},
+  {"id": "lex:ayn", "slug": "ayn", "template": "eye", "glow": "green", "camera": {"azimuth": 0, "elevation": 0, "fill": 0.78}},
+  {"id": "lex:udhun", "slug": "udhun", "template": "ear", "glow": "gold", "camera": {"azimuth": 0, "elevation": 0, "fill": 0.8}},
+  {"id": "lex:saa", "slug": "saa", "template": "clock", "glow": "gold", "camera": {"azimuth": 12, "elevation": 8, "fill": 0.78}},
+  {"id": "lex:mal", "slug": "mal", "template": "money", "glow": "green", "camera": {"azimuth": 18, "elevation": 22, "fill": 0.86}},
+  {"id": "lex:fi", "slug": "fi", "template": "spatial", "params": {"where": "in"}, "glow": "green"},
+  {"id": "lex:tahta", "slug": "tahta", "template": "spatial", "params": {"where": "under"}, "glow": "green"}
+]

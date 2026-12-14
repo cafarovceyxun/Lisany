@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/app_state.dart';
 import '../data/course.dart';
+import '../data/demo_data.dart';
 import '../data/audio.dart';
 import '../data/exercises.dart';
 import '../data/review_bank.dart';
@@ -291,15 +292,23 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       final before = appState.coverage;
       // Çətin səviyyələr bir az çox XP verir.
       final earned = 10 + _correct * 2 + (widget.level - 1) * 5;
+      // Səviyyə yalnız səhvsiz bitəndə keçilir; səhvlə bitən cəhd XP verir,
+      // irəliləyişi dəyişmir.
+      final passed = AppState.levelPassed(_correct, _queue.length);
       final firstTime = appState.levelsDone(_lesson) < widget.level;
-      final wasDone = appState.isDone(_lesson);
-      appState.completeLesson(
-        _lesson,
-        score,
-        earnedXp: earned,
-        level: widget.level,
-      );
-      AppAudio.instance.playComplete();
+      final wasUnlocking = appState.unlocksNext(_lesson);
+      if (passed) {
+        appState.completeLesson(
+          _lesson,
+          score,
+          earnedXp: earned,
+          level: widget.level,
+        );
+        AppAudio.instance.playComplete();
+      } else {
+        appState.recordLevelAttempt(earnedXp: earned);
+      }
+      final opened = !wasUnlocking && appState.unlocksNext(_lesson);
       Navigator.of(context).pushReplacement(
         MaterialPageRoute(
           builder: (_) => ResultScreen(
@@ -308,13 +317,18 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
             coverageBefore: before,
             lesson: _lesson,
             level: widget.level,
-            levelUp: firstTime,
+            passed: passed,
+            levelUp: passed && firstTime,
+            openedNext: opened && lessonByN(_lesson + 1) != null,
             xp: earned,
-            unitDone: unitFinishedBy(
-              _lesson,
-              wasDone: wasDone,
-              isDone: appState.isDone,
-            ),
+            // Bölmə bayramı: son dərsi ilə bölmə növbəti bölməni açanda.
+            unitDone: !passed
+                ? null
+                : unitFinishedBy(
+                    _lesson,
+                    wasDone: wasUnlocking,
+                    isDone: appState.unlocksNext,
+                  ),
           ),
         ),
       );
@@ -1194,9 +1208,15 @@ class ResultScreen extends StatelessWidget {
   final int correct, total, xp, lesson;
   final double coverageBefore;
 
-  /// Keçilən səviyyə (1..5) və onun ilk dəfə keçilib-keçilmədiyi.
+  /// Oynanan səviyyə (1..5) və onun ilk dəfə keçilib-keçilmədiyi.
   final int level;
   final bool levelUp;
+
+  /// Səviyyə səhvsiz bitdi (keçildi). false → «keçilmədi», yenidən cəhd.
+  final bool passed;
+
+  /// Bu keçidlə növbəti dərs ilk dəfə açıldı.
+  final bool openedNext;
 
   /// Bu dərslə bölmənin bütün dərsləri bitdi — çıxanda bayram ekranı göstərilir.
   final PathUnit? unitDone;
@@ -1209,6 +1229,8 @@ class ResultScreen extends StatelessWidget {
     this.lesson = 1,
     this.level = 1,
     this.levelUp = false,
+    required this.passed,
+    this.openedNext = false,
     this.unitDone,
   });
 
@@ -1237,7 +1259,9 @@ class ResultScreen extends StatelessWidget {
     final l = lessonByN(lesson)!;
     final mastered = appState.isMastered(lesson);
     final next = appState.nextLevel(lesson);
-    final title = level == 1
+    final title = !passed
+        ? 'Səviyyə keçilmədi'
+        : level == 1
         ? (appState.playful ? 'Dərs tamamlandı!' : '${l.label} bitdi')
         : (mastered && levelUp
               ? 'Dərs mənimsənildi!'
@@ -1246,7 +1270,7 @@ class ResultScreen extends StatelessWidget {
       body: Stack(
         children: [
           _resultBody(context, pct, after, l, mastered, next, title),
-          if (appState.playful && pct >= 60)
+          if (appState.playful && passed)
             const Positioned.fill(
               child: Confetti(
                 colors: [P.green, P.blue, P.gold, P.purple, P.orange, P.red],
@@ -1273,7 +1297,23 @@ class ResultScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             const Spacer(),
-            if (appState.playful)
+            if (!passed)
+              Center(
+                child: Container(
+                  width: 88,
+                  height: 88,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: P.orange.withValues(alpha: 0.14),
+                  ),
+                  child: const Icon(
+                    Icons.replay_rounded,
+                    size: 48,
+                    color: P.orange,
+                  ),
+                ),
+              )
+            else if (appState.playful)
               const _Trophy()
             else
               Center(
@@ -1314,7 +1354,15 @@ class ResultScreen extends StatelessWidget {
                 color: appState.playful ? P.gold : C.accent,
               ),
             ),
-            const SizedBox(height: 22),
+            const SizedBox(height: 8),
+            _UnlockNote(
+              lesson: lesson,
+              level: level,
+              passed: passed,
+              mistakes: total - correct,
+              openedNext: openedNext,
+            ),
+            const SizedBox(height: 18),
             if (appState.playful)
               Row(
                 children: [
@@ -1340,7 +1388,14 @@ class ResultScreen extends StatelessWidget {
                   Expanded(
                     child: FadeSlideIn(
                       delay: const Duration(milliseconds: 650),
-                      child: level == 1
+                      child: !passed
+                          ? _FunStat(
+                              '${total - correct}',
+                              'Səhv',
+                              Icons.close_rounded,
+                              P.red,
+                            )
+                          : level == 1
                           ? _FunStat(
                               '+${l.vocab.length}',
                               'Söz',
@@ -1365,7 +1420,9 @@ class ResultScreen extends StatelessWidget {
                   Expanded(child: _Stat('$correct/$total', 'Düzgün', C.text)),
                   const SizedBox(width: 10),
                   Expanded(
-                    child: level == 1
+                    child: !passed
+                        ? _Stat('${total - correct}', 'Səhv', P.red)
+                        : level == 1
                         ? _Stat('+${l.vocab.length}', 'Yeni söz', C.text)
                         : _Stat(
                             '$level/${Lesson.levelCount}',
@@ -1440,7 +1497,43 @@ class ResultScreen extends StatelessWidget {
             else
               const ReminderOffer(),
             const Spacer(flex: 2),
-            if (appState.mistakesFor(lesson).isNotEmpty) ...[
+            if (!passed && !appState.outOfHearts) ...[
+              // Səviyyə səhvsiz keçilməlidir: eyni səviyyəni yenidən.
+              PrimaryButton(
+                'Yenidən cəhd et',
+                onPressed: () => _leave(
+                  context,
+                  (_) => ExerciseScreen(lesson: lesson, level: level),
+                ),
+              ),
+              const SizedBox(height: 10),
+              if (appState.mistakesFor(lesson).isNotEmpty)
+                TextButton(
+                  onPressed: () => _leave(
+                    context,
+                    (_) => ExerciseScreen(lesson: lesson, practice: true),
+                  ),
+                  child: Text(
+                    azUpper('Səhvləri düzəlt'),
+                    style: ui(
+                      14,
+                      color: P.red,
+                      weight: FontWeight.w800,
+                    ).copyWith(letterSpacing: 0.8),
+                  ),
+                ),
+              TextButton(
+                onPressed: () => _leave(context),
+                child: Text(
+                  'SONRA',
+                  style: ui(
+                    14,
+                    color: C.muted,
+                    weight: FontWeight.w800,
+                  ).copyWith(letterSpacing: 0.8),
+                ),
+              ),
+            ] else if (appState.mistakesFor(lesson).isNotEmpty) ...[
               PrimaryButton(
                 'Səhvləri düzəlt',
                 color: P.red,
@@ -1490,6 +1583,46 @@ class ResultScreen extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// Nəticə ekranında səviyyənin dərs ardıcıllığına təsiri: keçilmədi (niyə),
+/// növbəti dərs açıldı, və ya açılması üçün nə qalıb.
+class _UnlockNote extends StatelessWidget {
+  final int lesson, level, mistakes;
+  final bool passed, openedNext;
+  const _UnlockNote({
+    required this.lesson,
+    required this.level,
+    required this.passed,
+    required this.mistakes,
+    required this.openedNext,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final need = appState.requiredLevels(lesson);
+    final (text, color) = !passed
+        ? (
+            '$mistakes səhv. ${levelOrdinal(level)} yalnız səhvsiz '
+                'bitəndə keçilmiş sayılır — yenidən cəhd et.',
+            P.orange,
+          )
+        : openedNext
+        ? ('${lessonLabel(lesson + 1)} açıldı!', P.green)
+        : !appState.unlocksNext(lesson) && lessonByN(lesson + 1) != null
+        ? (
+            '${lessonLabel(lesson + 1)} üçün ${levelOrdinal(need)}ni '
+                'səhvsiz keç.',
+            C.muted,
+          )
+        : (null, C.muted);
+    if (text == null) return const SizedBox.shrink();
+    return Text(
+      text,
+      textAlign: TextAlign.center,
+      style: ui(14, color: color, weight: FontWeight.w600, height: 1.35),
     );
   }
 }

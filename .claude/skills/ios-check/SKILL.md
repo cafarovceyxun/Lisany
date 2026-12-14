@@ -29,7 +29,7 @@ cd /Users/macbook/Desktop/Arabic/app && export PATH="$HOME/development/flutter/b
 CocoaPods yoxdur, iOS build SPM ilə gedir — `pod install` təklif etmə.
 
 **3. İşə sal.** `control` → `action: "launch"`,
-`app_path: /Users/macbook/Desktop/Arabic/app/build/ios/iphonesimulator/Runner.app`.
+`app_path: /Users/macbook/Desktop/Lisany/app/build/ios/iphonesimulator/Lisany.app`.
 
 **4. Gör.** `control` → `action: "screenshot"`. Dəyişdirdiyin ekrana `tap`/`swipe` ilə naviqasiya
 et və **həmin ekranın** görüntüsünü al — başlanğıc ekranı sübut deyil.

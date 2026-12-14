@@ -85,7 +85,7 @@ class Lesson {
   final List<QuranRef> quranRefs;
   final List<Vocab> vocab;
 
-  /// 1-ci səviyyə (tanışlıq) — bitəndə növbəti dərs açılır.
+  /// 1-ci səviyyə (tanışlıq) — bitəndə dərs bitmiş sayılır.
   final List<Ex> exercises;
 
   /// 2-ci (məşq), 3-cü (çətin), 4-cü (möhkəmləndirmə) və 5-ci (ustalıq)
@@ -114,7 +114,8 @@ class Lesson {
     this.level5 = const [],
   });
 
-  /// Səviyyə sayı (Duolingo kimi: 1 → növbəti dərs açılır, 2–5 möhkəmləndirmə).
+  /// Səviyyə sayı. Növbəti dərs `AppState.unlockLevel`-ci səviyyə
+  /// səhvsiz keçiləndə açılır.
   static const levelCount = 5;
 
   /// [level] (1..5) səviyyəsinin təmrinləri.

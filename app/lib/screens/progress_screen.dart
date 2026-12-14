@@ -139,7 +139,11 @@ class ProgressScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 28),
-              const SectionLabel('Öyrənilən sözlər'),
+              SectionLabel(
+                appState.learned.isEmpty
+                    ? 'Öyrənilən sözlər'
+                    : 'Öyrənilən sözlər · ${appState.learned.length}',
+              ),
               if (appState.learned.isEmpty)
                 Text(
                   'Dərs bitirəndən sonra sözlər burada görünəcək.',

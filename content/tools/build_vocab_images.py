@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Lüğət şəkillərini app-a qoşur.
 
-Mənbə: content/vocab_images/manifest.json (Gemini-nin hazırladığı siyahı, 139 söz).
+Mənbə: content/vocab_images/manifest.json (əvvəlcə Gemini hazırlayıb, 2026-12-14-də yoxlanıb və genişlənib).
 Hər sözün şəkli manifestin `file` sahəsindədir:
   - `<slug>.jpg` — AI şəkli (`source: ai`)
   - `<slug>.png` — `svg/<slug>.svg`-dən 1024 px-ə render (`source: svg`)
+Bir neçə söz eyni `file`-ı göstərə bilər (ثَلَاثٌ → thalathah.png) — app-da bir JPEG olur.
 SVG app-a birbaşa qoyulmur: hamısı `<filter>` (feGaussianBlur parıltı/kölgə) işlədir, flutter_svg
 filtrləri dəstəkləmir — şəkil sönük çıxardı. SVG redaktə olunsa, PNG-ni yenidən render et.
 
@@ -44,8 +45,13 @@ def main() -> None:
         if src is None:
             print(f"  şəkil yoxdur: {item['file']}")
             continue
-        name = f"{item['slug']}.jpg"
+        # Ad faylın adındandır, slug-dan yox: bir neçə söz eyni şəkli paylaşa bilər
+        # (qadın cinsli say, rəngin cəmi) — JPEG bir dəfə yazılır.
+        name = f"{Path(item['file']).stem}.jpg"
         dst = OUT / name
+        if name in keep:
+            entries.append((item["id"], item["ar"], f"assets/vocab/{name}", item.get("needs_audit", False)))
+            continue
         keep.add(name)
         if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
             quality = "80" if src.suffix == ".jpg" else "85"

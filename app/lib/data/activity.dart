@@ -136,6 +136,14 @@ const activityMaxDevices = 6;
 
 final _dayRe = RegExp(r'^\d{4}-\d{2}-\d{2}$');
 
+/// Real təqvim günü (`2026-99-99` deyil): DateTime.parse onu irəli sürüşdürər, ən yeni gün
+/// sayılıb bütün tarixçəni kəsərdi.
+bool _isDay(String s) {
+  if (!_dayRe.hasMatch(s)) return false;
+  final d = DateTime.tryParse(s);
+  return d != null && dayKey(d) == s;
+}
+
 ActivityLog parseActivity(Object? v) {
   final out = <String, Map<String, DayActivity>>{};
   if (v is! Map) return out;
@@ -143,7 +151,7 @@ ActivityLog parseActivity(Object? v) {
     if (dev.key is! String || dev.value is! Map) continue;
     final days = <String, DayActivity>{};
     for (final d in (dev.value as Map).entries) {
-      if (d.key is! String || !_dayRe.hasMatch(d.key as String)) continue;
+      if (d.key is! String || !_isDay(d.key as String)) continue;
       final a = DayActivity.fromJson(d.value);
       if (!a.isEmpty || a.seconds > 0) days[d.key as String] = a;
     }
@@ -220,7 +228,7 @@ Map<String, DayActivity> sumByDay(ActivityLog log) {
 Map<String, DayActivity> parseDays(Object? v) => {
   if (v is Map)
     for (final e in v.entries)
-      if (e.key is String && _dayRe.hasMatch(e.key as String))
+      if (e.key is String && _isDay(e.key as String))
         e.key as String: DayActivity.fromJson(e.value),
 };
 

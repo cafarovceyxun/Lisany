@@ -99,7 +99,7 @@ Hər dərs bir qrammatik struktur üzərində qurulur. Struktur çoxlu qısa nü
 1. **Onboarding:** məqsəd seçimi (ümumi və ya Quran) və anonim hesab, yəni qeydiyyatsız başlamaq olur.
 2. **Dərs ekranı:** struktur izahı → nümunələr (audio, tərcüməni və hərəkələri aç/bağla, sürət) → "Quranda" → yeni sözlər → təmrinlər → nəticə.
 3. **Təmrinlər (6 tip):** çoxseçimli sual, boşluq doldurma, dinləyib seçmə, uyğunlaşdırma, sözləri düzüb cümlə qurma, düzgün sonluğu seçmə (i'rab).
-   **Səviyyələr (2026-12-08):** hər dərsin 5 səviyyəsi var (2026-12-10-dan; əvvəl 3) — 1 tanışlıq, 2 məşq, 3 çətin, 4 möhkəmləndirmə, 5 ustalıq (hər biri 15 təmrin). 1-ci səviyyə növbəti dərsi açır, 2–5 istəyə bağlı möhkəmləndirmədir; dərsin hər sözü 2–5-ci səviyyələrdə 3 dəfə klaviatura ilə yazılır; hamısı keçiləndə dərs "mənimsənilir" (tac).
+   **Səviyyələr (2026-12-08):** hər dərsin 5 səviyyəsi var (2026-12-10-dan; əvvəl 3) — 1 tanışlıq, 2 məşq, 3 çətin, 4 möhkəmləndirmə, 5 ustalıq (hər biri 15 təmrin). ~~1-ci səviyyə növbəti dərsi açır~~ (2026-12-14-dən: növbəti dərs əvvəlkinin 3-cü səviyyəsi **səhvsiz** keçiləndə açılır, səviyyə yalnız səhvsiz bitəndə keçilmiş sayılır; 4–5 istəyə bağlı möhkəmləndirmədir); dərsin hər sözü 2–5-ci səviyyələrdə 3 dəfə klaviatura ilə yazılır; hamısı keçiləndə dərs "mənimsənilir" (tac).
 4. **Söz kartları:** FSRS ilə gündəlik təkrar; Quranda olan sözlər qarinin səsi ilə səslənir.
 5. **Quran qatı:** sözə toxunanda qarinin səsi çalınır; lemmanın Quranda neçə dəfə işləndiyi göstərilir; "Quran əhatəsi" faizi hesablanır.
 6. **Oflayn rejim:** ilk 3 dərs app-ın içində gəlir, qalanları bir toxunuşla yüklənir.
@@ -462,6 +462,7 @@ Quran mətni dəyişdirilmir, hərəkələri gizlədilmir, TTS ilə oxunmur və 
 - **Google Play:** hədəf yaş qrupuna 13 yaşdan kiçiklər daxil edilərsə, "Families" siyasəti tətbiq olunur.
 - **Bizim yanaşma:** reklam yoxdur, MVP-də üçüncü tərəf analitika yoxdur, şəxsi məlumat minimumdur (anonim hesab). Bu, hər iki mağazanın uşaq tələblərinə uyğunlaşmağı asanlaşdırır.
 - **Uşaq rejiminin dizaynı:** canlı varlıqların təsviri bəzi ailələr üçün həssas mövzudur. Şəkilli kartlarda əşya və təbiət illüstrasiyalarına üstünlük vermək təklif olunur.
+  **Qərar (2026-12-14):** canlı varlıq göstərilə bilər, amma üzdə göz/burun/ağız olmur; bədən üzvü (burun, qulaq, üz…) ayrıca, tək hissə kimi göstərilə bilər. Təfərrüat: `content/blender/PLAN.md`.
 - **Google Play-də 12 tester qaydası:** 13 noyabr 2023-dən sonra açılmış fərdi hesablar app-ı yayımlamazdan əvvəl ən azı 12 testerlə 14 gün fasiləsiz qapalı test keçirməlidir. Kurs və mədrəsə tələbələri ideal tester qrupudur. Testə erkən və 15–20 nəfərlə başla: tester sayı 12-dən aşağı düşsə, 14 günlük müddət yenidən hesablanır.
 
 ---
@@ -577,6 +578,7 @@ bitəndən sonra açılır. Fayllar: `lessons/b2_unitN.dart`, `levels/levels_b2_
 - [x] Yolda təkrar ayrıca (2026-12-08): dərs xəttində deyil, yanında kiçik narıncı yan düyün; açılanda bölmənin öz təkrarı (bitmiş dərsləri, qarışıq), təkrar ekranının narıncı zolağı və fonu var
 - [x] 5 səviyyə (2026-12-11): 88 dərsin hamısına 4–5-ci səviyyə (2640 yeni sual, Sonnet agentləri; id `q{n}_46–75`), bütün choice/ending suallarına tərcümə (`tr`), səhvdə izah (`explainOf`); yazma sualları 2–5-ci səviyyəyə paylanır (hər söz 3 dəfə); boşluq xətti `WidgetSpan`, söz bankında seçilən söz boz yer tutur. Agent iş qovluğu (`Lisany-agentler/`) 2026-12-11-də silindi — məzmunun mənbəyi Dart faylları və `content/books_3_4.json`-dur
 - [x] 4–5-ci səviyyənin dinləmə cümlələrinə TTS səsi (Chirp3-HD) — 493 fayl `ba2ba0a` commit-indədir; 2026-12-11 yoxlandı: 2519 mətnin hamısının faylı var, yenilərin heç biri səssiz deyil (ən zəif pik 11992)
+- [x] Tam öyrənməyə bağlı irəliləmə (2026-12-14, istifadəçi rəyi: 1-ci səviyyə ilə irəli gedirdi): növbəti dərs əvvəlkinin 3-cü səviyyəsi (`AppState.unlockLevel`, boş səviyyə tələb olunmur — `requiredLevels`) keçiləndə açılır; səviyyə yalnız səhvsiz keçilir (`levelPassed`), səhvli cəhd XP verir, irəliləyiş yox — nəticədə «Səviyyə keçilmədi» + «Yenidən cəhd et». Köhnə istifadəçinin bitmiş dərsləri açıq qalır, başlanmamış növbəti dərs bağlanır; son bitmiş dərs yolda «DAVAM ET». Bağlı dərsə toxunanda hansı səviyyənin qaldığı yazılır (`lockedReason`). Bölmə bayramı bölmə növbəti bölməni açanda. Müəllim baxışı və serverə gedən xülasə (dərs sayı, tac, `lesson_levels`) dəyişməyib
 - [x] `order` alternativ sıraları (2026-12-11): `Ex.orderAlts` / JSON `order_alts` — 497 ön qoşmalı/zərfli cümlə nəzərdən keçirildi, 107-sinə düzgün alternativ əlavə olundu (feli cümlədə ifadə fail/məfuldan əvvəl, zaman zərfi cümlə əvvəlində). Həsr üçün feldən qabağa keçirmə və müəyyən mübtəda–xəbər yerdəyişməsi qəbul edilmir. Ərəbşünas ümumi yoxlaması ayrıca bənddə qalır
 
 ### Kitab 3–4 və bölmə sonu (2026-12-09)
@@ -705,6 +707,21 @@ Lisany-nin öz Supabase stack-ı (Oracle, `/opt/lisany`) + ayrı domen, `backend
 - [ ] Caddy səviyyəsində IP limiti (rate_limit modullu obraz və ya Cloudflare)
 - [ ] APK < 60 MB: yalnız arm64 və ya ABI bölgüsü (`release_android.sh` qərarı)
 - [ ] Qalan audit: R8, çökmə hesabatı, lüğətdə təsrif formaları (`يَلِدْ`, `تَتَّقُوا`), vəsl həmzəsi vahidliyi, Kitab 3–4 mövzu sıxlığı
+
+### Blender şəkilləri (2026-12-14-də planlandı, `content/blender/PLAN.md`)
+
+- [x] 0. Blender quraşdırmaq, `render.py` skeleti, 4 sınaq şəkli, üslub qərarı
+- [ ] 1. ~~19 şəkli Blender-lə əvəz etmək~~ — render edildi, istifadəçi köhnələri üstün tutdu, geri qaytarıldı (2026-12-14). Qalan mərhələlər gözləmədədir
+- [ ] 2. Məkan seriyası: ön qoşmalar, yaxın/uzaq, `هَذَا`/`ذَلِكَ` — bir səhnə, bir kamera
+- [ ] 3. ~35 fel: fəaliyyətdə olan üzsüz fiqur
+- [ ] 4. Qrammatika səhnələri (say/müsənna, əvəzliklər, müqayisə) + yeni «şəklə uyğun formanı seç» sualı
+- [ ] 5. Bədən üzvləri ayrıca; 6. (sonra) məxrəc animasiyaları
+
+**(2026-12-14) Blender dayandırıldı — istifadəçi köhnə üslubu (SVG) seçdi.** Yeni lüğət şəkilləri SVG ilə:
+
+- [x] Kitab 2 felləri, 1-ci partiya: yazdı, oxudu, açdı, yedi, içdi, qayıtdı, tikdi, atdı, təvaf etdi + xəstə (10 SVG, 18 söz; `needs_audit: true`)
+- [ ] İstifadəçi baxışı (`content/vocab_images/review.html`), sonra `needs_audit: false`
+- [ ] Növbəti partiya: konkret fellər (daşıyır, baxır, götürdü, verdi, qoydu, qalxdı…), müqayisə dərəcəsi (daha çox/az/kiçik)
 
 ---
 

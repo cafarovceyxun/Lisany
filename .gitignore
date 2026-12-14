@@ -25,6 +25,8 @@ content/audio/
 # tts_gemini/ köhnə Kitab 1 nüsxəsidir; ondan yalnız فِي (fafed255.m4a) app-da qalır.
 content/tts_samples/
 content/tts_cloud/
+# Blender renderləri (content/blender/render.py) — skriptdən yenidən yaranır; app-a düşən JPEG-lər izlənir.
+content/vocab_images/3d/
 
 # ---- Müəllif hüquqlu mənbələr ----
 # Elşən Şəkərovun qrammatika PDF-ləri: işləmək üçün kökdə durur, amma repo açıq olacaq — paylaşmırıq.

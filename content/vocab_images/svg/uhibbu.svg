@@ -117,66 +117,30 @@
       <feGaussianBlur stdDeviation="28"/>
     </filter>
   
-    <linearGradient id="loveHeart" x1="15%" y1="10%" x2="85%" y2="95%">
-      <stop offset="0%" stop-color="#FCE4A6"/>
-      <stop offset="40%" stop-color="#F19892"/>
-      <stop offset="85%" stop-color="#D65B64"/>
-      <stop offset="100%" stop-color="#9A3642"/>
+    <linearGradient id="roseH" x1="15%" y1="10%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#FBD0C6"/>
+      <stop offset="45%" stop-color="#EA8B8A"/>
+      <stop offset="100%" stop-color="#A63F47"/>
     </linearGradient>
-    
   </defs>
 
   <rect width="1024" height="1024" fill="#16181B"/>
 
-  <circle cx="512" cy="400" r="390" fill="url(#bgGlowRed)"/>
-  <circle cx="512" cy="368" r="185" fill="#F19892" opacity="0.26" filter="url(#bigBlur)"/>
-
+  <circle cx="512" cy="512" r="420" fill="url(#bgGlowRed)"/>
+  <circle cx="512" cy="500" r="260" fill="#E5737A" opacity="0.18" filter="url(#bigBlur)"/>
   <g filter="url(#subtleShadow)">
-    <path d="
-      M 512 536
-      C 496 522 332 424 332 308
-      C 332 238 386 196 444 196
-      C 480 196 502 216 512 242
-      C 522 216 544 196 580 196
-      C 638 196 692 238 692 308
-      C 692 424 528 522 512 536 Z" fill="url(#loveHeart)" stroke="#FCE4A6" stroke-width="6" stroke-linejoin="round"/>
-    <path d="M 512 536 L 512 242 C 522 216 544 196 580 196 C 638 196 692 238 692 308 C 692 424 528 522 512 536 Z" fill="#8C2B36" opacity="0.2"/>
-    <path d="M 366 306 C 364 260 398 228 442 228 C 412 240 384 268 380 308 C 378 318 368 316 366 306 Z" fill="#FFF5F0" opacity="0.58"/>
-    <polygon points="296.0,242.0 299.5,256.5 314.0,260.0 299.5,263.5 296.0,278.0 292.5,263.5 278.0,260.0 292.5,256.5" fill="#FCE4A6" opacity="0.82"/>
-    <polygon points="728.0,242.0 731.5,256.5 746.0,260.0 731.5,263.5 728.0,278.0 724.5,263.5 710.0,260.0 724.5,256.5" fill="#FCE4A6" opacity="0.82"/>
-    <circle cx="512" cy="166" r="7" fill="#F2D794" opacity="0.72"/>
+    <g transform="translate(420 520) rotate(-12) scale(1.25)">
+      <path d="M 0 110 C -20 95 -170 10 -170 -60 C -170 -125 -120 -160 -75 -160 C -40 -160 -12 -138 0 -110 C 12 -138 40 -160 75 -160 C 120 -160 170 -125 170 -60 C 170 10 20 95 0 110 Z" fill="url(#roseH)" stroke="#FCE4A6" stroke-width="5" stroke-opacity="0.45"/>
+      <ellipse cx="-95" cy="-95" rx="26" ry="14" transform="rotate(-38 -95 -95)" fill="#FFFFFF" opacity="0.45"/>
+    </g>
+    <g transform="translate(626 560) rotate(12) scale(1.1)">
+      <path d="M 0 110 C -20 95 -170 10 -170 -60 C -170 -125 -120 -160 -75 -160 C -40 -160 -12 -138 0 -110 C 12 -138 40 -160 75 -160 C 120 -160 170 -125 170 -60 C 170 10 20 95 0 110 Z" fill="url(#goldWarm)" stroke="#FFF4D1" stroke-width="5" stroke-opacity="0.5"/>
+      <ellipse cx="-92" cy="-92" rx="24" ry="13" transform="rotate(-38 -92 -92)" fill="#FFFFFF" opacity="0.45"/>
+    </g>
   </g>
-
-  <g filter="url(#subtleShadow)">
-    <path d="M 278 656 Q 348 598 426 616 Q 470 628 498 678 L 460 714 L 292 710 Z" fill="url(#skinNeutralAlt)"/>
-    <path d="
-      M 192 648
-      L 276 618
-      Q 324 654 380 672
-      Q 444 692 496 672
-      Q 514 666 516 686
-      Q 512 720 472 746
-      Q 416 778 332 774
-      Q 264 770 220 732
-      L 178 702 Z" fill="url(#skinNeutral)"/>
-    <path d="M 288 644 Q 372 694 494 686" fill="none" stroke="#F8D8BE" stroke-width="5" stroke-linecap="round" opacity="0.52"/>
-    <path d="M 152 654 L 226 618 Q 242 612 250 628 L 288 716 Q 294 732 278 740 L 198 780 Q 180 786 172 768 L 144 678 Q 138 662 152 654 Z" fill="url(#goldWarm)"/>
-    <path d="M 210 626 L 228 618 Q 242 612 250 628 L 288 716 Q 294 732 278 740 L 260 748 Z" fill="url(#emeraldMain)"/>
-
-    <path d="M 746 656 Q 676 598 598 616 Q 554 628 526 678 L 564 714 L 732 710 Z" fill="url(#skinNeutralAlt)"/>
-    <path d="
-      M 832 648
-      L 748 618
-      Q 700 654 644 672
-      Q 580 692 528 672
-      Q 510 666 508 686
-      Q 512 720 552 746
-      Q 608 778 692 774
-      Q 760 770 804 732
-      L 846 702 Z" fill="url(#skinNeutral)"/>
-    <path d="M 736 644 Q 652 694 530 686" fill="none" stroke="#F8D8BE" stroke-width="5" stroke-linecap="round" opacity="0.52"/>
-    <path d="M 872 654 L 798 618 Q 782 612 774 628 L 736 716 Q 730 732 746 740 L 826 780 Q 844 786 852 768 L 880 678 Q 886 662 872 654 Z" fill="url(#goldWarm)"/>
-    <path d="M 814 626 L 796 618 Q 782 612 774 628 L 736 716 Q 730 732 746 740 L 764 748 Z" fill="url(#emeraldMain)"/>
+  <g fill="#F2D794">
+    <path d="M 250 250 l 10 26 l 26 10 l -26 10 l -10 26 l -10 -26 l -26 -10 l 26 -10 z" opacity="0.8"/>
+    <path d="M 790 300 l 7 18 l 18 7 l -18 7 l -7 18 l -7 -18 l -18 -7 l 18 -7 z" opacity="0.7"/>
+    <path d="M 760 800 l 6 15 l 15 6 l -15 6 l -6 15 l -6 -15 l -15 -6 l 15 -6 z" opacity="0.6"/>
   </g>
-
 </svg>

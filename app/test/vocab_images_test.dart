@@ -27,6 +27,19 @@ void main() {
     },
   );
 
+  test('insan sözləri şəkil paylaşmır (qohumluq səhnədən seçilir)', () {
+    // Tək fiqur «ata», «qardaş», «oğul»u ayırmır — content/blender/PLAN.md.
+    // Hər biri öz səhnəsidir (vurğulanan fiqur qızılı altlıqdadır); eyni
+    // fayla bağlansa, şəkilli sualda iki variant düz görünər.
+    const people = [
+      'lex:rajul', 'lex:imraah', 'lex:walad', 'lex:bint', 'lex:ab', //
+      'lex:umm', 'lex:ibn', 'lex:akh', 'lex:ukht', 'lex:qawm', 'lex:nas',
+    ];
+    final files = [for (final id in people) vocabImages[id]];
+    expect(files, everyElement(isNotNull));
+    expect(files.toSet(), hasLength(people.length));
+  });
+
   group('təmrin şəkli cavabı vermir', () {
     const jabal = 'assets/vocab/jabal.jpg';
     test('sonluq sualı: söz bütün variantlardadır → şəkil var', () {

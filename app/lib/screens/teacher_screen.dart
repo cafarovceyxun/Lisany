@@ -269,7 +269,7 @@ class _ClassScreenState extends State<_ClassScreen> {
           final n = await _askName(context, 'Sinfin adı', _c.name, 'Saxla');
           if (n != null) {
             final c = await _room.rename(_c.id, n);
-            setState(() => _c = c);
+            if (mounted) setState(() => _c = c);
           }
         case 'code':
           final ok = await _confirm(
@@ -280,7 +280,7 @@ class _ClassScreenState extends State<_ClassScreen> {
           );
           if (ok) {
             final c = await _room.newCode(_c.id);
-            setState(() => _c = c);
+            if (mounted) setState(() => _c = c);
           }
         case 'delete':
           final ok = await _confirm(

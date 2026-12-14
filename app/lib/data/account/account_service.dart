@@ -278,8 +278,11 @@ class AccountService extends ChangeNotifier with WidgetsBindingObserver {
   }
 
   /// Parol dəyişəndə məlumat açarı yeni parolla yenidən bağlanır (eyni sorğuda).
+  ///
+  /// Açar hələ yüklənməyibsə (açılışdakı sinxron bitməyib, oflayn idi) əvvəl köhnə parolla açılır —
+  /// yoxsa `keyWrap: null` gedir və server `bad_keys` ilə rədd edir.
   Future<void> changePassword(String oldPassword, String newPassword) async {
-    if (_keys == null && needsUnlock) await unlock(oldPassword);
+    if (_keys == null) await unlock(oldPassword);
     final k = _keys;
     await _a.changePassword(
       oldPassword,

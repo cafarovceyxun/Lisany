@@ -18,8 +18,53 @@ import 'path_units.dart';
 import 'quran_practice_screen.dart';
 
 /// Oyunvari ana səhifə: qıvrılan dərs yolu.
-class PathHome extends StatelessWidget {
+class PathHome extends StatefulWidget {
   const PathHome({super.key});
+
+  @override
+  State<PathHome> createState() => _PathHomeState();
+}
+
+class _PathHomeState extends State<PathHome> {
+  /// Açılışda ekrana gətirilən dərs düyünü ([_focusLesson]).
+  final _focusKey = GlobalKey();
+  late final int? _focus = _focusLesson();
+
+  /// Açılışda yol bütövlükdə düzülür (böyük `cacheExtent`), yoxsa ListView
+  /// ekrandan uzaqdakı düyünü qurmur və ona sürüşmək olmur.
+  var _positioned = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _showFocus());
+  }
+
+  /// Yoldakı son cari dərs (davam ediləcək yer); yoxdursa son bitmiş dərs.
+  static int? _focusLesson() {
+    int? current, done;
+    for (final u in pathUnits) {
+      for (final node in u.nodes) {
+        final n = node.lesson;
+        if (node.kind != PathNodeKind.lesson || n == null) continue;
+        switch (appState.statusOf(n)) {
+          case LessonStatus.current:
+            current = n;
+          case LessonStatus.done:
+            done = n;
+          default:
+        }
+      }
+    }
+    return current ?? done;
+  }
+
+  void _showFocus() {
+    if (!mounted) return;
+    final ctx = _focusKey.currentContext;
+    if (ctx != null) Scrollable.ensureVisible(ctx, alignment: 0.4);
+    setState(() => _positioned = true);
+  }
 
   static const _offsets = [0.0, -0.45, -0.7, -0.45, 0.0, 0.45, 0.7, 0.45];
 
@@ -50,6 +95,7 @@ class PathHome extends StatelessWidget {
     final hasSide =
         i + 1 < u.nodes.length && u.nodes[i + 1].kind == PathNodeKind.review;
     return Padding(
+      key: lesson != null && lesson == _focus ? _focusKey : null,
       padding: const EdgeInsets.only(bottom: 18),
       child: !hasSide
           ? main
@@ -102,9 +148,10 @@ class PathHome extends StatelessWidget {
     Lesson lesson,
     LessonStatus st,
   ) {
-    // Bitmiş dərs: səviyyə seçimi (2–5-ci səviyyə, təkrar, izah).
-    // Müəllim baxışında hər dərs belə açılır — istənilən səviyyəyə baxmaq olur.
-    if (st == LessonStatus.done || appState.teacherMode) {
+    // Bitmiş dərs (cari olsa da — növbəti dərsi açmaq üçün səviyyələr qalıb):
+    // səviyyə seçimi (2–5-ci səviyyə, təkrar, izah). Müəllim baxışında hər
+    // dərs belə açılır — istənilən səviyyəyə baxmaq olur.
+    if (appState.isDone(lesson.n) || appState.teacherMode) {
       openLevelSheet(context, lesson);
       return;
     }
@@ -120,13 +167,8 @@ class PathHome extends StatelessWidget {
   static void _openHomework(BuildContext context, Lesson lesson) {
     final st = appState.statusOf(lesson.n);
     if (st == LessonStatus.locked) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          content: Text(
-            '${lesson.label} hələ bağlıdır — yolda əvvəlki dərsləri bitir.',
-          ),
-        ),
-      );
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(lockedReason(lesson.n))));
       return;
     }
     _openLesson(context, lesson, st);
@@ -143,8 +185,12 @@ class PathHome extends StatelessWidget {
       _openLesson(context, lesson, st);
     } else if (st == LessonStatus.locked) {
       m.showSnackBar(
-        const SnackBar(
-          content: Text('Əvvəlki addımları bitir — sonra açılacaq.'),
+        SnackBar(
+          content: Text(
+            lesson != null
+                ? lockedReason(lesson.n)
+                : 'Bölmədə bir dərsi bitir — sonra açılacaq.',
+          ),
         ),
       );
     } else if (node.kind == PathNodeKind.review) {
@@ -201,6 +247,9 @@ class PathHome extends StatelessWidget {
                   builder: (context, c) {
                     final half = c.maxWidth / 2 - 60;
                     return ListView(
+                      scrollCacheExtent: _positioned
+                          ? null
+                          : const ScrollCacheExtent.pixels(100000),
                       padding: const EdgeInsets.fromLTRB(16, 8, 16, 40),
                       children: [
                         HomeworkPanel(onOpen: (l) => _openHomework(context, l)),
@@ -514,7 +563,7 @@ class _PathNode extends StatefulWidget {
   /// Bu dərsdəki düzəldilməmiş səhv sayı (0 = nişan yoxdur).
   final int badge;
 
-  /// Dərs düyünü: keçilmiş səviyyə sayı (0..3).
+  /// Dərs düyünü: keçilmiş səviyyə sayı (0..5).
   final int levels;
   const _PathNode({
     this.badge = 0,
@@ -614,8 +663,8 @@ class _PathNodeState extends State<_PathNode>
             ],
           );
 
-    // Bitmiş dərs: ətrafında 3 hissəli səviyyə halqası.
-    final button = kind == PathNodeKind.lesson && done
+    // Bitmiş dərs (və səviyyələri davam edən cari dərs): səviyyə halqası.
+    final button = kind == PathNodeKind.lesson && (done || widget.levels > 0)
         ? LevelRing(widget.levels, color: P.gold, child: badged)
         : badged;
 
@@ -671,7 +720,11 @@ class _PathNodeState extends State<_PathNode>
                     border: Border.all(color: C.border, width: 2),
                   ),
                   child: Text(
-                    !appState.anyDone ? 'BAŞLA' : 'NÖVBƏTİ',
+                    !appState.anyDone
+                        ? 'BAŞLA'
+                        : widget.levels > 0
+                        ? 'DAVAM ET'
+                        : 'NÖVBƏTİ',
                     style: ui(
                       14,
                       color: base,

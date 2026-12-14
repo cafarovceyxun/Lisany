@@ -136,45 +136,108 @@ void main() {
     s2.dispose();
   });
 
+  /// Dərsi növbəti dərsi açacaq qədər keçir (1..[AppState.unlockLevel]).
+  void unlock(AppState st, int n, [int score = 100]) {
+    for (var lv = 1; lv <= AppState.unlockLevel; lv++) {
+      st.completeLesson(n, score, level: lv);
+    }
+  }
+
   test('dərslər ardıcıl açılır, ən yaxşı nəticə saxlanır', () async {
     expect(s.statusOf(1), LessonStatus.current);
     expect(s.statusOf(2), LessonStatus.locked);
     expect(s.nextLesson?.n, 1);
     s.completeLesson(1, 80);
+    // 1-ci səviyyə dərsi bitirir, amma növbəti dərsi hələ açmır.
+    expect(s.isDone(1), isTrue);
+    expect(s.statusOf(1), LessonStatus.current);
+    expect(s.statusOf(2), LessonStatus.locked);
+    unlock(s, 1);
     expect(s.statusOf(1), LessonStatus.done);
     expect(s.statusOf(2), LessonStatus.current);
     expect(s.statusOf(3), LessonStatus.locked); // Dərs 2 hələ bitməyib
     s.completeLesson(1, 60);
-    expect(s.lessonScores[1], 80);
+    expect(s.lessonScores[1], 100);
     expect(s.learned.length, lesson1.vocab.length);
-    s.completeLesson(2, 90);
+    unlock(s, 2, 90);
     expect(s.learned.length, lesson1.vocab.length + lesson2.vocab.length);
     expect(s.nextLesson?.n, 3);
     expect(s.statusOf(3), LessonStatus.current);
     final p = await SharedPreferences.getInstance();
     final s2 = await fresh({for (final k in p.getKeys()) k: p.get(k)!});
-    expect(s2.lessonScores, {1: 80, 2: 90});
+    expect(s2.lessonScores, {1: 100, 2: 90});
     for (var n = 3; n <= book1Lessons; n++) {
-      s2.completeLesson(n, 100);
+      unlock(s2, n);
     }
     // Kitab 1 bitəndə Kitab 2-nin ilk dərsi açılır.
     expect(s2.nextLesson?.n, book1Lessons + 1);
     expect(s2.nextLesson?.label, 'Kitab 2 · Dərs 1');
     for (var n = book1Lessons + 1; n <= course.length; n++) {
-      s2.completeLesson(n, 100);
+      unlock(s2, n);
     }
     expect(s2.nextLesson, isNull);
     s2.dispose();
   });
 
+  test('növbəti dərs əvvəlkinin 3-cü səviyyəsi keçiləndə açılır', () {
+    expect(AppState.unlockLevel, 3);
+    expect(s.requiredLevels(1), 3);
+    s.completeLesson(1, 100, level: 1);
+    s.completeLesson(1, 100, level: 2);
+    expect(s.unlocksNext(1), isFalse);
+    expect(s.statusOf(2), LessonStatus.locked);
+    // Cari dərs hələ də birincidir: yolda «DAVAM ET».
+    expect(s.nextLesson?.n, 1);
+    s.completeLesson(1, 100, level: 3);
+    expect(s.unlocksNext(1), isTrue);
+    expect(s.statusOf(1), LessonStatus.done);
+    expect(s.statusOf(2), LessonStatus.current);
+    expect(s.nextLesson?.n, 2);
+  });
+
+  test('səviyyə yalnız səhvsiz keçilir; səhvli cəhd irəliləyiş vermir', () {
+    expect(AppState.levelPassed(15, 15), isTrue);
+    expect(AppState.levelPassed(14, 15), isFalse);
+    expect(AppState.levelPassed(0, 0), isFalse);
+    final xp = s.xp;
+    s.recordLevelAttempt(earnedXp: 12);
+    expect(s.xp, xp + 12, reason: 'səhvli cəhd də XP verir');
+    expect(s.isDone(1), isFalse);
+    expect(s.levelsDone(1), 0);
+    expect(s.statusOf(2), LessonStatus.locked);
+  });
+
   test(
-    'səviyyələr: 1-ci növbəti dərsi açır, 2–5 ardıcıl, ən yaxşı saxlanır',
+    'köhnə irəliləyiş: bitmiş dərslər açıq qalır, növbəti bağlanır',
+    () async {
+      // Yeni qaydadan əvvəl 1–3 yalnız 1-ci səviyyədə keçilib.
+      final old = await fresh({
+        'lessonScores': ['1|90', '2|80', '3|70'],
+      });
+      expect(old.statusOf(1), LessonStatus.done);
+      expect(old.statusOf(2), LessonStatus.done);
+      // Ən son bitmiş dərs cari olur — səviyyələrini keçmək lazımdır.
+      expect(old.statusOf(3), LessonStatus.current);
+      expect(old.statusOf(4), LessonStatus.locked);
+      expect(old.nextLesson?.n, 3);
+      old.completeLesson(3, 100, level: 2);
+      old.completeLesson(3, 100, level: 3);
+      expect(old.statusOf(4), LessonStatus.current);
+      // Müəllim baxışında bağlı dərslər açıqdır.
+      old.setTeacherMode(true);
+      expect(old.statusOf(6), LessonStatus.open);
+      old.dispose();
+    },
+  );
+
+  test(
+    'səviyyələr: 1-ci dərsi bitirir, 2–5 ardıcıl, ən yaxşı saxlanır',
     () async {
       expect(s.levelsDone(1), 0);
       expect(s.nextLevel(1), 1);
       s.completeLesson(1, 80, level: 1);
       expect(s.levelsDone(1), 1);
-      expect(s.statusOf(2), LessonStatus.current);
+      expect(s.isDone(1), isTrue);
       expect(s.nextLevel(1), 2);
       s.completeLesson(1, 50, level: 2);
       expect(s.levelsDone(1), 2);
@@ -217,7 +280,8 @@ void main() {
   test('köhnə yaddaş (lesson1Done) yeni formata keçir', () async {
     final s2 = await fresh({'lesson1Done': true, 'lesson1Score': 73});
     expect(s2.lessonScores, {1: 73});
-    expect(s2.statusOf(2), LessonStatus.current);
+    expect(s2.statusOf(1), LessonStatus.current);
+    expect(s2.levelsDone(1), 1);
     s2.dispose();
   });
 

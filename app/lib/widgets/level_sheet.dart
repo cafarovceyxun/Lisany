@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/app_state.dart';
 import '../data/course.dart';
+import '../data/demo_data.dart';
 import '../screens/exercise_screen.dart';
 import '../screens/lesson_screen.dart';
 import '../theme.dart';
@@ -19,6 +20,18 @@ String levelName(int level) =>
 /// "1-ci səviyyə", "3-cü səviyyə", "4-cü səviyyə".
 String levelOrdinal(int level) =>
     '$level-${level == 3 || level == 4 ? 'cü' : 'ci'} səviyyə';
+
+/// Bağlı dərsə toxunanda izah: əvvəlki dərs cari/bitmişdirsə, onda hansı
+/// səviyyəni səhvsiz keçmək lazımdır; daha uzaqdırsa — ardıcıl getmək.
+String lockedReason(int n) {
+  final prev = n - 1;
+  if (prev >= 1 && appState.statusOf(prev) != LessonStatus.locked) {
+    final need = appState.requiredLevels(prev);
+    return '${lessonLabel(n)} bağlıdır: əvvəlki dərsdə (${lessonLabel(prev)}) '
+        '${levelOrdinal(need)}ni səhvsiz keç.';
+  }
+  return '${lessonLabel(n)} bağlıdır — yolda dərsləri ardıcıl keç.';
+}
 
 /// Dərsin səviyyə göstəricisi: keçilən səviyyələr dolu nöqtə.
 class LevelDots extends StatelessWidget {
@@ -179,6 +192,18 @@ class _LevelSheet extends StatelessWidget {
               textAlign: TextAlign.center,
               style: ui(13, color: C.muted),
             ),
+            if (appState.isDone(lesson.n) &&
+                !appState.unlocksNext(lesson.n) &&
+                lessonByN(lesson.n + 1) != null &&
+                !appState.teacherMode) ...[
+              const SizedBox(height: 4),
+              Text(
+                '${lessonLabel(lesson.n + 1)} üçün '
+                '${levelOrdinal(appState.requiredLevels(lesson.n))}ni səhvsiz keç.',
+                textAlign: TextAlign.center,
+                style: ui(12, color: P.orange, weight: FontWeight.w600),
+              ),
+            ],
             if (appState.teacherMode) ...[
               const SizedBox(height: 4),
               Text(
@@ -193,6 +218,9 @@ class _LevelSheet extends StatelessWidget {
                 level: lv,
                 count: lesson.levelExercises(lv).length,
                 score: lv == 1 ? appState.lessonScores[lesson.n] : null,
+                opensNext:
+                    lv == appState.requiredLevels(lesson.n) &&
+                    lessonByN(lesson.n + 1) != null,
                 state: lv <= done
                     ? _TileState.done
                     : !lesson.hasLevel(lv)
@@ -230,10 +258,14 @@ class _LevelTile extends StatelessWidget {
   final int? score;
   final _TileState state;
   final VoidCallback onTap;
+
+  /// Bu səviyyə səhvsiz keçiləndə növbəti dərs açılır.
+  final bool opensNext;
   const _LevelTile({
     required this.level,
     required this.count,
     required this.score,
+    required this.opensNext,
     required this.state,
     required this.onTap,
   });
@@ -314,7 +346,7 @@ class _LevelTile extends StatelessWidget {
                   Text(
                     [
                       if (!soon) '$count təmrin',
-                      if (level == 1) 'növbəti dərsi açır',
+                      if (opensNext) 'növbəti dərsi açır',
                       if (score != null) 'ən yaxşı: $score%',
                     ].join(' · '),
                     style: ui(12, color: C.muted),

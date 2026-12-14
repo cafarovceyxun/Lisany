@@ -117,85 +117,30 @@
       <feGaussianBlur stdDeviation="28"/>
     </filter>
   
-    <linearGradient id="pureWhiteCenter" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="65%" stop-color="#F1F8FA"/>
-      <stop offset="100%" stop-color="#CBE3EB"/>
-    </linearGradient>
-    <linearGradient id="purePetalLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F5FAFC"/>
-      <stop offset="100%" stop-color="#B9D3DC"/>
-    </linearGradient>
-    <linearGradient id="purePetalMid" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#DCECF2"/>
-      <stop offset="100%" stop-color="#8FAAB5"/>
-    </linearGradient>
   </defs>
 
   <rect width="1024" height="1024" fill="#16181B"/>
 
-  <circle cx="512" cy="520" r="420" fill="url(#bgGlowBlue)"/>
-  <circle cx="512" cy="600" r="240" fill="#FFFFFF" opacity="0.10" filter="url(#bigBlur)"/>
-
+  <circle cx="512" cy="512" r="420" fill="url(#bgGlowBlue)"/>
+  <circle cx="512" cy="500" r="250" fill="#FFFFFF" opacity="0.10" filter="url(#bigBlur)"/>
   <g filter="url(#subtleShadow)">
-    <!-- Soft purity ripple rings beneath the pristine flower -->
-    <ellipse cx="512" cy="744" rx="284" ry="52" fill="none" stroke="#87D4E8" stroke-width="4" opacity="0.45"/>
-    <ellipse cx="512" cy="744" rx="204" ry="34" fill="none" stroke="#C5F2FF" stroke-width="3" opacity="0.38"/>
-
-    <!-- Pristine glowing pure-white lotus / flower petals -->
-    <path d="M 512 728 C 362 726, 224 654, 198 548 C 296 544, 414 606, 512 728 Z" fill="url(#purePetalMid)"/>
-    <path d="M 512 728 C 662 726, 800 654, 826 548 C 728 544, 610 606, 512 728 Z" fill="url(#purePetalMid)"/>
-
-    <path d="M 512 728 C 392 678, 304 562, 316 440 C 406 476, 476 582, 512 728 Z" fill="url(#purePetalLight)"/>
-    <path d="M 512 728 C 632 678, 720 562, 708 440 C 618 476, 548 582, 512 728 Z" fill="url(#purePetalLight)"/>
-
-    <!-- Hero center pure-white petal glowing with cleanliness -->
-    <path d="M 512 374 C 608 468, 614 632, 512 732 C 410 632, 416 468, 512 374 Z" fill="url(#pureWhiteCenter)"/>
-    <!-- Delicate center vein highlight -->
-    <path d="M 512 412 L 512 692" stroke="#D7F4FC" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
-    <!-- Soft emerald cradle leaves at very base -->
-    <path d="M 512 732 Q 422 762 344 740 Q 422 718 512 732 Z" fill="url(#emeraldMain)"/>
-    <path d="M 512 732 Q 602 762 680 740 Q 602 718 512 732 Z" fill="url(#emeraldDark)"/>
-
-    <!-- Sparkling crystal-clear water droplets rinsing gently from above -->
-    
-    <g transform="translate(512.0,232.0) scale(1.32)">
-      <path d="M 0,-42 C 18,-14 30,8 30,22 A 30,30 0 1 1 -30,22 C -30,8 -18,-14 0,-42 Z" fill="url(#tealMain)"/>
-      <path d="M -18,16 A 22,22 0 0 0 16,32 A 26,26 0 0 1 -18,16 Z" fill="#C4F4FF" opacity="0.45"/>
-      <ellipse cx="-10" cy="8" rx="6" ry="12" transform="rotate(-18 -10 8)" fill="#FFFFFF" opacity="0.72"/>
+    <g transform="translate(470 520) rotate(-10)">
+      <rect x="-190" y="-250" width="380" height="480" rx="22" fill="#B7B4A8"/>
     </g>
-    
-    <g transform="translate(376.0,304.0) scale(0.96)">
-      <path d="M 0,-42 C 18,-14 30,8 30,22 A 30,30 0 1 1 -30,22 C -30,8 -18,-14 0,-42 Z" fill="url(#tealMain)"/>
-      <path d="M -18,16 A 22,22 0 0 0 16,32 A 26,26 0 0 1 -18,16 Z" fill="#C4F4FF" opacity="0.45"/>
-      <ellipse cx="-10" cy="8" rx="6" ry="12" transform="rotate(-18 -10 8)" fill="#FFFFFF" opacity="0.72"/>
+    <g transform="translate(540 510) rotate(6)">
+      <rect x="-190" y="-250" width="380" height="480" rx="22" fill="url(#creamSoft)"/>
+      <rect x="-150" y="-170" width="300" height="10" rx="5" fill="#C9C5B6" opacity="0.7"/><rect x="-150" y="-120" width="260" height="10" rx="5" fill="#C9C5B6" opacity="0.7"/><rect x="-150" y="-70" width="290" height="10" rx="5" fill="#C9C5B6" opacity="0.7"/><rect x="-150" y="-20" width="240" height="10" rx="5" fill="#C9C5B6" opacity="0.7"/><rect x="-150" y="30" width="280" height="10" rx="5" fill="#C9C5B6" opacity="0.7"/><rect x="-150" y="80" width="200" height="10" rx="5" fill="#C9C5B6" opacity="0.7"/>
+      <path d="M -190 -250 L 190 -250 L 190 -200 Q 0 -230 -190 -200 Z" fill="#FFFFFF" opacity="0.35"/>
     </g>
-    
-    <g transform="translate(648.0,304.0) scale(0.96)">
-      <path d="M 0,-42 C 18,-14 30,8 30,22 A 30,30 0 1 1 -30,22 C -30,8 -18,-14 0,-42 Z" fill="url(#tealMain)"/>
-      <path d="M -18,16 A 22,22 0 0 0 16,32 A 26,26 0 0 1 -18,16 Z" fill="#C4F4FF" opacity="0.45"/>
-      <ellipse cx="-10" cy="8" rx="6" ry="12" transform="rotate(-18 -10 8)" fill="#FFFFFF" opacity="0.72"/>
-    </g>
-    
-    <g transform="translate(448.0,376.0) scale(0.68)">
-      <path d="M 0,-42 C 18,-14 30,8 30,22 A 30,30 0 1 1 -30,22 C -30,8 -18,-14 0,-42 Z" fill="url(#tealMain)"/>
-      <path d="M -18,16 A 22,22 0 0 0 16,32 A 26,26 0 0 1 -18,16 Z" fill="#C4F4FF" opacity="0.45"/>
-      <ellipse cx="-10" cy="8" rx="6" ry="12" transform="rotate(-18 -10 8)" fill="#FFFFFF" opacity="0.72"/>
-    </g>
-    
-    <g transform="translate(582.0,368.0) scale(0.64)">
-      <path d="M 0,-42 C 18,-14 30,8 30,22 A 30,30 0 1 1 -30,22 C -30,8 -18,-14 0,-42 Z" fill="url(#tealMain)"/>
-      <path d="M -18,16 A 22,22 0 0 0 16,32 A 26,26 0 0 1 -18,16 Z" fill="#C4F4FF" opacity="0.45"/>
-      <ellipse cx="-10" cy="8" rx="6" ry="12" transform="rotate(-18 -10 8)" fill="#FFFFFF" opacity="0.72"/>
-    </g>
-    <!-- Tiny glistening dewdrop resting right on the white petal -->
-    <ellipse cx="484" cy="562" rx="14" ry="18" transform="rotate(-14 484 562)" fill="url(#tealMain)"/>
-    <circle cx="480" cy="554" r="4.5" fill="#FFFFFF" opacity="0.88"/>
   </g>
-
-  <polygon points="310.0,214.0 315.3,230.7 332.0,236.0 315.3,241.3 310.0,258.0 304.7,241.3 288.0,236.0 304.7,230.7" fill="#C8F5FF" opacity="0.9"/>
-  <polygon points="716.0,216.0 721.8,234.2 740.0,240.0 721.8,245.8 716.0,264.0 710.2,245.8 692.0,240.0 710.2,234.2" fill="#FFFFFF" opacity="0.92"/>
-  <polygon points="254.0,416.0 258.3,429.7 272.0,434.0 258.3,438.3 254.0,452.0 249.7,438.3 236.0,434.0 249.7,429.7" fill="#C8F5FF" opacity="0.8"/>
-  <polygon points="768.0,416.0 772.3,429.7 786.0,434.0 772.3,438.3 768.0,452.0 763.7,438.3 750.0,434.0 763.7,429.7" fill="#9BE7BA" opacity="0.8"/>
-
+  <g>
+    <path d="M 300 204 Q 308.3 241.7 346 250 Q 308.3 258.3 300 296 Q 291.7 258.3 254 250 Q 291.7 241.7 300 204 Z" fill="#F2D794" opacity="0.85"/>
+    <path d="M 770 266 Q 776.1 293.9 804 300 Q 776.1 306.1 770 334 Q 763.9 306.1 736 300 Q 763.9 293.9 770 266 Z" fill="#F2D794" opacity="0.75"/>
+    <path d="M 790 720 Q 797.2 752.8 830 760 Q 797.2 767.2 790 800 Q 782.8 767.2 750 760 Q 782.8 752.8 790 720 Z" fill="#FFFFFF" opacity="0.8"/>
+    <path d="M 250 692 Q 255.0 715.0 278 720 Q 255.0 725.0 250 748 Q 245.0 725.0 222 720 Q 245.0 715.0 250 692 Z" fill="#FFFFFF" opacity="0.6"/>
+    <path d="M 690 170 Q 693.6 186.4 710 190 Q 693.6 193.6 690 210 Q 686.4 193.6 670 190 Q 686.4 186.4 690 170 Z" fill="#F2D794" opacity="0.6"/>
+  </g>
+  <!-- su damlası -->
+  <path d="M 812 520 C 812 520 760 584 760 618 C 760 648 784 670 812 670 C 840 670 864 648 864 618 C 864 584 812 520 812 520 Z" fill="url(#tealMain)" opacity="0.9"/>
+  <ellipse cx="792" cy="620" rx="9" ry="16" fill="#FFFFFF" opacity="0.5"/>
 </svg>

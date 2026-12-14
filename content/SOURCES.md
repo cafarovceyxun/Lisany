@@ -67,12 +67,22 @@ tərcümədə 279 yerin 274-ündə "bu" (bu, bundan, bunun…), 5-ində "o" veri
 
 ## Lüğət şəkilləri
 
-`content/vocab_images/` — Gemini ilə hazırlanıb (2026-12-08): `manifest.json` 139 sözün siyahısıdır
-(prompt `subject` sahəsində, faylı `file` sahəsində). 15 söz `<slug>.jpg` AI şəklidir, 124 söz
-`svg/<slug>.svg` vektor rəsmi + ondan 1024 px-ə render olunmuş `<slug>.png`-dir. `index.html` hamısının
-önizləməsi. App-a SVG yox, PNG gedir: SVG-lərin hamısı `<filter>` (parıltı/kölgə) işlədir, `flutter_svg`
+`content/vocab_images/` — Gemini ilə hazırlanıb (2026-12-08), 2026-12-14-də istifadəçi yoxlayıb: 8 lazımsız şəkil
+(هُدًى، كَرِيمٌ، حَكِيمٌ، صَالِحٌ، مُسْلِمٌ، مُؤْمِنٌ، قَيِّمٌ، حِكْمَةٌ) silindi, 18-i Inkscape-də yenidən çəkildi (saylar artıq
+rəqəmlədir: böyük 3 + altında ٣), 32 söz üçün yeni şəkil əlavə olundu. `manifest.json` 178 sözün siyahısıdır (təsviri `subject`,
+faylı `file` sahəsində); 15 söz eyni faylı paylaşır (ثَلَاثٌ → `thalathah.png`, بِيضٌ → `abyad.png`). 14 söz `<slug>.jpg` AI şəklidir,
+qalanı `svg/<slug>.svg` vektor rəsmi + ondan 1024 px-ə render olunmuş `<slug>.png`. `index.html` köhnə önizləmədir,
+`review.html` yoxlama səhifəsidir (işarələ → siyahını kopyala). App-a SVG yox, PNG gedir: SVG-lərin hamısı `<filter>` (parıltı/kölgə) işlədir, `flutter_svg`
 filtrləri atır. SVG dəyişsə, PNG-ni yenidən render et. `needs_audit: true` olanlar (insan/heyvan fiqurları, saylar) insan
 gözü ilə yoxlanmalıdır — fiqurlar üzsüz çəkilib.
+
+2026-12-14 (sonra): Kitab 2-nin 10 feli/sifəti üçün eyni üslubda yeni SVG (Claude yazıb, eyni `defs` başlığı): `kataba`, `qaraa`,
+`fataha`, `akala`, `shariba`, `rajaa`, `bana`, `rama`, `tafa`, `marid` — fel formaları bir şəkli paylaşır (كَتَبَ/يَكْتُبُ/اُكْتُبْ →
+`kataba.png`), manifest 196 söz. Fellər fiqursuz, hərəkətin izi ilə verilir və mövcud əşya şəklindən fərqlənməlidir: «yazdı» —
+kağızda yazı izi (qələm = قَلَمٌ), «oxudu» — rehalda kitab (كِتَابٌ), «açdı» — açıq qapı və işıq (بَابٌ), «yedi» — dişlənmiş
+çörək (طَعَامٌ), «içdi» — əyilmiş stəkan (مَاءٌ), «atdı» — uçan daş (حَجَرٌ). Səcdə üçün şəkil yoxdur: namaz (صَلَاةٌ) şəkli
+xalçalı mehrabdır. Render: `inkscape <slug>.svg --export-type=png --export-width=1024 --export-filename=<slug>.png`.
+Blender sınağı (`content/blender/`) istifadəçi tərəfindən rədd edildi — köhnə üslub qalır.
 
 App-a qoşmaq (512 px JPEG-ə çevirir — fon qeyri-şəffafdır, ~25 KB/şəkil, cəmi ~3.4 MB;
 `app/assets/vocab/` + `app/lib/data/vocab_images.dart` yaradır):

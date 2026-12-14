@@ -432,6 +432,12 @@ $('upload').addEventListener('click', async () => {
   show('upload-progress');
   msg('upload-msg', '');
   try {
+    // x-upsert yarımçıq cəhdin faylını əvəz etmək üçündür; dərc olunmuş APK-nın üstünə yazmasın.
+    // Siyahı yüklənməyibsə və ya başqa sekmədə eyni nömrə yüklənibsə, `releases` köhnədir — serverdən yoxla.
+    const { data: dup, error: dupErr } = await sb.from('lisany_releases').select('version_code')
+      .eq('platform', 'android_apk').gte('version_code', info.versionCode).limit(1);
+    if (dupErr) throw new Error(`buraxılışlar yoxlanmadı: ${dupErr.message}`);
+    if (dup.length) throw new Error(`versionCode ${info.versionCode} artıq var və ya köhnədir (serverdə ${dup[0].version_code}).`);
     const { data: { session } } = await sb.auth.getSession();
     await xhrUpload(`${cfg.url}/storage/v1/object/${BUCKET}/${path}`, file, session.access_token,
       (p) => { $('upload-progress').value = p; });

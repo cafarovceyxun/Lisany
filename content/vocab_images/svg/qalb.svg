@@ -117,56 +117,47 @@
       <feGaussianBlur stdDeviation="28"/>
     </filter>
   
-    <linearGradient id="roseGoldHeart" x1="15%" y1="10%" x2="85%" y2="95%">
-      <stop offset="0%" stop-color="#FBD0C6"/>
-      <stop offset="38%" stop-color="#EA8B8A"/>
-      <stop offset="76%" stop-color="#D4666B"/>
-      <stop offset="100%" stop-color="#9A3E48"/>
+    <linearGradient id="heartBody" x1="20%" y1="10%" x2="80%" y2="95%">
+      <stop offset="0%" stop-color="#F0918F"/>
+      <stop offset="45%" stop-color="#D65F66"/>
+      <stop offset="100%" stop-color="#93323D"/>
     </linearGradient>
-    <linearGradient id="roseRim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FCE4A6"/>
-      <stop offset="55%" stop-color="#E5A28B"/>
-      <stop offset="100%" stop-color="#C27864"/>
+    <linearGradient id="vein" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7FB3D6"/>
+      <stop offset="100%" stop-color="#3F6F96"/>
     </linearGradient>
-    
   </defs>
 
   <rect width="1024" height="1024" fill="#16181B"/>
 
-  <circle cx="512" cy="512" r="430" fill="url(#bgGlowRed)"/>
-  <circle cx="512" cy="512" r="245" fill="#E5737A" opacity="0.24" filter="url(#bigBlur)"/>
-
-  <circle cx="512" cy="512" r="356" fill="none" stroke="#E5A28B" stroke-width="2.5" opacity="0.22"/>
-  <circle cx="512" cy="512" r="296" fill="none" stroke="#F2D794" stroke-width="3" stroke-dasharray="12,16" opacity="0.32"/>
-
+  <circle cx="512" cy="520" r="420" fill="url(#bgGlowRed)"/>
+  <circle cx="512" cy="560" r="250" fill="#E5737A" opacity="0.20" filter="url(#bigBlur)"/>
   <g filter="url(#subtleShadow)">
-    <path d="
-      M 512 802
-      C 488 784 202 612 202 410
-      C 202 292 294 216 394 216
-      C 454 216 494 248 512 288
-      C 530 248 570 216 630 216
-      C 730 216 822 292 822 410
-      C 822 612 536 784 512 802 Z" fill="url(#roseGoldHeart)" stroke="url(#roseRim)" stroke-width="10" stroke-linejoin="round"/>
-
-    <path d="
-      M 512 802
-      L 512 288
-      C 530 248 570 216 630 216
-      C 730 216 822 292 822 410
-      C 822 612 536 784 512 802 Z" fill="#7D2934" opacity="0.22"/>
-
-    <path d="
-      M 512 746
-      C 492 730 250 582 250 412
-      C 250 322 322 264 398 264
-      C 448 264 488 294 512 336
-      C 536 294 576 264 626 264
-      C 702 264 774 322 774 412
-      C 774 582 532 730 512 746 Z" fill="none" stroke="#FCE4A6" stroke-width="4" opacity="0.48"/>
-
-    <path d="M 270 402 C 266 328 320 276 392 276 C 344 294 300 338 294 406 C 290 424 272 422 270 402 Z" fill="#FFF3EE" opacity="0.52"/>
-    <ellipse cx="328" cy="316" rx="22" ry="12" transform="rotate(-34 328 316)" fill="#FFFFFF" opacity="0.42"/>
+    <!-- üst boş vena (göy) -->
+    <path d="M 396 450 L 396 190" stroke="url(#vein)" stroke-width="62" stroke-linecap="round" fill="none"/>
+    <!-- aorta budaqları -->
+    <path d="M 548 236 L 532 138" stroke="#C24E58" stroke-width="30" stroke-linecap="round"/>
+    <path d="M 600 220 L 604 128" stroke="#C24E58" stroke-width="28" stroke-linecap="round"/>
+    <path d="M 652 232 L 676 146" stroke="#C24E58" stroke-width="26" stroke-linecap="round"/>
+    <!-- aorta qövsü -->
+    <path d="M 494 460 C 486 330 512 236 590 226 C 664 218 712 262 716 352" stroke="#D65F66" stroke-width="78" stroke-linecap="round" fill="none"/>
+    <path d="M 470 420 C 470 320 500 252 560 238" stroke="#F6A2A7" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.55"/>
+    <!-- ağciyər gövdəsi (göy) -->
+    <path d="M 586 500 C 590 420 620 360 680 340 L 790 318" stroke="url(#vein)" stroke-width="58" stroke-linecap="round" fill="none"/>
+    <path d="M 682 342 L 742 268" stroke="url(#vein)" stroke-width="40" stroke-linecap="round"/>
+    <!-- sağ qulaqcıq -->
+    <ellipse cx="350" cy="490" rx="86" ry="104" fill="#B9474F"/>
+    <!-- mədəciklər -->
+    <path d="M 500 380 C 600 352 712 392 730 486 C 756 610 660 740 478 846 C 430 820 330 724 312 600 C 296 486 372 396 500 380 Z" fill="url(#heartBody)" stroke="#F3A7A5" stroke-width="6" stroke-opacity="0.35"/>
+    <!-- sol qulaqcıq çıxıntısı -->
+    <path d="M 690 420 C 742 402 784 432 768 470 C 752 500 714 494 700 474 Z" fill="#C65760"/>
+    <!-- koronar damarlar -->
+    <path d="M 560 396 C 590 500 566 640 486 820" stroke="#8C2C37" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.75"/>
+    <path d="M 572 520 C 620 540 668 560 700 600" stroke="#8C2C37" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.6"/>
+    <path d="M 552 640 C 600 650 636 676 652 700" stroke="#8C2C37" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.55"/>
+    <path d="M 420 410 C 380 470 370 560 400 650" stroke="#7FB3D6" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.55"/>
+    <!-- parıltı -->
+    <ellipse cx="410" cy="560" rx="38" ry="92" transform="rotate(14 410 560)" fill="#FFFFFF" opacity="0.18"/>
+    <ellipse cx="398" cy="470" rx="14" ry="22" fill="#FFFFFF" opacity="0.3"/>
   </g>
-
 </svg>

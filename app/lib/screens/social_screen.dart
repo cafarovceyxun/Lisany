@@ -497,7 +497,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     setState(() => _busy = true);
     try {
       await f();
-      setState(() => _key = UniqueKey());
+      if (mounted) setState(() => _key = UniqueKey());
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context)

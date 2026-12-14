@@ -117,42 +117,32 @@
       <feGaussianBlur stdDeviation="28"/>
     </filter>
   
-    <linearGradient id="isoMintTop" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#B9FBD5"/>
-      <stop offset="100%" stop-color="#7EE4AA"/>
-    </linearGradient>
-    <linearGradient id="isoEmeraldLeft" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#76D69E"/>
-      <stop offset="100%" stop-color="#48A670"/>
-    </linearGradient>
-    <linearGradient id="isoGoldRight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E8C471"/>
-      <stop offset="100%" stop-color="#BD9340"/>
-    </linearGradient>
   </defs>
 
   <rect width="1024" height="1024" fill="#16181B"/>
 
-  <circle cx="442" cy="512" r="420" fill="url(#bgGlowGreen)"/>
-  <circle cx="468" cy="530" r="300" fill="url(#bgGlowGold)" opacity="0.38"/>
-
-  <!-- Soft luminous emerald halo directly behind the giant cube -->
-  <circle cx="430" cy="526" r="248" fill="#6FCF97" opacity="0.22" filter="url(#bigBlur)"/>
-
-  <!-- Giant glowing emerald-and-gold isometric cube (matching saghir.jpg aesthetic) -->
+  <circle cx="512" cy="500" r="420" fill="url(#bgGlowGreen)"/>
+  <ellipse cx="512" cy="842" rx="330" ry="26" fill="#23272D"/>
+  <path d="M 230 842 Q 512 826 794 842" fill="none" stroke="#3A404A" stroke-width="4" stroke-linecap="round"/>
   <g filter="url(#subtleShadow)">
-    <polygon points="229.1,408.0 430.0,524.0 430.0,756.0 229.1,640.0" fill="url(#isoEmeraldLeft)"/>
-    <polygon points="430.0,524.0 630.9,408.0 630.9,640.0 430.0,756.0" fill="url(#isoGoldRight)"/>
-    <polygon points="430.0,292.0 630.9,408.0 430.0,524.0 229.1,408.0" fill="url(#isoMintTop)"/>
-    <polyline points="229.1,408.0 430.0,524.0 630.9,408.0" fill="none" stroke="#D9FFE9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
-    <line x1="430.0" y1="524.0" x2="430.0" y2="756.0" stroke="#D9FFE9" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+    <circle cx="400" cy="486" r="308" fill="#6FCF97" opacity="0.20" filter="url(#bigBlur)"/>
+    <path d="M 368 842 L 377 583 L 423 583 L 432 842 Z" fill="url(#woodWarm)"/>
+    <path d="M 400 648 L 475 567" stroke="url(#woodWarm)" stroke-width="19" stroke-linecap="round"/>
+    <circle cx="267" cy="534" r="136" fill="url(#emeraldDark)"/>
+    <circle cx="533" cy="541" r="130" fill="url(#emeraldDark)"/>
+    <circle cx="400" cy="557" r="156" fill="url(#emeraldMain)"/>
+    <circle cx="329" cy="418" r="149" fill="url(#emeraldMain)"/>
+    <circle cx="478" cy="424" r="143" fill="url(#emeraldMain)"/>
+    <circle cx="400" cy="327" r="120" fill="url(#emeraldMain)"/>
+    <ellipse cx="319" cy="356" rx="49" ry="26" transform="rotate(-30 319 356)" fill="#FFFFFF" opacity="0.22"/>
+    <path d="M 728 842 L 731 743 L 749 743 L 752 842 Z" fill="#3A404A"/>
+    <path d="M 740 768 L 769 737" stroke="#3A404A" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="689" cy="724" r="52" fill="#3A414B"/>
+    <circle cx="791" cy="727" r="50" fill="#3A414B"/>
+    <circle cx="740" cy="733" r="60" fill="#4A525E"/>
+    <circle cx="713" cy="680" r="57" fill="#4A525E"/>
+    <circle cx="770" cy="682" r="55" fill="#4A525E"/>
+    <circle cx="740" cy="645" r="46" fill="#4A525E"/>
+    <ellipse cx="709" cy="656" rx="19" ry="10" transform="rotate(-30 709 656)" fill="#FFFFFF" opacity="0.22"/>
   </g>
-
-  <!-- Tiny muted dark-slate isometric cube sitting quietly beside it -->
-  <g filter="url(#subtleShadow)">
-    <polygon points="707.5,558.0 756.0,586.0 756.0,642.0 707.5,614.0" fill="#373E48"/>
-    <polygon points="756.0,586.0 804.5,558.0 804.5,614.0 756.0,642.0" fill="#252A32"/>
-    <polygon points="756.0,530.0 804.5,558.0 756.0,586.0 707.5,558.0" fill="#4D5663"/>
-  </g>
-
 </svg>

@@ -181,14 +181,52 @@ List<String> _others(List<String> pool, String right, Random r) =>
 
 Ex _meaning(String w, Random r) => wordQuiz([w], r).single;
 
-Ex _arabic(String w, List<Lesson> ls, Random r) => Ex(
-  'r:$w',
-  ExKind.pick,
-  label: 'Ərəbcəsini seç',
-  promptAz: gloss(w)!.$1,
-  options: [w, ..._others(_quizWords(ls), w, r)],
-  focus: [w],
-);
+Ex _arabic(String w, List<Lesson> ls, Random r) {
+  final meaning = gloss(w)!.$1;
+  return Ex(
+    'r:$w',
+    ExKind.pick,
+    label: 'Ərəbcəsini seç',
+    promptAz: meaning,
+    // Eyni mənalı söz (جَاءَ / أَتَى — «gəldi») ikinci düzgün cavab olardı.
+    options: [
+      w,
+      ..._others(
+        [
+          for (final x in _quizWords(ls))
+            if (_meaningOf(x) != meaning) x,
+        ],
+        w,
+        r,
+      ),
+    ],
+    focus: [w],
+  );
+}
+
+/// [gloss] lüğəti xətti axtarır; «Sözlər» hissəsi hər söz üçün bütün lüğəti süzür — keşlə.
+final _meanings = <String, String?>{};
+String? _meaningOf(String ar) =>
+    _meanings.containsKey(ar) ? _meanings[ar] : (_meanings[ar] = gloss(ar)?.$1);
+
+/// [w] cümlədə söz kimi varmı: önündə yalnız bitişik ədat (أَ/وَ/فَ/لَ, سَ/بِ/لِ/كَ, الْ) ola bilər.
+/// Sadə `contains` `مَا`-nı الْمَاءُ, حِمَارٌ içində, `لَا`-nı ثَلَاثُونَ içində, `لَسْتُ`-u جَلَسْتُ
+/// içində tapırdı. Sonluq (دَخَلَتِ ← دَخَلَ, يَصْبِرُونَ ← يَصْبِرُ) yalnız 3+ hərfli sözə qoşula bilər —
+/// iki hərfli ədat (مَا, لَا, أَنْ) başqa sözün başlanğıcı olur.
+bool hasWord(String sentence, String w) =>
+    sentence.contains(w) && (_wordRe[w] ??= _wordPattern(w)).hasMatch(sentence);
+
+final _wordRe = <String, RegExp>{};
+
+RegExp _wordPattern(String w) {
+  final letters = w.replaceAll(RegExp('[\u064B-\u0652\u0670\u0640]'), '');
+  final end = letters.length >= 3 ? '' : '(?=$_sep|\$)';
+  return RegExp(
+    '(?:^|$_sep)(?:[أوفل]َ)?(?:سَ|[بلك]ِ|كَ)?(?:الْ?)?${RegExp.escape(w)}$end',
+  );
+}
+
+const _sep = r'[\s،؛؟.!:«»"()\-]';
 
 Ex _listen(Example e, List<Lesson> ls, Random r) => Ex(
   'l:${e.id}',
@@ -207,7 +245,7 @@ Ex _listen(Example e, List<Lesson> ls, Random r) => Ex(
   ],
   focus: [
     for (final w in _quizWords(ls))
-      if (e.ar.contains(w)) w,
+      if (hasWord(e.ar, w)) w,
   ],
 );
 
