@@ -31,7 +31,7 @@ Sonrakı səviyyələrdə əlimizdəki 2000-dən çox hədis oxu mətni kimi ist
 | Məzmun mənbəyi | Yol A (icazə ilə) və Yol B (orijinal məzmun) paralel | Bax: bölmə 3 |
 | Məzmunun saxlanması | "Məzmun kod kimi": JSON fayllar git-də, paketlər Cloudflare R2-də | Trafik (egress) pulsuzdur, app oflayn işləyir, versiyalar izlənir |
 | Backend | Supabase **yalnız** auth, irəliləyiş və səhv bildirişləri üçün | AnaMuslim-də Supabase egress limiti artıq aşılmışdı; ağır trafik R2-yə keçir |
-| Dərs audiosu | **(2026-12-09)** Google Cloud TTS, tək səs — Chirp3-HD Erinome (fusha, qadın), sürət 0.90, bütün kitablar. (2026-12-08-də Kitab 1 ElevenLabs Asmaa idi — Kitab 2–4 Google ilə yarandığı üçün səs eyniləşdirildi) | Təbii fusha; son hərəkə köməkçi söz + sakit nöqtədən kəsmə ilə saxlanır (`app/tool/gen_tts_elevenlabs.dart`). Majed, Habibi-TTS, edge-tts rədd edildi |
+| Dərs audiosu | **(2026-12-15)** Gemini 3.8 Flash TTS, səs `ar-001-tutor-1` (müəllim, fusha, qadın), Batch API, bütün kitablar; 2519 faylın 48-i hələ yoxlamada problemli (`content/tts_gemini/qa_flagged.json`). Əvvəl **(2026-12-09)** Google Cloud TTS, tək səs — Chirp3-HD Erinome (fusha, qadın), sürət 0.90, bütün kitablar. (2026-12-08-də Kitab 1 ElevenLabs Asmaa idi — Kitab 2–4 Google ilə yarandığı üçün səs eyniləşdirildi) | Təbii fusha; son hərəkə köməkçi söz + sakit nöqtədən kəsmə ilə saxlanır (`app/tool/gen_tts_elevenlabs.dart`). Majed, Habibi-TTS, edge-tts rədd edildi |
 | Quran audiosu | Yalnız real qari: söz-söz + ayə | Quran üçün TTS qətiyyən istifadə edilmir |
 | Keyfiyyət | Çoxqatlı yoxlama: Claude → Gemini → avtomatik diakritizator → fərqlərin həlli | Müəllim olmadan səhvləri minimuma endirmək |
 | Təkrar sistemi | FSRS alqoritmi (`fsrs` Dart paketi, MIT lisenziyası) | Anki-də istifadə olunan müasir alqoritm, açıq mənbəlidir |
@@ -99,7 +99,7 @@ Hər dərs bir qrammatik struktur üzərində qurulur. Struktur çoxlu qısa nü
 1. **Onboarding:** məqsəd seçimi (ümumi və ya Quran) və anonim hesab, yəni qeydiyyatsız başlamaq olur.
 2. **Dərs ekranı:** struktur izahı → nümunələr (audio, tərcüməni və hərəkələri aç/bağla, sürət) → "Quranda" → yeni sözlər → təmrinlər → nəticə.
 3. **Təmrinlər (6 tip):** çoxseçimli sual, boşluq doldurma, dinləyib seçmə, uyğunlaşdırma, sözləri düzüb cümlə qurma, düzgün sonluğu seçmə (i'rab).
-   **Səviyyələr (2026-12-08):** hər dərsin 5 səviyyəsi var (2026-12-10-dan; əvvəl 3) — 1 tanışlıq, 2 məşq, 3 çətin, 4 möhkəmləndirmə, 5 ustalıq (hər biri 15 təmrin). ~~1-ci səviyyə növbəti dərsi açır~~ (2026-12-14-dən: növbəti dərs əvvəlkinin 3-cü səviyyəsi **səhvsiz** keçiləndə açılır, səviyyə yalnız səhvsiz bitəndə keçilmiş sayılır; 4–5 istəyə bağlı möhkəmləndirmədir); dərsin hər sözü 2–5-ci səviyyələrdə 3 dəfə klaviatura ilə yazılır; hamısı keçiləndə dərs "mənimsənilir" (tac).
+   **Səviyyələr (2026-12-08):** hər dərsin 5 səviyyəsi var (2026-12-10-dan; əvvəl 3) — 1 tanışlıq, 2 məşq, 3 çətin, 4 möhkəmləndirmə, 5 ustalıq (hər biri 15 təmrin). ~~1-ci səviyyə növbəti dərsi açır~~ (2026-12-14-dən: növbəti dərs əvvəlkinin 3-cü səviyyəsi keçiləndə açılır; 2026-12-15-dən səviyyə 3 səhvə qədər dərhal keçilir, çox səhvdə səhvlər düzəldiləndə tamamlanır; 4–5 istəyə bağlı möhkəmləndirmədir); dərsin hər sözü 2–5-ci səviyyələrdə 3 dəfə klaviatura ilə yazılır; hamısı keçiləndə dərs "mənimsənilir" (tac).
 4. **Söz kartları:** FSRS ilə gündəlik təkrar; Quranda olan sözlər qarinin səsi ilə səslənir.
 5. **Quran qatı:** sözə toxunanda qarinin səsi çalınır; lemmanın Quranda neçə dəfə işləndiyi göstərilir; "Quran əhatəsi" faizi hesablanır.
 6. **Oflayn rejim:** ilk 3 dərs app-ın içində gəlir, qalanları bir toxunuşla yüklənir.
@@ -273,7 +273,7 @@ Rules:
 
 | Növ | Mənbə | Format | Yer |
 |---|---|---|---|
-| Dərs cümlələri və sözlər | Google Cloud Chirp3-HD Erinome (2026-12-09; əvvəl ElevenLabs Asmaa, ondan əvvəl plan: Azure Hamed/Zariyah) | M4A AAC 64 kbps, mono, 24 kHz | Hazırda app-ın içində: `app/assets/audio/tts/{fnv1a(mətn)}.m4a` (2026 fayl, ~44 MB) |
+| Dərs cümlələri və sözlər | Gemini 3.8 Flash TTS `ar-001-tutor-1` (2026-12-15; əvvəl Google Cloud Chirp3-HD Erinome, ondan əvvəl ElevenLabs Asmaa, plan: Azure Hamed/Zariyah) | M4A AAC 64 kbps, mono, 24 kHz | Hazırda app-ın içində: `app/assets/audio/tts/{fnv1a(mətn)}.m4a` (2026 fayl, ~44 MB) |
 | Quran — söz-söz | Əlimizdəki söz-söz audio (mənbə dəqiqləşdiriləcək) | MP3 və ya M4A | R2: `quran/wbw/{SSS}_{AAA}_{WWW}.mp3` |
 | Quran — ayə | Real qarilər (məsələn EveryAyah) | MP3 | R2 və ya mənbənin CDN-i |
 | Hədis (v2) | TTS, "süni səs" etiketi ilə | MP3 | R2 |
@@ -579,6 +579,7 @@ bitəndən sonra açılır. Fayllar: `lessons/b2_unitN.dart`, `levels/levels_b2_
 - [x] 5 səviyyə (2026-12-11): 88 dərsin hamısına 4–5-ci səviyyə (2640 yeni sual, Sonnet agentləri; id `q{n}_46–75`), bütün choice/ending suallarına tərcümə (`tr`), səhvdə izah (`explainOf`); yazma sualları 2–5-ci səviyyəyə paylanır (hər söz 3 dəfə); boşluq xətti `WidgetSpan`, söz bankında seçilən söz boz yer tutur. Agent iş qovluğu (`Lisany-agentler/`) 2026-12-11-də silindi — məzmunun mənbəyi Dart faylları və `content/books_3_4.json`-dur
 - [x] 4–5-ci səviyyənin dinləmə cümlələrinə TTS səsi (Chirp3-HD) — 493 fayl `ba2ba0a` commit-indədir; 2026-12-11 yoxlandı: 2519 mətnin hamısının faylı var, yenilərin heç biri səssiz deyil (ən zəif pik 11992)
 - [x] Tam öyrənməyə bağlı irəliləmə (2026-12-14, istifadəçi rəyi: 1-ci səviyyə ilə irəli gedirdi): növbəti dərs əvvəlkinin 3-cü səviyyəsi (`AppState.unlockLevel`, boş səviyyə tələb olunmur — `requiredLevels`) keçiləndə açılır; səviyyə yalnız səhvsiz keçilir (`levelPassed`), səhvli cəhd XP verir, irəliləyiş yox — nəticədə «Səviyyə keçilmədi» + «Yenidən cəhd et». Köhnə istifadəçinin bitmiş dərsləri açıq qalır, başlanmamış növbəti dərs bağlanır; son bitmiş dərs yolda «DAVAM ET». Bağlı dərsə toxunanda hansı səviyyənin qaldığı yazılır (`lockedReason`). Bölmə bayramı bölmə növbəti bölməni açanda. Müəllim baxışı və serverə gedən xülasə (dərs sayı, tac, `lesson_levels`) dəyişməyib
+- [x] Səviyyənin keçilmə şərti yumşaldıldı (2026-12-15, istifadəçi rəyi: 1 səhvlə də keçmirdi): 3 səhvə qədər dərhal keçilir (`AppState.maxLevelMistakes`), 3-dən çox olanda «Səhvləri düzəlt» bitəndə tamamlanır (`pendingLevels`, `completeFixedLevel`); nəticə ekranında keçiləndə əsas düymə növbəti səviyyədir, son sualda ürək bitsə də nəticə hesablanır, kiçik ekranda sürüşür
 - [x] `order` alternativ sıraları (2026-12-11): `Ex.orderAlts` / JSON `order_alts` — 497 ön qoşmalı/zərfli cümlə nəzərdən keçirildi, 107-sinə düzgün alternativ əlavə olundu (feli cümlədə ifadə fail/məfuldan əvvəl, zaman zərfi cümlə əvvəlində). Həsr üçün feldən qabağa keçirmə və müəyyən mübtəda–xəbər yerdəyişməsi qəbul edilmir. Ərəbşünas ümumi yoxlaması ayrıca bənddə qalır
 
 ### Kitab 3–4 və bölmə sonu (2026-12-09)

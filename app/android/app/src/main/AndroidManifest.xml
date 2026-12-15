@@ -1,14 +1,14 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET"/>
-    <!-- Tətbiqdaxili APK yeniləməsi (UpdateBridge.kt). Google Play buraxılışında bu icazə
-         olmamalıdır — Play özünü yeniləyən app-ı qəbul etmir (CLAUDE.md, «APK yeniləmə»). -->
+    <!-- Tətbiqdaxili APK yeniləməsi (UpdateBridge.kt). Google Play variantında çıxarılır
+         (src/play/AndroidManifest.xml) — Play özünü yeniləyən app-ı qəbul etmir. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
     <!-- Gündəlik dərs xatırlatması (lib/data/reminders.dart): bildiriş icazəsi (Android 13+),
          telefon yenidən açılanda planlanmış bildirişlərin bərpası, seçilən dəqiqədə gəlməsi üçün dəqiq
          alarm (Android 14+ istifadəçi "Alarmlar və xatırlatmalar"-da verir; verilməsə inexact) və
          batareya optimallaşdırmasından çıxmaq (Samsung app-ı yatırıb bildirişi gecikdirir).
          Google Play: REQUEST_IGNORE_BATTERY_OPTIMIZATIONS siyasətlə məhdudlaşdırılıb — Play
-         variantında çıxarmaq lazım ola bilər (CLAUDE.md). USE_EXACT_ALARM qəsdən yoxdur (yalnız
+         variantında çıxarılır (src/play/AndroidManifest.xml). USE_EXACT_ALARM qəsdən yoxdur (yalnız
          zəngli saat/təqvim app-larına icazəlidir). -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>

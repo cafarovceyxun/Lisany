@@ -84,6 +84,11 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
   final Map<String, List<String>> _teach = {}; // exId → öyrədiləcək sözlər
   final List<String> _fixedWords = [];
   int _fixed = 0, _heartsBack = 0;
+
+  /// practice: səhvlər düzələndə tamamlanan səviyyə, açılan dərs, bitən bölmə.
+  int? _completedLevel;
+  bool _openedNext = false;
+  PathUnit? _unitDone;
   bool _lastHeart = false;
 
   /// Sualın göstərilməsindən cavaba qədər (gündəlik aktiv vaxt, `AppState.recordAnswer`).
@@ -156,12 +161,35 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       _lastHeart = appState.fixMistake(_lesson, ex.id);
       if (_lastHeart) _heartsBack++;
       _fixed++;
+      _settleLevel();
       for (final w in _teach[ex.id] ?? const <String>[]) {
         if (!_fixedWords.contains(w)) _fixedWords.add(w);
       }
     } else {
-      appState.clearMistake(_lessonOf(ex), ex.id);
+      final lesson = _lessonOf(ex);
+      appState.clearMistake(lesson, ex.id);
+      // Təkrarda son səhv düzəldi — gözləyən səviyyə tamamlanır. Səviyyənin
+      // öz gedişində yox: onun nəticəsi sonda hesablanır.
+      if (_review) appState.completeFixedLevel(lesson);
     }
+  }
+
+  /// Çox səhvlə bitmiş səviyyə dərsin səhvləri düzələn kimi tamamlanır (məşq
+  /// yarımçıq bağlansa da itməsin deyə dərhal, sonda yox).
+  void _settleLevel({bool allFixed = false}) {
+    final wasUnlocking = appState.unlocksNext(_lesson);
+    final level = appState.completeFixedLevel(_lesson, allFixed: allFixed);
+    if (level == null) return;
+    _completedLevel = level;
+    _openedNext =
+        !wasUnlocking &&
+        appState.unlocksNext(_lesson) &&
+        lessonByN(_lesson + 1) != null;
+    _unitDone = unitFinishedBy(
+      _lesson,
+      wasDone: wasUnlocking,
+      isDone: appState.unlocksNext,
+    );
   }
 
   void _onWrong(Ex ex, List<String> words, {bool costsHeart = true}) {
@@ -248,7 +276,11 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
   }
 
   void _next() {
-    if (!_practice && !_review && appState.outOfHearts) {
+    // Son sualda ürək bitsə də nəticə hesablanır (səviyyə keçilmiş ola bilər).
+    if (!_practice &&
+        !_review &&
+        _i < _queue.length - 1 &&
+        appState.outOfHearts) {
       _outOfHearts();
       return;
     }
@@ -275,6 +307,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     }
     if (_i == _queue.length - 1) {
       if (_practice) {
+        _settleLevel(allFixed: true);
         AppAudio.instance.playComplete();
         Navigator.of(context).pushReplacement(
           MaterialPageRoute(
@@ -283,6 +316,9 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
               fixed: _fixed,
               heartsBack: _heartsBack,
               words: _fixedWords,
+              completedLevel: _completedLevel,
+              openedNext: _openedNext,
+              unitDone: _unitDone,
             ),
           ),
         );
@@ -292,8 +328,8 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       final before = appState.coverage;
       // Çətin səviyyələr bir az çox XP verir.
       final earned = 10 + _correct * 2 + (widget.level - 1) * 5;
-      // Səviyyə yalnız səhvsiz bitəndə keçilir; səhvlə bitən cəhd XP verir,
-      // irəliləyişi dəyişmir.
+      // [AppState.maxLevelMistakes]-ə qədər səhvlə səviyyə keçilir; çoxdursa
+      // səhvlər düzəldiləndə tamamlanır ([_settleLevel]).
       final passed = AppState.levelPassed(_correct, _queue.length);
       final firstTime = appState.levelsDone(_lesson) < widget.level;
       final wasUnlocking = appState.unlocksNext(_lesson);
@@ -306,7 +342,12 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
         );
         AppAudio.instance.playComplete();
       } else {
-        appState.recordLevelAttempt(earnedXp: earned);
+        appState.recordLevelAttempt(
+          _lesson,
+          score,
+          level: widget.level,
+          earnedXp: earned,
+        );
       }
       final opened = !wasUnlocking && appState.unlocksNext(_lesson);
       Navigator.of(context).pushReplacement(
@@ -1204,6 +1245,44 @@ class _MatchBoardState extends State<_MatchBoard> {
 
 // ───────────────────────── Nəticə ─────────────────────────
 
+/// Nəticə ekranından çıxış: bölmə ([unit]) bitibsə əvvəl bayram ekranı, sonra
+/// [next] (null → ana səhifə).
+void _leaveResult(BuildContext context, PathUnit? unit, [WidgetBuilder? next]) {
+  final nav = Navigator.of(context);
+  if (unit != null) {
+    nav.pushReplacement(
+      MaterialPageRoute(
+        builder: (_) => UnitCelebrationScreen(unit: unit, then: next),
+      ),
+    );
+  } else if (next != null) {
+    nav.pushReplacement(MaterialPageRoute(builder: next));
+  } else {
+    nav.pop();
+  }
+}
+
+/// Nəticə ekranlarının əsas düyməsi altındakı mətn düyməsi.
+class _TextAction extends StatelessWidget {
+  final String text;
+  final Color color;
+  final VoidCallback onPressed;
+  const _TextAction(this.text, {required this.color, required this.onPressed});
+
+  @override
+  Widget build(BuildContext context) => TextButton(
+    onPressed: onPressed,
+    child: Text(
+      azUpper(text),
+      style: ui(
+        14,
+        color: color,
+        weight: FontWeight.w800,
+      ).copyWith(letterSpacing: 0.8),
+    ),
+  );
+}
+
 class ResultScreen extends StatelessWidget {
   final int correct, total, xp, lesson;
   final double coverageBefore;
@@ -1212,7 +1291,8 @@ class ResultScreen extends StatelessWidget {
   final int level;
   final bool levelUp;
 
-  /// Səviyyə səhvsiz bitdi (keçildi). false → «keçilmədi», yenidən cəhd.
+  /// Səviyyə keçildi ([AppState.levelPassed]). false → səhvlər düzəldiləndə
+  /// tamamlanır.
   final bool passed;
 
   /// Bu keçidlə növbəti dərs ilk dəfə açıldı.
@@ -1234,23 +1314,8 @@ class ResultScreen extends StatelessWidget {
     this.unitDone,
   });
 
-  /// Nəticə ekranından çıxış: bölmə bitibsə əvvəl bayram ekranı, sonra
-  /// [next] (null → ana səhifə).
-  void _leave(BuildContext context, [WidgetBuilder? next]) {
-    final nav = Navigator.of(context);
-    final u = unitDone;
-    if (u != null) {
-      nav.pushReplacement(
-        MaterialPageRoute(
-          builder: (_) => UnitCelebrationScreen(unit: u, then: next),
-        ),
-      );
-    } else if (next != null) {
-      nav.pushReplacement(MaterialPageRoute(builder: next));
-    } else {
-      nav.pop();
-    }
-  }
+  void _leave(BuildContext context, [WidgetBuilder? next]) =>
+      _leaveResult(context, unitDone, next);
 
   @override
   Widget build(BuildContext context) {
@@ -1260,7 +1325,7 @@ class ResultScreen extends StatelessWidget {
     final mastered = appState.isMastered(lesson);
     final next = appState.nextLevel(lesson);
     final title = !passed
-        ? 'Səviyyə keçilmədi'
+        ? (appState.levelsDone(lesson) >= level ? 'Təkrar bitdi' : 'Az qalıb!')
         : level == 1
         ? (appState.playful ? 'Dərs tamamlandı!' : '${l.label} bitdi')
         : (mastered && levelUp
@@ -1290,272 +1355,255 @@ class ResultScreen extends StatelessWidget {
     int? next,
     String title,
   ) {
+    final hasMistakes = appState.mistakesFor(lesson).isNotEmpty;
+    Widget practice(BuildContext _) =>
+        ExerciseScreen(lesson: lesson, practice: true);
+    Widget retry(BuildContext _) =>
+        ExerciseScreen(lesson: lesson, level: level);
     return SafeArea(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(20, 40, 20, 12),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            const Spacer(),
-            if (!passed)
-              Center(
-                child: Container(
-                  width: 88,
-                  height: 88,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: P.orange.withValues(alpha: 0.14),
-                  ),
-                  child: const Icon(
-                    Icons.replay_rounded,
-                    size: 48,
-                    color: P.orange,
-                  ),
-                ),
-              )
-            else if (appState.playful)
-              const _Trophy()
-            else
-              Center(
-                child: Container(
-                  width: 88,
-                  height: 88,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: C.accent.withValues(alpha: 0.12),
-                  ),
-                  child: const Icon(
-                    Icons.check_rounded,
-                    size: 48,
-                    color: C.accent,
-                  ),
-                ),
-              ),
-            const SizedBox(height: 20),
-            FadeSlideIn(
-              delay: const Duration(milliseconds: 250),
-              child: Text(
-                title,
-                textAlign: TextAlign.center,
-                style: ui(28, weight: FontWeight.w800),
-              ),
-            ),
-            const SizedBox(height: 4),
-            ArabicText(
-              l.ar,
-              style: ar(28, color: C.muted),
-              align: TextAlign.center,
-            ),
-            const SizedBox(height: 6),
-            Center(
-              child: LevelDots(
-                appState.levelsDone(lesson),
-                size: 10,
-                color: appState.playful ? P.gold : C.accent,
-              ),
-            ),
-            const SizedBox(height: 8),
-            _UnlockNote(
-              lesson: lesson,
-              level: level,
-              passed: passed,
-              mistakes: total - correct,
-              openedNext: openedNext,
-            ),
-            const SizedBox(height: 18),
-            if (appState.playful)
-              Row(
-                children: [
-                  Expanded(
-                    child: FadeSlideIn(
-                      delay: const Duration(milliseconds: 450),
-                      child: _FunStat('+$xp', 'XP', Icons.bolt_rounded, P.gold),
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: FadeSlideIn(
-                      delay: const Duration(milliseconds: 550),
-                      child: _FunStat(
-                        '$pct%',
-                        'Dəqiqlik',
-                        Icons.track_changes_rounded,
-                        P.green,
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: FadeSlideIn(
-                      delay: const Duration(milliseconds: 650),
-                      child: !passed
-                          ? _FunStat(
-                              '${total - correct}',
-                              'Səhv',
-                              Icons.close_rounded,
-                              P.red,
-                            )
-                          : level == 1
-                          ? _FunStat(
-                              '+${l.vocab.length}',
-                              'Söz',
-                              Icons.translate_rounded,
-                              P.blue,
-                            )
-                          : _FunStat(
-                              '$level/${Lesson.levelCount}',
-                              'Səviyyə',
-                              Icons.workspace_premium_rounded,
-                              P.blue,
+            // Kiçik ekranda sığmayanda sürüşür, düymələr həmişə görünür.
+            Expanded(
+              child: Center(
+                child: SingleChildScrollView(
+                  // Kubokun animasiyası/haşiyəsi kənarda kəsilməsin.
+                  padding: const EdgeInsets.symmetric(vertical: 8),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (!passed)
+                        Center(
+                          child: Container(
+                            width: 88,
+                            height: 88,
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: P.orange.withValues(alpha: 0.14),
                             ),
-                    ),
-                  ),
-                ],
-              )
-            else
-              Row(
-                children: [
-                  Expanded(child: _Stat('$pct%', 'Nəticə', C.accent)),
-                  const SizedBox(width: 10),
-                  Expanded(child: _Stat('$correct/$total', 'Düzgün', C.text)),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: !passed
-                        ? _Stat('${total - correct}', 'Səhv', P.red)
-                        : level == 1
-                        ? _Stat('+${l.vocab.length}', 'Yeni söz', C.text)
-                        : _Stat(
-                            '$level/${Lesson.levelCount}',
-                            'Səviyyə',
-                            C.text,
+                            child: const Icon(
+                              Icons.replay_rounded,
+                              size: 48,
+                              color: P.orange,
+                            ),
                           ),
-                  ),
-                ],
-              ),
-            const SizedBox(height: 12),
-            FadeSlideIn(
-              delay: const Duration(milliseconds: 750),
-              child: Panel(
-                borderColor: C.gold.withValues(alpha: 0.3),
-                child: Row(
-                  children: [
-                    const Icon(Icons.auto_stories_rounded, color: C.gold),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text('Quran əhatəsi', style: ui(13, color: C.muted)),
-                          const SizedBox(height: 2),
-                          TweenAnimationBuilder<double>(
-                            tween: Tween(
-                              begin: coverageBefore * 100,
-                              end: after * 100,
+                        )
+                      else if (appState.playful)
+                        const _Trophy()
+                      else
+                        Center(
+                          child: Container(
+                            width: 88,
+                            height: 88,
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: C.accent.withValues(alpha: 0.12),
                             ),
-                            duration: const Duration(milliseconds: 1400),
-                            curve: Curves.easeOutCubic,
-                            builder: (_, v, _) => Text(
-                              '${v.toStringAsFixed(2)}%',
-                              style: ui(
-                                22,
-                                weight: FontWeight.w700,
-                                color: C.gold,
+                            child: const Icon(
+                              Icons.check_rounded,
+                              size: 48,
+                              color: C.accent,
+                            ),
+                          ),
+                        ),
+                      const SizedBox(height: 20),
+                      FadeSlideIn(
+                        delay: const Duration(milliseconds: 250),
+                        child: Text(
+                          title,
+                          textAlign: TextAlign.center,
+                          style: ui(28, weight: FontWeight.w800),
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      ArabicText(
+                        l.ar,
+                        style: ar(28, color: C.muted),
+                        align: TextAlign.center,
+                      ),
+                      const SizedBox(height: 6),
+                      Center(
+                        child: LevelDots(
+                          appState.levelsDone(lesson),
+                          size: 10,
+                          color: appState.playful ? P.gold : C.accent,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      _UnlockNote(
+                        lesson: lesson,
+                        level: level,
+                        passed: passed,
+                        mistakes: total - correct,
+                        openedNext: openedNext,
+                      ),
+                      const SizedBox(height: 18),
+                      if (appState.playful)
+                        Row(
+                          children: [
+                            Expanded(
+                              child: FadeSlideIn(
+                                delay: const Duration(milliseconds: 450),
+                                child: _FunStat(
+                                  '+$xp',
+                                  'XP',
+                                  Icons.bolt_rounded,
+                                  P.gold,
+                                ),
                               ),
                             ),
+                            const SizedBox(width: 10),
+                            Expanded(
+                              child: FadeSlideIn(
+                                delay: const Duration(milliseconds: 550),
+                                child: _FunStat(
+                                  '$pct%',
+                                  'Dəqiqlik',
+                                  Icons.track_changes_rounded,
+                                  P.green,
+                                ),
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                            Expanded(
+                              child: FadeSlideIn(
+                                delay: const Duration(milliseconds: 650),
+                                child: !passed
+                                    ? _FunStat(
+                                        '${total - correct}',
+                                        'Səhv',
+                                        Icons.close_rounded,
+                                        P.red,
+                                      )
+                                    : level == 1
+                                    ? _FunStat(
+                                        '+${l.vocab.length}',
+                                        'Söz',
+                                        Icons.translate_rounded,
+                                        P.blue,
+                                      )
+                                    : _FunStat(
+                                        '$level/${Lesson.levelCount}',
+                                        'Səviyyə',
+                                        Icons.workspace_premium_rounded,
+                                        P.blue,
+                                      ),
+                              ),
+                            ),
+                          ],
+                        )
+                      else
+                        Row(
+                          children: [
+                            Expanded(child: _Stat('$pct%', 'Nəticə', C.accent)),
+                            const SizedBox(width: 10),
+                            Expanded(
+                              child: _Stat('$correct/$total', 'Düzgün', C.text),
+                            ),
+                            const SizedBox(width: 10),
+                            Expanded(
+                              child: !passed
+                                  ? _Stat('${total - correct}', 'Səhv', P.red)
+                                  : level == 1
+                                  ? _Stat(
+                                      '+${l.vocab.length}',
+                                      'Yeni söz',
+                                      C.text,
+                                    )
+                                  : _Stat(
+                                      '$level/${Lesson.levelCount}',
+                                      'Səviyyə',
+                                      C.text,
+                                    ),
+                            ),
+                          ],
+                        ),
+                      const SizedBox(height: 12),
+                      FadeSlideIn(
+                        delay: const Duration(milliseconds: 750),
+                        child: Panel(
+                          borderColor: C.gold.withValues(alpha: 0.3),
+                          child: Row(
+                            children: [
+                              const Icon(
+                                Icons.auto_stories_rounded,
+                                color: C.gold,
+                              ),
+                              const SizedBox(width: 12),
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      'Quran əhatəsi',
+                                      style: ui(13, color: C.muted),
+                                    ),
+                                    const SizedBox(height: 2),
+                                    TweenAnimationBuilder<double>(
+                                      tween: Tween(
+                                        begin: coverageBefore * 100,
+                                        end: after * 100,
+                                      ),
+                                      duration: const Duration(
+                                        milliseconds: 1400,
+                                      ),
+                                      curve: Curves.easeOutCubic,
+                                      builder: (_, v, _) => Text(
+                                        '${v.toStringAsFixed(2)}%',
+                                        style: ui(
+                                          22,
+                                          weight: FontWeight.w700,
+                                          color: C.gold,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              Text(
+                                'Quranda\n${appState.learnedQuranOccurrences} söz',
+                                textAlign: TextAlign.right,
+                                style: ui(12, color: C.muted, height: 1.4),
+                              ),
+                            ],
                           ),
-                        ],
+                        ),
                       ),
-                    ),
-                    Text(
-                      'Quranda\n${appState.learnedQuranOccurrences} söz',
-                      textAlign: TextAlign.right,
-                      style: ui(12, color: C.muted, height: 1.4),
-                    ),
-                  ],
+                      if (appState.mistakesFor(lesson).isNotEmpty) ...[
+                        const SizedBox(height: 12),
+                        Panel(
+                          borderColor: P.red.withValues(alpha: 0.35),
+                          child: Column(
+                            children: [
+                              Text(
+                                'Dərs $lesson-də səhv etdiyin sözlər',
+                                style: ui(13, color: C.muted),
+                              ),
+                              const SizedBox(height: 8),
+                              WordGlossList(
+                                appState.mistakeWords(lesson),
+                                compact: true,
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                      // Kitab 1-in son dərsi: Kitab 2–4 səslərini yükləmə təklifi (xatırlatma təklifinin yerində).
+                      if (AudioPackOffer.wants(lesson))
+                        const AudioPackOffer()
+                      else
+                        const ReminderOffer(),
+                    ],
+                  ),
                 ),
               ),
             ),
-            if (appState.mistakesFor(lesson).isNotEmpty) ...[
-              const SizedBox(height: 12),
-              Panel(
-                borderColor: P.red.withValues(alpha: 0.35),
-                child: Column(
-                  children: [
-                    Text(
-                      'Dərs $lesson-də səhv etdiyin sözlər',
-                      style: ui(13, color: C.muted),
-                    ),
-                    const SizedBox(height: 8),
-                    WordGlossList(appState.mistakeWords(lesson), compact: true),
-                  ],
-                ),
-              ),
-            ],
-            // Kitab 1-in son dərsi: Kitab 2–4 səslərini yükləmə təklifi (xatırlatma təklifinin yerində).
-            if (AudioPackOffer.wants(lesson))
-              const AudioPackOffer()
-            else
-              const ReminderOffer(),
-            const Spacer(flex: 2),
-            if (!passed && !appState.outOfHearts) ...[
-              // Səviyyə səhvsiz keçilməlidir: eyni səviyyəni yenidən.
-              PrimaryButton(
-                'Yenidən cəhd et',
-                onPressed: () => _leave(
-                  context,
-                  (_) => ExerciseScreen(lesson: lesson, level: level),
-                ),
-              ),
-              const SizedBox(height: 10),
-              if (appState.mistakesFor(lesson).isNotEmpty)
-                TextButton(
-                  onPressed: () => _leave(
-                    context,
-                    (_) => ExerciseScreen(lesson: lesson, practice: true),
-                  ),
-                  child: Text(
-                    azUpper('Səhvləri düzəlt'),
-                    style: ui(
-                      14,
-                      color: P.red,
-                      weight: FontWeight.w800,
-                    ).copyWith(letterSpacing: 0.8),
-                  ),
-                ),
-              TextButton(
-                onPressed: () => _leave(context),
-                child: Text(
-                  'SONRA',
-                  style: ui(
-                    14,
-                    color: C.muted,
-                    weight: FontWeight.w800,
-                  ).copyWith(letterSpacing: 0.8),
-                ),
-              ),
-            ] else if (appState.mistakesFor(lesson).isNotEmpty) ...[
-              PrimaryButton(
-                'Səhvləri düzəlt',
-                color: P.red,
-                onPressed: () => _leave(
-                  context,
-                  (_) => ExerciseScreen(lesson: lesson, practice: true),
-                ),
-              ),
-              const SizedBox(height: 10),
-              TextButton(
-                onPressed: () => _leave(context),
-                child: Text(
-                  'SONRA',
-                  style: ui(
-                    14,
-                    color: C.muted,
-                    weight: FontWeight.w800,
-                  ).copyWith(letterSpacing: 0.8),
-                ),
-              ),
-            ] else if (next != null && !appState.outOfHearts) ...[
-              // Duolingo kimi: dərhal növbəti səviyyəyə keç.
+            const SizedBox(height: 12),
+            // Keçildisə əsas addım növbəti səviyyədir, keçilmədisə səhvləri düzəltmək.
+            if (passed && next != null && !appState.outOfHearts) ...[
               PrimaryButton(
                 '${levelOrdinal(next)}: ${levelName(next)}',
                 onPressed: () => _leave(
@@ -1564,16 +1612,34 @@ class ResultScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 10),
-              TextButton(
-                onPressed: () => _leave(context),
-                child: Text(
-                  'ANA SƏHİFƏ',
-                  style: ui(
-                    14,
-                    color: C.muted,
-                    weight: FontWeight.w800,
-                  ).copyWith(letterSpacing: 0.8),
+              if (hasMistakes)
+                _TextAction(
+                  'Səhvləri düzəlt',
+                  color: P.red,
+                  onPressed: () => _leave(context, practice),
                 ),
+              _TextAction(
+                'Ana səhifə',
+                color: C.muted,
+                onPressed: () => _leave(context),
+              ),
+            ] else if (hasMistakes) ...[
+              PrimaryButton(
+                'Səhvləri düzəlt',
+                color: P.red,
+                onPressed: () => _leave(context, practice),
+              ),
+              const SizedBox(height: 10),
+              if (!passed && !appState.outOfHearts)
+                _TextAction(
+                  'Səviyyəni yenidən keç',
+                  color: C.muted,
+                  onPressed: () => _leave(context, retry),
+                ),
+              _TextAction(
+                'Sonra',
+                color: C.muted,
+                onPressed: () => _leave(context),
               ),
             ] else
               PrimaryButton(
@@ -1587,7 +1653,7 @@ class ResultScreen extends StatelessWidget {
   }
 }
 
-/// Nəticə ekranında səviyyənin dərs ardıcıllığına təsiri: keçilmədi (niyə),
+/// Nəticə ekranında səviyyənin dərs ardıcıllığına təsiri: nə vaxt tamamlanır,
 /// növbəti dərs açıldı, və ya açılması üçün nə qalıb.
 class _UnlockNote extends StatelessWidget {
   final int lesson, level, mistakes;
@@ -1605,16 +1671,18 @@ class _UnlockNote extends StatelessWidget {
     final need = appState.requiredLevels(lesson);
     final (text, color) = !passed
         ? (
-            '$mistakes səhv. ${levelOrdinal(level)} yalnız səhvsiz '
-                'bitəndə keçilmiş sayılır — yenidən cəhd et.',
+            // Artıq keçilmiş səviyyənin təkrarı heç nəyi geri almır.
+            appState.levelsDone(lesson) >= level
+                ? '$mistakes səhv. ${levelOrdinal(level)} əvvəldən keçilib.'
+                : '$mistakes səhv. Səhvləri düzəlt — ${levelOrdinal(level)} '
+                      'tamamlansın.',
             P.orange,
           )
         : openedNext
         ? ('${lessonLabel(lesson + 1)} açıldı!', P.green)
         : !appState.unlocksNext(lesson) && lessonByN(lesson + 1) != null
         ? (
-            '${lessonLabel(lesson + 1)} üçün ${levelOrdinal(need)}ni '
-                'səhvsiz keç.',
+            '${lessonLabel(lesson + 1)} üçün ${levelOrdinal(need)}ni keç.',
             C.muted,
           )
         : (null, C.muted);
@@ -1781,17 +1849,29 @@ class _TeachCard extends StatelessWidget {
 class PracticeResultScreen extends StatelessWidget {
   final int lesson, fixed, heartsBack;
   final List<String> words;
+
+  /// Səhvlər düzələndə tamamlanan səviyyə (null — gözləyən səviyyə yox idi).
+  final int? completedLevel;
+  final bool openedNext;
+  final PathUnit? unitDone;
   const PracticeResultScreen({
     super.key,
     required this.lesson,
     required this.fixed,
     required this.heartsBack,
     required this.words,
+    this.completedLevel,
+    this.openedNext = false,
+    this.unitDone,
   });
 
   @override
   Widget build(BuildContext context) {
     final fun = appState.playful;
+    final done = completedLevel;
+    final next = done == null || appState.outOfHearts
+        ? null
+        : appState.nextLevel(lesson);
     return Scaffold(
       body: SafeArea(
         child: Padding(
@@ -1836,6 +1916,22 @@ class PracticeResultScreen extends StatelessWidget {
                       textAlign: TextAlign.center,
                       style: ui(14, color: C.muted),
                     ),
+                    if (done != null) ...[
+                      const SizedBox(height: 12),
+                      Text(
+                        [
+                          '${levelOrdinal(done)} tamamlandı!',
+                          if (openedNext) '${lessonLabel(lesson + 1)} açıldı!',
+                        ].join('\n'),
+                        textAlign: TextAlign.center,
+                        style: ui(
+                          16,
+                          color: P.green,
+                          weight: FontWeight.w700,
+                          height: 1.4,
+                        ),
+                      ),
+                    ],
                     const SizedBox(height: 24),
                     if (fun)
                       Row(
@@ -1889,10 +1985,26 @@ class PracticeResultScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 12),
-              PrimaryButton(
-                'Ana səhifəyə qayıt',
-                onPressed: () => Navigator.pop(context),
-              ),
+              if (next != null) ...[
+                PrimaryButton(
+                  '${levelOrdinal(next)}: ${levelName(next)}',
+                  onPressed: () => _leaveResult(
+                    context,
+                    unitDone,
+                    (_) => ExerciseScreen(lesson: lesson, level: next),
+                  ),
+                ),
+                const SizedBox(height: 10),
+                _TextAction(
+                  'Ana səhifə',
+                  color: C.muted,
+                  onPressed: () => _leaveResult(context, unitDone),
+                ),
+              ] else
+                PrimaryButton(
+                  'Ana səhifəyə qayıt',
+                  onPressed: () => _leaveResult(context, unitDone),
+                ),
             ],
           ),
         ),

@@ -22,13 +22,13 @@ String levelOrdinal(int level) =>
     '$level-${level == 3 || level == 4 ? 'cü' : 'ci'} səviyyə';
 
 /// Bağlı dərsə toxunanda izah: əvvəlki dərs cari/bitmişdirsə, onda hansı
-/// səviyyəni səhvsiz keçmək lazımdır; daha uzaqdırsa — ardıcıl getmək.
+/// səviyyəni keçmək lazımdır; daha uzaqdırsa — ardıcıl getmək.
 String lockedReason(int n) {
   final prev = n - 1;
   if (prev >= 1 && appState.statusOf(prev) != LessonStatus.locked) {
     final need = appState.requiredLevels(prev);
     return '${lessonLabel(n)} bağlıdır: əvvəlki dərsdə (${lessonLabel(prev)}) '
-        '${levelOrdinal(need)}ni səhvsiz keç.';
+        '${levelOrdinal(need)}ni keç.';
   }
   return '${lessonLabel(n)} bağlıdır — yolda dərsləri ardıcıl keç.';
 }
@@ -199,7 +199,7 @@ class _LevelSheet extends StatelessWidget {
               const SizedBox(height: 4),
               Text(
                 '${lessonLabel(lesson.n + 1)} üçün '
-                '${levelOrdinal(appState.requiredLevels(lesson.n))}ni səhvsiz keç.',
+                '${levelOrdinal(appState.requiredLevels(lesson.n))}ni keç.',
                 textAlign: TextAlign.center,
                 style: ui(12, color: P.orange, weight: FontWeight.w600),
               ),
@@ -259,7 +259,7 @@ class _LevelTile extends StatelessWidget {
   final _TileState state;
   final VoidCallback onTap;
 
-  /// Bu səviyyə səhvsiz keçiləndə növbəti dərs açılır.
+  /// Bu səviyyə keçiləndə növbəti dərs açılır.
   final bool opensNext;
   const _LevelTile({
     required this.level,

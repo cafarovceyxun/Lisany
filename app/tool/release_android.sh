@@ -13,6 +13,7 @@
 #   3. flutter build apk --release
 #   4. İmzanı yoxlayır: debug açarı ilə imzalanıbsa dayanır (--allow-debug-key olmasa).
 #   5. dist/android/lisany-<versionName>+<versionCode>.apk — admin panelinə bunu yüklə.
+#      Nüsxəsi ~/Desktop/build/Lidsany/-ə də qoyulur (LISANY_BUILD_COPY_DIR ilə dəyişir).
 #   6. Gradle/Kotlin daemon-larını söndürür (CLAUDE.md, qayda 4).
 set -euo pipefail
 
@@ -78,6 +79,14 @@ DEST="$DEST_DIR/lisany-$NAME+$CODE.apk"
 cp "$OUT" "$DEST"
 SIZE="$(stat -f%z "$DEST")"
 SHA="$(shasum -a 256 "$DEST" | awk '{print $1}')"
+
+# İstifadəçinin istəyi (2026-12-15): hər buraxılış masaüstündəki build qovluğuna da düşür.
+COPY_DIR="${LISANY_BUILD_COPY_DIR:-$HOME/Desktop/build/Lidsany}"
+if [[ -d "$COPY_DIR" ]]; then
+  cp -p "$DEST" "$COPY_DIR/" && print "✓ nüsxə: $COPY_DIR/${DEST:t}"
+else
+  print -u2 "! $COPY_DIR yoxdur — nüsxə qoyulmadı (LISANY_BUILD_COPY_DIR ilə başqa qovluq ver)"
+fi
 
 print ""
 print "Hazırdır: $DEST"

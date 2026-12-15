@@ -115,7 +115,7 @@ class Lesson {
   });
 
   /// Səviyyə sayı. Növbəti dərs `AppState.unlockLevel`-ci səviyyə
-  /// səhvsiz keçiləndə açılır.
+  /// keçiləndə açılır.
   static const levelCount = 5;
 
   /// [level] (1..5) səviyyəsinin təmrinləri.

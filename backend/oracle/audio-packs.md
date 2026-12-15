@@ -33,8 +33,9 @@ dart run tool/build_audio_packs.dart split   # yeni TTS/Quran faylını kitaba g
 dart run tool/build_audio_packs.dart build   # app/build/audio_packs/ (git-ignored): manifest.json + fayllar
 ```
 
-`build` fayllar yerində deyilsə dayanır (əvvəl `split`). Çıxış (2026-12-11): Kitab 2 — 1321 fayl 42,9 MB, Kitab 3 — 701 fayl
-23,1 MB, Kitab 4 — 773 fayl 26,7 MB; cəmi **2795 fayl, 92,7 MB** (diskdə 98 MB), `manifest.json` 259 KB.
+`build` fayllar yerində deyilsə dayanır (əvvəl `split`). Çıxış (2026-12-15, Gemini 3.8 müəllim səsi): Kitab 2 — 1321 fayl 55,2 MB, Kitab 3 — 701 fayl
+32,4 MB, Kitab 4 — 773 fayl 36,1 MB; cəmi **2795 fayl, 123,6 MB** (Chirp ilə 92,7 MB idi — müəllim tempi ~2× uzundur), `manifest.json` 259 KB.
+Serverdə əvvəlki (Chirp) qovluğun ehtiyatı: `/opt/lisany/volumes/web/audio.bak-2026-12-15` (saytdan kənarda).
 Manifest formatı: `{"format":1,"packs":[{"id":"b2","book":2,"files":[["tts/ab12cd34.m4a", bayt, "sha256"], …]}]}`.
 App manifestdəki yolu `tts/<8 hex>.m4a | ayah/<6 rəqəm>.mp3 | wbw/<3>_<3>_<3>.mp3` qaydasına görə yoxlayır, başqasını rədd edir.
 

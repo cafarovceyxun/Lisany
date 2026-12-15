@@ -5,6 +5,10 @@
   python3 app/tool/gen_tts_gemini.py              # qalan faylları yaradır (resumable)
   python3 app/tool/gen_tts_gemini.py --force      # hamısını sıfırdan yenidən yaradır
   python3 app/tool/gen_tts_gemini.py --single     # batch olmadan 1-1 yaradır (Paid Tier üçün)
+  python3 app/tool/gen_tts_gemini.py --batch      # Batch API (kurs belə yaradılıb, 2026-12-15)
+  python3 app/tool/gen_tts_gemini.py --batch --strict --only names.txt   # seçilmiş faylları sərt üslubla
+
+Tier 1-də interaktiv limit gündə 100 sorğudur; `--batch` ona daxil deyil.
 
 Açar `.env` (və ya mühitdəki `GEMINI_API_KEY`) faylından oxunur; heç vaxt çap edilmir.
 Çıxış: `content/tts_gemini/<hash>.m4a` (24 kHz mono AAC 64 kbps) — ayrıca qovluq.
@@ -50,6 +54,17 @@ STYLE_SINGLE = (
     "Pronounce every single diacritic, short vowel ending (harakat), and tanwin fully "
     "and clearly without pausing-omission (waqf)."
 )
+
+# Uzun cümlələrdə model son sözü vəqflə bitirirdi (~16%) — təkrar sorğu bu üslubla (`--strict`).
+STYLE_STRICT = (
+    "Calm, clear Classical Arabic (Fusha) language teacher for beginners, at a slightly slow but natural, "
+    "fluent pace, words joined naturally (wasl; hamzat al-wasl inside the sentence is silent). Pronounce every "
+    "case ending and tanwin exactly as written. MOST IMPORTANT: the very last word must also be read with its "
+    "full written final vowel, exactly as if the sentence continued — never stop on a sukun (no waqf). For "
+    "example النَّاسِ ends \"-nāsi\", الْعَرَبِيَّةِ ends \"-iyyati\", مِنْكَ ends \"-ka\"."
+)
+
+BATCH_CHUNK = 500
 
 # Arabic base letters (excluding harakat/diacritics and punctuation) for duration sanity check.
 _BASE_LETTER_RE = re.compile(r"[\u0621-\u064A\u0671]")
@@ -397,12 +412,79 @@ def chunked(lst: list, size: int) -> list[list]:
     return [lst[i:i + size] for i in range(0, len(lst), size)]
 
 
+def _api(key: str, path: str, body: dict | None = None, timeout: int = 300) -> bytes:
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/{path}",
+        data=json.dumps(body).encode("utf-8") if body is not None else None,
+        headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def run_batch(key: str, todo: list[tuple[str, str]], prog: dict, tmp_dir: Path, style: str) -> list[str]:
+    """Batch API: gündəlik sorğu limiti yoxdur, qiyməti yarıdır.
+
+    Interactions API-də batch yoxdur, ona görə generateContent formatıdır: üslub `speechMetadata.style`-dadır
+    (`systemInstruction` rədd olunur, üslubsuz isə model cümlələrin ~30%-ni vəqflə bitirir və iki dəfə tez danışır).
+    Uğursuz faylların adlarını qaytarır.
+    """
+    failed: list[str] = []
+    for n, grp in enumerate(chunked(todo, BATCH_CHUNK), 1):
+        reqs = [{
+            "request": {
+                "contents": [{"parts": [{"text": text, "speechMetadata": {"style": style}}]}],
+                "generationConfig": {
+                    "responseModalities": ["AUDIO"],
+                    "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}},
+                },
+            },
+            "metadata": {"key": fname},
+        } for fname, text in grp]
+        body = {"batch": {"display_name": f"lisany-tts-{n}",
+                          "input_config": {"requests": {"requests": reqs}}}}
+        name = json.loads(_api(key, f"v1beta/models/{MODEL}:batchGenerateContent", body))["name"]
+        print(f"Batch {n}: {name} ({len(grp)} fayl) — gözlənilir...", flush=True)
+        while True:
+            d = json.loads(_api(key, f"v1beta/{name}", timeout=60))
+            if d.get("done"):
+                break
+            time.sleep(30)
+        resp = d.get("response", {})
+        lines = resp.get("inlinedResponses", {}).get("inlinedResponses")
+        if lines is None and resp.get("responsesFile"):
+            raw = _api(key, f"download/v1beta/{resp['responsesFile']}:download?alt=media", timeout=1800)
+            lines = [json.loads(x) for x in raw.decode("utf-8").splitlines() if x.strip()]
+        texts = dict(grp)
+        got = set()
+        for it in lines or []:
+            fname = (it.get("metadata") or {}).get("key") or it.get("key")
+            try:
+                p = it["response"]["candidates"][0]["content"]["parts"][0]["inlineData"]
+                sr, samples = wav_bytes_to_samples(base64.b64decode(p["data"]))
+                if max((abs(x) for x in samples), default=0) < 2000:
+                    raise RuntimeError("demək olar səssiz")
+                write_m4a(trim_and_fade(samples, sr), sr, OUT_DIR / fname, tmp_dir)
+                prog["done"][fname] = texts[fname]
+                got.add(fname)
+            except Exception as e:  # noqa: BLE001 — bir faylın xətası qalanını saxlamasın
+                print(f"  XƏTA {fname}: {e!r}"[:200], flush=True)
+        save_progress(prog)
+        failed += [f for f in texts if f not in got]
+        print(f"  hazır: {len(got)}/{len(grp)} | cəmi {len(prog['done'])}", flush=True)
+    return failed
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="Hamısını yenidən yarat")
     ap.add_argument("--single", action="store_true", help="Batch olmadan 1-1 yarat")
     ap.add_argument("--workers", type=int, default=1, help="--single üçün paralel işçi sayı")
     ap.add_argument("--delay", type=float, default=20.5, help="Sorğular arası fasilə (san)")
+    ap.add_argument("--batch", action="store_true",
+                    help="Batch API ilə yarat (gündəlik limitsiz, yarı qiymət) — kurs belə yaradılıb")
+    ap.add_argument("--strict", action="store_true", help="--batch-da STYLE_STRICT (vəqfə qarşı sərt üslub)")
+    ap.add_argument("--only", type=Path, help="Yalnız bu fayldakı adları (sətir-sətir) yenidən yarat")
     args = ap.parse_args()
 
     key = load_api_key()
@@ -417,6 +499,9 @@ def main() -> int:
         for fname, text in manifest.items()
         if prog["done"].get(fname) != text or not (OUT_DIR / fname).exists()
     ]
+    if args.only:
+        only = {x.strip() for x in args.only.read_text(encoding="utf-8").split() if x.strip()}
+        todo = [(f, t) for f, t in manifest.items() if f in only]
     print(
         f"Kurs: {len(manifest)} fayl | Hazır ({VOICE}): {len(manifest) - len(todo)} | Qalan: {len(todo)}",
         flush=True,
@@ -428,7 +513,12 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as td:
         tmp_dir = Path(td)
         try:
-            if args.single:
+            if args.batch:
+                failed = run_batch(key, todo, prog, tmp_dir, STYLE_STRICT if args.strict else STYLE_SINGLE)
+                if failed:
+                    print(f"\nUğursuz {len(failed)} fayl — eyni əmri təkrarla: {' '.join(failed[:20])}", flush=True)
+                    return 1
+            elif args.single:
                 if args.workers <= 1:
                     for item in todo:
                         process_group(key, [item], prog, tmp_dir, args.delay, min_margin=0.25)

@@ -92,6 +92,11 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   /// 1-ci səviyyə = dərsin özü; növbəti dərs [unlockLevel]-də açılır.
   final Map<int, int> lessonLevels = {};
 
+  /// [maxLevelMistakes]-dən çox səhvlə bitən səviyyə: dərs → (səviyyə, nəticə %).
+  /// Dərsin səhvləri düzəldiləndə tamamlanır ([completeFixedLevel]). Cihaza
+  /// aiddir, sinxronlanmır.
+  final Map<int, (int level, int score)> pendingLevels = {};
+
   /// Görünüş: true = oyunvari (yol xəritəsi, 3D düymələr, XP, ürəklər), false = minimal.
   bool playful = true;
 
@@ -181,6 +186,13 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     for (final n in lessonScores.keys) {
       lessonLevels.putIfAbsent(n, () => 1);
     }
+    pendingLevels.clear();
+    for (final e in p.getStringList('pendingLevels') ?? const <String>[]) {
+      final v = e.split('|').map(int.tryParse).toList();
+      if (v case [final n?, final lv?, final score?]) {
+        pendingLevels[n] = (lv.clamp(1, Lesson.levelCount), score);
+      }
+    }
     playful = p.getBool('playful') ?? true;
     // 'xp' açarı əvvəl ümumi XP idi — indi baza; bu cihazın sonrakı qazancı `xpBy`-dadır.
     xpBase = p.getInt('xp') ?? 0;
@@ -256,6 +268,10 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     ],
     'lessonLevels': [
       for (final e in lessonLevels.entries) '${e.key}|${e.value}',
+    ],
+    'pendingLevels': [
+      for (final MapEntry(key: n, value: (lv, score)) in pendingLevels.entries)
+        '$n|$lv|$score',
     ],
     'playful': playful,
     'xp': xpBase,
@@ -369,6 +385,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     lastStudyDay = null;
     lessonScores.clear();
     lessonLevels.clear();
+    pendingLevels.clear();
     xpBase = 0;
     xpBy.clear();
     hearts = maxHearts;
@@ -442,7 +459,10 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     lastStudyDay = p['lastStudyDay'] is String
         ? p['lastStudyDay'] as String
         : null;
-    resetAt = p['resetAt'] is String ? p['resetAt'] as String : null;
+    final newReset = p['resetAt'] is String ? p['resetAt'] as String : null;
+    // Başqa cihazda sıfırlanıb — gözləyən səviyyə də köhnə irəliləyişə aiddir.
+    if (newReset != resetAt) pendingLevels.clear();
+    resetAt = newReset;
     reviewDone
       ..clear()
       ..addAll({
@@ -710,9 +730,12 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   /// öyrənmədən irəli gedirdi.
   static const unlockLevel = 3;
 
-  /// Səviyyə yalnız səhvsiz bitəndə keçilmiş sayılır (istifadəçinin qərarı).
+  /// Səviyyə bu qədər səhvlə də dərhal keçilir; çoxdursa, səhvlər düzəldiləndə
+  /// tamamlanır (istifadəçinin qərarı, 2026-12-15; bir gün əvvəl 0 idi).
+  static const maxLevelMistakes = 3;
+
   static bool levelPassed(int correct, int total) =>
-      total > 0 && correct >= total;
+      total > 0 && total - correct <= maxLevelMistakes;
 
   /// [n]-dən sonrakı dərsi açmaq üçün lazım olan səviyyə sayı: [unlockLevel],
   /// amma məzmunu hələ olmayan («TEZLİKLƏ») səviyyə tələb olunmur — ardıcıl
@@ -764,13 +787,44 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     return l == null || l.hasLevel(d + 1) ? d + 1 : null;
   }
 
-  /// Səviyyə səhvlə bitdi ([levelPassed] deyil): XP və günün fəallığı
-  /// yazılır, irəliləyiş (səviyyə, dərs nəticəsi) dəyişmir.
-  void recordLevelAttempt({int earnedXp = 0}) {
+  /// Səviyyə çox səhvlə bitdi ([levelPassed] deyil): XP və günün fəallığı
+  /// yazılır, səviyyə isə səhvlər düzəldilənə qədər gözləyir ([pendingLevels]).
+  void recordLevelAttempt(
+    int n,
+    int score, {
+    required int level,
+    int earnedXp = 0,
+  }) {
     _addXp(earnedXp);
+    if (levelsDone(n) < level) pendingLevels[n] = (level, score);
     _bump((d) => d.copyWith(lessons: d.lessons + 1));
     _markStudied();
     _changed();
+  }
+
+  /// [n] dərsinin səhvləri düzəldilib — gözləyən səviyyə varsa tamamlanır və
+  /// nömrəsi qaytarılır, yoxsa null. XP və fəallıq cəhdin özündə yazılıb.
+  /// [allFixed] — məşq sona çatıb: qalan səhvin sualı artıq məzmunda yoxdur.
+  int? completeFixedLevel(int n, {bool allFixed = false}) {
+    final p = pendingLevels[n];
+    if (p == null || (!allFixed && mistakesFor(n).isNotEmpty)) return null;
+    final (level, score) = p;
+    final isNew = levelsDone(n) < level;
+    _passLevel(n, score, level);
+    _changed();
+    return isNew ? level : null;
+  }
+
+  void _passLevel(int n, int score, int level) {
+    if (level == 1 || !isDone(n)) {
+      final old = lessonScores[n];
+      lessonScores[n] = old != null && old > score ? old : score;
+    }
+    final lv = level.clamp(1, Lesson.levelCount);
+    if (levelsDone(n) < lv) lessonLevels[n] = lv;
+    if (pendingLevels[n] case (final p, _) when p <= levelsDone(n)) {
+      pendingLevels.remove(n);
+    }
   }
 
   /// [level] səviyyəsi keçildi ([levelPassed]). 1-ci səviyyə dərsi bitmiş sayır
@@ -778,12 +832,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   /// dərs [requiredLevels] keçiləndə açılır ([unlocksNext]).
   void completeLesson(int n, int score, {int earnedXp = 0, int level = 1}) {
     _addXp(earnedXp);
-    if (level == 1 || !isDone(n)) {
-      final old = lessonScores[n];
-      lessonScores[n] = old != null && old > score ? old : score;
-    }
-    final lv = level.clamp(1, Lesson.levelCount);
-    if (levelsDone(n) < lv) lessonLevels[n] = lv;
+    _passLevel(n, score, level);
     _bump((d) => d.copyWith(lessons: d.lessons + 1));
     _markStudied();
     _changed();

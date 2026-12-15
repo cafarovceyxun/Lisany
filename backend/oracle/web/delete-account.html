@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Parol yazılan səhifədir: yalnız öz domenindən skript və sorğu; forma heç yerə göndərilmir (JS sınsa da). -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'" />
+  <title>Lisany — Hesabı sil / Delete account</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/media/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/media/icon-192.png" />
+  <!-- Serverdə: https://lisany.cafarovceyxun.com/delete-account — Google Play «Delete account URL»
+       (store/google-play/data-safety.csv). Siyahılar /privacy ilə eyni olmalıdır. -->
+  <style>
+    :root { --bg: #0b0d10; --surface: #15181d; --border: #272c34; --text: #f1f2f4; --muted: #8e949d; --accent: #6fcf97; --danger: #f26d6d; }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.65 Inter, -apple-system, system-ui, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 36px 20px 80px; }
+    h1 { font-size: 28px; line-height: 1.25; margin: 0 0 4px; letter-spacing: -0.4px; }
+    h2 { font-size: 19px; margin: 32px 0 8px; }
+    p, li { color: #d9dbe0; }
+    li { margin: 4px 0; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px; margin: 16px 0; }
+    .card p:first-child { margin-top: 0; }
+    a { color: var(--accent); }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 48px 0 24px; }
+    nav { font-size: 14px; margin-bottom: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 17px;
+      text-decoration: none; margin-bottom: 22px; }
+    .brand img { width: 36px; height: 36px; }
+    label { display: block; font-weight: 600; margin: 14px 0 6px; }
+    input { width: 100%; padding: 12px 14px; font: inherit; color: var(--text); background: var(--bg);
+      border: 1px solid #5c6470; border-radius: 12px; }
+    #code { font-family: ui-monospace, Menlo, monospace; text-transform: uppercase; }
+    button { width: 100%; min-height: 48px; margin-top: 18px; padding: 10px 16px; font: inherit; font-weight: 700;
+      border: 0; border-radius: 12px; background: var(--accent); color: #08130d; cursor: pointer; }
+    button.danger { background: var(--danger); color: #1c0606; }
+    button.plain { margin-top: 8px; background: transparent; color: var(--text); border: 1px solid #5c6470; }
+    button:disabled { opacity: 0.55; cursor: default; }
+    input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    #msg { margin: 16px 0 0; font-weight: 600; white-space: pre-line; }
+    #msg:empty { display: none; }
+    #msg.error { color: var(--danger); }
+    #msg.ok { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <a class="brand" href="/"><img src="/media/lisany_mark.png" alt="" />Lisany</a>
+  <nav><a href="#az">Azərbaycanca</a> · <a href="#en">English</a></nav>
+
+  <section id="az">
+    <h1>Lisany hesabını sil</h1>
+    <p class="muted">Lisany tətbiqindəki hesabını və serverdəki məlumatını silmək üçün.</p>
+
+    <h2>Tətbiqin içindən</h2>
+    <ol>
+      <li>Lisany-ni aç və <b>İrəliləyiş → Hesab</b> bölməsinə keç.</li>
+      <li>Aşağıda <b>Hesabı sil</b> düyməsinə toxun.</li>
+      <li>Parolunu yaz və təsdiqlə.</li>
+    </ol>
+
+    <h2>Tətbiq telefonda yoxdursa</h2>
+    <p>Qeydiyyatda verilən 24 simvolluq bərpa kodunu və parolunu yaz. Silməzdən əvvəl hansı hesab olduğunu
+      göstərib bir də soruşacağıq.</p>
+  </section>
+
+  <div class="card">
+    <form id="login" autocomplete="on">
+      <label for="code">Bərpa kodu / Recovery code</label>
+      <input id="code" name="username" autocomplete="username" autocapitalize="characters" spellcheck="false"
+        placeholder="XXXX-XXXX-XXXX-…" required />
+      <label for="password">Parol / Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required />
+      <button id="check" type="submit">Hesabı tap / Find my account</button>
+    </form>
+    <div id="confirm" hidden>
+      <p><b id="who"></b></p>
+      <p>Hesab həmişəlik silinəcək, geri qaytarmaq olmur.<br />
+        <span lang="en">The account will be deleted permanently. This cannot be undone.</span></p>
+      <button id="delete" class="danger" type="button">Həmişəlik sil / Delete permanently</button>
+      <button id="cancel" class="plain" type="button">Ləğv et / Cancel</button>
+    </div>
+    <p id="msg" role="status" aria-live="polite"></p>
+    <noscript><p>Bu forma üçün JavaScript lazımdır. / This form needs JavaScript.</p></noscript>
+  </div>
+
+  <section aria-label="Azərbaycanca, davamı">
+    <p>Bərpa kodun və ya parolun yoxdursa, istifadəçi adını (@ad) göstərib
+      <a href="mailto:cafarovceyxun@gmail.com?subject=Lisany%20hesab%C4%B1n%C4%B1%20sil">cafarovceyxun@gmail.com</a>
+      ünvanına yaz. Hesabın sənin olduğunu yoxlamaq üçün əlavə sual verə bilərik. Bərpa kodunu və parolunu
+      e-poçtla <b>göndərmə</b>.</p>
+
+    <h2>Nə silinir</h2>
+    <ul>
+      <li>istifadəçi adı, parolun heşi, giriş açarının ictimai hissəsi və giriş sessiyaları;</li>
+      <li>şifrələnmiş irəliləyiş nüsxəsi və açıq rəqəmlər (dərs sayı, XP, tac, seriya, səviyyələr);</li>
+      <li>dostluqlar və sinif üzvlüyü, o cümlədən müəllimə göndərilən nüsxə;</li>
+      <li>müəllimsənsə, yaratdığın siniflər və ev tapşırıqları.</li>
+    </ul>
+    <p>Bunlar serverdən dərhal silinir.</p>
+
+    <h2>Nə bir müddət qalır</h2>
+    <ul>
+      <li>Bazanın şifrələnmiş ehtiyat nüsxələri: ən çox 30 gün, sonra silinir.</li>
+      <li>Sui-istifadəyə qarşı limit üçün IP ünvanı: ən çox 2 gün.</li>
+      <li>Təhlükəsizlik jurnalındakı giriş qeydləri (vaxt, IP) təhlükəsizlik məqsədilə daha uzun qala bilər.</li>
+      <li>Telefondakı irəliləyiş tətbiq silinənə qədər telefonda qalır.</li>
+    </ul>
+
+    <h2>Hesabı saxlayıb məlumatı silmək</h2>
+    <p>Tətbiqdə <b>İrəliləyiş</b> bölməsində <b>Proqresi sıfırla</b> düyməsi var, hesab qalır. Serverdəki nüsxə
+      növbəti sinxronda yenilənir. <b>Hesab</b> bölməsində paylaşmanı söndürmək, sinifdən isə istənilən vaxt
+      ayrılmaq olar.</p>
+    <p class="muted"><a href="/privacy">Məxfilik siyasəti</a> · <a href="/support">Dəstək</a></p>
+  </section>
+
+  <hr />
+
+  <section id="en" lang="en">
+    <h1>Delete your Lisany account</h1>
+    <h2>In the app</h2>
+    <ol>
+      <li>Open Lisany and go to <b>İrəliləyiş (Progress) → Hesab (Account)</b>.</li>
+      <li>Tap <b>Hesabı sil</b> (Delete account).</li>
+      <li>Enter your password and confirm.</li>
+    </ol>
+    <h2>Without the app</h2>
+    <p>Use the <a href="#code">form above</a> with your 24-character recovery code and password. We show which account it
+      is and ask again before deleting. If you no longer have them, write to
+      <a href="mailto:cafarovceyxun@gmail.com?subject=Delete%20my%20Lisany%20account">cafarovceyxun@gmail.com</a>
+      with your username. We may ask questions to confirm the account is yours. Never e-mail your recovery code or password.</p>
+    <h2>What is deleted</h2>
+    <p>Username, password hash, public passkey and sign-in sessions; the encrypted progress copy and summary numbers;
+      friend links and class membership, including the copy sent to a teacher; and, for teachers, classes and
+      homework you created. All of this is removed from the server immediately.</p>
+    <h2>What is kept for a while</h2>
+    <p>Encrypted database backups: up to 30 days. IP addresses used for rate limiting: up to 2 days. Security log entries
+      about sign-ins (time, IP) may be kept longer for security purposes. Progress on your phone stays there until you
+      remove the app.</p>
+    <h2>Delete data but keep the account</h2>
+    <p>In the app, open <b>İrəliləyiş</b> (Progress) and tap <b>Proqresi sıfırla</b> (Reset progress). The server copy is updated at the next sync. You can
+      also turn off sharing under <b>Hesab</b> (Account) and leave a class at any time.</p>
+    <p class="muted"><a href="/privacy#en">Privacy Policy</a> · <a href="/support">Support</a></p>
+  </section>
+</main>
+<script src="/config.js"></script>
+<script src="/delete-account.js"></script>
+</body>
+</html>

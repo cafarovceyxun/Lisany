@@ -10,6 +10,7 @@ import 'package:timezone/data/latest.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
 import 'app_state.dart';
+import 'update/update_platform.dart' show androidChannelDefine;
 
 /// Bir planlanmış xatırlatma.
 class PlannedReminder {
@@ -271,8 +272,10 @@ class _PluginBackend implements ReminderBackend {
     return {
       if (await _droid?.canScheduleExactNotifications() == false)
         ReminderNeed.exact,
-      if (await _system.invokeMethod<bool>('isIgnoringBatteryOptimizations') ==
-          false)
+      // Play variantında bu icazə manifestdə yoxdur (Play siyasəti) — təklif də etmirik.
+      if (androidChannelDefine != 'play' &&
+          await _system.invokeMethod<bool>('isIgnoringBatteryOptimizations') ==
+              false)
         ReminderNeed.battery,
     };
   }

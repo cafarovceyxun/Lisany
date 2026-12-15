@@ -44,6 +44,11 @@
     .msg.ok { background: #6fcf971f; color: var(--accent); }
     .msg.warn { background: #d6b46a1f; color: var(--gold); }
     .hidden { display: none !important; }
+    dialog#ask { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 20px;
+      padding: 20px; max-width: 440px; width: calc(100% - 40px); }
+    dialog#ask::backdrop { background: #000a; }
+    dialog#ask p { margin: 0 0 16px; white-space: pre-line; }
+    dialog#ask .row { justify-content: flex-end; }
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
     th { text-align: left; color: var(--faint); font-weight: 600; font-size: 12px; padding: 6px 8px; }
     td { border-top: 1px solid var(--border); padding: 10px 8px; vertical-align: top; }
@@ -256,6 +261,18 @@
     <div id="passkey-msg"></div>
   </section>
 </main>
+
+<!-- Təsdiq pəncərəsi. Brauzerin confirm()-i yox: Firefox ard-arda gələn confirm-ləri «bu sayt daha soruşmasın» ilə
+     susdurur, sonra confirm səssizcə false qaytarır və düymə heç nə etmir (2026-12-15, «Məcburi yeniləmə → Saxla»). -->
+<dialog id="ask">
+  <form method="dialog">
+    <p id="ask-text"></p>
+    <div class="row">
+      <button value="no" class="ghost">Ləğv et</button>
+      <button value="yes" id="ask-yes">Bəli</button>
+    </div>
+  </form>
+</dialog>
 
 <!-- Serverdə /admin/-dədir; config.js domenin kökündədir (sayt da onu oxuyur). -->
 <script src="/config.js"></script>

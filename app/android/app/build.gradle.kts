@@ -27,7 +27,13 @@ val dartDefines: List<String> =
         ?.map { String(Base64.getDecoder().decode(it)) }
         ?: emptyList()
 val hasBackend = dartDefines.any { it.startsWith("UPDATE_API_URL=") && it.length > "UPDATE_API_URL=".length }
+// Google Play variantı: APK yeniləməsi və məhdud icazələr çıxarılır (src/play/AndroidManifest.xml).
+val isPlay = "LISANY_CHANNEL=play" in dartDefines
 gradle.taskGraph.whenReady {
+    // AAB yalnız Play üçündür — APK kanalının manifesti (REQUEST_INSTALL_PACKAGES) ora düşməsin.
+    if (!isPlay && allTasks.any { it.project == project && it.name == "bundleRelease" }) {
+        throw GradleException("✗ AAB Play kanalı olmadan qurulmur. Əvəzinə:  zsh app/tool/release_play.sh")
+    }
     val release = allTasks.any { it.project == project && Regex("(assemble|bundle|package)Release").matches(it.name) }
     if (release && !hasBackend && project.findProperty("lisany.noBackend") != "true") {
         throw GradleException(
@@ -76,6 +82,10 @@ android {
                 excludes += (abiOf.values + "x86" - onlyAbi).map { "lib/$it/**" }
             }
         }
+    }
+
+    if (isPlay) {
+        sourceSets.getByName("release").manifest.srcFile("src/play/AndroidManifest.xml")
     }
 
     signingConfigs {

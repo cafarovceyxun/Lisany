@@ -195,16 +195,56 @@ void main() {
     expect(s.nextLesson?.n, 2);
   });
 
-  test('səviyyə yalnız səhvsiz keçilir; səhvli cəhd irəliləyiş vermir', () {
+  test('səviyyə 3 səhvə qədər keçilir', () {
+    expect(AppState.maxLevelMistakes, 3);
     expect(AppState.levelPassed(15, 15), isTrue);
-    expect(AppState.levelPassed(14, 15), isFalse);
+    expect(AppState.levelPassed(12, 15), isTrue);
+    expect(AppState.levelPassed(11, 15), isFalse);
     expect(AppState.levelPassed(0, 0), isFalse);
-    final xp = s.xp;
-    s.recordLevelAttempt(earnedXp: 12);
-    expect(s.xp, xp + 12, reason: 'səhvli cəhd də XP verir');
-    expect(s.isDone(1), isFalse);
-    expect(s.levelsDone(1), 0);
-    expect(s.statusOf(2), LessonStatus.locked);
+  });
+
+  test(
+    '3-dən çox səhv: səviyyə bütün səhvlər düzəldiləndə tamamlanır',
+    () async {
+      for (final q in ['q1', 'q2', 'q3', 'q4']) {
+        s.addMistake(1, q, ['بَيْتٌ']);
+      }
+      final xp = s.xp;
+      s.recordLevelAttempt(1, 73, level: 1, earnedXp: 12);
+      expect(s.xp, xp + 12, reason: 'cəhd də XP verir');
+      expect(s.isDone(1), isFalse);
+      expect(s.completeFixedLevel(1), isNull, reason: 'səhvlər hələ qalır');
+      for (final q in ['q1', 'q2', 'q3']) {
+        s.fixMistake(1, q);
+      }
+      expect(s.completeFixedLevel(1), isNull);
+      expect(s.levelsDone(1), 0);
+
+      // App bağlanıb açılsa da gözləyən səviyyə itmir.
+      final p = await SharedPreferences.getInstance();
+      final s2 = await fresh({for (final k in p.getKeys()) k: p.get(k)!});
+      expect(s2.pendingLevels, {1: (1, 73)});
+      s2.fixMistake(1, 'q4');
+      expect(s2.completeFixedLevel(1), 1);
+      expect(s2.isDone(1), isTrue);
+      expect(s2.levelsDone(1), 1);
+      expect(s2.lessonScores[1], 73);
+      expect(s2.pendingLevels, isEmpty);
+      expect(s2.completeFixedLevel(1), isNull, reason: 'ikinci dəfə yox');
+      s2.dispose();
+    },
+  );
+
+  test('gözləyən səviyyə: yenidən keçilsə, təkrar olsa, sıfırlansa', () async {
+    s.recordLevelAttempt(1, 60, level: 1);
+    s.completeLesson(1, 90, level: 1);
+    expect(s.pendingLevels, isEmpty, reason: 'yenidən keçildi');
+    s.recordLevelAttempt(1, 60, level: 1);
+    expect(s.pendingLevels, isEmpty, reason: 'keçilmiş səviyyənin təkrarı');
+    s.recordLevelAttempt(1, 60, level: 2);
+    expect(s.pendingLevels, {1: (2, 60)});
+    await s.reset();
+    expect(s.pendingLevels, isEmpty);
   });
 
   test(

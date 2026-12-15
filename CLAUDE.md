@@ -151,7 +151,9 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   (`level_sheet.dart`): Tanışlıq, Məşq, Çətin, Möhkəmləndirmə, Ustalıq. Boş səviyyə vərəqdə «TEZLİKLƏ» görünür
   (`Lesson.hasLevel`, `nextLevel`). Tac (`crowns`, `isMastered`) = bütün 5 səviyyə; server tacı müştərinin xülasəsindən götürür.
   **(2026-12-14) Növbəti dərs əvvəlkinin 3-cü səviyyəsində açılır** (`AppState.unlockLevel`, `unlocksNext`, `requiredLevels` — boş
-  səviyyə tələb olunmur), səviyyə yalnız **səhvsiz** keçilir (`levelPassed`; səhvli cəhd `recordLevelAttempt` — yalnız XP). `isDone(n)`
+  səviyyə tələb olunmur), səviyyə **3 səhvə qədər** (`maxLevelMistakes`) dərhal keçilir (`levelPassed`; 2026-12-15, əvvəl yalnız səhvsiz idi). Çox səhvdə
+  `recordLevelAttempt` onu `pendingLevels`-ə yazır (cihaza aid, sinxronlanmır), dərsin bütün səhvləri düzələndə `completeFixedLevel` tamamlayır
+  («Səhvləri düzəlt» və Təkrar). `isDone(n)`
   hələ də «1-ci səviyyə keçilib» deməkdir (öyrənilən sözlər, təkrar, `lessonsDone` ona bağlıdır) — açılma üçün `isDone(n-1)` yazma,
   `unlocksNext(n-1)` yaz. Bitmiş, amma növbətini açmayan ən son dərs `LessonStatus.current`-dir («DAVAM ET») — ona toxunanda
   izah yox, səviyyə vərəqi açılır (`isDone` yoxla, `st == done` yox). Bağlı düyün səbəbini `lockedReason` ilə deyir.
@@ -167,9 +169,14 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
   şəkilləri və app nişanı (`assets/branding/lisany_mark.png`, `LisanyMark` widget-i) `content/tools/build_brand_icons.py`
   ilə yaranır — PNG-ləri əl ilə dəyişmə. Render Inkscape iləndir: `qlmanage` şəffaf fonu ağ rəngləyir. Fon rəngi
   `#0B0D10` = `C.bg` (Android `@color/lisany_bg`, iOS LaunchScreen.storyboard) — temanı dəyişsən, üçünü də dəyiş.
-- **(2026-12-09) Dərs səsi Google Cloud Chirp3-HD Erinome-dur** (bütün kitablar, `app/tool/gen_tts_cloud.py`); ElevenLabs Asmaa artıq işlədilmir.
-  Chirp qısa sözə bəzən demək olar səssiz fayl qaytarır (فِي, pik 125) — generator pikə baxıb təkrar istəyir, onu götürmə.
-  İstisna: `فِي` (`fafed255.m4a`) istifadəçinin istəyi ilə Gemini TTS səsidir (`content/tts_gemini/`) — `--force` ilə üzərinə yazma.
+- **(2026-12-15) Dərs səsi Gemini 3.8 Flash TTS, səs `ar-001-tutor-1`-dir** (bütün kitablar, `app/tool/gen_tts_gemini.py --batch`, mənbə `content/tts_gemini/`);
+  əvvəl (2026-12-09) Google Cloud Chirp3-HD Erinome idi (`gen_tts_cloud.py`, `content/tts_cloud_b*/`). Tier 1-də interaktiv limit **gündə 100 sorğu**dur —
+  Batch API-yə daxil deyil, yarı qiymətdir. Batch `generateContent` formatıdır: üslub `parts[].speechMetadata.style`-da (`systemInstruction` 400 verir;
+  üslubsuz model cümlələrin ~30%-ni vəqflə bitirir, iki dəfə tez danışır). Uzun cümlədə son söz yenə ~16% vəqflə çıxır — `--strict --only` ilə təkrar istə.
+  Yoxlamanı `gemini-3.8-flash` ilə et (səsi hərəkəli yazıya çevirib son hərəkə/vəsl/səs), amma **`thinkingLevel: low` + batch** ilə: default düşünmə
+  yoxlamanı səsləndirmədən 5–7 dəfə baha edir (~$12 getdi). Lokal Whisper (`mlx-community/whisper-large-v3-turbo`) hərəkə eşitmir — yalnız söz yoxlaması.
+  Kitab 1 səsi Chirp-dən ~2 dəfə uzundur (müəllim tempi): assets 15 → 27 MB, paketlər 40 → 71 MB. Hələ problemli 48 fayl: `content/tts_gemini/qa_flagged.json` (köməkçi söz üsulu 67-dən 16-nı düzəltdi; `هِ` ilə bitən cümlədə model `أَيْضًا`-dan əvvəl də vəqf edir; «fasiləsiz oxu» təlimatı vəqfi azaltmır, amma kəsmək üçün sakitliyi aparır — 84 variantdan 43-ü sözün ortasından kəsildi, cəmi 3 fayl düzəldi).
+  İstisna: `فِي` (`fafed255.m4a`) istifadəçinin əvvəl seçdiyi Gemini səsidir — üzərinə yazma.
 - **(2026-12-08) Ərəb TTS cümlə sonunda vəqf edir** (ذَلِكَ → "zəlik", بَيْتٌ → "beyt"). Həll: ardına
   köməkçi söz qoşub kəsmək. **Söz sərhədi vaxt damğası ilə kəsmə** — o, son saitin ortasına düşür
   (ölçüldü: kəsik nöqtəsində səs pikin 26–38%-i idi). Köməkçi sözdən əvvəlki sakit nöqtədən kəs
@@ -310,6 +317,9 @@ Yeni tələ tapanda **bura yaz**, tarixi ilə.
 - **(2026-12-11) Admin paneli CDN işlətmir:** supabase-js `admin/vendor/`-dadır (versiya, SHA-256: `admin/vendor/README.md`),
   Caddyfile `/admin/`-ə CSP qoyur (`script-src 'self'`, `connect-src 'self'`). Panelə xarici skript/sorğu əlavə etsən CSP-ni,
   vendor faylını yeniləyəndə `backend/README.md`-dəki scp əmrini də dəyiş.
+- **(2026-12-15) Admin panelində `window.confirm()` işlətmə — `ask()` (`admin/app.js`, `<dialog id="ask">`).** Firefox ard-arda gələn
+  confirm-lərdə «bu sayt daha soruşmasın» təklif edir, işarələnəndə `confirm()` səssizcə `false` qaytarır: dərc et → dayandır → «Məcburi
+  yeniləmə → Saxla» düyməsi heç nə etmədi, serverə sorğu da getmədi (envoy logunda PATCH yox idi).
 - **(2026-12-11) Admin panelini köçürəndə yalnız dəyişən faylları yox, README-dəki tam dəsti köçür** (`index.html`, `app.js`,
   `apk.js`, `passkey.js`, `vendor/`): serverdə repodan geri qalmış versiya ola bilər. Yalnız `index.html`+`app.js` köçürüləndə panel
   sındı (`vendor/` serverdə yox idi, Caddy `try_files` onun yerinə HTML qaytarırdı). Köçürmədən sonra paneli brauzerdə aç, konsola bax.
@@ -378,10 +388,13 @@ buraxılış `app/tool/release_android.sh`, server `backend/oracle/`.
   (libflutter yoxdur). Yoxla: `aapt2 dump badging … | grep native-code` → yalnız `'arm64-v8a'`.
 - **versionCode (`pubspec.yaml`-da `+N`) hər buraxılışda artmalıdır.** Cihaz yalnız böyük nömrəni görür,
   Android geri endirmir. "Dayandır" artıq yeniləmiş cihazları geri qaytarmır, düzəliş yeni nömrə ilə gedir.
-- **Google Play buraxılışında** `REQUEST_INSTALL_PACKAGES` icazəsi və APK yükləmə olmamalıdır,
-  Play özünü yeniləyən app-ı qəbul etmir. Play-ə çıxanda ayrıca variant lazımdır: manifestdən icazəni
-  `tools:node="remove"` ilə çıxar və `--dart-define=LISANY_CHANNEL=play` ver (hesablar üçün `UPDATE_API_URL` qalır).
-  O zaman app APK endirmir, Play səhifəsini açır.
+- **(2026-12-15) Google Play buraxılışı = AAB, `zsh app/tool/release_play.sh`** → `dist/play/`. `LISANY_CHANNEL=play` verir; Gradle (`isPlay`)
+  `android/app/src/play/AndroidManifest.xml`-i qoşur: `REQUEST_INSTALL_PACKAGES`, `InstallResultReceiver`, `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS`
+  çıxır, Dart batareya icazəsini təklif etmir. Kanalsız `bundleRelease` dayandırılır. Play-in məhdudlaşdırdığı yeni icazəni ora da yaz. 3 ABI var
+  (APK yalnız arm64-dür). Flutter «failed to strip debug symbols» verir, çünki SDK-da `cmdline-tools` yoxdur — skript bunu NDK ilə özü yoxlayır.
+- **Play App Signing:** Play APK-nı öz açarı ilə yenidən imzalayır. Yeni app yaradanda **mövcud açarı** (`key.jks`) yükləmək seçilsə, imza APK
+  kanalı ilə eyni qalır. Google-un açarı seçilsə, həmin açarın SHA-256-sı `assetlinks.json`-a və `WEBAUTHN_RP_ORIGINS`-ə əlavə olunmalıdır (yoxsa
+  giriş açarı işləmir) və saytdan APK quraşdıran istifadəçi Play versiyasına keçə bilmir (imza fərqi).
 - **(2026-12-09) Yeniləmə kanalları:** `android_apk` (APK, özü quraşdırır), `android_play`, `ios` (mağaza səhifəsini
   açır, `store_url` boşdursa heç nə təklif etmir). Kanal: iOS → App Store, Android → `LISANY_CHANNEL` define
   (`channelFor`, `update_platform.dart`). iOS versiyası Swift körpüsündəndir (`AppDelegate.swift` → `UpdateBridge`,
@@ -389,6 +402,9 @@ buraxılış `app/tool/release_android.sh`, server `backend/oracle/`.
   yoxsa app hələ mağazada olmayan versiyanı təklif edir.
 - **(2026-12-09) Məxfilik siyasəti** `backend/oracle/web/privacy.html` → `https://lisany.cafarovceyxun.com/privacy`
   (Caddyfile `try_files {path}.html`). Server/app yeni məlumat toplayanda mətni də yenilə — mağaza bəyannaməsi buna bağlıdır.
+  **(2026-12-15)** Google Play cavabları `store/google-play/data-safety.csv`-dədir (783 sətirlik Play şablonu; kömək səhifəsindəki 764 sətirlik nümunə
+  köhnədir). Hesab silmə linki `/delete-account`-dur (`delete-account.html` + `.js`): bərpa kodu qaydası orada da təkrarlanır (`normalize`,
+  `recoveryEmail`) — «Bərpa e-poçtu» qeydindəki yerlərə əlavədir.
 - **(2026-12-09) App Store hazırlığı:** checklist, mətnlər, məxfilik cavabları `store/app-store.md`-dadır, buraxılış
   `app/tool/release_ios.sh`. App **yalnız iPhone, yalnız portret**dir (`TARGETED_DEVICE_FAMILY = 1`, Info.plist) — iPad
   açılsa iPad ekran görüntüləri və düzülüş yoxlaması lazım olar. `ios/Runner/PrivacyInfo.xcprivacy` toplanan məlumatı
@@ -479,7 +495,7 @@ App: `app/lib/data/account/`, `screens/account_screen.dart`, `screens/social_scr
   debug-da və testdə görünmür, yalnız release APK-da. Yeni adla çağırılan resurs əlavə edəndə ora yaz.
 - **(2026-12-09) Xatırlatma icazələri (Android):** bildiriş + dəqiq alarm (`SCHEDULE_EXACT_ALARM`, Android 14+
   istifadəçi verir; yoxdursa inexact) + batareya optimallaşdırması (`REQUEST_IGNORE_BATTERY_OPTIMIZATIONS`).
-  **Google Play variantında** sonuncu siyasətlə məhdudlaşdırılıb — çıxarmaq və ya əsaslandırmaq lazımdır.
+  **Google Play variantında** sonuncu yoxdur (`src/play/AndroidManifest.xml`).
 - **(2026-12-08) `compileSdk = 37`** (`android/app/build.gradle.kts`): `flutter_local_notifications` 23 və
   `androidx.core` 1.19 tələb edir, Flutter-in default-u 36-dır. `targetSdk` Flutter-in default-unda qalır.
 - **(2026-12-08) SQL testində `authenticated` rolu köməkçiləri (`lisany_today` və s.) çağıra bilmir** — `current_date` yaz.

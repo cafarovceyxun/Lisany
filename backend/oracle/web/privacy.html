@@ -35,7 +35,7 @@
 
   <section id="az">
     <h1>Lisany — Məxfilik siyasəti</h1>
-    <p class="muted">Qüvvəyə minib: 9 dekabr 2026</p>
+    <p class="muted">Qüvvəyə minib: 15 dekabr 2026</p>
 
     <p>Lisany Mədinə kursu üzrə ərəb dili öyrənmə tətbiqidir. Tətbiq pulsuzdur, reklam yoxdur,
       üçüncü tərəf analitikası və izləmə yoxdur. Bu səhifə hansı məlumatın harada saxlandığını izah edir.</p>
@@ -77,6 +77,8 @@
       səhvlərini görür. Bu nüsxə telefonunda müəllimin açarı ilə şifrələnir, server onu oxuya bilmir.
       Müəllim lövhəni açsa, sinif yoldaşları ümumi rəqəmləri adsız görür. Adınla sıralamada yalnız ayrıca
       razılıq versən görünürsən. Sinifdən istədiyin vaxt ayrıla bilərsən, onda müəllim daha heç nə görmür.</p>
+    <p>Müəllimsənsə, yazdığın sinif adı və verdiyin ev tapşırıqları (dərs, səviyyə, son tarix) serverdə açıq saxlanır,
+      çünki şagirdlər onları görməlidir. Sinif adına şəxsi məlumat yazma.</p>
 
     <h2>4. Kimə verilir</h2>
     <p>Məlumat satılmır və heç kimə ötürülmür. Server Lisany-nin öz serveridir (Oracle Cloud,
@@ -87,7 +89,9 @@
     <h2>5. Saxlama müddəti və silmə</h2>
     <ul>
       <li>Hesabı tətbiqin içindən (Hesab → Hesabı sil) istənilən vaxt silə bilərsən. Hesab, şifrələnmiş
-        nüsxə, açıq rəqəmlər, dostluqlar və sinif üzvlüyü dərhal silinir.</li>
+        nüsxə, açıq rəqəmlər, dostluqlar, sinif üzvlüyü və yaratdığın siniflər dərhal silinir. Tətbiq telefonda
+        yoxdursa: <a href="/delete-account">hesabı silmə səhifəsi</a>.</li>
+      <li>Bazanın şifrələnmiş ehtiyat nüsxələri ən çox 30 gün saxlanır, sonra silinir.</li>
       <li>Sui-istifadəyə qarşı limit üçün IP ünvanı ən çox 2 gün saxlanır. Giriş sessiyaları hesabla birlikdə
         silinir. Təhlükəsizlik jurnalındakı giriş qeydləri təhlükəsizlik məqsədilə daha uzun qala bilər.</li>
       <li>Telefondakı məlumat tətbiq silinəndə silinir.</li>
@@ -113,7 +117,7 @@
 
   <section id="en">
     <h1>Lisany — Privacy Policy</h1>
-    <p class="muted">Effective: 9 December 2026</p>
+    <p class="muted">Effective: 15 December 2026</p>
 
     <p>Lisany is a free Arabic-learning app (Madinah course). It has no ads, no third-party analytics and no tracking.</p>
 
@@ -134,12 +138,15 @@
     <h2>Classes</h2>
     <p>You join a class only with a code and your consent. The teacher sees your name, progress, daily activity and
       mistakes. This copy is encrypted on your device with the teacher's key, so the server cannot read it.
-      Classmates see your name on the class board only if you opt in. You can leave at any time.</p>
+      Classmates see your name on the class board only if you opt in. You can leave at any time.
+      If you are a teacher, the class name you type and the homework you set (lesson, level, due date) are stored
+      unencrypted, because students need to see them. Do not put personal data in a class name.</p>
 
     <h2>Sharing, storage, deletion</h2>
     <p>We do not sell or share data. Data is stored on Lisany's own server (Oracle Cloud, EU) running open-source
-      Supabase. You can delete your account in the app (Account → Delete account). All server-side account data is
-      removed immediately. IP addresses used for rate limiting are kept for at most 2 days. Sessions are deleted with
+      Supabase. You can delete your account in the app (Account → Delete account) or on the
+      <a href="/delete-account">account deletion page</a>. All server-side account data, including classes you created, is
+      removed immediately. Encrypted database backups are kept for at most 30 days. IP addresses used for rate limiting are kept for at most 2 days. Sessions are deleted with
       the account. Security log entries about sign-ins may be kept longer for security purposes. App stores may collect
       data under their own policies.</p>
 

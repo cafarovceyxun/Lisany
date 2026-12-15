@@ -161,11 +161,14 @@ build nömrəsi; app istifadəçini `lisany_update_policy.store_url`-ə göndər
 (`https://apps.apple.com/app/id…`) App Store Connect-də app yarananda App Store sekməsinin «Məcburi yeniləmə»
 bölməsinə yazılır. Kanallar: `migrations/20261209150000_lisany_store_channels.sql`, test `tests/lisany_store_channels_test.sql`.
 
-Məxfilik (`/privacy`), dəstək (`/support`) səhifələri, iOS giriş açarı faylı və Caddyfile:
+Məxfilik (`/privacy`), dəstək (`/support`), hesab silmə (`/delete-account` — Google Play linki; bərpa kodu + parolla
+hesabı tətbiqsiz silir, `/config.js`-i oxuyur) səhifələri, iOS giriş açarı faylı və Caddyfile:
 ```bash
-scp oracle/web/privacy.html oracle/web/support.html oracle/web/Caddyfile \
+scp oracle/web/privacy.html oracle/web/support.html oracle/web/delete-account.html oracle/web/delete-account.js \
+  oracle/web/Caddyfile \
   oracle/web/well-known/apple-app-site-association lisany:/tmp/
-ssh lisany 'sudo install -m 644 /tmp/privacy.html /tmp/support.html /opt/lisany/volumes/web/site/ && \
+ssh lisany 'sudo install -m 644 /tmp/privacy.html /tmp/support.html /tmp/delete-account.html /tmp/delete-account.js \
+    /opt/lisany/volumes/web/site/ && \
   sudo install -m 644 /tmp/apple-app-site-association /opt/lisany/volumes/web/site/.well-known/ && \
   sudo install -m 644 /tmp/Caddyfile /opt/lisany/volumes/web/Caddyfile && \
   sudo docker restart lisany-web'   # Caddyfile-da `admin off` — `caddy reload` işləmir

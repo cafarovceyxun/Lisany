@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play variantı (LISANY_CHANNEL=play, build.gradle.kts → isPlay; tool/release_play.sh).
+     main manifestinin üstünə birləşir və yalnız çıxarır:
+      - REQUEST_INSTALL_PACKAGES + InstallResultReceiver: Play özünü yeniləyən app-ı qəbul etmir;
+      - REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: Play siyasəti ilə məhdudlaşdırılıb (dərs xatırlatması istisna deyil).
+        Dart tərəfi bu variantda batareya icazəsini təklif etmir (reminders.dart → missing). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" tools:node="remove"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" tools:node="remove"/>
+    <application>
+        <receiver android:name=".InstallResultReceiver" tools:node="remove"/>
+    </application>
+</manifest>

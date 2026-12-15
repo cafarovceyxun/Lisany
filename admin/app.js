@@ -38,6 +38,18 @@ function msg(id, text, kind = 'err') {
   el.append(d);
 }
 
+/** Səhifədaxili təsdiq (index.html → #ask). window.confirm-i brauzer susdura bilir — onda düymə səssizcə dayanırdı. */
+function ask(question) {
+  const d = $('ask');
+  $('ask-text').textContent = question;
+  d.returnValue = '';
+  return new Promise((resolve) => {
+    d.addEventListener('close', () => resolve(d.returnValue === 'yes'), { once: true });
+    d.showModal();
+    $('ask-yes').focus();
+  });
+}
+
 function el(tag, props = {}, ...kids) {
   const e = document.createElement(tag);
   Object.assign(e, props);
@@ -156,8 +168,8 @@ async function loadPasskeys() {
   for (const p of list) {
     const del = el('button', { className: 'danger', textContent: 'Sil' });
     del.onclick = async () => {
-      if (list.length === 1 && !confirm('Bu SON açardır. Silsən, panelə yalnız parolla (o da bağlıdırsa — SSH ilə) girə bilərsən. Davam?')) return;
-      if (list.length > 1 && !confirm(`«${p.friendly_name ?? p.id}» açarı silinsin?`)) return;
+      if (list.length === 1 && !await ask('Bu SON açardır. Silsən, panelə yalnız parolla (o da bağlıdırsa — SSH ilə) girə bilərsən. Davam?')) return;
+      if (list.length > 1 && !await ask(`«${p.friendly_name ?? p.id}» açarı silinsin?`)) return;
       try {
         await pk.remove(await token(), p.id);
         msg('passkey-msg', 'Açar silindi.', 'ok');
@@ -305,7 +317,7 @@ async function publish(r, rollout) {
   }
   const head = await fetch(`${cfg.url}/storage/v1/object/public/${BUCKET}/${r.apk_path}`, { method: 'HEAD' });
   if (!head.ok) return msg('releases-msg', `APK faylı bucket-də tapılmadı (HTTP ${head.status}).`);
-  if (!confirm(`${r.version_name} (${r.version_code}) cihazların ${rollout}%-nə dərc olunsun?`)) return;
+  if (!await ask(`${r.version_name} (${r.version_code}) cihazların ${rollout}%-nə dərc olunsun?`)) return;
   if (await update(r, { status: 'published', rollout_percent: rollout })) {
     msg('releases-msg', `${r.version_name} dərc olundu.`, 'ok');
   }
@@ -313,7 +325,7 @@ async function publish(r, rollout) {
 
 async function publishStore(r) {
   const name = STORES[r.platform];
-  if (!confirm(`${r.version_name} (build ${r.version_code}) ${name}-da artıq istifadəçilərə açıqdır?\n\n` +
+  if (!await ask(`${r.version_name} (build ${r.version_code}) ${name}-da artıq istifadəçilərə açıqdır?\n\n` +
     `Dərc edəndən sonra köhnə versiyadakı hər kəs «${STORE_IN[r.platform]} yenilə» görəcək.`)) return;
   if (await update(r, { status: 'published', rollout_percent: 100 })) {
     msg('releases-msg', `${r.version_name} dərc olundu.`, 'ok');
@@ -321,7 +333,7 @@ async function publishStore(r) {
 }
 
 async function setStatus(r, status, question) {
-  if (!confirm(question)) return;
+  if (!await ask(question)) return;
   if (await update(r, { status })) msg('releases-msg', 'Yadda saxlandı.', 'ok');
 }
 
@@ -332,7 +344,7 @@ async function setRollout(r, v) {
 
 async function removeDraft(r) {
   const what = r.apk_path ? ' və APK faylı' : '';
-  if (!confirm(`Qaralama ${r.version_name} (${r.version_code})${what} silinsin?`)) return;
+  if (!await ask(`Qaralama ${r.version_name} (${r.version_code})${what} silinsin?`)) return;
   // Mağaza (android_play / ios) qaralamasında fayl yoxdur, apk_path null-dur — storage-a toxunmuruq.
   if (r.apk_path) {
     const { error: se } = await sb.storage.from(BUCKET).remove([r.apk_path]);
@@ -511,7 +523,7 @@ $('save-policy').addEventListener('click', async () => {
       return msg('policy-msg',
         `versionCode ≥ ${min} olan dərc olunmuş buraxılış yoxdur — app bloklamayacaq. Əvvəl həmin versiyanı dərc et.`);
     }
-    if (!confirm(`versionCode < ${min} olan BÜTÜN quraşdırmalar bloklanacaq və ${target.version_name}-ə yenilənməyə məcbur olacaq. Davam?`)) return;
+    if (!await ask(`versionCode < ${min} olan BÜTÜN quraşdırmalar bloklanacaq və ${target.version_name}-ə yenilənməyə məcbur olacaq. Davam?`)) return;
   }
   const message = $('policy-message').value.trim() || null;
   const patch = { min_supported_version_code: min, message };
@@ -519,7 +531,7 @@ $('save-policy').addEventListener('click', async () => {
     const url = $('store-url').value.trim() || null;
     if (url && !/^https:\/\/\S+$/.test(url)) return msg('policy-msg', 'Mağaza linki https:// ilə başlamalı və boşluqsuz olmalıdır.');
     if (!url && (min > 0 || releases.some((r) => r.status === 'published'))) {
-      if (!confirm('Mağaza linki boşdur — app bu kanalda heç bir yeniləmə (məcburi də) göstərməyəcək. Davam?')) return;
+      if (!await ask('Mağaza linki boşdur — app bu kanalda heç bir yeniləmə (məcburi də) göstərməyəcək. Davam?')) return;
     }
     patch.store_url = url;
   }
@@ -601,7 +613,7 @@ async function setHidden(u, hidden, btn) {
   const question = hidden
     ? `@${u.username} reytinqdən, açıq profildən və sinif lövhəsindən gizlədilsin?`
     : `@${u.username} yenidən görünsün?`;
-  if (!confirm(question)) return;
+  if (!await ask(question)) return;
   btn.disabled = true;
   msg('users-msg', '');
   const { data, error } = await sb.from('lisany_accounts')
